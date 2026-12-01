@@ -1,5 +1,991 @@
 {
  "materia": "biochimica",
  "nome": "Biochimica",
- "lezioni": []
+ "lezioni": [
+  {
+   "n": 7,
+   "titolo": "Le membrane biologiche e il trasporto di membrana",
+   "domande": [
+    {
+     "d": "Perché il trigliceride è definito un grasso neutro, totalmente apolare?",
+     "o": [
+      "Perché i tre –OH del glicerolo sono tutti impegnati in legami estere",
+      "Perché il glicerolo porta un gruppo fosfato privo di carica netta",
+      "Perché i tre acidi grassi legati al glicerolo sono tutti saturi",
+      "Perché lo scheletro è la sfingosina, priva di gruppi polari liberi"
+     ],
+     "c": 0,
+     "s": "Tutti gli –OH del glicerolo sono esterificati con acidi grassi: non resta alcun gruppo polare o carico."
+    },
+    {
+     "d": "Come si definisce un doppio strato lipidico artificiale chiuso, con una cavità acquosa interna?",
+     "o": [
+      "Micella",
+      "Lipoproteina",
+      "Caveola",
+      "Liposoma"
+     ],
+     "c": 3,
+     "s": "Il monostrato chiuso è una micella; il doppio strato chiuso artificiale con cavità acquosa è un liposoma."
+    },
+    {
+     "d": "[Da esame] Quali sono le funzioni delle membrane biologiche?",
+     "o": [
+      "Compartimentazione, sintesi dei fosfolipidi, barriera selettiva, digestione, funzione recettoriale",
+      "Localizzazione, conduzione saltatoria, barriera selettiva, produzione di energia, sintesi proteica",
+      "Compartimentazione, localizzazione, barriera selettiva, produzione di energia, funzione recettoriale",
+      "Compartimentazione, localizzazione, trasporto di acidi nucleici, coagulazione, fagocitosi dei patogeni"
+     ],
+     "c": 2,
+     "s": "Le funzioni delle membrane sono compartimentazione, localizzazione, barriera selettiva, produzione di energia, interazione e funzione recettoriale."
+    },
+    {
+     "d": "[Da esame] In che cosa consiste la funzione di compartimentazione delle membrane?",
+     "o": [
+      "Nel mantenere in una posizione determinata le proteine che svolgono funzioni specifiche",
+      "Nel creare compartimenti separati, gli organuli, con una divisione funzionale nella cellula",
+      "Nel lasciar entrare ciò che serve, nel momento in cui serve, tramite proteine di trasporto",
+      "Nel permettere l'interazione con altre cellule tramite residui particolari esposti all'esterno"
+     ],
+     "c": 1,
+     "s": "La compartimentazione crea compartimenti separati, gli organuli, realizzando una divisione funzionale nella cellula."
+    },
+    {
+     "d": "[Da esame] Quale membrana produce energia sotto forma di ATP grazie alle sue proteine?",
+     "o": [
+      "La membrana nucleare dell'epatocita",
+      "La membrana mitocondriale interna",
+      "La membrana del reticolo endoplasmatico",
+      "La membrana della guaina mielinica"
+     ],
+     "c": 1,
+     "s": "Le proteine della membrana mitocondriale interna producono energia sotto forma di ATP."
+    },
+    {
+     "d": "[Da esame] Perché la membrana è definita barriera selettiva?",
+     "o": [
+      "Perché lascia entrare ciò che serve, quando serve, anche tramite proteine di trasporto",
+      "Perché crea compartimenti separati che dividono la cellula in organuli con ruoli diversi",
+      "Perché espone all'esterno residui che le permettono di ricevere segnali da altre cellule",
+      "Perché mantiene in posizione fissa le proteine con funzioni specifiche, come i recettori"
+     ],
+     "c": 0,
+     "s": "Come barriera selettiva la membrana fa entrare ciò che serve, nel momento in cui serve; essendo semipermeabile, molte molecole passano tramite proteine di trasporto."
+    },
+    {
+     "d": "Come si chiama la struttura di base dei glicerofosfolipidi, con due acidi grassi e un fosfato sul glicerolo?",
+     "o": [
+      "Fosfatidilcolina",
+      "Acido neuraminico",
+      "Sfingomielina",
+      "Acido fosfatidico"
+     ],
+     "c": 3,
+     "s": "Glicerolo con acidi grassi in posizione 1 e 2 e fosfato in posizione 3 costituisce l'acido fosfatidico."
+    },
+    {
+     "d": "[Da esame] Quali sono i principali fosfolipidi di membrana?",
+     "o": [
+      "Fosfatidiletanolammina, fosfatidilserina, fosfatidilcolina e triacilglicerolo",
+      "Fosfatidilcolina, fosfatidilserina, galattocerebroside e colesterolo libero",
+      "Fosfatidiletanolammina, fosfatidilserina, fosfatidilcolina e sfingomielina",
+      "Fosfatidiletanolammina, acido fosfatidico, gangliosidi e sfingosina libera"
+     ],
+     "c": 2,
+     "s": "I principali fosfolipidi di membrana sono fosfatidiletanolammina, fosfatidilserina, fosfatidilcolina e sfingomielina."
+    },
+    {
+     "d": "[Da esame] Quale dei principali fosfolipidi di membrana deriva dalla sfingosina anziché dal glicerolo?",
+     "o": [
+      "Fosfatidilcolina",
+      "Fosfatidilserina",
+      "Sfingomielina",
+      "Fosfatidiletanolammina"
+     ],
+     "c": 2,
+     "s": "Fosfatidiletanolammina, fosfatidilserina e fosfatidilcolina sono glicerofosfolipidi; la sfingomielina deriva dalla sfingosina."
+    },
+    {
+     "d": "Perché la conduzione dell'impulso nelle fibre mielinizzate è molto più veloce?",
+     "o": [
+      "Perché la mielina contiene molti canali voltaggio-dipendenti",
+      "Perché l'impulso salta da un nodo di Ranvier al successivo",
+      "Perché la mielina è molto ricca di proteine ad attività enzimatica",
+      "Perché i nodi di Ranvier sono rivestiti da strati di sfingomielina"
+     ],
+     "c": 1,
+     "s": "La mielina è un isolante: l'impulso salta da un nodo di Ranvier al successivo (conduzione saltatoria)."
+    },
+    {
+     "d": "Che cosa rende anfipatico il colesterolo?",
+     "o": [
+      "L'–OH in posizione 3 dell'anello A, che forma una piccola testa polare",
+      "La catena laterale, che porta un gruppo fosfato carico negativamente",
+      "Il nucleo steroideo a quattro anelli, che è fortemente polare e carico",
+      "Il legame con un acido grasso insaturo sull'–OH in posizione 3"
+     ],
+     "c": 0,
+     "s": "L'–OH in posizione 3 è una piccola testa polare, mentre anelli e catena laterale sono molto idrofobici."
+    },
+    {
+     "d": "Perché molti patogeni, come il coronavirus, sfruttano i gangliosidi della membrana?",
+     "o": [
+      "Perché i gangliosidi formano canali che lasciano entrare nella cellula le molecole cariche",
+      "Perché i gangliosidi sono esposti sul foglietto interno, a diretto contatto con il citosol",
+      "Perché i gangliosidi inattivano le metalloproteasi che degradano le proteine del patogeno",
+      "Perché ogni tipo cellulare ha gangliosidi specifici, che i patogeni riconoscono per entrare"
+     ],
+     "c": 3,
+     "s": "Ogni tipo cellulare ha gangliosidi specifici: molti virus entrano riconoscendoli, e tetano e botulino li usano per introdurre le tossine."
+    },
+    {
+     "d": "Che cos'è l'acido sialico?",
+     "o": [
+      "Un glicolipide del foglietto esterno, derivato della sfingosina e della serina",
+      "Un acido grasso insaturo che aumenta la fluidità del foglietto esterno",
+      "Un fosfolipide del foglietto interno che conferisce una carica negativa",
+      "Uno zucchero acido a nove carboni, residuo terminale delle catene glucidiche"
+     ],
+     "c": 3,
+     "s": "L'acido sialico non è un glicolipide: è uno zucchero acido a nove carboni, derivato dell'acido neuraminico, residuo terminale delle catene glucidiche."
+    },
+    {
+     "d": "[Da esame] Con quale modello si descrive la membrana plasmatica?",
+     "o": [
+      "Modello a mosaico rigido simmetrico",
+      "Modello a doppio strato liquido omogeneo",
+      "Modello a mosaico fluido asimmetrico",
+      "Modello a monostrato fluido asimmetrico"
+     ],
+     "c": 2,
+     "s": "La membrana è fluida, semipermeabile ed è un mosaico asimmetrico: modello a mosaico fluido asimmetrico."
+    },
+    {
+     "d": "[Da esame] Quali fosfolipidi prevalgono nel foglietto interno (versante citosolico) della membrana?",
+     "o": [
+      "Sfingomielina e fosfatidiletanolammina",
+      "Fosfatidilserina e fosfatidiletanolammina",
+      "Fosfatidilcolina e fosfatidilserina",
+      "Sfingomielina e fosfatidilcolina"
+     ],
+     "c": 1,
+     "s": "Nel foglietto interno prevalgono fosfatidilserina e fosfatidiletanolammina."
+    },
+    {
+     "d": "[Da esame] Quali componenti prevalgono nel foglietto esterno della membrana?",
+     "o": [
+      "Sfingomielina, fosfatidilcolina e glicolipidi",
+      "Fosfatidilserina, fosfatidiletanolammina e colesterolo",
+      "Sfingomielina, fosfatidiletanolammina e fosfatidilserina",
+      "Fosfatidilserina, acido fosfatidico e fosfatidiletanolammina"
+     ],
+     "c": 0,
+     "s": "Nel foglietto esterno prevalgono sfingomielina e fosfatidilcolina; anche i glicolipidi sono espressi soprattutto all'esterno."
+    },
+    {
+     "d": "[Da esame] Quale fosfolipide conferisce una carica negativa al versante interno della membrana?",
+     "o": [
+      "Fosfatidilserina",
+      "Fosfatidilcolina",
+      "Sfingomielina",
+      "Fosfatidiletanolammina"
+     ],
+     "c": 0,
+     "s": "La fosfatidilserina, rivolta all'interno, conferisce al versante citosolico una carica negativa."
+    },
+    {
+     "d": "Perché la diffusione trasversale (flip-flop) non catalizzata dei fosfolipidi è molto lenta?",
+     "o": [
+      "Perché le code apolari dovrebbero attraversare l'ambiente acquoso esterno",
+      "Perché richiede l'idrolisi di ATP da parte delle scramblasi di membrana",
+      "Perché il colesterolo blocca qualsiasi spostamento dei fosfolipidi vicini",
+      "Perché la testa polare dovrebbe attraversare la regione apolare delle code"
+     ],
+     "c": 3,
+     "s": "Nel flip-flop la testa polare dovrebbe attraversare la regione apolare delle code: senza enzimi è molto lento."
+    },
+    {
+     "d": "[Da esame] Quale funzione svolgono le flippasi?",
+     "o": [
+      "Spostano i fosfolipidi dal foglietto interno a quello esterno, consumando ATP",
+      "Spostano i fosfolipidi in entrambe le direzioni, per ripristinare la simmetria",
+      "Spostano i fosfolipidi dal foglietto esterno a quello interno, consumando ATP",
+      "Spostano i fosfolipidi lateralmente nello stesso foglietto, senza usare ATP"
+     ],
+     "c": 2,
+     "s": "Le flippasi portano i fosfolipidi dal foglietto esterno a quello interno con consumo di ATP, per mantenere l'asimmetria."
+    },
+    {
+     "d": "[Da esame] Quale affermazione sulle floppasi è corretta?",
+     "o": [
+      "Portano i fosfolipidi verso il foglietto interno e sono scramblasi",
+      "Portano i fosfolipidi verso il foglietto esterno e sono trasportatori ABC",
+      "Portano i fosfolipidi in entrambe le direzioni senza consumare ATP",
+      "Portano i fosfolipidi verso il foglietto esterno per ridurne la fluidità"
+     ],
+     "c": 1,
+     "s": "Le floppasi spostano i fosfolipidi dal foglietto interno a quello esterno consumando ATP e fanno parte dei trasportatori ABC."
+    },
+    {
+     "d": "[Da esame] Qual è l'obiettivo delle scramblasi?",
+     "o": [
+      "Mantenere l'asimmetria, spostando i fosfolipidi verso il foglietto interno",
+      "Ripristinare la simmetria, spostando i fosfolipidi in entrambe le direzioni",
+      "Eliminare i lipidi tossici, come i farmaci, espellendoli dalla cellula",
+      "Ridurre la fluidità, legando i fosfolipidi alle proteine di membrana"
+     ],
+     "c": 1,
+     "s": "Le scramblasi spostano i fosfolipidi indifferentemente nelle due direzioni con l'obiettivo di ripristinare la simmetria."
+    },
+    {
+     "d": "Perché il macrofago fagocita una cellula destinata all'apoptosi?",
+     "o": [
+      "Perché riconosce la fosfatidilserina esposta sul foglietto esterno",
+      "Perché riconosce la sfingomielina esposta sul foglietto interno",
+      "Perché riconosce l'acido sialico rimosso dalle catene glucidiche",
+      "Perché riconosce la fosfatidilcolina spostata dentro dalle flippasi"
+     ],
+     "c": 0,
+     "s": "Quando la cellula deve morire le scramblasi espongono all'esterno la fosfatidilserina, che il macrofago riconosce."
+    },
+    {
+     "d": "[Da esame] In che modo il grado di saturazione degli acidi grassi influenza la fluidità della membrana?",
+     "o": [
+      "Gli insaturi la diminuiscono, perché i doppi legami aumentano le interazioni idrofobiche",
+      "I saturi la aumentano, perché le loro catene non formano interazioni con le code vicine",
+      "I saturi e gli insaturi non la influenzano: dipende soltanto dalla quantità di proteine",
+      "Gli insaturi la aumentano, perché i doppi legami riducono le interazioni idrofobiche"
+     ],
+     "c": 3,
+     "s": "I doppi legami creano gomiti che riducono le interazioni idrofobiche: gli insaturi aumentano la fluidità, i saturi la diminuiscono."
+    },
+    {
+     "d": "[Da esame] Che effetto ha il colesterolo quando si trova tra due acidi grassi saturi?",
+     "o": [
+      "Li avvicina e diminuisce la fluidità della membrana",
+      "Li lega covalentemente e blocca la diffusione laterale",
+      "Li distanzia e aumenta la fluidità della membrana",
+      "Li sposta nell'altro foglietto, come una flippasi"
+     ],
+     "c": 2,
+     "s": "Tra due code sature il colesterolo le distanzia e impedisce che si leghino troppo, aumentando la fluidità."
+    },
+    {
+     "d": "[Da esame] Che effetto ha il colesterolo inserito tra un acido grasso saturo e uno insaturo?",
+     "o": [
+      "Distanzia le due code e aumenta la fluidità",
+      "Allunga la coda insatura e aumenta la fluidità",
+      "Avvicina la coda insatura e diminuisce la fluidità",
+      "Separa le teste polari e aumenta la permeabilità"
+     ],
+     "c": 2,
+     "s": "Tra una coda satura e una insatura il colesterolo avvicina la coda insatura e favorisce le interazioni, rendendo la membrana meno fluida."
+    },
+    {
+     "d": "[Da esame] Quale combinazione di fattori diminuisce la fluidità della membrana?",
+     "o": [
+      "Acidi grassi insaturi e catene più corte",
+      "Acidi grassi saturi e proteine legate ai lipidi",
+      "Catene più corte e colesterolo tra code sature",
+      "Acidi grassi insaturi e temperatura più alta"
+     ],
+     "c": 1,
+     "s": "Gli acidi grassi saturi aumentano le interazioni idrofobiche e le proteine legate ai lipidi diminuiscono la fluidità."
+    },
+    {
+     "d": "[Da esame] Quale gruppo comprende solo fattori che influenzano la fluidità della membrana?",
+     "o": [
+      "Temperatura, colesterolo, lunghezza delle catene e proteine",
+      "Temperatura, glicocalice, acido sialico e acquaporine",
+      "Colesterolo, potenziale di membrana, GLUT e caveole",
+      "Lunghezza delle catene, pompa Na+/K+, SNARE e clatrina"
+     ],
+     "c": 0,
+     "s": "Influenzano la fluidità insaturazione, colesterolo, lunghezza delle catene (le più corte la aumentano), temperatura e proteine."
+    },
+    {
+     "d": "Che cosa sono i lipid raft (zattere lipidiche)?",
+     "o": [
+      "Zone povere di colesterolo, più fluide, che facilitano la diffusione",
+      "Vescicole rivestite di clatrina che servono per l'esocitosi",
+      "Tratti di membrana senza mielina in cui l'impulso salta",
+      "Zone ricche di colesterolo, meno fluide, che fanno da ancoraggio"
+     ],
+     "c": 3,
+     "s": "I lipid raft sono zone ricche di colesterolo, meno fluide, dove restano ancorati i sistemi di trasporto che non devono spostarsi; vi si formano le caveole."
+    },
+    {
+     "d": "Come si definiscono le proteine che attraversano totalmente il doppio strato?",
+     "o": [
+      "Estrinseche o periferiche",
+      "Parzialmente intrinseche",
+      "Ancorate da GPI",
+      "Intrinseche o integrali"
+     ],
+     "c": 3,
+     "s": "Le proteine intrinseche (o integrali) attraversano totalmente il doppio strato."
+    },
+    {
+     "d": "[Da esame] Quali sono le funzioni delle proteine di membrana?",
+     "o": [
+      "Trasporto, compartimentazione, sintesi dei fosfolipidi e ancoraggio",
+      "Funzione recettoriale, isolamento elettrico, digestione e trasporto",
+      "Trasporto, funzione recettoriale, attività enzimatica e ancoraggio",
+      "Attività enzimatica, riserva energetica, emulsione dei lipidi e trasporto"
+     ],
+     "c": 2,
+     "s": "Le proteine di membrana svolgono trasporto, funzione recettoriale, attività enzimatica e ancoraggio."
+    },
+    {
+     "d": "[Da esame] Quali proteine di membrana sono citate come esempio della funzione di ancoraggio?",
+     "o": [
+      "Le acquaporine",
+      "Le integrine",
+      "Le flippasi",
+      "Le scramblasi"
+     ],
+     "c": 1,
+     "s": "Le integrine ancorano la membrana al versante extracitoplasmatico."
+    },
+    {
+     "d": "Quale struttura assume di solito il tratto transmembrana di una proteina intrinseca?",
+     "o": [
+      "Un'α-elica ricca di amminoacidi apolari",
+      "Un foglietto β ricco di amminoacidi carichi",
+      "Un avvolgimento casuale ricco di residui polari",
+      "Un ponte glicano-fosfoinositide covalente"
+     ],
+     "c": 0,
+     "s": "Nell'α-elica i gruppi R sono rivolti all'esterno: se apolari interagiscono stabilmente con le code."
+    },
+    {
+     "d": "Perché la membrana mitocondriale interna è molto ricca di proteine?",
+     "o": [
+      "Perché è sede di molti enzimi",
+      "Perché il suo compito è isolare",
+      "Perché deve deformarsi nei vasi",
+      "Perché espone molti gangliosidi"
+     ],
+     "c": 0,
+     "s": "La composizione dipende dalla funzione: la membrana mitocondriale interna è sede di molti enzimi, la mielina è ricca di lipidi perché isola."
+    },
+    {
+     "d": "[Da esame] Perché ogni membrana biologica ha una composizione caratteristica della cellula o dell'organulo?",
+     "o": [
+      "Perché i suoi fosfolipidi sono sintetizzati ciascuno in un organulo diverso",
+      "Perché le scramblasi rimescolano in modo casuale i suoi due foglietti",
+      "Perché ogni cellula usa uno scheletro lipidico diverso dal glicerolo",
+      "Perché le sue proteine e i suoi fosfolipidi hanno un obiettivo specifico"
+     ],
+     "c": 3,
+     "s": "Le membrane sono caratteristiche di ogni cellula e organulo perché proteine e fosfolipidi hanno un obiettivo specifico."
+    },
+    {
+     "d": "[Da esame] Quale caratteristica ha la membrana della piastrina?",
+     "o": [
+      "È ricchissima di lipidi, perché il suo compito principale è isolare",
+      "È ricca di enzimi che producono energia sotto forma di ATP",
+      "Possiede recettori adatti a consentire o favorire la coagulazione",
+      "Ha recettori per l'insulina che espongono il GLUT4 in membrana"
+     ],
+     "c": 2,
+     "s": "La membrana della piastrina deve consentire o favorire la coagulazione, quindi possiede recettori adatti."
+    },
+    {
+     "d": "[Da esame] Quali compiti deve svolgere la membrana del globulo rosso?",
+     "o": [
+      "Favorire la coagulazione, percepire la pO2 e produrre ATP con i propri enzimi",
+      "Scambiare cloruro e bicarbonato, percepire la pO2 e deformarsi nei vasi sottili",
+      "Isolare elettricamente, scambiare sodio e glucosio e fagocitare i patogeni",
+      "Esporre la fosfatidilserina, rilasciare insulina e deformarsi nei vasi sottili"
+     ],
+     "c": 1,
+     "s": "La membrana eritrocitaria (circa 50% proteine e 50% lipidi) fa scambi cloruro/bicarbonato, percepisce la pO2 e si deforma per passare nei vasi sottili."
+    },
+    {
+     "d": "[Da esame] Che cosa determina la forma e le proprietà meccaniche della membrana plasmatica?",
+     "o": [
+      "Uno strato di glicolipidi sul lato extracellulare, legati all'acido sialico",
+      "Una rete di proteine fibrose sul lato citosolico, a cui la membrana è legata",
+      "Un monostrato di fosfolipidi sul lato citosolico, ricco di colesterolo",
+      "Una rete di glicoproteine sul lato esterno, che forma le caveole"
+     ],
+     "c": 1,
+     "s": "Alcune proteine legano la membrana a una rete di proteine fibrose sul lato citosolico, che ne determina forma e proprietà meccaniche."
+    },
+    {
+     "d": "Da che cosa è costituito il glicocalice?",
+     "o": [
+      "Da glicoproteine sul versante esterno",
+      "Da glicolipidi sul versante interno",
+      "Da proteine fibrose sul lato citosolico",
+      "Da fosfolipidi carichi sul lato interno"
+     ],
+     "c": 0,
+     "s": "Sul versante esterno i carboidrati si legano alle proteine formando glicoproteine, che costituiscono il glicocalice."
+    },
+    {
+     "d": "In che modo il bicarbonato prodotto dalla CO2 esce dal globulo rosso?",
+     "o": [
+      "Tramite le acquaporine, insieme ai protoni dell'acido carbonico",
+      "Per diffusione semplice, perché è una piccola molecola senza carica",
+      "Tramite la pompa Na+/K+, in cambio di due ioni potassio",
+      "Tramite lo scambiatore anionico (banda 3), in cambio del cloruro"
+     ],
+     "c": 3,
+     "s": "Il bicarbonato esce nel plasma in cambio del cloruro tramite lo scambiatore anionico (banda 3)."
+    },
+    {
+     "d": "[Da esame] Quali molecole attraversano liberamente il doppio strato fosfolipidico?",
+     "o": [
+      "Glucosio, amminoacidi, etanolo e acqua",
+      "Ossigeno, ioni sodio, nucleotidi e benzene",
+      "Ossigeno, anidride carbonica, etanolo e acqua",
+      "Anidride carbonica, ioni cloruro, glucosio e acqua"
+     ],
+     "c": 2,
+     "s": "Passano liberamente le piccole molecole senza carica (O2, CO2), molecole come benzene ed etanolo e l'acqua (osmosi)."
+    },
+    {
+     "d": "[Da esame] Perché gli ioni non attraversano il doppio strato pur essendo piccoli?",
+     "o": [
+      "Perché sono troppo grandi per passare tra le code degli acidi grassi",
+      "Perché sono polari ma privi di carica, esattamente come il glucosio",
+      "Perché sono carichi e incompatibili con la regione centrale apolare",
+      "Perché sono respinti dalle teste polari del solo foglietto esterno"
+     ],
+     "c": 2,
+     "s": "Gli ioni, pur piccoli, sono carichi: non si sciolgono nella regione centrale apolare e richiedono una proteina."
+    },
+    {
+     "d": "[Da esame] Perché il glucosio non attraversa liberamente il doppio strato?",
+     "o": [
+      "Perché è uno ione carico, come il sodio e il potassio",
+      "Perché è una molecola più grande, polare, con gruppi –OH",
+      "Perché è una piccola molecola apolare, come l'ossigeno",
+      "Perché è un lipide che resta sciolto tra le code apolari"
+     ],
+     "c": 1,
+     "s": "Glucosio, amminoacidi e nucleotidi sono molecole più grandi, polari ma prive di carica: non attraversano il doppio strato."
+    },
+    {
+     "d": "Che cosa si intende per osmosi?",
+     "o": [
+      "Lo spostamento di acqua verso il compartimento con più soluti",
+      "Lo spostamento di acqua verso il compartimento con meno soluti",
+      "Lo spostamento di soluti verso il compartimento con più acqua",
+      "Lo spostamento di ioni contro gradiente tramite le acquaporine"
+     ],
+     "c": 0,
+     "s": "L'osmosi è lo spostamento di acqua attraverso una membrana semipermeabile verso il compartimento a maggiore concentrazione di soluti."
+    },
+    {
+     "d": "[Da esame] Che cosa accade a un globulo rosso posto in una soluzione salina al 3%?",
+     "o": [
+      "L'acqua entra nella cellula, che si rigonfia fino a scoppiare",
+      "L'acqua entra ed esce in uguale misura e la forma non cambia",
+      "Il sodio entra tramite la pompa e la cellula si rigonfia",
+      "L'acqua esce dalla cellula, che si raggrinzisce e muore"
+     ],
+     "c": 3,
+     "s": "La soluzione salina al 3% è ipertonica: l'acqua esce e il globulo rosso si raggrinzisce e muore."
+    },
+    {
+     "d": "[Da esame] Che cosa accade a un globulo rosso posto in acqua distillata?",
+     "o": [
+      "L'acqua esce dalla cellula, che si raggrinzisce fino a morire",
+      "L'acqua entra ed esce in uguale misura e la forma resta invariata",
+      "Gli ioni escono dalla cellula, che si raggrinzisce e poi muore",
+      "L'acqua entra nella cellula, che si rigonfia fino a scoppiare"
+     ],
+     "c": 3,
+     "s": "L'acqua distillata è ipotonica: l'acqua entra e il globulo rosso si rigonfia fino a scoppiare."
+    },
+    {
+     "d": "[Da esame] Come si comporta un globulo rosso in soluzione fisiologica?",
+     "o": [
+      "Si raggrinzisce, perché la soluzione è più concentrata della cellula",
+      "Si rigonfia, perché la soluzione è meno concentrata della cellula",
+      "Mantiene la forma, perché l'acqua entra ed esce in uguale misura",
+      "Scoppia, perché le acquaporine fanno entrare troppa acqua"
+     ],
+     "c": 2,
+     "s": "La soluzione fisiologica è isotonica: l'acqua entra ed esce in uguale misura e la forma resta invariata."
+    },
+    {
+     "d": "Quale andamento ha la cinetica della diffusione facilitata?",
+     "o": [
+      "Una retta, proporzionale alla concentrazione",
+      "Michaelis-Menten, con saturazione alla Vmax",
+      "Una retta, indipendente dalla concentrazione",
+      "Esponenziale, senza alcuna saturazione finale"
+     ],
+     "c": 1,
+     "s": "Nella diffusione facilitata la velocità cresce finché i trasportatori sono tutti occupati, poi si ferma alla Vmax (cinetica di Michaelis-Menten)."
+    },
+    {
+     "d": "Quali stimoli aprono i canali ionici, che sono normalmente chiusi?",
+     "o": [
+      "Il legame di un primo messaggero o una variazione del potenziale",
+      "Il legame dell'ATP o la fosforilazione da parte della pompa Na+/K+",
+      "Il legame del glucosio o un aumento della glicemia dopo il pasto",
+      "Il legame dell'insulina o l'esposizione dei GLUT4 in membrana"
+     ],
+     "c": 0,
+     "s": "I canali si aprono per il legame di un primo messaggero (neurotrasmettitore o ormone) o per una variazione del potenziale (canali voltaggio-dipendenti)."
+    },
+    {
+     "d": "Che cosa indica una Km bassa per un trasportatore GLUT?",
+     "o": [
+      "Un'alta affinità: lega il glucosio anche se è poco",
+      "Una bassa affinità: lavora bene solo con molto glucosio",
+      "Una bassa velocità massima: si satura molto presto",
+      "Un'alta specificità: trasporta soltanto il fruttosio"
+     ],
+     "c": 0,
+     "s": "Km bassa significa alta affinità: il trasportatore lega il glucosio anche se è poco."
+    },
+    {
+     "d": "[Da esame] Quale GLUT si trova nel sistema nervoso centrale e negli eritrociti e trasporta anche galattosio?",
+     "o": [
+      "GLUT2",
+      "GLUT4",
+      "GLUT5",
+      "GLUT1"
+     ],
+     "c": 3,
+     "s": "Il GLUT1, ad alta affinità, sta nel SNC e negli eritrociti e trasporta anche galattosio."
+    },
+    {
+     "d": "[Da esame] Quale caratteristica accomuna GLUT1 e GLUT3?",
+     "o": [
+      "Hanno bassa affinità e captano glucosio solo in iperglicemia",
+      "Sono esposti in membrana solo in presenza di insulina",
+      "Hanno alta affinità e captano glucosio anche se è scarso",
+      "Sono specifici per il fruttosio e si trovano nell'intestino"
+     ],
+     "c": 2,
+     "s": "GLUT1 e GLUT3 hanno Km bassa (alta affinità) e fanno entrare glucosio anche quando è scarso."
+    },
+    {
+     "d": "[Da esame] Dove si trova il GLUT2 e quale caratteristica ha?",
+     "o": [
+      "Nel SNC e negli eritrociti; capta glucosio anche quando è scarso",
+      "Nel fegato e nel pancreas; fa entrare glucosio solo in iperglicemia",
+      "Nel muscolo e nell'adipe; è esposto solo in presenza di insulina",
+      "Nell'intestino e negli spermatozoi; trasporta il fruttosio"
+     ],
+     "c": 1,
+     "s": "Il GLUT2 ha bassa affinità: nel fegato fa entrare glucosio solo in iperglicemia e nelle cellule β del pancreas è il segnale per il rilascio di insulina."
+    },
+    {
+     "d": "[Da esame] Che cosa caratterizza il GLUT4 del muscolo e del tessuto adiposo?",
+     "o": [
+      "È sempre esposto in membrana e ha bassissima affinità",
+      "È esposto in membrana solo in presenza di insulina",
+      "Trasporta il glucosio contro gradiente insieme al sodio",
+      "È specifico per il fruttosio prodotto dalla via del sorbitolo"
+     ],
+     "c": 1,
+     "s": "Il GLUT4 sta in vescicole citosoliche ed è esposto in membrana solo con l'insulina."
+    },
+    {
+     "d": "[Da esame] Dove si trova il GLUT5, specifico per il fruttosio?",
+     "o": [
+      "Intestino tenue, fegato e spermatozoi",
+      "Sistema nervoso centrale ed eritrociti",
+      "Muscolo scheletrico e tessuto adiposo",
+      "Fegato e cellule β del pancreas"
+     ],
+     "c": 0,
+     "s": "Il GLUT5, specifico per il fruttosio, si trova in intestino tenue, fegato e spermatozoi."
+    },
+    {
+     "d": "[Da esame] Che tipo di trasporto realizzano i GLUT?",
+     "o": [
+      "Trasporto attivo primario mediato da pompe, con consumo diretto di ATP",
+      "Trasporto attivo secondario in simporto, insieme agli ioni sodio",
+      "Diffusione semplice attraverso il doppio strato, con andamento lineare",
+      "Trasporto passivo mediato da proteine vettrici, con cinetica michaelisiana"
+     ],
+     "c": 3,
+     "s": "I GLUT sono sistemi di trasporto passivo mediati da proteine vettrici, con cinetica michaelisiana."
+    },
+    {
+     "d": "Che cosa accade nei tessuti tramite lo scambiatore cloruro-bicarbonato del globulo rosso?",
+     "o": [
+      "Entra il bicarbonato ed esce il cloruro",
+      "Entrano insieme cloruro e protoni",
+      "Entra il cloruro ed esce il bicarbonato",
+      "Escono insieme bicarbonato e sodio"
+     ],
+     "c": 2,
+     "s": "Nei tessuti entra il cloruro ed esce il bicarbonato; nei polmoni avviene il contrario."
+    },
+    {
+     "d": "Che cosa bloccano le acquaporine, pur lasciando passare l'acqua?",
+     "o": [
+      "Le molecole apolari, come l'ossigeno",
+      "Gli zuccheri, in particolare il fruttosio",
+      "Gli ioni, in particolare i protoni",
+      "I lipidi, in particolare il colesterolo"
+     ],
+     "c": 2,
+     "s": "Le acquaporine fanno passare l'acqua ma bloccano gli ioni, in particolare i protoni."
+    },
+    {
+     "d": "[Da esame] Nel ciclo della pompa sodio-potassio, che cosa accade dopo che l'ATP fosforila la pompa?",
+     "o": [
+      "Si apre verso l'interno, perde affinità per il potassio e lo rilascia dentro",
+      "Si apre verso l'esterno, perde affinità per il sodio e lo rilascia fuori",
+      "Lega 3 ioni sodio sul versante citoplasmatico e resta chiusa all'esterno",
+      "Si defosforila subito e torna alla conformazione iniziale senza trasporto"
+     ],
+     "c": 1,
+     "s": "La fosforilazione cambia la conformazione: la pompa si apre verso l'esterno, perde affinità per il sodio e lo rilascia fuori."
+    },
+    {
+     "d": "[Da esame] Qual è il risultato di un ciclo della pompa sodio-potassio ATPasi?",
+     "o": [
+      "Escono 3 Na+ ed entrano 2 K+, entrambi contro gradiente",
+      "Escono 2 Na+ ed entrano 3 K+, entrambi contro gradiente",
+      "Entrano 3 Na+ ed escono 2 K+, entrambi secondo gradiente",
+      "Escono 3 K+ ed entrano 2 Na+, senza consumo di ATP"
+     ],
+     "c": 0,
+     "s": "Per ogni ciclo escono 3 Na+ ed entrano 2 K+, entrambi contro gradiente, con consumo di ATP."
+    },
+    {
+     "d": "[Da esame] In quale fase del ciclo la pompa sodio-potassio rilascia il potassio all'interno?",
+     "o": [
+      "Quando l'ATP la fosforila e si apre verso l'esterno",
+      "Quando lega i 3 ioni sodio sul versante citoplasmatico",
+      "Quando perde affinità per il sodio e lo rilascia fuori",
+      "Quando si defosforila e torna alla conformazione iniziale"
+     ],
+     "c": 3,
+     "s": "Dopo aver legato 2 K+, la pompa si defosforila, torna alla conformazione iniziale e rilascia il potassio all'interno."
+    },
+    {
+     "d": "Quale pompa porta gli H+ nel lume gastrico per formare l'acido cloridrico?",
+     "o": [
+      "La Na+/K+ ATPasi (pompa sodio-potassio)",
+      "Lo scambiatore Cl−/HCO3− (banda 3)",
+      "Il cotrasportatore sodio-glucosio",
+      "La H+/K+ ATPasi (pompa protonica)"
+     ],
+     "c": 3,
+     "s": "Nella cellula parietale l'H+ viene pompato contro gradiente nel lume dalla pompa protonica H+/K+ ATPasi, inibita dall'omeprazolo."
+    },
+    {
+     "d": "Perché i sistemi MDR causano chemioresistenza nei tumori?",
+     "o": [
+      "Perché degradano i farmaci antitumorali con enzimi della settima classe",
+      "Perché bloccano l'ingresso dei farmaci chiudendo i canali ionici",
+      "Perché riconoscono i farmaci antitumorali e li espellono usando ATP",
+      "Perché trasformano i farmaci idrofobici in molecole cariche e inattive"
+     ],
+     "c": 2,
+     "s": "I sistemi MDR legano l'ATP, riconoscono il farmaco e lo espellono, causando resistenza alla terapia."
+    },
+    {
+     "d": "Perché le cellule staminali tumorali sono ritenute responsabili delle recidive?",
+     "o": [
+      "Sono povere di MDR, ma si dividono molto più velocemente delle altre cellule",
+      "Sono ricche di MDR, resistono alla chemioterapia e possono riproliferare anni dopo",
+      "Espongono la fosfatidilserina e sfuggono così al riconoscimento dei macrofagi",
+      "Esprimono il GLUT4 in membrana e captano glucosio anche in assenza di insulina"
+     ],
+     "c": 1,
+     "s": "Le cellule staminali tumorali, ricche di MDR, resistono alla chemioterapia, restano silenti e possono riprendere a proliferare anche dopo 5-10 anni."
+    },
+    {
+     "d": "[Da esame] Perché il trasporto del glucosio tramite SGLT è definito trasporto attivo secondario?",
+     "o": [
+      "Perché l'ATP serve alla pompa Na+/K+ per mantenere il gradiente del sodio",
+      "Perché l'ATP è usato direttamente dall'SGLT per far entrare il glucosio",
+      "Perché il glucosio entra secondo gradiente, senza alcun consumo di energia",
+      "Perché il sodio entra contro gradiente spinto dall'ingresso del glucosio"
+     ],
+     "c": 0,
+     "s": "L'ATP non trasporta direttamente il glucosio: serve alla pompa Na+/K+ per riportare fuori il sodio e mantenerne il gradiente."
+    },
+    {
+     "d": "[Da esame] Quali due sistemi sono accoppiati nel trasporto attivo secondario?",
+     "o": [
+      "Un cotrasporto che sfrutta il gradiente del sodio e la pompa Na+/K+ ATPasi",
+      "Un uniporto che sfrutta il gradiente del glucosio e la pompa protonica H+/K+",
+      "Due canali voltaggio-dipendenti, uno per il sodio e uno per il potassio",
+      "Un GLUT che consuma ATP e lo scambiatore cloruro-bicarbonato (banda 3)"
+     ],
+     "c": 0,
+     "s": "Sono accoppiati un cotrasporto (simporto o antiporto) che sfrutta il gradiente del sodio e un trasporto attivo primario, la pompa Na+/K+ ATPasi."
+    },
+    {
+     "d": "Che cosa accade al glucosio nell'enterocita dopo l'ingresso tramite SGLT?",
+     "o": [
+      "Passa nel sangue tramite la pompa Na+/K+, contro gradiente",
+      "Resta nella cellula e viene trasformato in glicogeno",
+      "Torna nel lume tramite lo stesso SGLT, insieme al sodio",
+      "Passa nel sangue tramite un GLUT, secondo gradiente"
+     ],
+     "c": 3,
+     "s": "Il glucosio entrato con il sodio passa poi nel sangue attraverso un GLUT, secondo gradiente."
+    },
+    {
+     "d": "Quale esempio di trasporto attivo secondario riguarda l'astrocita?",
+     "o": [
+      "Il recupero del GABA dalla fessura sinaptica insieme al cloruro",
+      "Il rilascio di acetilcolina nella fessura sinaptica tramite SNARE",
+      "Il recupero del glutammato dalla fessura sinaptica insieme al sodio",
+      "Il recupero del glucosio dal sangue tramite il GLUT1 e il potassio"
+     ],
+     "c": 2,
+     "s": "L'astrocita recupera il glutammato dalla fessura sinaptica insieme al sodio, con lo stesso meccanismo dell'SGLT."
+    },
+    {
+     "d": "Oltre quale valore di glicemia (soglia renale) il glucosio compare nelle urine?",
+     "o": [
+      "Circa 90 mg/dL",
+      "Circa 180 mg/dL",
+      "Circa 140 mg/dL",
+      "Circa 250 mg/dL"
+     ],
+     "c": 1,
+     "s": "Oltre la soglia renale, circa 180 mg/dL, il rene non recupera più tutto il glucosio."
+    },
+    {
+     "d": "Perché il diabetico presenta poliuria?",
+     "o": [
+      "Perché l'ipotalamo lo spinge a bere in modo del tutto incontrollabile",
+      "Perché il glucosio nelle urine è osmoticamente attivo e richiama acqua",
+      "Perché l'SGLT renale espelle sodio e potassio insieme alle urine",
+      "Perché l'insulina in eccesso blocca le acquaporine del rene"
+     ],
+     "c": 1,
+     "s": "Il glucosio nelle urine è osmoticamente attivo e richiama acqua: la minzione diventa frequente e abbondante."
+    },
+    {
+     "d": "Che cosa innesca la fusione della vescicola con la membrana nell'esocitosi?",
+     "o": [
+      "L'ingresso di calcio dopo una variazione del potenziale",
+      "L'ingresso di sodio tramite la pompa Na+/K+ ATPasi",
+      "Il legame delle LDL ai loro recettori di membrana",
+      "L'uscita di potassio durante la ripolarizzazione"
+     ],
+     "c": 0,
+     "s": "Dopo il riconoscimento tra v-SNARE e t-SNARE, l'ingresso di calcio fa fondere la vescicola con la membrana."
+    },
+    {
+     "d": "[Da esame] Quale forma di trasporto sfruttano ossigeno e anidride carbonica per attraversare la membrana?",
+     "o": [
+      "La diffusione facilitata, tramite carrier",
+      "Il trasporto attivo primario, con ATP",
+      "L'endocitosi, tramite vescicole",
+      "La diffusione semplice, secondo gradiente"
+     ],
+     "c": 3,
+     "s": "Ossigeno e anidride carbonica attraversano direttamente la membrana per diffusione semplice, secondo gradiente."
+    },
+    {
+     "d": "[Da esame] Quale affermazione descrive la diffusione facilitata?",
+     "o": [
+      "Avviene direttamente attraverso il doppio strato, senza proteine né energia",
+      "Avviene tramite pompe che consumano ATP e portano ioni contro gradiente",
+      "Avviene tramite proteine vettrici o canali, senza energia, secondo gradiente",
+      "Avviene tramite vescicole rivestite di clatrina, con consumo di ATP"
+     ],
+     "c": 2,
+     "s": "La diffusione facilitata usa proteine vettrici o canali, non richiede energia e sfrutta il gradiente."
+    },
+    {
+     "d": "[Da esame] Quali trasporti richiedono ATP?",
+     "o": [
+      "La diffusione facilitata e i trasporti mediati da canali ionici",
+      "La diffusione semplice e l'osmosi attraverso le acquaporine",
+      "Il trasporto attivo primario e i trasporti mediati da vescicole",
+      "Il trasporto tramite GLUT e lo scambio cloruro-bicarbonato"
+     ],
+     "c": 2,
+     "s": "Richiedono ATP il trasporto attivo primario e i trasporti mediati da vescicole (endocitosi, esocitosi, fagocitosi)."
+    },
+    {
+     "d": "Qual è il valore approssimativo del potenziale di riposo nei neuroni?",
+     "o": [
+      "Circa +50 mV",
+      "Circa −70 mV",
+      "Circa −90 mV",
+      "Circa −20 mV"
+     ],
+     "c": 1,
+     "s": "Nei neuroni il potenziale di riposo vale circa −70 mV (interno negativo)."
+    },
+    {
+     "d": "[Da esame] Quali ioni e molecole prevalgono sul versante interno della membrana?",
+     "o": [
+      "Potassio, proteine e fosfolipidi carichi negativamente",
+      "Sodio, cloruro e fosfolipidi carichi positivamente",
+      "Sodio, proteine e fosfolipidi carichi negativamente",
+      "Cloruro, sodio e glicolipidi con acido sialico"
+     ],
+     "c": 0,
+     "s": "All'interno prevalgono il potassio, le proteine cariche negativamente, i gruppi fosfato e i fosfolipidi negativi (soprattutto fosfatidilserina)."
+    },
+    {
+     "d": "[Da esame] Quale ione, pur essendo negativo, è più concentrato all'esterno della cellula?",
+     "o": [
+      "Il fosfato",
+      "Il bicarbonato",
+      "Il potassio",
+      "Il cloruro"
+     ],
+     "c": 3,
+     "s": "All'esterno prevalgono il sodio e il cloruro, che pur essendo negativo è più concentrato fuori."
+    },
+    {
+     "d": "[Da esame] Perché il sodio, più concentrato all'esterno, non entra spontaneamente nella cellula?",
+     "o": [
+      "Perché è troppo grande per passare tra i fosfolipidi",
+      "Perché è respinto dalla fosfatidilserina del lato interno",
+      "Perché la pompa Na+/K+ lo trattiene sempre all'esterno",
+      "Perché è carico e non può attraversare le code apolari"
+     ],
+     "c": 3,
+     "s": "La parte centrale della membrana è fatta di code apolari, che nessuna specie carica può attraversare."
+    },
+    {
+     "d": "Che cosa determina la ripolarizzazione dopo il potenziale d'azione?",
+     "o": [
+      "L'ingresso di Na+ dai canali del sodio",
+      "L'ingresso di Ca2+ dai canali del calcio",
+      "L'uscita di K+ dai canali del potassio",
+      "L'uscita di Cl− dallo scambiatore anionico"
+     ],
+     "c": 2,
+     "s": "Con un certo ritardo si aprono i canali del potassio: l'uscita di K+ ripristina il potenziale negativo."
+    },
+    {
+     "d": "Quale ione agisce da secondo messaggero, ad esempio nella contrazione della fibrocellula muscolare?",
+     "o": [
+      "Il sodio",
+      "Il calcio",
+      "Il potassio",
+      "Il cloruro"
+     ],
+     "c": 1,
+     "s": "L'obiettivo finale è aprire i canali voltaggio-dipendenti del calcio: il Ca2+ è il secondo messaggero."
+    },
+    {
+     "d": "[Da esame] Come si definiscono i neurotrasmettitori che depolarizzano la cellula e determinano un effetto?",
+     "o": [
+      "Eccitatori, come glutammato e acetilcolina",
+      "Inibitori, come il GABA e la glicina",
+      "Secondi messaggeri, come il calcio",
+      "Iperpolarizzanti, come la glicina"
+     ],
+     "c": 0,
+     "s": "I neurotrasmettitori che depolarizzano la cellula sono eccitatori, ad esempio glutammato e acetilcolina."
+    },
+    {
+     "d": "[Da esame] Come agiscono il GABA e la glicina?",
+     "o": [
+      "Fanno entrare il cloruro e rendono la cellula iperpolarizzata",
+      "Fanno entrare il sodio e rendono la cellula depolarizzata",
+      "Fanno uscire il potassio e ripristinano il potenziale di riposo",
+      "Fanno entrare il calcio e provocano il rilascio di neurotrasmettitori"
+     ],
+     "c": 0,
+     "s": "GABA e glicina sono inibitori: fanno entrare il cloruro e rendono la cellula iperpolarizzata."
+    },
+    {
+     "d": "[Da esame] Quale affermazione sul GABA è corretta?",
+     "o": [
+      "Deriva dal triptofano, ne potenzia l'azione e il suo eccesso è legato a depressione",
+      "Deriva dall'acetilcolina, ne contrasta l'azione ed è un neurotrasmettitore eccitatorio",
+      "Deriva dalla glicina, ne potenzia l'azione e provoca la depolarizzazione della cellula",
+      "Deriva dal glutammato, ne contrasta l'azione e la sua carenza è legata ad ansia"
+     ],
+     "c": 3,
+     "s": "Il GABA deriva dal glutammato e ne contrasta l'azione; la sua carenza è associata a depressione e ansia."
+    },
+    {
+     "d": "Come raggiungono muscolo e tessuto adiposo i chilomicroni assorbiti nei villi?",
+     "o": [
+      "Passano nel sangue e arrivano prima al fegato",
+      "Passano nella bile insieme ai sali biliari",
+      "Passano nella linfa e arrivano direttamente ai tessuti",
+      "Passano nel colon e fermentano con il microbiota"
+     ],
+     "c": 2,
+     "s": "Amminoacidi e glucosio vanno nel sangue e prima al fegato; i chilomicroni vanno nella linfa e arrivano direttamente a muscolo e tessuto adiposo."
+    },
+    {
+     "d": "Che cos'è la disbiosi?",
+     "o": [
+      "La composizione normale ed equilibrata del microbiota intestinale",
+      "L'alterazione del microbiota, con eccesso di metaboliti tossici",
+      "L'emulsione dei trigliceridi da parte dei sali biliari intestinali",
+      "L'autodigestione del pancreas da parte dei suoi stessi enzimi"
+     ],
+     "c": 1,
+     "s": "La composizione normale è l'eubiosi; la disbiosi è la sua alterazione, con eccesso di metaboliti tossici."
+    },
+    {
+     "d": "Che cos'è il metabolismo basale?",
+     "o": [
+      "La spesa energetica per l'attività fisica e la digestione dei pasti",
+      "La spesa energetica per le funzioni vitali di base, anche a riposo",
+      "L'insieme delle reazioni di sintesi che consumano energia chimica",
+      "La quantità di energia immagazzinata come glicogeno e trigliceridi"
+     ],
+     "c": 1,
+     "s": "Il metabolismo basale è la spesa energetica per le funzioni vitali di base, svolte anche a riposo (respirazione, funzioni neurosensoriali)."
+    },
+    {
+     "d": "In quali condizioni standard si misura il metabolismo basale?",
+     "o": [
+      "Digiuno da 12 ore, soggetto immobile, senza caldo né freddo",
+      "Dopo un pasto completo, soggetto immobile, a temperatura elevata",
+      "Digiuno da 24 ore, durante attività fisica, a bassa temperatura",
+      "Digiuno da 6 ore, soggetto in movimento, senza caldo né freddo"
+     ],
+     "c": 0,
+     "s": "Si misura la produzione di calore a digiuno da 12 ore, con soggetto immobile, senza caldo né freddo."
+    },
+    {
+     "d": "[Da esame] Come si definisce il catabolismo?",
+     "o": [
+      "Un processo di sintesi, endoergonico",
+      "Un processo di assorbimento intestinale",
+      "Un processo di fermentazione batterica",
+      "Un processo di degradazione, ossidativo"
+     ],
+     "c": 3,
+     "s": "Il catabolismo è il processo di degradazione, ossidativo."
+    },
+    {
+     "d": "[Da esame] Quale affermazione sull'anabolismo è corretta?",
+     "o": [
+      "È un processo di degradazione che ossida gli alimenti",
+      "È la sottrazione di elettroni e protoni ai cibi",
+      "È un processo di sintesi, endoergonico e riduttivo",
+      "È la spesa energetica delle funzioni vitali di base"
+     ],
+     "c": 2,
+     "s": "L'anabolismo è il processo di sintesi, endoergonico, opposto al catabolismo e quindi riduttivo."
+    },
+    {
+     "d": "Da che cosa deriva l'energia chimica ricavata con il catabolismo?",
+     "o": [
+      "Dalla riduzione, cioè dall'aggiunta di elettroni e protoni",
+      "Dall'idrolisi dei polimeri in monomeri durante la digestione",
+      "Dall'ossidazione, cioè dalla sottrazione di elettroni e protoni",
+      "Dalla fermentazione dei batteri del microbiota nel colon"
+     ],
+     "c": 2,
+     "s": "L'energia del catabolismo deriva dall'ossidazione, cioè dalla sottrazione di elettroni e protoni alle molecole degli alimenti."
+    }
+   ]
+  }
+ ]
 }
