@@ -427,10 +427,10 @@ gProvider.setCustomParameters({ prompt: "select_account" });
     rifai: "Ripeti gli errori del quiz",
     demo: "Quiz di esempio"
   };
-    const LS_KEY = "bancaquiz.progressi.v1";
+    const LS_KEY = "bancaquiz.progressi.v2";
   const LETTERS = ["A", "B", "C", "D", "E", "F"];
 
-  const LS_EXCL = "bancaquiz.escluse.v1";
+  const LS_EXCL = "bancaquiz.escluse.v2";
 
   // excl: domande "da non riproporre" per materia ({ chiave: data }); salvate a parte, l'azzeramento dei progressi non le tocca
   const S = { auth: "loading", authMode: "login", authErr: "", authMsg: "", authEmail: "", data: {}, prog: {}, excl: {}, store: "cloud", view: { name: "home" }, quiz: null, count: 25, confirmReset: false, confirmRestore: null, toast: null };
@@ -497,8 +497,8 @@ gProvider.setCustomParameters({ prompt: "select_account" });
   let uid = null, user = null, saveTimer = null;
   // in coda: "p:<materia>" = progressi, "x:<materia>" = domande da non riproporre (documenti separati)
   const pending = new Set(), writing = new Set();
-  const progDoc = m => doc(fdb, "utenti", uid, "progressi", m);
-  const exclDoc = m => doc(fdb, "utenti", uid, "escluse", m);
+  const progDoc = m => doc(fdb, "utenti", uid, "progressi2", m);
+  const exclDoc = m => doc(fdb, "utenti", uid, "escluse2", m);
   function queue(k) {
     writeLocal();
     if (!uid || S.auth !== "in" || k.endsWith(":demo")) return;
