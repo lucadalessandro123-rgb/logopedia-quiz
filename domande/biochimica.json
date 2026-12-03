@@ -986,6 +986,991 @@
      "s": "L'energia del catabolismo deriva dall'ossidazione, cioè dalla sottrazione di elettroni e protoni alle molecole degli alimenti."
     }
    ]
+  },
+  {
+   "n": 8,
+   "titolo": "Metabolismo energetico, ATP e glicolisi",
+   "domande": [
+    {
+     "d": "Perché il catabolismo è definito un processo ossidativo?",
+     "o": [
+      "Perché sintetizza molecole complesse cedendo loro elettroni e protoni",
+      "Perché degrada le molecole togliendo loro elettroni e protoni",
+      "Perché avviene soltanto nel mitocondrio in presenza di ossigeno",
+      "Perché consuma ATP per formare nuovi legami covalenti"
+     ],
+     "c": 1,
+     "s": "Il catabolismo degrada le molecole sottraendo elettroni e protoni (idrogeni): per questo è ossidativo."
+    },
+    {
+     "d": "Quale cofattore ridotto fornisce all'anabolismo il potenziale riducente?",
+     "o": [
+      "NADH + H+",
+      "NADPH + H+",
+      "FADH2",
+      "FMNH2"
+     ],
+     "c": 1,
+     "s": "Il potenziale riducente del catabolismo va alla fosforilazione ossidativa; l'anabolismo usa il NADPH + H+."
+    },
+    {
+     "d": "Perché l'acido grasso è considerato una molecola molto energetica?",
+     "o": [
+      "Perché i legami fosfoanidridici tra i suoi gruppi fosfato liberano molta energia all'idrolisi",
+      "Perché il suo carbonio carbossilico ha il numero di ossidazione più alto possibile, cioè +4",
+      "Perché le catene CH2–CH2 e il CH3 terminale contengono moltissimo potenziale riducente",
+      "Perché può essere utilizzato anche in assenza di ossigeno dai globuli rossi e dal muscolo"
+     ],
+     "c": 2,
+     "s": "L'acido grasso è la molecola più ridotta: le sue catene di CH2 e il CH3 terminale sono ricche di potenziale riducente."
+    },
+    {
+     "d": "Dove passano i trigliceridi dopo l'assorbimento da parte della cellula intestinale?",
+     "o": [
+      "Nel sangue, insieme agli amminoacidi e ai monosaccaridi assorbiti",
+      "Nella bile, insieme ai sali biliari raccolti nella cistifellea",
+      "Nella linfa, mentre amminoacidi e monosaccaridi passano nel sangue",
+      "Nel fegato, dove vengono subito trasformati in acetil-CoA"
+     ],
+     "c": 2,
+     "s": "Dalla cellula intestinale amminoacidi e monosaccaridi passano nel sangue, i trigliceridi nella linfa."
+    },
+    {
+     "d": "Da che cosa dipende il metabolismo basale di un individuo?",
+     "o": [
+      "Da sesso, età, peso e ormoni, come quelli tiroidei",
+      "Dalla quantità di glucosio introdotta nell'ultimo pasto",
+      "Dall'intensità della contrazione muscolare durante la misura",
+      "Dalla riserva di fosfocreatina nel muscolo cardiaco"
+     ],
+     "c": 0,
+     "s": "Il metabolismo basale è proprio di ogni individuo e dipende da sesso, età, peso e ormoni (es. tiroidei)."
+    },
+    {
+     "d": "Perché la molecola di ATP è instabile?",
+     "o": [
+      "Perché l'anello della nicotinammide porta una carica positiva",
+      "Perché le cariche negative dei fosfati si respingono",
+      "Perché il ribosio centrale tende a cedere i suoi idrogeni",
+      "Perché l'adenina cede facilmente uno ione idruro al NAD+"
+     ],
+     "c": 1,
+     "s": "Le cariche negative dei fosfati si respingono: rompendo un legame si forma un prodotto più stabile e si libera energia."
+    },
+    {
+     "d": "[Da esame] Quali sono le tre grandi funzioni dell'ATP?",
+     "o": [
+      "Biosintesi, regolazione allosterica e trasporto secondo gradiente di concentrazione",
+      "Riserva energetica, lavoro meccanico e trasporto secondo gradiente di concentrazione",
+      "Riserva energetica, regolazione ormonale e trasporto contro gradiente",
+      "Biosintesi, lavoro meccanico e trasporto contro gradiente di concentrazione"
+     ],
+     "c": 3,
+     "s": "L'ATP serve per la biosintesi (anabolismo), il lavoro meccanico e il trasporto contro gradiente; non può essere accumulato come riserva."
+    },
+    {
+     "d": "[Da esame] Perché la biosintesi richiede ATP?",
+     "o": [
+      "Perché la rottura di legami covalenti è un processo endoergonico",
+      "Perché le molecole in costruzione devono cedere elettroni al NAD+",
+      "Perché i precursori devono essere trasportati secondo gradiente",
+      "Perché la formazione di legami covalenti è un processo endoergonico"
+     ],
+     "c": 3,
+     "s": "Formare legami covalenti è endoergonico, quindi la biosintesi consuma ATP."
+    },
+    {
+     "d": "[Da esame] Quale dei seguenti è un esempio di lavoro meccanico sostenuto dall'ATP?",
+     "o": [
+      "La contrazione muscolare, in cui la miosina si lega all'actina",
+      "Il recupero del glutammato da parte dell'astrocita",
+      "La formazione di nuove interconnessioni e sinapsi",
+      "Il mantenimento della concentrazione di glucosio ai lati della membrana"
+     ],
+     "c": 0,
+     "s": "Il lavoro meccanico comprende la contrazione muscolare (la miosina si lega all'actina e accorcia il sarcomero) e i movimenti."
+    },
+    {
+     "d": "[Da esame] A che cosa serve il trasporto contro gradiente sostenuto dall'ATP?",
+     "o": [
+      "A far accorciare il sarcomero durante la contrazione muscolare",
+      "A mantenere le giuste concentrazioni ai due lati della membrana",
+      "A formare legami covalenti nelle molecole in sintesi",
+      "A ridurre il NAD+ a NADH nel citoplasma della cellula"
+     ],
+     "c": 1,
+     "s": "Il trasporto contro gradiente mantiene le giuste concentrazioni ai due lati della membrana (per esempio del glucosio)."
+    },
+    {
+     "d": "Che cosa si intende per effetto eccitotossico del glutammato?",
+     "o": [
+      "Il blocco della pompa Na+/K+ ATPasi causato dall'eccesso di glutammato nell'astrocita",
+      "L'aumento del rilascio di acetilcolina quando a valle c'è una placca motrice",
+      "La morte del neurone per lo stress causato dal calcio, se il glutammato resta a lungo",
+      "La mancata depolarizzazione del neurone presinaptico per carenza di ioni sodio"
+     ],
+     "c": 2,
+     "s": "Se il glutammato resta a lungo, il calcio da secondo messaggero utile genera stress cellulare fino alla morte del neurone."
+    },
+    {
+     "d": "Come recupera l'astrocita il glutammato dalla fessura sinaptica?",
+     "o": [
+      "Con un antiporto con il potassio, cioè un trasporto attivo primario",
+      "Con un trasportatore GLUT, cioè un trasporto passivo secondo gradiente",
+      "Con un simporto con il calcio, cioè un trasporto passivo facilitato",
+      "Con un simporto con il sodio, cioè un trasporto attivo secondario"
+     ],
+     "c": 3,
+     "s": "L'astrocita usa un simporto con il sodio, che sfrutta il gradiente creato dalla pompa Na+/K+ ATPasi."
+    },
+    {
+     "d": "[Da esame] Quale caratteristica ha la fosforilazione a livello del substrato?",
+     "o": [
+      "Richiede ossigeno, perché l'energia deriva dagli elettroni trasportati dai cofattori ridotti",
+      "Può avvenire anche senza ossigeno, perché l'energia deriva da intermedi ad alta energia",
+      "Avviene solo nel mitocondrio, perché richiede i complessi della catena respiratoria",
+      "Produce la maggior quantità di ATP, perché sfrutta il NADH e il FADH2"
+     ],
+     "c": 1,
+     "s": "Nella fosforilazione a livello del substrato l'energia viene da intermedi ad alta energia che cedono il fosfato all'ADP, anche senza ossigeno."
+    },
+    {
+     "d": "[Da esame] Dove avviene la fosforilazione ossidativa e da dove proviene la sua energia?",
+     "o": [
+      "Nel citoplasma, dagli intermedi ad alta energia della glicolisi",
+      "Nel mitocondrio, dagli elettroni trasportati dai cofattori ridotti",
+      "Nel mitocondrio, dal fosfato ad alta energia del succinil-CoA",
+      "Nel citoplasma, dal fosfato ceduto dalla fosfocreatina all'ADP"
+     ],
+     "c": 1,
+     "s": "La fosforilazione ossidativa avviene nel mitocondrio, solo con ossigeno, e sfrutta gli elettroni portati dai cofattori ridotti."
+    },
+    {
+     "d": "Perché la fosforilazione ossidativa ha bisogno dell'ossigeno?",
+     "o": [
+      "Perché l'ossigeno cede il fosfato ad alta energia all'ADP",
+      "Perché l'ossigeno riduce il NAD+ a NADH nel citoplasma",
+      "Perché l'ossigeno è l'accettore finale degli elettroni",
+      "Perché l'ossigeno è il donatore iniziale dei protoni pompati"
+     ],
+     "c": 2,
+     "s": "Grazie al suo potenziale redox l'ossigeno attira a sé gli elettroni: è l'accettore finale."
+    },
+    {
+     "d": "[Da esame] Quali due intermedi della glicolisi danno origine alla fosforilazione a livello del substrato?",
+     "o": [
+      "Fosfoenolpiruvato e 1,3-bisfosfoglicerato",
+      "Glucosio 6-fosfato e fruttosio 1,6-bisfosfato",
+      "Gliceraldeide 3-fosfato e diidrossiacetone fosfato",
+      "2,3-bisfosfoglicerato e 3-fosfoglicerato"
+     ],
+     "c": 0,
+     "s": "Gli intermedi glicolitici ad alta energia che cedono il fosfato all'ADP sono fosfoenolpiruvato e 1,3-bisfosfoglicerato."
+    },
+    {
+     "d": "[Da esame] Quale molecola dà origine alla fosforilazione a livello del substrato nel muscolo?",
+     "o": [
+      "Fosfocreatina",
+      "Glucosio 6-fosfato",
+      "Glicerolo 3-fosfato",
+      "Fruttosio 2,6-bisfosfato"
+     ],
+     "c": 0,
+     "s": "Nel muscolo la fosfocreatina cede il suo fosfato ad alta energia all'ADP."
+    },
+    {
+     "d": "[Da esame] Quale intermedio del ciclo di Krebs dà origine a una fosforilazione a livello del substrato, producendo GTP?",
+     "o": [
+      "Citrato",
+      "Succinil-CoA",
+      "Acetil-CoA",
+      "Malato"
+     ],
+     "c": 1,
+     "s": "Il succinil-CoA, intermedio del ciclo di Krebs, serve a produrre GTP."
+    },
+    {
+     "d": "Perché l'ATP non può essere conservato come riserva?",
+     "o": [
+      "Perché viene usato subito e la sua concentrazione fa da segnale allosterico",
+      "Perché la sua idrolisi richiede sempre la presenza di ossigeno",
+      "Perché viene convertito in fosfocreatina in tutti i tessuti",
+      "Perché i GLUT lo trasportano fuori dalla cellula appena formato"
+     ],
+     "c": 0,
+     "s": "L'ATP viene usato subito e la sua concentrazione, segnale di regolazione allosterica, non può essere accumulata."
+    },
+    {
+     "d": "[Da esame] Da che cosa deriva la maggior quantità di ATP?",
+     "o": [
+      "Dalla fosforilazione a livello del substrato, grazie alla fosfocreatina",
+      "Dalla glicolisi, grazie alle due fosforilazioni catalizzate da chinasi",
+      "Dalla fermentazione lattica, grazie alla lattico deidrogenasi",
+      "Dalla fosforilazione ossidativa, grazie al potenziale ceduto a NAD e FAD"
+     ],
+     "c": 3,
+     "s": "La maggior quantità di ATP deriva dal potenziale chimico ceduto a NAD e FAD, cioè dalla fosforilazione ossidativa."
+    },
+    {
+     "d": "[Da esame] Quali sono i trasportatori dell'energia chimica degli idrogeni dei cibi verso il mitocondrio?",
+     "o": [
+      "NAD e FAD",
+      "ATP e GTP",
+      "Creatina e fosfocreatina",
+      "Piruvato e lattato"
+     ],
+     "c": 0,
+     "s": "Gli idrogeni contengono energia chimica che deve essere trasportata al mitocondrio: i trasportatori sono NAD e FAD."
+    },
+    {
+     "d": "A che cosa serve l'energia liberata a ogni gradino della catena di trasporto?",
+     "o": [
+      "A pompare ioni sodio fuori dalla cellula, creando il gradiente per il simporto",
+      "A pompare protoni fuori dalla matrice, che rientrano dall'ATP sintasi",
+      "A legare il fosfato inorganico alla gliceraldeide 3-fosfato",
+      "A ridurre il FAD a FADH2 nel sistema navetta del glicerolo"
+     ],
+     "c": 1,
+     "s": "L'energia pompa protoni fuori dalla matrice; rientrando attraverso l'ATP sintasi, questi permettono la formazione di ATP."
+    },
+    {
+     "d": "Dove si localizza il potenziale riducente nella molecola di NAD?",
+     "o": [
+      "Sull'anello isoallossazinico",
+      "Sul ribosio dell'AMP",
+      "Sull'anello della nicotinammide",
+      "Sull'adenina dell'AMP"
+     ],
+     "c": 2,
+     "s": "Nel NAD il potenziale riducente si localizza sull'anello della nicotinammide."
+    },
+    {
+     "d": "Che cosa arriva al NAD+ durante la sua riduzione da parte di una deidrogenasi?",
+     "o": [
+      "Due atomi di idrogeno, legati direttamente all'anello",
+      "Un solo elettrone, che neutralizza la carica positiva",
+      "Due protoni, poi liberati entrambi nel mezzo come H+",
+      "Uno ione idruro, formato da 2 elettroni e 1 protone"
+     ],
+     "c": 3,
+     "s": "Al NAD+ arriva uno ione idruro (H–): 2 elettroni e 1 protone."
+    },
+    {
+     "d": "Da quale vitamina deriva il NAD?",
+     "o": [
+      "Dalla riboflavina, detta vitamina B2",
+      "Dalla niacina, detta vitamina B3 o PP",
+      "Dalla cobalamina, detta vitamina B12",
+      "Dalla tiamina, detta vitamina B1"
+     ],
+     "c": 1,
+     "s": "Il NAD deriva dalla niacina, vitamina B3 o PP perché previene la pellagra."
+    },
+    {
+     "d": "In che cosa differisce il FAD dal NAD nell'accettare gli idrogeni?",
+     "o": [
+      "Porta una carica positiva e riceve uno ione idruro, formando FADH",
+      "Non porta cariche e riceve direttamente gli idrogeni, formando FADH2",
+      "Riceve soltanto protoni e li rilascia poi nel mezzo come H+",
+      "Riceve gli idrogeni solo in assenza di ossigeno, nel citoplasma"
+     ],
+     "c": 1,
+     "s": "A differenza del NAD, il FAD non porta cariche: riceve direttamente gli idrogeni e tende a formare FADH2."
+    },
+    {
+     "d": "Qual è il corretto ordine di ossidazione crescente dei composti del carbonio?",
+     "o": [
+      "Alcoli, idrocarburi, acidi carbossilici, aldeidi e chetoni, CO2",
+      "Idrocarburi, aldeidi e chetoni, alcoli, acidi carbossilici, CO2",
+      "Idrocarburi, alcoli, aldeidi e chetoni, acidi carbossilici, CO2",
+      "Idrocarburi, alcoli, acidi carbossilici, aldeidi e chetoni, CO2"
+     ],
+     "c": 2,
+     "s": "L'ossidazione cresce da idrocarburi ad alcoli, aldeidi e chetoni, acidi carbossilici e infine CO2."
+    },
+    {
+     "d": "In una reazione redox, come si comporta la specie che si ossida?",
+     "o": [
+      "Perde elettroni, aumenta il numero di ossidazione ed è l'ossidante",
+      "Perde elettroni, aumenta il numero di ossidazione ed è il riducente",
+      "Acquista elettroni, diminuisce il numero di ossidazione ed è l'ossidante",
+      "Acquista elettroni, aumenta il numero di ossidazione ed è il riducente"
+     ],
+     "c": 1,
+     "s": "Chi si ossida perde elettroni, aumenta il numero di ossidazione ed è il riducente."
+    },
+    {
+     "d": "[Da esame] Nella reazione della lattico deidrogenasi in assenza di ossigeno, chi si ossida e chi si riduce?",
+     "o": [
+      "Il piruvico si riduce a lattico e il NADH si ossida a NAD+",
+      "Il piruvico si ossida a lattico e il NAD+ si riduce a NADH",
+      "Il lattico si ossida a piruvico e il NAD+ si riduce a NADH",
+      "Il piruvico si riduce a lattico e il FADH2 si ossida a FAD"
+     ],
+     "c": 0,
+     "s": "Senza ossigeno il piruvico si riduce a lattico e il NADH si ossida a NAD+: non è il piruvato a ossidarsi."
+    },
+    {
+     "d": "[Da esame] Nella reazione della lattico deidrogenasi, da quale molecola l'acido piruvico acquista elettroni e protoni?",
+     "o": [
+      "Dal FADH2",
+      "Dal NADH",
+      "Dalla gliceraldeide 3-fosfato",
+      "Dal glicerolo 3-fosfato"
+     ],
+     "c": 1,
+     "s": "L'acido piruvico acquista gli elettroni e i protoni ceduti dal NADH."
+    },
+    {
+     "d": "In quali cellule avviene la reazione della lattico deidrogenasi senza ossigeno?",
+     "o": [
+      "Epatocita, neurone e cellula renale",
+      "Cellula intestinale, astrocita e neurone",
+      "Cellula β del pancreas, epatocita e adipocita",
+      "Globulo rosso, muscolo in contrazione e retina"
+     ],
+     "c": 3,
+     "s": "Avviene in globulo rosso, muscolo in contrazione, cellule non ossigenate e retina (poco ossigenata)."
+    },
+    {
+     "d": "[Da esame] Quale funzione svolge l'acido lattico durante uno sforzo intenso?",
+     "o": [
+      "Permette di ridurre il FAD e far ripartire il ciclo di Krebs",
+      "Permette di fosforilare l'ADP e rigenerare la fosfocreatina",
+      "Permette di ossidare il NADPH e avviare la sintesi lipidica",
+      "Permette di riossidare il NAD e far ripartire la glicolisi"
+     ],
+     "c": 3,
+     "s": "L'acido lattico serve a far ripartire la glicolisi perché permette di riossidare il NAD."
+    },
+    {
+     "d": "[Da esame] Perché l'acido lattico è definito anche un campanello d'allarme?",
+     "o": [
+      "Rallenta le contrazioni, segnalando che si sta esagerando",
+      "Provoca il dolore muscolare dei giorni successivi all'esercizio",
+      "Aumenta la glicemia, stimolando la liberazione di adrenalina",
+      "Blocca la catena di trasporto, impedendo la fosforilazione ossidativa"
+     ],
+     "c": 0,
+     "s": "L'acido lattico rallenta le contrazioni e costringe a rallentare, segnalando che si sta esagerando."
+    },
+    {
+     "d": "[Da esame] A che cosa è dovuto probabilmente il dolore dopo un esercizio fisico intenso?",
+     "o": [
+      "Ai danni subiti dalla fibra muscolare durante l'esercizio",
+      "All'accumulo di acido lattico non recuperato nel muscolo",
+      "All'esaurimento della fosfocreatina nel muscolo scheletrico",
+      "All'eccesso di glutammato liberato nelle placche motrici"
+     ],
+     "c": 0,
+     "s": "Il dolore è dovuto probabilmente ai danni alla fibra muscolare, non all'acido lattico, che viene recuperato."
+    },
+    {
+     "d": "Nel ciclo di Cori, dove viene riconvertito il lattico in piruvico?",
+     "o": [
+      "Nel muscolo, dove la LDH lavora al contrario",
+      "Nel rene, dove il lattico diventa urea",
+      "Nel fegato, dove la LDH lavora al contrario",
+      "Nel globulo rosso, dove la LDH riduce il NAD"
+     ],
+     "c": 2,
+     "s": "Il lattico va al fegato, dove la LDH lo ossida a piruvico riducendo il NAD a NADH."
+    },
+    {
+     "d": "Nel ciclo di Cori, a che cosa serve il NADH prodotto nel fegato dalla LDH?",
+     "o": [
+      "A ridurre il diidrossiacetone fosfato a glicerolo 3-fosfato",
+      "A ridurre il piruvato a lattato nel globulo rosso",
+      "A ridurre il FAD a FADH2 nel mitocondrio epatico",
+      "A ridurre l'1,3-bisfosfoglicerato a gliceraldeide 3-fosfato"
+     ],
+     "c": 3,
+     "s": "Nella gluconeogenesi il NADH riduce l'1,3-bisfosfoglicerato a gliceraldeide 3-fosfato."
+    },
+    {
+     "d": "[Da esame] In quali tre modi possono essere regolati gli enzimi?",
+     "o": [
+      "Controllo allosterico, inibizione da prodotto, trasporto nel mitocondrio",
+      "Modificazione covalente, legame dell'ossigeno, trasporto con i GLUT",
+      "Controllo ormonale, idrolisi dell'ATP, fermentazione lattica",
+      "Controllo allosterico, modificazione covalente, sintesi o degradazione"
+     ],
+     "c": 3,
+     "s": "Gli enzimi sono regolati con controllo allosterico (rapido), modificazione covalente e sintesi/degradazione (lento)."
+    },
+    {
+     "d": "[Da esame] Quale tipo di regolazione enzimatica è la più lenta?",
+     "o": [
+      "Il controllo allosterico positivo o negativo",
+      "La sintesi o la degradazione dell'enzima",
+      "La modificazione covalente per fosforilazione",
+      "Il passaggio dallo stato R allo stato T"
+     ],
+     "c": 1,
+     "s": "La sintesi o degradazione dell'enzima (controllo dell'espressione genica) è la regolazione lenta."
+    },
+    {
+     "d": "[Da esame] Quale delle seguenti è una ragione dell'importanza del glucosio?",
+     "o": [
+      "Contiene più idrogeni, quindi più energia, degli acidi grassi",
+      "Viene usato dai muscoli soprattutto negli sforzi lenti",
+      "Viene utilizzato sempre, anche in assenza di ossigeno",
+      "Non può essere convertito in amminoacidi né in acidi grassi"
+     ],
+     "c": 2,
+     "s": "Il glucosio viene utilizzato sempre, anche senza ossigeno; gli acidi grassi sono invece una fonte più ricca."
+    },
+    {
+     "d": "[Da esame] Qual è la fonte energetica primaria del sistema nervoso centrale?",
+     "o": [
+      "Gli acidi grassi",
+      "La fosfocreatina",
+      "I corpi chetonici",
+      "Il glucosio"
+     ],
+     "c": 3,
+     "s": "Il glucosio è la fonte energetica primaria del SNC: in ipoglicemia si può arrivare al coma."
+    },
+    {
+     "d": "[Da esame] Quale muscolatura utilizza soprattutto il glucosio durante l'esercizio rapido e intenso?",
+     "o": [
+      "La muscolatura bianca",
+      "La muscolatura rossa",
+      "La muscolatura liscia",
+      "La muscolatura cardiaca"
+     ],
+     "c": 0,
+     "s": "Il glucosio è usato dai muscoli, soprattutto dalla muscolatura bianca, nell'esercizio rapido e intenso."
+    },
+    {
+     "d": "[Da esame] Perché il glucosio è insostituibile per i globuli rossi?",
+     "o": [
+      "Perché è necessario per sintetizzare l'emoglobina nel citoplasma",
+      "Perché è la loro unica fonte energetica, non avendo mitocondri",
+      "Perché è l'unico zucchero trasportato dal GLUT4 nei globuli rossi",
+      "Perché è utilizzato solo in presenza di ossigeno, abbondante nel sangue"
+     ],
+     "c": 1,
+     "s": "Il glucosio è l'unica fonte energetica dei globuli rossi, che non hanno mitocondri."
+    },
+    {
+     "d": "[Da esame] In che forma può essere conservato il glucosio e in che cosa può essere convertito?",
+     "o": [
+      "Come amido; può diventare nucleotidi e colesterolo",
+      "Come fosfocreatina; può diventare urea e corpi chetonici",
+      "Come lattato; può diventare etanolo e anidride carbonica",
+      "Come glicogeno; può diventare amminoacidi e acidi grassi"
+     ],
+     "c": 3,
+     "s": "Il glucosio si conserva come glicogeno e può essere convertito in amminoacidi e acidi grassi."
+    },
+    {
+     "d": "Oltre quale valore di glicemia a digiuno si parla di diabete?",
+     "o": [
+      "100 mg/dl",
+      "180 mg/dl",
+      "80 mg/dl",
+      "126 mg/dl"
+     ],
+     "c": 3,
+     "s": "Se a digiuno si superano i 126 mg/dl si parla di diabete."
+    },
+    {
+     "d": "[Da esame] Quanti ormoni abbassano la glicemia e quanti la aumentano?",
+     "o": [
+      "Uno la abbassa (insulina), tre la aumentano (glucagone, adrenalina, cortisolo)",
+      "Due la abbassano (insulina, cortisolo), due la aumentano (glucagone, adrenalina)",
+      "Uno la abbassa (glucagone), tre la aumentano (insulina, adrenalina, cortisolo)",
+      "Due la abbassano (insulina, glucagone), due la aumentano (adrenalina, cortisolo)"
+     ],
+     "c": 0,
+     "s": "Un solo ormone abbassa la glicemia, l'insulina; tre la aumentano: glucagone, adrenalina e cortisolo."
+    },
+    {
+     "d": "[Da esame] Quale condizione patologica si verifica quando manca l'insulina?",
+     "o": [
+      "La pellagra",
+      "L'infarto",
+      "L'eccitotossicità",
+      "Il diabete"
+     ],
+     "c": 3,
+     "s": "Quando l'insulina manca si ha una condizione patologica, il diabete."
+    },
+    {
+     "d": "Da quali cellule è prodotto il glucagone e quando agisce?",
+     "o": [
+      "Dalle cellule β del pancreas, dopo il pasto quando la glicemia sale",
+      "Dalla midollare del surrene, in condizioni di eccitazione e paura",
+      "Dalle cellule α del pancreas, quando non si mangia da tempo",
+      "Dalla corticale del surrene, soprattutto al mattino a digiuno"
+     ],
+     "c": 2,
+     "s": "Il glucagone è prodotto dalle cellule α del pancreas e agisce quando non si mangia da tempo."
+    },
+    {
+     "d": "Perché il cortisolo è necessario in condizioni basali?",
+     "o": [
+      "Abbassa la glicemia dopo il pasto facendo esporre il GLUT4 in membrana",
+      "Causa tachicardia e sudorazione durante gli episodi di ipoglicemia",
+      "Stimola fattori pro-infiammatori che riducono il peso corporeo",
+      "Protegge dall'ipoglicemia notturna e dà la spinta per iniziare la giornata"
+     ],
+     "c": 3,
+     "s": "Il cortisolo, prodotto soprattutto al mattino, protegge dall'ipoglicemia notturna e alza la glicemia per iniziare la giornata."
+    },
+    {
+     "d": "[Da esame] Quale trasportatore del glucosio non è sempre presente sulla membrana e dipende dall'insulina?",
+     "o": [
+      "GLUT1",
+      "GLUT2",
+      "GLUT5",
+      "GLUT4"
+     ],
+     "c": 3,
+     "s": "Tutti i GLUT sono già presenti sulla membrana tranne il GLUT4, che dipende dall'insulina."
+    },
+    {
+     "d": "[Da esame] In quali cellule l'insulina fa esporre il GLUT4 sulla membrana?",
+     "o": [
+      "Nei neuroni e negli epatociti",
+      "Nelle cellule adipose e muscolari",
+      "Nelle cellule intestinali e renali",
+      "Nei globuli rossi e negli astrociti"
+     ],
+     "c": 1,
+     "s": "L'insulina fa esporre il GLUT4 sulle cellule del tessuto adiposo e muscolari."
+    },
+    {
+     "d": "[Da esame] Che cosa diventa il glucosio entrato tramite GLUT4 nel muscolo e nel tessuto adiposo?",
+     "o": [
+      "Trigliceridi nel muscolo e glicogeno nel tessuto adiposo",
+      "Lattato nel muscolo e acetil-CoA nel tessuto adiposo",
+      "Glicogeno nel muscolo e trigliceridi nel tessuto adiposo",
+      "Fosfocreatina nel muscolo e glicerolo nel tessuto adiposo"
+     ],
+     "c": 2,
+     "s": "Nel muscolo il glucosio diventa glicogeno, nel tessuto adiposo trigliceridi: in entrambi i casi una riserva."
+    },
+    {
+     "d": "Che caratteristica ha il trasportatore SGLT?",
+     "o": [
+      "Trasporta il fruttosio secondo gradiente, in modo passivo",
+      "Trasporta il glucosio contro gradiente, in simporto con Na+",
+      "Trasporta il glucosio secondo gradiente, in risposta all'insulina",
+      "Trasporta il glucosio 6-fosfato fuori dalla cellula epatica"
+     ],
+     "c": 1,
+     "s": "L'SGLT trasporta il glucosio contro gradiente in simporto con Na+, per recuperarlo completamente."
+    },
+    {
+     "d": "[Da esame] Perché il glucosio 6-fosfato non può più uscire dalla cellula?",
+     "o": [
+      "Perché i GLUT riconoscono soltanto il glucosio non fosforilato",
+      "Perché il glucosio 6-fosfato si lega al GLUT4 bloccandolo",
+      "Perché il fosfato lo trasforma subito in glicogeno di deposito",
+      "Perché l'esochinasi lo trattiene legato all'interno del nucleo"
+     ],
+     "c": 0,
+     "s": "Una volta fosforilato, il glucosio non esce più perché i GLUT riconoscono solo il glucosio non fosforilato."
+    },
+    {
+     "d": "Quali sono le tre strade che può seguire il glucosio 6-fosfato?",
+     "o": [
+      "Glicogenosintesi, gluconeogenesi e ciclo di Cori",
+      "Glicogenosintesi, glicolisi e via dei pentoso fosfati",
+      "Glicolisi, fermentazione alcolica e ciclo di Krebs",
+      "Via dei pentoso fosfati, ciclo di Krebs e sintesi di urea"
+     ],
+     "c": 1,
+     "s": "Il glucosio 6-fosfato può diventare glicogeno, andare in glicolisi o entrare nella via dei pentoso fosfati."
+    },
+    {
+     "d": "Perché una cellula che deve sintetizzare acidi grassi manda una parte del glucosio nella via dei pentoso fosfati?",
+     "o": [
+      "Perché questa via produce acetil-CoA",
+      "Perché questa via produce molto ATP",
+      "Perché questa via produce FADH2",
+      "Perché questa via produce NADPH"
+     ],
+     "c": 3,
+     "s": "La via dei pentoso fosfati produce NADPH, necessario alla sintesi degli acidi grassi."
+    },
+    {
+     "d": "[Da esame] Da che cosa parte e che cosa produce la glicolisi?",
+     "o": [
+      "Da 1 glucosio (6 C): 2 acido lattico (3 C), 4 ATP netti e 2 FADH2",
+      "Da 1 glucosio (6 C): 2 acetil-CoA (2 C), 2 ATP netti e 2 NADPH",
+      "Da 1 glucosio (6 C): 3 acido piruvico (2 C), 2 ATP netti e 4 NADH",
+      "Da 1 glucosio (6 C): 2 acido piruvico (3 C), 2 ATP netti e 2 NADH"
+     ],
+     "c": 3,
+     "s": "Dal glucosio (6 C) si ottengono 2 acido piruvico (3 C), 2 ATP netti e 2 NADH."
+    },
+    {
+     "d": "[Da esame] A che cosa serve la glicolisi?",
+     "o": [
+      "A produrre ATP rapidamente e intermedi utili alla cellula",
+      "A produrre molto ATP lentamente, in un lavoro di resistenza",
+      "A produrre NADPH per la sintesi degli acidi grassi",
+      "A produrre CO2 e acqua come prodotti finali del glucosio"
+     ],
+     "c": 0,
+     "s": "La glicolisi produce ATP rapidamente (lavoro di potenza) e intermedi utili alla cellula."
+    },
+    {
+     "d": "[Da esame] Come si chiama la reazione che produce ATP nella glicolisi?",
+     "o": [
+      "Fosforilazione a livello del substrato",
+      "Fosforilazione ossidativa mitocondriale",
+      "Ossidoriduzione mediata dal NAD+",
+      "Idrolisi pirofosforica dell'ATP"
+     ],
+     "c": 0,
+     "s": "Nella glicolisi l'ATP si forma con la fosforilazione a livello del substrato."
+    },
+    {
+     "d": "[Da esame] Quale intermedio ad alta energia della glicolisi è un acilfosfato?",
+     "o": [
+      "Fosfoenolpiruvato",
+      "Fruttosio 1,6-bisfosfato",
+      "1,3-bisfosfoglicerato",
+      "2,3-bisfosfoglicerato"
+     ],
+     "c": 2,
+     "s": "La GAPDH forma l'1,3-bisfosfoglicerato, acilfosfato ad alta energia; l'altro intermedio ad alta energia è il fosfoenolpiruvato."
+    },
+    {
+     "d": "[Da esame] Nella glicolisi, chi si ossida e chi si riduce?",
+     "o": [
+      "Il glucosio 6-fosfato si ossida e il FAD si riduce a FADH2",
+      "Il piruvato si riduce a lattato e il NADH si ossida a NAD+",
+      "Il fosfoenolpiruvato si ossida e l'ADP si riduce ad ATP",
+      "La gliceraldeide 3-fosfato si ossida e il NAD+ si riduce a NADH"
+     ],
+     "c": 3,
+     "s": "La gliceraldeide 3-fosfato si ossida a 1,3-bisfosfoglicerato e il NAD+ si riduce a NADH."
+    },
+    {
+     "d": "[Da esame] Perché nella reazione della gliceraldeide 3-fosfato deidrogenasi non si consuma ATP?",
+     "o": [
+      "Perché il fosfato proviene dalla fosfocreatina",
+      "Perché il fosfato proviene dal fosfoenolpiruvato",
+      "Perché la reazione non lega alcun gruppo fosfato",
+      "Perché il fosfato legato alla molecola è inorganico"
+     ],
+     "c": 3,
+     "s": "La GAPDH lega un fosfato inorganico, non preso dall'ATP: si formano 2 1,3-bisfosfoglicerato e 2 NADH."
+    },
+    {
+     "d": "[Da esame] Quali sono gli enzimi chiave (irreversibili) della glicolisi?",
+     "o": [
+      "Esochinasi, aldolasi e gliceraldeide 3-fosfato deidrogenasi",
+      "Esochinasi/glucochinasi, fosfofruttochinasi-1 e piruvato chinasi",
+      "Fosfofruttochinasi-1, aldolasi e trioso fosfato isomerasi",
+      "Glucochinasi, fosfofruttochinasi-2 e lattico deidrogenasi"
+     ],
+     "c": 1,
+     "s": "Gli enzimi chiave irreversibili sono esochinasi/glucochinasi, fosfofruttochinasi-1 e piruvato chinasi."
+    },
+    {
+     "d": "[Da esame] Perché esochinasi, fosfofruttochinasi-1 e piruvato chinasi sono gli enzimi regolati della glicolisi?",
+     "o": [
+      "Perché catalizzano reazioni bidirezionali, usate nella gluconeogenesi",
+      "Perché sono gli unici enzimi della via che usano il NAD+",
+      "Perché catalizzano reazioni unidirezionali, fortemente esoergoniche",
+      "Perché sono presenti soltanto nel fegato e nel pancreas"
+     ],
+     "c": 2,
+     "s": "Sono irreversibili perché catalizzano reazioni fortemente esoergoniche, e proprio per questo sono regolati."
+    },
+    {
+     "d": "[Da esame] Per che cosa possono essere sfruttati gli enzimi bidirezionali della glicolisi?",
+     "o": [
+      "Per regolare la velocità della via in risposta agli ormoni",
+      "Per percorrere la via all'indietro, nella gluconeogenesi",
+      "Per trasferire il NADH citosolico dentro il mitocondrio",
+      "Per produrre il 2,3-bisfosfoglicerato nei muscoli"
+     ],
+     "c": 1,
+     "s": "Gli enzimi bidirezionali possono essere sfruttati per percorrere la via all'indietro nella gluconeogenesi."
+    },
+    {
+     "d": "[Da esame] Con quali tempi agiscono i tre tipi di regolazione della glicolisi?",
+     "o": [
+      "Allosterica in millisecondi, covalente in secondi, trascrizionale in ore",
+      "Allosterica in secondi, covalente in millisecondi, trascrizionale in ore",
+      "Allosterica in ore, covalente in secondi, trascrizionale in millisecondi",
+      "Allosterica in millisecondi, covalente in ore, trascrizionale in secondi"
+     ],
+     "c": 0,
+     "s": "Regolazione allosterica: millisecondi; covalente (fosforilazione): secondi; sintesi degli enzimi: ore."
+    },
+    {
+     "d": "Perché nella seconda fase della glicolisi tutte le quantità vanno raddoppiate?",
+     "o": [
+      "Perché ogni gliceraldeide 3-fosfato porta due fosfati ad alta energia",
+      "Perché da ogni glucosio si formano due gliceraldeidi 3-fosfato",
+      "Perché ogni reazione della fase si ripete due volte nel mitocondrio",
+      "Perché ogni NADH prodotto genera direttamente due molecole di ATP"
+     ],
+     "c": 1,
+     "s": "Le gliceraldeidi 3-fosfato sono due per ogni glucosio, quindi le quantità della seconda fase raddoppiano."
+    },
+    {
+     "d": "Perché la glicolisi è la prima via usata nello sforzo?",
+     "o": [
+      "Perché produce poco ATP, ma rapidamente",
+      "Perché produce molto ATP, ma lentamente",
+      "Perché produce molto ATP sfruttando l'ossigeno",
+      "Perché utilizza le riserve di ATP del muscolo"
+     ],
+     "c": 0,
+     "s": "La glicolisi produce poco ATP ma rapidamente: lavoro di potenza, non di resistenza."
+    },
+    {
+     "d": "Che ruolo ha il 2,3-bisfosfoglicerato nel globulo rosso?",
+     "o": [
+      "È il regolatore allosterico positivo dell'emoglobina, stabilizzata nella forma R",
+      "È un intermedio ad alta energia che cede il fosfato all'ADP formando ATP",
+      "È l'accettore del NADH citosolico nel sistema navetta del glicerolo",
+      "È il regolatore allosterico negativo dell'emoglobina, stabilizzata nella forma T"
+     ],
+     "c": 3,
+     "s": "Il 2,3-bisfosfoglicerato stabilizza l'emoglobina nella forma tesa (T), con minore affinità per l'ossigeno."
+    },
+    {
+     "d": "Perché il NADH prodotto nella glicolisi deve essere riossidato?",
+     "o": [
+      "Perché il NAD+ serve alla GAPDH, altrimenti la glicolisi si ferma",
+      "Perché il NADH in eccesso viene convertito in acido lattico tossico",
+      "Perché il NADH non può essere trasportato dai GLUT nel sangue",
+      "Perché il NADH inibisce l'esochinasi al posto del glucosio 6-fosfato"
+     ],
+     "c": 0,
+     "s": "Il NAD+ serve alla gliceraldeide 3-fosfato deidrogenasi: se restasse tutto ridotto la glicolisi si fermerebbe."
+    },
+    {
+     "d": "Nell'analogia della spesa, che cosa rappresentano il NADH e l'ATP?",
+     "o": [
+      "Il NADH è il piatto pronto, l'ATP la spesa",
+      "Il NADH è il cuoco, l'ATP la dispensa",
+      "Il NADH è la spesa, l'ATP il piatto pronto",
+      "Il NADH è la dispensa, l'ossigeno la spesa"
+     ],
+     "c": 2,
+     "s": "Il NADH è una «dispensa portatile» di energia: la spesa; l'ATP è il piatto pronto."
+    },
+    {
+     "d": "[Da esame] Come viene riossidato il NAD citosolico in presenza di ossigeno?",
+     "o": [
+      "Dalla fermentazione lattica, grazie alla lattico deidrogenasi",
+      "Dalla fermentazione alcolica, con la formazione di etanolo",
+      "Dai sistemi navetta del glicerolo 3-fosfato e del malato-aspartato",
+      "Dal suo ingresso diretto nella membrana mitocondriale interna"
+     ],
+     "c": 2,
+     "s": "In presenza di ossigeno il NAD citosolico è riossidato dai sistemi navetta del glicerolo 3-fosfato e malato-aspartato."
+    },
+    {
+     "d": "[Da esame] Come viene riossidato il NAD citosolico nell'uomo in assenza di ossigeno?",
+     "o": [
+      "Mediante il sistema navetta del glicerolo 3-fosfato",
+      "Mediante la fermentazione alcolica, come nei lieviti",
+      "Mediante la catena di trasporto degli elettroni",
+      "Mediante la fermentazione lattica, grazie alla LDH"
+     ],
+     "c": 3,
+     "s": "In assenza di ossigeno il NAD citosolico è riossidato con la fermentazione lattica (lattico deidrogenasi)."
+    },
+    {
+     "d": "[Da esame] Nei microrganismi, in assenza di ossigeno, come viene riossidato il NAD citosolico?",
+     "o": [
+      "Mediante il ciclo di Cori epatico",
+      "Mediante il sistema malato-aspartato",
+      "Mediante la via dei pentoso fosfati",
+      "Mediante la fermentazione alcolica"
+     ],
+     "c": 3,
+     "s": "Nei microrganismi il NAD citosolico viene riossidato mediante la fermentazione alcolica."
+    },
+    {
+     "d": "Quale molecola della glicolisi fa da «navetta» nel sistema del glicerolo 3-fosfato?",
+     "o": [
+      "La gliceraldeide 3-fosfato",
+      "Il diidrossiacetone fosfato",
+      "L'1,3-bisfosfoglicerato",
+      "Il fosfoenolpiruvato"
+     ],
+     "c": 1,
+     "s": "Il sistema usa come navetta il diidrossiacetone fosfato, che ridotto diventa glicerolo 3-fosfato."
+    },
+    {
+     "d": "Perché il glicerolo 3-fosfato è utile a una cellula che costruisce membrana, come una cellula tumorale?",
+     "o": [
+      "Perché è un intermedio ad alta energia che produce ATP",
+      "Perché è il regolatore allosterico positivo della PFK-1",
+      "Perché è lo scheletro di glicerofosfolipidi e trigliceridi",
+      "Perché attraversa la membrana plasmatica tramite i GLUT"
+     ],
+     "c": 2,
+     "s": "Il glicerolo 3-fosfato è lo scheletro di glicerofosfolipidi e trigliceridi."
+    },
+    {
+     "d": "[Da esame] Qual è il destino dell'acido piruvico in presenza di ossigeno?",
+     "o": [
+      "Resta nel citoplasma e diventa acido lattico",
+      "Resta nel citoplasma e diventa etanolo e CO2",
+      "Entra nel mitocondrio e diventa glicerolo 3-fosfato",
+      "Entra nel mitocondrio, perde CO2 e diventa acetil-CoA"
+     ],
+     "c": 3,
+     "s": "In aerobiosi il piruvico entra nel mitocondrio, perde CO2 e diventa acetil-CoA, che va al ciclo di Krebs."
+    },
+    {
+     "d": "[Da esame] Allo scopo di fare che cosa, in assenza di ossigeno, l'acido piruvico diventa acido lattico?",
+     "o": [
+      "Riossidare il NAD",
+      "Produrre la CO2",
+      "Ridurre il FAD a FADH2",
+      "Produrre GTP"
+     ],
+     "c": 0,
+     "s": "Senza ossigeno il piruvico diventa lattico allo scopo di riossidare il NAD."
+    },
+    {
+     "d": "[Da esame] Che cosa diventa l'acido piruvico nei lieviti in assenza di ossigeno?",
+     "o": [
+      "Acido lattico",
+      "Etanolo e CO2",
+      "Acetil-CoA e CO2",
+      "Glicerolo 3-fosfato"
+     ],
+     "c": 1,
+     "s": "Nei lieviti e in alcuni microrganismi il piruvico diventa etanolo e CO2 (fermentazione alcolica)."
+    },
+    {
+     "d": "[Da esame] Che cosa accade al lattico prodotto in assenza di ossigeno?",
+     "o": [
+      "Va al rene, dove viene trasformato in urea ed eliminato",
+      "Resta nel muscolo, dove si accumula provocando dolore",
+      "Va al tessuto adiposo, dove diventa trigliceridi",
+      "Va al fegato, dove torna acido piruvico producendo NADH"
+     ],
+     "c": 3,
+     "s": "Il lattico va al fegato, dove viene riconvertito in acido piruvico producendo NADH."
+    },
+    {
+     "d": "Qual è il primo prodotto della conversione del piruvato in etanolo?",
+     "o": [
+      "L'acido lattico, con riossidazione del NAD",
+      "L'acetil-CoA, con liberazione di CO2",
+      "Il glicerolo 3-fosfato, con riduzione del FAD",
+      "L'acetaldeide, con liberazione di CO2"
+     ],
+     "c": 3,
+     "s": "Dal piruvato si forma prima l'acetaldeide, con liberazione di CO2; poi l'acetaldeide diventa etanolo."
+    },
+    {
+     "d": "Quali caratteristiche ha l'esochinasi rispetto alla glucochinasi?",
+     "o": [
+      "Km bassa e alta affinità; è presente in tutte le cellule",
+      "Km alta e bassa affinità; è presente nel fegato e nel pancreas",
+      "Km bassa e alta affinità; è presente solo nel fegato",
+      "Km alta e alta affinità; è presente solo nei neuroni"
+     ],
+     "c": 0,
+     "s": "L'esochinasi ha Km bassa (alta affinità) ed è in tutte le cellule; la glucochinasi ha Km alta ed è nel fegato."
+    },
+    {
+     "d": "Come è regolata l'esochinasi?",
+     "o": [
+      "Per inibizione da prodotto, da parte del glucosio 6-fosfato",
+      "Per fosforilazione indotta dal glucagone nel fegato",
+      "Per legame a una proteina inibitrice nel nucleo",
+      "Per attivazione da parte del fruttosio 1,6-bisfosfato"
+     ],
+     "c": 0,
+     "s": "L'esochinasi è regolata per inibizione da prodotto: la inibisce il glucosio 6-fosfato."
+    },
+    {
+     "d": "[Da esame] Quali sono i modulatori allosterici positivi della fosfofruttochinasi-1?",
+     "o": [
+      "ATP e citrato",
+      "Acetil-CoA e alanina",
+      "AMP e fruttosio 2,6-bisfosfato",
+      "Glucosio 6-fosfato e pH acido"
+     ],
+     "c": 2,
+     "s": "La PFK-1 è attivata da AMP e fruttosio 2,6-bisfosfato."
+    },
+    {
+     "d": "[Da esame] Quale dei seguenti è un modulatore allosterico negativo della fosfofruttochinasi-1?",
+     "o": [
+      "L'AMP",
+      "Il fruttosio 2,6-bisfosfato",
+      "Il fruttosio 1,6-bisfosfato",
+      "Il pH acido"
+     ],
+     "c": 3,
+     "s": "I modulatori negativi della PFK-1 sono ATP, citrato e pH acido (segnale di moltissimo catabolismo)."
+    },
+    {
+     "d": "[Da esame] Perché il citrato è un modulatore negativo della fosfofruttochinasi-1?",
+     "o": [
+      "Perché indica che la cellula è in carenza di ATP e di glucosio",
+      "Perché indica che manca l'ossigeno e si produce acido lattico",
+      "Perché indica che si sta già lavorando molto a scopi energetici",
+      "Perché indica che l'insulina ha attivato la sintesi di glicogeno"
+     ],
+     "c": 2,
+     "s": "Il citrato, intermedio del ciclo di Krebs, indica che si sta già lavorando molto a scopi energetici."
+    },
+    {
+     "d": "[Da esame] In generale, che effetto ha sulla glicolisi tutto ciò che indica benessere energetico?",
+     "o": [
+      "La accelera",
+      "La rallenta",
+      "La rende reversibile",
+      "La sposta nel mitocondrio"
+     ],
+     "c": 1,
+     "s": "Tutto ciò che indica benessere energetico rallenta la glicolisi."
+    },
+    {
+     "d": "Quali sono i modulatori allosterici negativi della piruvato chinasi?",
+     "o": [
+      "ATP, citrato, pH acido e glucosio 6-fosfato",
+      "AMP, ADP, fruttosio 2,6-bisfosfato e citrato",
+      "ATP, acetil-CoA, acidi grassi a lunga catena e alanina",
+      "AMP, fruttosio 1,6-bisfosfato, acetil-CoA e alanina"
+     ],
+     "c": 2,
+     "s": "La piruvato chinasi è inibita da ATP, acetil-CoA, acidi grassi a lunga catena e alanina."
+    },
+    {
+     "d": "[Da esame] Nel fegato, che effetto ha l'insulina sulla piruvato chinasi?",
+     "o": [
+      "Ne provoca la defosforilazione, rendendola attiva",
+      "Ne provoca la fosforilazione, rendendola attiva",
+      "Ne provoca la degradazione, rendendola inattiva",
+      "Ne provoca il legame all'ATP, rendendola inattiva"
+     ],
+     "c": 0,
+     "s": "L'insulina, tramite il suo recettore, porta alla defosforilazione della piruvato chinasi, che defosforilata è attiva."
+    },
+    {
+     "d": "[Da esame] Nel fegato, che effetto ha il glucagone sulla piruvato chinasi?",
+     "o": [
+      "Ne provoca la fosforilazione, rendendola inattiva o meno attiva",
+      "Ne provoca la defosforilazione, rendendola inattiva o meno attiva",
+      "Ne provoca la fosforilazione, rendendola più attiva e stabile",
+      "Ne provoca il distacco dalla proteina inibitrice nel nucleo"
+     ],
+     "c": 0,
+     "s": "Il glucagone provoca la fosforilazione della piruvato chinasi, che fosforilata è inattiva (o meno attiva)."
+    }
+   ]
   }
  ]
 }
