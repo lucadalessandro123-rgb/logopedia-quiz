@@ -84,7 +84,7 @@
      "s": "La densità è la frequenza divisa per l'ampiezza, che a sua volta è l'estremo superiore meno l'estremo inferiore."
     },
     {
-     "d": "Nell'esempio della lezione con classi di ampiezza diversa, la classe 10-20 ha la frequenza più alta (10.269). Qual è la classe modale?",
+     "d": "Una distribuzione ha queste classi (meno di 3: frequenza 3.138, ampiezza 3; 3-6: 4.084, ampiezza 3; 6-10: 5.740, ampiezza 4; 10-20: 10.269, ampiezza 10; 20-30: 6.302, ampiezza 10; 30 e oltre: 3.237, ampiezza 10). Qual è la classe modale?",
      "o": [
       "La classe 10-20, con densità 1.027",
       "La classe 3-6, con densità 1.361",
@@ -92,7 +92,7 @@
       "La classe meno di 3, con densità 1.046"
      ],
      "c": 2,
-     "s": "La classe 10-20 è larga 10, mentre la 6-10 è larga 4: la densità più alta (1.435) è quella della classe 6-10."
+     "s": "La classe 10-20 ha la frequenza più alta ma è larga 10: la densità più alta (5.740 ÷ 4 = 1.435) è quella della classe 6-10."
     },
     {
      "d": "Quale requisito minimo deve avere una variabile per poterne calcolare la mediana?",
@@ -161,15 +161,15 @@
      "s": "Se uno mangia due polli e uno nessuno, in media hanno mangiato un pollo a testa: la media da sola non racconta la variabilità."
     },
     {
-     "d": "Per le età 20, 21, 22, 23 e 90 anni, perché la mediana (22) descrive il gruppo meglio della media (35,2)?",
+     "d": "Perché, quando una distribuzione ha una coda lunga, la mediana rappresenta il centro meglio della media?",
      "o": [
-      "Perché la media non si può calcolare con una variabile come l'età in anni",
-      "Perché il valore 90 crea una coda che sposta la media ma non la mediana",
-      "Perché con n dispari la media va calcolata solo sui due valori centrali",
-      "Perché la mediana usa tutti i valori, mentre la media ne usa solo alcuni"
+      "Perché la media non si può calcolare con le variabili quantitative",
+      "Perché i valori della coda spostano la media ma non la mediana",
+      "Perché la mediana usa tutti i valori, la media ne usa solo alcuni",
+      "Perché i valori della coda spostano la mediana ma non la media"
      ],
      "c": 1,
-     "s": "Nessuno ha 35,2 anni: il 90 tira in alto la media. Con una coda lunga la mediana rappresenta meglio il centro."
+     "s": "Quando c'è una coda lunga (distribuzione asimmetrica) la media viene spostata dai valori estremi, la mediana no."
     },
     {
      "d": "Quale indice di tendenza centrale si usa per una variabile quantitativa simmetrica, come il peso alla nascita?",
@@ -282,7 +282,7 @@
      "s": "Nell'asimmetria positiva la coda va verso i valori alti (a destra) e il picco è spostato a sinistra."
     },
     {
-     "d": "[Da esame] Che forma ha la distribuzione dei decessi per classi di età, con il picco nella classe 75-84?",
+     "d": "[Da esame] Che forma ha la distribuzione dei decessi per classi di età (15-24: 3; 25-34: 14; 35-44: 63; 45-54: 240; 55-64: 722; 65-74: 1.206; 75-84: 1.455; ≥85: 720; totale 4.423)?",
      "o": [
       "Asimmetrica positiva, con la coda verso le età avanzate",
       "Asimmetrica positiva, con il picco verso le età avanzate",
@@ -304,18 +304,18 @@
      "s": "I gruppi sanguigni non hanno un ordine: cambiando l'ordine delle barre cambia la «forma», quindi non si valuta."
     },
     {
-     "d": "Il grado di dolore di 120 pazienti ha il picco su «assente» e frequenze che scendono verso «molto forte». Che forma ha?",
+     "d": "Si può valutare la forma della distribuzione di una variabile ordinale, come il grado di dolore?",
      "o": [
-      "Asimmetrica negativa, perché la coda va verso i livelli più deboli",
-      "Non valutabile, perché i livelli di dolore non sono numeri veri",
-      "Simmetrica, perché sono presenti tutti i livelli di dolore",
-      "Asimmetrica positiva, perché la coda va verso i livelli più forti"
+      "No, perché i livelli non sono numeri e quindi la forma cambia con il loro ordine",
+      "Sì, ma solo calcolando la curtosi, perché a occhio non si può valutare la coda",
+      "No, perché con le variabili a categorie si valuta soltanto la variabilità",
+      "Sì, perché i livelli hanno un ordine e si può guardare da che lato sta la coda"
      ],
      "c": 3,
-     "s": "I livelli di dolore hanno un ordine, quindi la forma si valuta: il picco è su «assente» e la coda va a destra."
+     "s": "Anche se non sono numeri, i livelli di una variabile ordinale hanno un ordine, quindi la forma si valuta guardando la coda."
     },
     {
-     "d": "[Da esame] Descrivendo la tabella dei decessi per classi di età, qual è la tendenza centrale?",
+     "d": "[Da esame] Descrivendo la tabella dei decessi per classi di età (15-24: 3; 25-34: 14; 35-44: 63; 45-54: 240; 55-64: 722; 65-74: 1.206; 75-84: 1.455; ≥85: 720; totale 4.423), qual è la tendenza centrale?",
      "o": [
       "Classe modale 75-84 anni, con 1.455 decessi",
       "Classe modale 65-74 anni, con 1.206 decessi",
@@ -324,6 +324,479 @@
      ],
      "c": 0,
      "s": "La classe con la frequenza più alta è 75-84 anni, con 1.455 decessi."
+    },
+    {
+     "d": "Che cosa indica la tendenza centrale di una distribuzione?",
+     "o": [
+      "Quanto i valori sono simili o diversi tra loro",
+      "Se la distribuzione ha una coda lunga da un lato",
+      "Il valore più tipico, quello che rappresenta il gruppo",
+      "Il valore più alto osservato nel gruppo"
+     ],
+     "c": 2,
+     "s": "La tendenza centrale risponde alla domanda: qual è il valore più tipico, quello che rappresenta il gruppo?"
+    },
+    {
+     "d": "A quale domanda risponde la forma di una distribuzione?",
+     "o": [
+      "Se i valori sono tutti simili o molto diversi tra loro",
+      "Qual è il valore più tipico, quello che rappresenta il gruppo",
+      "Se la distribuzione è simmetrica o ha una coda lunga da un lato",
+      "Quale classe ha la densità di frequenza più alta di tutte"
+     ],
+     "c": 2,
+     "s": "La forma dice se la distribuzione è simmetrica o se ha una coda lunga da un lato."
+    },
+    {
+     "d": "Che cosa bisogna capire prima di tutto, guardando le modalità, per sapere quali indici si possono calcolare?",
+     "o": [
+      "Quale modalità ha la barra più alta",
+      "Quale lato della distribuzione ha la coda",
+      "Quanto vale il range dei valori",
+      "Che tipo di variabile si ha"
+     ],
+     "c": 3,
+     "s": "Tutto quello che si può calcolare dipende dal tipo di variabile: per questo, prima di tutto, si guardano le modalità."
+    },
+    {
+     "d": "Come si definisce una variabile quantitativa?",
+     "o": [
+      "Una variabile fatta di numeri veri, su cui si possono fare calcoli",
+      "Una variabile fatta di categorie con un ordine naturale tra loro",
+      "Una variabile fatta di categorie che si possono scambiare di posto",
+      "Una variabile fatta di classi che hanno tutte la stessa ampiezza"
+     ],
+     "c": 0,
+     "s": "Le variabili quantitative sono numeri veri, come peso, statura, età in anni o voto."
+    },
+    {
+     "d": "In una tabella di frequenza, come si trova la moda?",
+     "o": [
+      "Si cerca la frequenza cumulata 0,5 e si prende la modalità corrispondente",
+      "Si cerca la modalità che sta a metà della tabella, dopo averla ordinata",
+      "Si cerca la frequenza più piccola e si prende la modalità sulla stessa riga",
+      "Si cerca la frequenza più grande e si prende la modalità sulla stessa riga"
+     ],
+     "c": 3,
+     "s": "Si guarda la colonna delle frequenze, si trova il numero più grande: la moda è la modalità sulla stessa riga."
+    },
+    {
+     "d": "Perché con una variabile sconnessa, come il gruppo sanguigno, non si possono calcolare mediana e media?",
+     "o": [
+      "Perché la moda spicca sempre e rende inutili gli altri indici",
+      "Perché le modalità non sono numeri e non hanno un ordine",
+      "Perché la distribuzione ha sempre una coda lunga da un lato",
+      "Perché le modalità hanno tutte la stessa frequenza fra loro"
+     ],
+     "c": 1,
+     "s": "Per una variabile sconnessa la moda è l'unico indice di centro possibile: non c'è ordine e non ci sono numeri."
+    },
+    {
+     "d": "Perché una moda che vale quasi quanto le altre modalità descrive male il gruppo?",
+     "o": [
+      "Perché con una variabile sconnessa la moda non si può calcolare",
+      "Perché riguarda solo una piccola parte dei casi e non spicca",
+      "Perché coincide sempre con la mediana e non aggiunge informazioni",
+      "Perché indica che la variabilità della distribuzione è zero"
+     ],
+     "c": 1,
+     "s": "La moda è un buon indice solo se spicca nettamente; se vale quasi quanto le altre riguarda solo una piccola parte dei casi."
+    },
+    {
+     "d": "Nell'esempio dei ceppi di HPV visto a lezione, il ceppo 18 era la moda ma riguardava solo il 12% dei migranti. Che cosa mostra questo esempio?",
+     "o": [
+      "Che con variabilità molto bassa la moda coincide con la mediana del gruppo",
+      "Che con una variabile sconnessa si deve usare la mediana al posto della moda",
+      "Che con variabilità molto alta la moda non spicca e descrive male il gruppo",
+      "Che la moda va calcolata con la densità di frequenza e non con la frequenza"
+     ],
+     "c": 2,
+     "s": "Quando la variabilità è molto alta la moda non spicca: il ceppo 18 riguardava solo il 12% dei migranti."
+    },
+    {
+     "d": "Che cosa succede alla moda in una distribuzione bimodale, con due barre alte uguali?",
+     "o": [
+      "Coincide con la mediana e con la media aritmetica",
+      "Diventa la classe con la densità di frequenza più alta",
+      "Indica che la variabilità della distribuzione è zero",
+      "Perde significato come indice di tendenza centrale"
+     ],
+     "c": 3,
+     "s": "Anche quando ci sono due mode, cioè due barre alte uguali, la moda perde significato."
+    },
+    {
+     "d": "Come si calcola l'ampiezza di una classe?",
+     "o": [
+      "Frequenza ÷ estremo superiore della classe",
+      "Estremo superiore − estremo inferiore",
+      "Estremo superiore + estremo inferiore",
+      "Frequenza ÷ numero totale delle classi"
+     ],
+     "c": 1,
+     "s": "L'ampiezza è la differenza tra estremo superiore ed estremo inferiore della classe."
+    },
+    {
+     "d": "Perché, con classi di ampiezza diversa, la classe con la frequenza più alta può non essere la classe modale?",
+     "o": [
+      "Perché una classe stretta raccoglie più persone solo perché è più stretta",
+      "Perché la classe modale è quella con la frequenza cumulata più alta",
+      "Perché una classe larga raccoglie più persone solo perché è più larga",
+      "Perché le classi aperte non vanno mai considerate nella scelta della moda"
+     ],
+     "c": 2,
+     "s": "Una classe larga raccoglie più persone solo perché è più larga: per confrontarle in modo giusto si usa la densità."
+    },
+    {
+     "d": "Una classe va da 3 a 6 e ha frequenza 4.084. Qual è la sua densità di frequenza?",
+     "o": [
+      "4.084 ÷ 4 = 1.021",
+      "4.084 ÷ 3 = 1.361",
+      "4.084 ÷ 6 = 681",
+      "3 ÷ 4.084 = 0,0007"
+     ],
+     "c": 1,
+     "s": "L'ampiezza è 6 − 3 = 3, quindi la densità è 4.084 ÷ 3 = 1.361."
+    },
+    {
+     "d": "Che cosa si intende per mediana?",
+     "o": [
+      "La modalità che si presenta con la frequenza più alta in tutta la tabella",
+      "Il valore che si ottiene sommando tutti i dati e dividendo per quanti sono",
+      "Il valore centrale tra il massimo e il minimo, calcolato senza ordinare i dati",
+      "Il valore che, con i dati ordinati, lascia il 50% dei valori prima e il 50% dopo"
+     ],
+     "c": 3,
+     "s": "La mediana sta esattamente a metà dei dati ordinati: il 50% dei valori è prima e il 50% è dopo."
+    },
+    {
+     "d": "Se il numero dei dati n è dispari, in quale posizione si trova la mediana?",
+     "o": [
+      "Nella posizione (n + 1) ÷ 2",
+      "Nella posizione n ÷ 2 + 1",
+      "Nella posizione n ÷ 2",
+      "Nella posizione (n − 1) ÷ 2"
+     ],
+     "c": 0,
+     "s": "Con n dispari la mediana è il valore in posizione (n + 1) ÷ 2, dopo aver ordinato i dati."
+    },
+    {
+     "d": "Se il numero dei dati n è pari, come si trova la mediana?",
+     "o": [
+      "Si fa la media dei numeri delle posizioni n ÷ 2 e n ÷ 2 + 1",
+      "Si prende il valore in posizione (n + 1) ÷ 2 arrotondata",
+      "Si prende il valore in posizione n ÷ 2, senza fare medie",
+      "Si fa la media dei valori nelle posizioni n ÷ 2 e n ÷ 2 + 1"
+     ],
+     "c": 3,
+     "s": "Con n pari si prendono i due valori nelle posizioni n ÷ 2 e n ÷ 2 + 1 e si fa la loro media."
+    },
+    {
+     "d": "Qual è il primo passaggio da fare per trovare la mediana di dati singoli?",
+     "o": [
+      "Sommare tutti i valori e dividerli per quanti sono",
+      "Cercare il valore con la frequenza più alta di tutti",
+      "Calcolare la differenza tra il massimo e il minimo",
+      "Mettere i dati in ordine dal più piccolo al più grande"
+     ],
+     "c": 3,
+     "s": "Prima si ordinano i dati, poi si conta n e si individua la posizione centrale."
+    },
+    {
+     "d": "A che cosa serve la colonna delle frequenze cumulate per trovare la mediana in una tabella?",
+     "o": [
+      "A sapere fino a quale posizione arriva ogni riga, senza riscrivere i dati",
+      "A confrontare classi di ampiezza diversa dividendo per l'ampiezza",
+      "A trovare la modalità con la frequenza più alta di tutta la tabella",
+      "A calcolare il range sottraendo la prima frequenza dall'ultima"
+     ],
+     "c": 0,
+     "s": "Si sommano le frequenze riga dopo riga: ogni numero cumulato dice fino a quale posizione arriva quella riga."
+    },
+    {
+     "d": "Come si ottiene la colonna delle frequenze cumulate?",
+     "o": [
+      "Sommando le frequenze riga dopo riga",
+      "Dividendo ogni frequenza per l'ampiezza",
+      "Sottraendo ogni frequenza dal totale",
+      "Dividendo ogni frequenza per n ÷ 2"
+     ],
+     "c": 0,
+     "s": "Le frequenze cumulate si ottengono sommando le frequenze riga dopo riga."
+    },
+    {
+     "d": "Che cos'è l'ogiva?",
+     "o": [
+      "Il grafico a campana delle frequenze assolute, da 0 a 1",
+      "Il grafico a S delle frequenze cumulate relative, da 0 a 1",
+      "Il grafico a barre delle densità di frequenza delle classi",
+      "Il grafico a S delle frequenze assolute, da 0 al totale n"
+     ],
+     "c": 1,
+     "s": "L'ogiva è il grafico a S delle frequenze cumulate relative, che vanno da 0 a 1."
+    },
+    {
+     "d": "Come si calcola la media aritmetica e con quali variabili si usa?",
+     "o": [
+      "Somma dei valori ÷ numero dei valori; con qualsiasi tipo di variabile",
+      "Valore in posizione (n + 1) ÷ 2; con variabili almeno ordinali",
+      "Somma dei valori ÷ numero dei valori; solo con variabili quantitative",
+      "Valore massimo − valore minimo; solo con variabili quantitative"
+     ],
+     "c": 2,
+     "s": "La media si ottiene sommando tutti i valori e dividendo per quanti sono, e si usa solo con variabili quantitative."
+    },
+    {
+     "d": "Le stature di 7 persone sono 156, 158, 163, 167, 171, 189 e 191 cm (somma 1.195). Quanto vale la media?",
+     "o": [
+      "167,0 cm",
+      "169,0 cm",
+      "170,7 cm",
+      "171,0 cm"
+     ],
+     "c": 2,
+     "s": "La media è 1.195 ÷ 7 = 170,7 cm, mentre la mediana delle stesse stature è 167 cm."
+    },
+    {
+     "d": "Quale indice di tendenza centrale si usa per una variabile quantitativa asimmetrica?",
+     "o": [
+      "La media, perché usa tutti i valori e coincide con il centro",
+      "La moda, perché è l'unico indice possibile per questa variabile",
+      "La mediana, perché la coda sposta la media ma non la mediana",
+      "La media, perché la coda sposta la mediana ma non la media"
+     ],
+     "c": 2,
+     "s": "Con una coda lunga la media viene spostata, la mediana no: per le variabili asimmetriche si usa la mediana."
+    },
+    {
+     "d": "Quanto vale la variabilità se tutte le unità hanno lo stesso valore?",
+     "o": [
+      "È massima",
+      "È uguale alla media",
+      "È uguale al range",
+      "È zero"
+     ],
+     "c": 3,
+     "s": "Se tutti hanno lo stesso valore la variabilità è zero; più i valori sono diversi tra loro, più è alta."
+    },
+    {
+     "d": "Che rapporto c'è tra la variabilità e la precisione della media?",
+     "o": [
+      "Più variabilità c'è, più la media è precisa",
+      "Meno variabilità c'è, più la media è precisa",
+      "La variabilità non influisce sulla media",
+      "Meno variabilità c'è, meno la media è precisa"
+     ],
+     "c": 1,
+     "s": "Meno variabilità significa media più precisa: se quasi tutti hanno lo stesso valore, la media li descrive bene."
+    },
+    {
+     "d": "Perché l'età di una classe universitaria del primo anno è descritta bene da «19 anni»?",
+     "o": [
+      "Perché quasi tutti hanno quell'età: la variabilità è bassa e la media è precisa",
+      "Perché le età vanno da 8 a 100 anni: la variabilità è alta e la media è precisa",
+      "Perché l'età è ordinale: la mediana e la media coincidono sempre fra di loro",
+      "Perché la distribuzione ha una coda lunga: la media coincide con la moda"
+     ],
+     "c": 0,
+     "s": "Meno variabilità significa media più precisa: in una classe del primo anno quasi tutti hanno 19 anni."
+    },
+    {
+     "d": "Perché l'età media descrive male le persone che fanno la comunione a messa?",
+     "o": [
+      "Perché hanno quasi tutte 19 anni, quindi la variabilità è zero",
+      "Perché l'età è una variabile sconnessa e non ha un ordine",
+      "Perché hanno da 8 a 100 anni, quindi la variabilità è molto alta",
+      "Perché la loro distribuzione è simmetrica, come una campana"
+     ],
+     "c": 2,
+     "s": "Le età vanno da 8 a 100 anni: con una variabilità così alta la media descrive male il gruppo."
+    },
+    {
+     "d": "Come si calcola il range di una variabile quantitativa con dati singoli?",
+     "o": [
+      "Frequenza massima − frequenza minima",
+      "Valore massimo − valore minimo",
+      "Valore massimo ÷ numero dei valori",
+      "Estremo superiore − valore mediano"
+     ],
+     "c": 1,
+     "s": "Con dati singoli il range è la differenza tra il valore massimo e il valore minimo."
+    },
+    {
+     "d": "Come si calcola il range quando i dati sono divisi in classi?",
+     "o": [
+      "Estremo inferiore dell'ultima classe − estremo inferiore della prima",
+      "Estremo superiore dell'ultima classe − estremo inferiore della prima",
+      "Frequenza dell'ultima classe − frequenza della prima classe",
+      "Ampiezza dell'ultima classe − ampiezza della prima classe"
+     ],
+     "c": 1,
+     "s": "Con le classi non si conosce il valore esatto di ognuno, quindi si usano gli estremi delle classi."
+    },
+    {
+     "d": "Come ci si comporta, nel calcolo del range, se l'ultima classe è aperta (es. «85 e oltre»)?",
+     "o": [
+      "Si esclude l'ultima classe dal calcolo",
+      "Si usa l'estremo inferiore della classe",
+      "Si fissa un limite superiore ragionevole",
+      "Si usa la frequenza dell'ultima classe"
+     ],
+     "c": 2,
+     "s": "Una classe aperta non ha un estremo superiore: si fissa un limite ragionevole, come 100 anni per l'età."
+    },
+    {
+     "d": "Il peso alla nascita di 1.260 bambini è diviso in classi larghe 0,25 kg: la prima parte da 1,75 kg e l'ultima finisce a 5,25 kg. Qual è il range?",
+     "o": [
+      "3,5 kg",
+      "5,25 kg",
+      "3,25 kg",
+      "0,25 kg"
+     ],
+     "c": 0,
+     "s": "Range = 5,25 − 1,75 = 3,5 kg."
+    },
+    {
+     "d": "Come andrebbe giudicato un range di 3,5 kg tra adulti che pesano circa 70 kg?",
+     "o": [
+      "Tantissimo, come lo stesso range tra neonati di 3-4 kg di peso",
+      "Pochissimo, perché va confrontato con la grandezza dei valori",
+      "Né tanto né poco, perché il range non dipende dai valori",
+      "Tantissimo, perché supera l'ampiezza di classe di 0,25 kg"
+     ],
+     "c": 1,
+     "s": "Il range va confrontato con la grandezza dei valori: 3,5 kg tra adulti di 70 kg è pochissimo."
+    },
+    {
+     "d": "Quando una variabile a categorie ha variabilità zero?",
+     "o": [
+      "Quando tutti i casi stanno in una sola modalità e le altre sono a 0",
+      "Quando tutte le modalità hanno esattamente la stessa frequenza",
+      "Quando due modalità hanno barre alte uguali e le altre sono basse",
+      "Quando le frequenze scendono lentamente verso uno dei due lati"
+     ],
+     "c": 0,
+     "s": "Variabilità zero significa tutti nella stessa modalità: nel grafico c'è una sola barra."
+    },
+    {
+     "d": "Quale regola pratica permette di valutare la variabilità di una variabile a categorie dal grafico?",
+     "o": [
+      "Più le barre si somigliano, più la variabilità è bassa",
+      "Più la barra più alta è a destra, più la variabilità è alta",
+      "Più le barre si somigliano, più la variabilità è alta",
+      "Più le barre sono numerose, più la variabilità è bassa"
+     ],
+     "c": 2,
+     "s": "Più le barre si somigliano, più la variabilità è alta; più è tutto concentrato in una barra, più è bassa."
+    },
+    {
+     "d": "Su 200 pazienti, 190 sono malati e 10 sani. Com'è la variabilità?",
+     "o": [
+      "Bassa, perché quasi tutti i pazienti stanno in una modalità",
+      "Zero, perché tutti i pazienti stanno nella stessa modalità",
+      "Massima, perché le due modalità hanno la stessa frequenza",
+      "Alta, perché sono presenti entrambe le modalità della malattia"
+     ],
+     "c": 0,
+     "s": "Con quasi tutti i pazienti malati le frequenze sono concentrate in una barra: la variabilità è bassa."
+    },
+    {
+     "d": "Per una variabile ordinale come il grado di dolore, com'è il grafico se la variabilità è bassa?",
+     "o": [
+      "Tutte le modalità hanno barre alte uguali",
+      "Sono presenti tutti i livelli con barre simili",
+      "Quasi tutti i casi stanno in una o due modalità",
+      "Il picco sta al centro con code uguali"
+     ],
+     "c": 2,
+     "s": "Se la variabilità fosse bassa, quasi tutti i pazienti starebbero in una o due modalità."
+    },
+    {
+     "d": "Come si valuta la forma di una distribuzione?",
+     "o": [
+      "Con un indice, confrontando la media con la mediana",
+      "A occhio, cercando la barra con la densità più bassa",
+      "Con un calcolo, dividendo la frequenza per l'ampiezza",
+      "A occhio, senza calcoli, guardando il picco e la coda"
+     ],
+     "c": 3,
+     "s": "La forma si valuta a occhio: si trova il picco e si guarda da che lato le frequenze si allungano."
+    },
+    {
+     "d": "Nella valutazione della forma, che cos'è la coda?",
+     "o": [
+      "Il lato in cui si trova il picco, cioè la frequenza più alta",
+      "Il lato in cui le frequenze finiscono subito, senza allungarsi",
+      "La classe aperta che chiude la distribuzione dal lato dei valori alti",
+      "Il lato in cui le frequenze scendono lentamente, allungandosi molto"
+     ],
+     "c": 3,
+     "s": "La coda è il lato in cui le frequenze scendono lentamente allungandosi: è il lato opposto al picco."
+    },
+    {
+     "d": "Che cosa caratterizza un'asimmetria a sinistra, cioè negativa?",
+     "o": [
+      "Picco spostato verso destra e coda lunga verso i valori bassi",
+      "Picco spostato verso sinistra e coda lunga verso i valori alti",
+      "Picco spostato verso sinistra e coda lunga verso i valori bassi",
+      "Picco al centro e frequenze che scendono allo stesso modo ai lati"
+     ],
+     "c": 0,
+     "s": "Nell'asimmetria negativa la coda va verso i valori bassi (a sinistra) e il picco è spostato a destra."
+    },
+    {
+     "d": "Che aspetto ha una distribuzione simmetrica?",
+     "o": [
+      "A S, come l'ogiva, con le frequenze che salgono fino a 1",
+      "A campana, come la curva di Gauss, con code uguali dai due lati",
+      "Con una sola barra, perché tutti i casi sono nella stessa modalità",
+      "Con il picco spostato a sinistra e una coda lunga verso destra"
+     ],
+     "c": 1,
+     "s": "Una distribuzione simmetrica ha la coda uguale dai due lati: ha forma a campana, come la curva di Gauss."
+    },
+    {
+     "d": "La variabile X ha queste frequenze (0: 3; 1: 3; 2: 7; 3: 12; 4: 7; 5: 5; 6: 4; 7: 3; 8: 0; 9: 1). Che forma ha la distribuzione?",
+     "o": [
+      "Asimmetrica positiva, con la coda verso i valori alti",
+      "Asimmetrica negativa, con la coda verso i valori bassi",
+      "Asimmetrica negativa, con il picco verso i valori bassi",
+      "Simmetrica, con le frequenze uguali dai due lati"
+     ],
+     "c": 0,
+     "s": "Il picco (12) è sul valore 3; verso sinistra le frequenze finiscono subito, verso destra si allungano fino al 9: asimmetria positiva."
+    },
+    {
+     "d": "Il peso alla nascita ha il picco nella classe centrale (3,25-3,50 kg) e frequenze che scendono allo stesso modo a destra e a sinistra. Che forma ha?",
+     "o": [
+      "Asimmetrica positiva",
+      "Asimmetrica negativa",
+      "Non valutabile",
+      "Simmetrica, a campana"
+     ],
+     "c": 3,
+     "s": "Picco al centro e frequenze che scendono allo stesso modo ai due lati: forma a campana, simmetrica."
+    },
+    {
+     "d": "Oltre alla simmetria, quale secondo aspetto della forma viene citato e verrà trattato più avanti nel corso?",
+     "o": [
+      "La densità, frequenza divisa per l'ampiezza",
+      "La curtosi, che si misura con un indice",
+      "Il range, massimo meno minimo dei valori",
+      "La bimodalità, cioè due barre alte uguali"
+     ],
+     "c": 1,
+     "s": "Il secondo aspetto della forma è la curtosi, che si misura con un indice."
+    },
+    {
+     "d": "Per una variabile ordinale divisa in classi con numeri (es. classi di età), come si misura la variabilità?",
+     "o": [
+      "Valutandola tra zero e massima",
+      "Frequenza massima − frequenza minima",
+      "Non si misura in nessun modo",
+      "Estremo superiore − estremo inferiore"
+     ],
+     "c": 3,
+     "s": "Per le classi con numeri la variabilità si misura come estremo superiore meno estremo inferiore."
     }
    ]
   }
