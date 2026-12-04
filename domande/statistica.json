@@ -4,590 +4,326 @@
  "lezioni": [
   {
    "n": 1,
-   "titolo": "Introduzione alla statistica e classificazione dei dati",
+   "titolo": "Prima parte – Tendenza centrale, variabilità e forma",
    "domande": [
     {
-     "d": "Che cosa si intende per unità statistica?",
+     "d": "[Da esame] Quali tre aspetti vanno sempre indicati quando si descrive una tabella di frequenza o un grafico?",
      "o": [
-      "L'elemento portatore dell'informazione, su cui si osserva e si misura un carattere",
-      "L'insieme di tutte le unità oggetto di studio, da cui viene estratto il campione",
-      "Il modo in cui si manifesta una variabile, cioè i valori o le categorie che assume",
-      "La caratteristica con cui un'unità si presenta nel collettivo di riferimento"
+      "Tendenza centrale, variabilità e forma",
+      "Moda, mediana e media aritmetica",
+      "Range, densità e frequenza cumulata",
+      "Tipo di variabile, classe modale e range"
      ],
      "c": 0,
-     "s": "L'unità statistica è l'elemento portatore dell'informazione, cioè l'entità su cui si osserva e si misura un carattere."
+     "s": "Per ogni tabella o grafico vanno sempre indicati centro, variabilità e forma: lo schema in tre punti si ripete uguale per qualsiasi tabella."
     },
     {
-     "d": "Di che cosa si occupa la statistica inferenziale?",
+     "d": "Come si definisce una variabile le cui categorie non hanno un ordine e possono essere scambiate di posto senza cambiare nulla?",
      "o": [
-      "Di descrivere e sintetizzare i dati raccolti con indici, tabelle e grafici",
-      "Di estendere all'intera popolazione i risultati ottenuti su un campione",
-      "Di misurare la tendenza centrale, la variabilità e l'associazione dei dati",
-      "Di descrivere i fenomeni collettivi in forma narrativa, cioè a parole"
+      "Qualitativa ordinale",
+      "Qualitativa sconnessa",
+      "Quantitativa",
+      "Quantitativa asimmetrica"
      ],
      "c": 1,
-     "s": "La statistica inferenziale estende all'intera popolazione i risultati ottenuti sul campione."
+     "s": "Le variabili qualitative sconnesse hanno categorie senza ordine, come il gruppo sanguigno o il ceppo di HPV."
     },
     {
-     "d": "[Da esame] Qual è lo scopo della statistica medica?",
+     "d": "Che cosa si intende per moda?",
      "o": [
-      "Eliminare l'errore della stima estraendo campioni sempre più grandi",
-      "Descrivere la popolazione senza ricorrere a campioni né a stime",
-      "Quantificare l'errore che accompagna ogni stima ottenuta dal campione",
-      "Ottenere stime che coincidano esattamente con i valori della popolazione"
-     ],
-     "c": 2,
-     "s": "Lo scopo della statistica medica è quantificare l'errore che accompagna ogni stima, fornendo stima ed errore associato."
-    },
-    {
-     "d": "Che cosa significa fare inferenza?",
-     "o": [
-      "Estrarre dalla popolazione una sottopopolazione con criteri probabilistici",
-      "Suddividere la popolazione in strati in base all'età o al sesso",
-      "Combinare più sotto-indicatori in un unico indicatore composito",
-      "Generalizzare dal particolare al generale, dal campione alla popolazione"
+      "Il valore che, con i dati ordinati, sta esattamente a metà",
+      "La somma di tutti i valori divisa per il loro numero",
+      "La differenza tra il valore massimo e il valore minimo",
+      "La modalità che si presenta con la frequenza più alta"
      ],
      "c": 3,
-     "s": "Fare inferenza significa generalizzare dal particolare al generale, estendendo alla popolazione i risultati del campione."
+     "s": "La moda è la modalità che compare più volte: nel grafico corrisponde alla barra più alta."
     },
     {
-     "d": "Che cosa si intende per variabilità biologica?",
+     "d": "Per quale tipo di variabile la moda è l'unico indice di tendenza centrale possibile?",
      "o": [
-      "Il fatto che le unità di un collettivo siano diverse l'una dall'altra",
-      "Il fatto che uno stesso paziente differisca da sé stesso in momenti diversi",
-      "Il fatto che campioni diversi diano risultati diversi ripetendo l'indagine",
-      "Il fatto che un fenomeno assuma lo stesso valore in tutte le unità osservate"
-     ],
-     "c": 1,
-     "s": "La variabilità biologica fa sì che uno stesso paziente differisca da sé stesso se misurato in momenti diversi; la diversità tra unità è invece l'eterogeneità."
-    },
-    {
-     "d": "[Da esame] Che cosa accade quando un fenomeno non presenta variabilità?",
-     "o": [
-      "Il problema diventa inferenziale e richiede un campione più ampio",
-      "Il risultato diventa significativo, perché non può essere dovuto al caso",
-      "Il problema non è più statistico, ma diventa un problema matematico",
-      "Il fenomeno diventa un concetto latente, misurabile solo con indicatori"
+      "Per la variabile qualitativa ordinale",
+      "Per la variabile quantitativa simmetrica",
+      "Per la variabile qualitativa sconnessa",
+      "Per la variabile quantitativa asimmetrica"
      ],
      "c": 2,
-     "s": "Tutta la statistica si fonda sulla variabilità: senza variabilità il problema non è più statistico ma matematico."
+     "s": "Con una variabile sconnessa non c'è ordine e non ci sono numeri, quindi non si possono calcolare né mediana né media."
     },
     {
-     "d": "Che cosa riceve il gruppo di controllo in uno studio clinico sperimentale?",
+     "d": "In quale situazione la moda è un indice di tendenza centrale poco significativo?",
      "o": [
-      "Il nuovo farmaco, dopo gli esperimenti in vitro e sugli animali",
-      "Il placebo oppure il trattamento standard già in uso per la malattia",
-      "Il nuovo farmaco, ma solo nella fase 3 su un campione di volontari più ampio",
-      "Nessun trattamento, perché serve solo a valutarne la tossicità"
+      "Quando la variabile è sconnessa e le sue modalità non hanno un ordine naturale",
+      "Quando non spicca sulle altre modalità, come nelle distribuzioni molto variabili",
+      "Quando le classi hanno tutte la stessa ampiezza e la densità non è necessaria",
+      "Quando una sola barra del grafico è nettamente più alta di tutte le altre"
      ],
      "c": 1,
-     "s": "Il gruppo di controllo riceve un farmaco di controllo, cioè il placebo oppure il trattamento standard già in uso."
+     "s": "La moda è un buon indice solo se spicca nettamente; con variabilità molto alta o con due mode perde significato."
     },
     {
-     "d": "Che cosa si valuta nelle fasi 1 e 2 di uno studio clinico sperimentale?",
+     "d": "Quando le classi hanno ampiezza diversa, come si individua la classe modale?",
      "o": [
-      "L'efficacia del farmaco su un campione di volontari più ampio",
-      "Il farmaco sulla popolazione che lo usa dopo la messa in commercio",
-      "La farmacocinetica e la tossicità del nuovo farmaco",
-      "Il confronto tra il nuovo farmaco e il placebo sugli animali"
-     ],
-     "c": 2,
-     "s": "Nelle fasi 1 e 2 si valutano la farmacocinetica, cioè come l'organismo assorbe il farmaco e risponde, e la tossicità."
-    },
-    {
-     "d": "[Da esame] Quando un risultato si definisce significativo?",
-     "o": [
-      "Quando il gruppo sperimentale ottiene un valore medio più alto del controllo",
-      "Quando la probabilità di ottenerlo per effetto del caso è molto piccola",
-      "Quando l'esperimento ripetuto su altri campioni dà sempre lo stesso esito",
-      "Quando il campione è estratto con criteri probabilistici e stratificati"
+      "È la classe con la frequenza assoluta più alta",
+      "È la classe con la densità di frequenza più alta",
+      "È la classe con la frequenza cumulata più alta",
+      "È la classe con l'ampiezza più grande di tutte"
      ],
      "c": 1,
-     "s": "Se la probabilità di ottenere la differenza per effetto del caso è molto piccola, il risultato è significativo."
+     "s": "Una classe larga raccoglie più persone solo perché è più larga: per confrontarle si usa la densità di frequenza."
     },
     {
-     "d": "[Da esame] Come va interpretato un risultato la cui probabilità di essere ottenuto per caso è molto grande?",
+     "d": "Come si calcola la densità di frequenza di una classe?",
      "o": [
-      "Come significativo, perché il caso da solo non riesce a spiegarlo",
-      "Come prova che il nuovo farmaco è migliore del trattamento standard",
-      "Come sostanzialmente dovuto al caso, non all'efficacia del farmaco",
-      "Come effetto della tossicità rilevata nelle prime fasi dello studio"
-     ],
-     "c": 2,
-     "s": "Se la probabilità di ottenere quella differenza per caso è molto grande, il risultato è sostanzialmente dovuto al caso."
-    },
-    {
-     "d": "Per valutare se una differenza tra due gruppi è dovuta al caso, che cosa si assume?",
-     "o": [
-      "Che il nuovo farmaco sia più efficace del trattamento tradizionale",
-      "Che i due gruppi siano formati esattamente dalle stesse unità",
-      "Che il campione coincida con l'intera popolazione dei malati",
-      "Che il nuovo farmaco non offra alcun vantaggio rispetto al tradizionale"
+      "Ampiezza ÷ frequenza della classe",
+      "Frequenza ÷ numero totale dei dati",
+      "Estremo superiore − estremo inferiore",
+      "Frequenza ÷ ampiezza della classe"
      ],
      "c": 3,
-     "s": "Si assume che il nuovo farmaco non offra vantaggi e si calcola la probabilità di ottenere comunque quella differenza per caso."
+     "s": "La densità è la frequenza divisa per l'ampiezza, che a sua volta è l'estremo superiore meno l'estremo inferiore."
     },
     {
-     "d": "Che cosa indica il rapporto di rischio?",
+     "d": "Nell'esempio della lezione con classi di ampiezza diversa, la classe 10-20 ha la frequenza più alta (10.269). Qual è la classe modale?",
      "o": [
-      "Quante volte il rischio di un profilo è maggiore o minore di un altro",
-      "La probabilità che un test risulti positivo in chi ha la malattia",
-      "Il rapporto tra i morti per una malattia e il totale degli infetti",
-      "Quanta parte del risultato di uno studio clinico è dovuta soltanto al caso"
+      "La classe 10-20, con densità 1.027",
+      "La classe 3-6, con densità 1.361",
+      "La classe 6-10, con densità 1.435",
+      "La classe meno di 3, con densità 1.046"
+     ],
+     "c": 2,
+     "s": "La classe 10-20 è larga 10, mentre la 6-10 è larga 4: la densità più alta (1.435) è quella della classe 6-10."
+    },
+    {
+     "d": "Quale requisito minimo deve avere una variabile per poterne calcolare la mediana?",
+     "o": [
+      "Deve essere almeno ordinale, cioè i dati si devono poter ordinare",
+      "Deve essere quantitativa, cioè fatta di numeri su cui si fanno calcoli",
+      "Deve essere simmetrica, cioè con frequenze uguali dai due lati",
+      "Deve avere classi della stessa ampiezza e nessuna classe aperta"
      ],
      "c": 0,
-     "s": "Il rapporto di rischio indica quante volte il rischio di un profilo è maggiore o minore di quello di un altro."
+     "s": "La mediana richiede una variabile almeno ordinale, perché i dati vanno messi in ordine."
     },
     {
-     "d": "Con quali misure si valuta l'accuratezza di un test diagnostico?",
+     "d": "Le stature raccolte sono 156, 167, 189, 158, 163, 191 e 171 cm. Qual è la mediana?",
      "o": [
-      "Con l'efficienza e l'efficacia",
-      "Con l'appropriatezza e la tempestività",
-      "Con la letalità e la mortalità",
-      "Con la sensibilità e la specificità"
-     ],
-     "c": 3,
-     "s": "L'accuratezza è la capacità di un test di classificare correttamente i soggetti; le sue misure sono sensibilità e specificità."
-    },
-    {
-     "d": "Che cosa caratterizza un test molto sensibile ma poco specifico?",
-     "o": [
-      "Esclude i sani, ma può risultare negativo anche in alcuni malati",
-      "Individua i malati, ma può risultare positivo anche in alcuni sani",
-      "Classifica correttamente tutti i soggetti, sia quelli malati sia quelli sani",
-      "Non richiede conferme, perché esclude con certezza tutti i sani"
-     ],
-     "c": 1,
-     "s": "Un test sensibile individua i malati; se è poco specifico può risultare positivo anche in alcuni sani, quindi il positivo va confermato."
-    },
-    {
-     "d": "Che cosa afferma l'Evidence-Based Medicine?",
-     "o": [
-      "Che il medico può curare basandosi su quanto appreso durante gli studi",
-      "Che l'aggiornamento del medico va affidato all'informatore scientifico",
-      "Che alle competenze acquisite con gli studi va affiancata la formazione continua",
-      "Che solo i medici, e non le altre professioni sanitarie, devono aggiornarsi"
+      "158 cm",
+      "170,7 cm",
+      "167 cm",
+      "163 cm"
      ],
      "c": 2,
-     "s": "L'Evidence-Based Medicine affianca alle competenze acquisite con lo studio la formazione continua."
+     "s": "Ordinati i dati, con n = 7 la mediana è in posizione (7 + 1) ÷ 2 = 4, dove si trova 167 cm."
     },
     {
-     "d": "[Da esame] Come si calcola il tasso di letalità?",
+     "d": "Con 8 stature ordinate (156, 158, 163, 167, 171, 175, 189, 191 cm), come si ottiene la mediana?",
      "o": [
-      "Morti per la malattia diviso il totale degli infetti",
-      "Morti per la malattia diviso la popolazione residente",
-      "Totale degli infetti diviso la popolazione residente",
-      "Totale degli infetti diviso il numero dei morti"
+      "Media dei valori in 4ª e 5ª posizione: (167 + 171) ÷ 2 = 169 cm",
+      "Media dei numeri delle due posizioni centrali: (4 + 5) ÷ 2 = 4,5",
+      "Valore in posizione (8 + 1) ÷ 2, arrotondato per eccesso: 171 cm",
+      "Valore in 4ª posizione, senza fare alcuna media: 167 cm"
      ],
      "c": 0,
-     "s": "Il tasso di letalità è il rapporto tra i morti per la malattia e il totale degli infetti."
+     "s": "Con n pari si fa la media dei valori nelle posizioni n ÷ 2 e n ÷ 2 + 1, non la media dei numeri delle posizioni."
     },
     {
-     "d": "[Da esame] Che cosa misura il tasso di mortalità?",
+     "d": "Nella tabella dei voti d'esame di 30 studenti, il voto 23 ha frequenza cumulata 14 e il voto 24 ha frequenza cumulata 18. Qual è la mediana?",
      "o": [
-      "Quanti muoiono tra coloro che hanno contratto la malattia",
-      "Quanti si ammalano rispetto all'intera popolazione residente",
-      "Quanti muoiono per la malattia rispetto alla popolazione residente",
-      "Quanti risultano positivi al test rispetto al totale dei soggetti malati"
-     ],
-     "c": 2,
-     "s": "Il tasso di mortalità è il rapporto tra i morti per la malattia e la popolazione residente."
-    },
-    {
-     "d": "[Da esame] Che cosa afferma il paradosso di Simpson?",
-     "o": [
-      "Il dato aggregato va sempre preferito al dato stratificato, perché descrive tutta la popolazione",
-      "Non bisogna presentare il dato aggregato come assoluto se una variabile sottostante lo spiega",
-      "Una stima ottenuta sul campione va sempre presentata insieme al suo margine di errore",
-      "Un indice diventa un indicatore quando esiste una variabile sottostante che lo spiega"
-     ],
-     "c": 1,
-     "s": "Secondo il paradosso di Simpson non bisogna presentare il dato aggregato come assoluto quando una variabile sottostante lo spiega."
-    },
-    {
-     "d": "[Da esame] Secondo il paradosso di Simpson, che cosa è opportuno fare in presenza di un fattore di rischio?",
-     "o": [
-      "Presentare il dato complessivo come informazione generale",
-      "Aumentare la dimensione del campione per ridurre l'errore",
-      "Stratificare l'analisi per la variabile di interesse",
-      "Sostituire l'indice con un indicatore composito"
-     ],
-     "c": 2,
-     "s": "In presenza di fattori di rischio è opportuno stratificare per la variabile di interesse, altrimenti non si osserva la realtà."
-    },
-    {
-     "d": "Quando sono necessari gli indicatori anziché gli indici?",
-     "o": [
-      "Quando la grandezza si può contare direttamente, come i decessi",
-      "Quando il concetto sottostante non è direttamente misurabile",
-      "Quando i dati non provengono da fonti ufficiali riconosciute",
-      "Quando la popolazione è infinita e non si può fare un censimento"
-     ],
-     "c": 1,
-     "s": "Gli indici riguardano grandezze direttamente misurabili; quando il concetto non è direttamente misurabile servono gli indicatori."
-    },
-    {
-     "d": "Che cos'è un concetto latente multifattoriale?",
-     "o": [
-      "Un concetto direttamente misurabile con un unico strumento di misura",
-      "Un indice che si ottiene contando più tipi di decessi",
-      "Una variabile qualitativa che presenta più di due modalità",
-      "Un concetto non direttamente misurabile che ha più dimensioni"
+      "23",
+      "23,5",
+      "25",
+      "24"
      ],
      "c": 3,
-     "s": "Un concetto latente non è direttamente misurabile; è multifattoriale quando possiede più dimensioni."
+     "s": "Servono le posizioni 15 e 16: il voto 23 arriva solo alla 14ª, il voto 24 occupa dalla 15ª alla 18ª, quindi la mediana è 24."
     },
     {
-     "d": "In quale ordine si procede per misurare un concetto latente multifattoriale?",
+     "d": "Come si legge la mediana sull'ogiva?",
      "o": [
-      "Indicatore composito, poi sotto-aree, poi sotto-indicatori",
-      "Sotto-indicatori, poi indicatore composito, poi sotto-aree",
-      "Sotto-aree, poi sotto-indicatori, poi indicatore composito",
-      "Sotto-aree, poi indicatore composito, poi sotto-indicatori"
-     ],
-     "c": 2,
-     "s": "Si individuano le sotto-aree, per ciascuna si scelgono i sotto-indicatori e li si combina in un indicatore composito."
-    },
-    {
-     "d": "[Da esame] Perché il tasso di mortalità infantile è considerato sia un indice sia un indicatore?",
-     "o": [
-      "Perché combina più sotto-indicatori in un indicatore composito della salute",
-      "Perché è un concetto latente che si misura solo con questionari ai cittadini",
-      "Perché viene calcolato sia dall'OMS sia dall'ISTAT con gli stessi identici metadati",
-      "Perché si basa sul conteggio dei decessi ma rappresenta il benessere di un Paese"
+      "Da 0,5 sull'asse orizzontale si sale alla curva e si legge l'asse verticale",
+      "Dal punto più alto della curva si scende fino all'asse orizzontale",
+      "Da 1 sull'asse verticale si va alla curva e si scende sull'asse orizzontale",
+      "Da 0,5 sull'asse verticale si va alla curva e si scende sull'asse orizzontale"
      ],
      "c": 3,
-     "s": "È un indice perché conta i decessi, ed è un indicatore riconosciuto del benessere di un Paese."
+     "s": "L'ogiva va da 0 a 1 e 0,5 significa «metà dei dati»: il valore letto sull'asse orizzontale è la mediana."
     },
     {
-     "d": "[Da esame] Di che cosa è riconosciuto come indicatore il tasso di mortalità infantile?",
+     "d": "Che cosa insegna l'esempio del «pollo di Trilussa»?",
      "o": [
-      "Dell'efficienza e dell'efficacia dei servizi sanitari di un Paese",
-      "Del benessere socio-economico, sanitario e ambientale di un Paese",
-      "Dell'appropriatezza e della tempestività delle cure in un Paese",
-      "Dell'accuratezza dei test diagnostici utilizzati in un Paese"
-     ],
-     "c": 1,
-     "s": "Il tasso di mortalità infantile è riconosciuto come indicatore del benessere socio-economico, sanitario e ambientale di un Paese."
-    },
-    {
-     "d": "Che cosa sono i metadati?",
-     "o": [
-      "La descrizione degli indicatori: perché sono scelti e che cosa misurano",
-      "I sotto-indicatori combinati per ottenere un indicatore composito",
-      "Le banche dati sanitarie di tutti i Paesi del mondo raccolte dall'OMS",
-      "Le informazioni raccolte con il questionario del censimento tradizionale"
+      "Che la media va sempre accompagnata da una misura di variabilità",
+      "Che la moda perde significato quando la distribuzione è bimodale",
+      "Che la mediana divide i dati ordinati in due metà uguali tra loro",
+      "Che con classi di ampiezza diversa si deve usare la densità"
      ],
      "c": 0,
-     "s": "I metadati descrivono gli indicatori: perché un indice è stato scelto, che cosa rappresenta e che cosa misura."
+     "s": "Se uno mangia due polli e uno nessuno, in media hanno mangiato un pollo a testa: la media da sola non racconta la variabilità."
     },
     {
-     "d": "[Da esame] In quali modi può essere studiata una popolazione?",
+     "d": "Per le età 20, 21, 22, 23 e 90 anni, perché la mediana (22) descrive il gruppo meglio della media (35,2)?",
      "o": [
-      "Mediante un'indagine parziale oppure un'indagine stratificata",
-      "Mediante metodi qualitativi oppure metodi matematici",
-      "Mediante un'indagine censuaria oppure un'indagine campionaria",
-      "Mediante indici semplici oppure indicatori compositi"
+      "Perché la media non si può calcolare con una variabile come l'età in anni",
+      "Perché il valore 90 crea una coda che sposta la media ma non la mediana",
+      "Perché con n dispari la media va calcolata solo sui due valori centrali",
+      "Perché la mediana usa tutti i valori, mentre la media ne usa solo alcuni"
      ],
-     "c": 2,
-     "s": "La popolazione può essere studiata mediante un'indagine censuaria oppure un'indagine campionaria."
+     "c": 1,
+     "s": "Nessuno ha 35,2 anni: il 90 tira in alto la media. Con una coda lunga la mediana rappresenta meglio il centro."
     },
     {
-     "d": "Che cos'è l'effetto intervistatore?",
+     "d": "Quale indice di tendenza centrale si usa per una variabile quantitativa simmetrica, come il peso alla nascita?",
      "o": [
-      "L'errore dovuto al fatto che il campione non coincide con la popolazione",
-      "La differenza tra i risultati di indagini ripetute su altri campioni",
-      "La difformità tra la popolazione target e la popolazione da cui si estrae il campione",
-      "La distorsione dovuta all'intervistatore che influenza o sostituisce le risposte"
+      "La mediana, perché la coda sposta la media ma non sposta la mediana",
+      "La media, perché usa tutti i valori e coincide più o meno con il centro",
+      "La moda, perché è l'unico indice possibile con questo tipo di variabile",
+      "La mediana, perché i dati si possono ordinare ma non sono numeri veri"
+     ],
+     "c": 1,
+     "s": "Con una variabile quantitativa simmetrica si usa la media: usa tutti i valori e coincide più o meno con il centro."
+    },
+    {
+     "d": "Quali indici di tendenza centrale si possono usare per una variabile qualitativa ordinale?",
+     "o": [
+      "Solo la moda",
+      "Moda e mediana",
+      "Moda, mediana e media",
+      "Mediana e media"
+     ],
+     "c": 1,
+     "s": "I dati ordinali si possono ordinare ma non sono numeri veri: si usano mediana e moda, non la media."
+    },
+    {
+     "d": "Che cosa si intende per variabilità?",
+     "o": [
+      "La tendenza di un fenomeno a concentrarsi sul valore tipico",
+      "La tendenza delle frequenze ad allungarsi da un lato",
+      "La tendenza delle frequenze cumulate ad arrivare a 1",
+      "La tendenza di un fenomeno ad assumere valori diversi"
      ],
      "c": 3,
-     "s": "Si ha effetto intervistatore quando è l'intervistatore stesso a influenzare o sostituire le risposte dell'intervistato."
+     "s": "Se tutti hanno lo stesso valore la variabilità è zero; più i valori sono diversi, più è alta."
     },
     {
-     "d": "Quali sono i vantaggi dell'indagine campionaria rispetto al censimento?",
+     "d": "[Da esame] Nella tabella dei decessi per classi di età (prima classe 15-24, ultima classe aperta ≥ 85), come si calcola il range?",
      "o": [
-      "Rapidità, risparmio e frequenza",
-      "Completezza, ricchezza e dettaglio",
-      "Dettaglio territoriale e assenza di errore",
-      "Assenza di variabilità e di distorsioni"
+      "85 − 15 = 70 anni, usando l'estremo inferiore dell'ultima classe",
+      "84 − 15 = 69 anni, escludendo dal calcolo l'ultima classe aperta",
+      "100 − 15 = 85 anni, assumendo che l'ultima classe arrivi a 100",
+      "1.455 − 3 = 1.452, cioè la frequenza massima meno la minima"
+     ],
+     "c": 2,
+     "s": "Con le classi il range è l'estremo superiore dell'ultima classe meno l'estremo inferiore della prima; per la classe aperta si fissa un limite ragionevole (100)."
+    },
+    {
+     "d": "Perché un range di 3,5 kg nel peso alla nascita è considerato molto ampio?",
+     "o": [
+      "Perché va confrontato con la grandezza dei valori: i neonati pesano 3-4 kg",
+      "Perché supera di molto l'ampiezza delle classi dell'istogramma, di 0,25 kg",
+      "Perché il range è ampio ogni volta che supera la metà del valore massimo",
+      "Perché la distribuzione del peso alla nascita ha una coda lunga a destra"
      ],
      "c": 0,
-     "s": "I vantaggi dell'indagine campionaria sono la rapidità, il forte risparmio e la frequenza."
+     "s": "Il range da solo non basta: 3,5 kg tra neonati è tantissimo, tra adulti di 70 kg sarebbe pochissimo."
     },
     {
-     "d": "[Da esame] Che relazione c'è tra la dimensione del campione e l'errore?",
+     "d": "Come si valuta la variabilità di una variabile a categorie, come il gruppo sanguigno?",
      "o": [
-      "L'errore non dipende dalla dimensione del campione",
-      "Più grande è il campione, maggiore è l'errore",
-      "L'errore si annulla oltre i 1000 soggetti",
-      "Più grande è il campione, minore è l'errore"
+      "Calcolando il range tra la categoria più e quella meno frequente",
+      "Calcolando la densità di frequenza di ciascuna delle categorie",
+      "Guardando il grafico e collocandola tra variabilità zero e massima",
+      "Guardando da quale lato le frequenze formano una coda lunga"
+     ],
+     "c": 2,
+     "s": "Con le categorie non esistono massimo e minimo: la variabilità non si misura con un numero ma si valuta dal grafico."
+    },
+    {
+     "d": "Quando una variabile a categorie ha variabilità massima?",
+     "o": [
+      "Quando tutti i casi sono in una sola modalità",
+      "Quando una modalità spicca nettamente sulle altre",
+      "Quando tutte le modalità hanno la stessa frequenza",
+      "Quando le frequenze scendono piano verso un lato"
+     ],
+     "c": 2,
+     "s": "Variabilità massima significa barre tutte alte uguali; variabilità zero significa una sola barra."
+    },
+    {
+     "d": "Su 200 pazienti, 100 sono malati e 100 sani. Che cosa si può dire di questa distribuzione?",
+     "o": [
+      "Variabilità zero, perché ogni paziente rientra in una delle due modalità",
+      "Variabilità bassa e moda «sì», perché i malati sono esattamente la metà",
+      "Forma simmetrica, perché le due barre del grafico hanno la stessa altezza",
+      "Variabilità massima e moda inutile, perché nessuna modalità prevale"
      ],
      "c": 3,
-     "s": "È il concetto di dimensione campionaria: più grande è il campione, minore è l'errore che si commette."
+     "s": "Con due barre uguali la variabilità è massima e la moda non serve a niente."
     },
     {
-     "d": "Su che cosa si basa il controllo dell'errore campionario?",
+     "d": "Come si dà il nome all'asimmetria di una distribuzione?",
      "o": [
-      "Sulla scelta della stessa proporzione di maschi e femmine della popolazione",
-      "Sulla soglia di errore accettabile, da cui si calcola il numero di soggetti",
-      "Sull'inclusione dei soli soggetti che si presentano in ospedale",
-      "Sul numero di unità rilevate nell'ultimo censimento della popolazione"
-     ],
-     "c": 1,
-     "s": "Si stabilisce la soglia di errore che ci si può permettere e, sulla base di essa, si calcola il numero di soggetti."
-    },
-    {
-     "d": "[Da esame] Che cosa richiede un campionamento probabilistico?",
-     "o": [
-      "Che il campione rispetti la proporzione di maschi e femmine della popolazione",
-      "Che il campione sia formato dai soggetti più gravi e più facili da reperire",
-      "Che l'estrazione dei soggetti sia dovuta al caso, senza distorsioni deterministiche",
-      "Che si scelgano solo alcuni gruppi della popolazione, escludendo gli altri"
-     ],
-     "c": 2,
-     "s": "Nel campionamento probabilistico l'estrazione deve essere dovuta al caso e non a distorsioni deterministiche."
-    },
-    {
-     "d": "Perché un'indagine su una sottopopolazione scelta per esclusione non è campionaria?",
-     "o": [
-      "Perché il numero di unità rilevate è troppo piccolo per stimare l'errore",
-      "Perché un gruppo è escluso per scelta e non per estrazione casuale",
-      "Perché le unità sono imprese o oggetti e non persone fisiche",
-      "Perché la sottopopolazione è infinita e non può essere contata"
-     ],
-     "c": 1,
-     "s": "Non tutte le sottopopolazioni sono campioni: se un gruppo è escluso per scelta, si tratta di un'indagine parziale."
-    },
-    {
-     "d": "[Da esame] Che cosa accade se la popolazione campionaria differisce dalla popolazione target?",
-     "o": [
-      "Il campionamento diventa stratificato e quindi più preciso",
-      "I risultati diventano significativi, perché non dovuti al caso",
-      "L'errore si riduce, perché la popolazione studiata è più omogenea",
-      "I risultati non sono più generalizzabili alla popolazione target"
+      "Si usa il nome del lato in cui si trova il picco",
+      "Si calcola l'indice di curtosi della distribuzione",
+      "Si cerca la classe con la densità più alta",
+      "Si usa il nome del lato in cui si trova la coda"
      ],
      "c": 3,
-     "s": "La popolazione campionaria deve essere generalizzabile: se differisce dal target, i risultati non sono più generalizzabili."
+     "s": "Il nome dell'asimmetria è quello del lato della coda, cioè il lato opposto al picco, dove le frequenze si allungano."
     },
     {
-     "d": "Che cosa sono le modalità di una variabile statistica?",
+     "d": "Che cosa caratterizza un'asimmetria a destra, cioè positiva?",
      "o": [
-      "Le unità statistiche su cui la variabile viene osservata e misurata",
-      "Il modo di manifestarsi della variabile, cioè i valori o le categorie",
-      "I sinonimi del carattere statistico, come caratteristica, attributo o livello",
-      "Le classi in cui si suddivide una variabile continua per i grafici"
+      "Picco spostato verso destra e coda lunga verso i valori bassi",
+      "Picco spostato verso sinistra e coda lunga verso i valori alti",
+      "Picco al centro e frequenze che scendono allo stesso modo ai lati",
+      "Picco spostato verso destra e coda lunga verso i valori alti"
      ],
      "c": 1,
-     "s": "Le modalità sono il modo di manifestarsi della variabile statistica, cioè i valori o le categorie che può assumere."
+     "s": "Nell'asimmetria positiva la coda va verso i valori alti (a destra) e il picco è spostato a sinistra."
     },
     {
-     "d": "Come va considerata una variabile le cui categorie sono codificate con i numeri 0, 1, 2?",
+     "d": "[Da esame] Che forma ha la distribuzione dei decessi per classi di età, con il picco nella classe 75-84?",
      "o": [
-      "Quantitativa discreta, perché le modalità sono numeri naturali",
-      "Quantitativa continua, perché i codici si possono dividere in classi",
-      "Qualitativa, perché i numeri sono solo etichette e non misurano nulla",
-      "Su scala di rapporti, perché tra i codici esiste uno zero assoluto"
+      "Asimmetrica positiva, con la coda verso le età avanzate",
+      "Asimmetrica positiva, con il picco verso le età avanzate",
+      "Asimmetrica negativa, con la coda verso le età giovani",
+      "Simmetrica, con frequenze che scendono uguali ai due lati"
      ],
      "c": 2,
-     "s": "Se i numeri servono solo a distinguere le categorie, sono etichette e la variabile resta qualitativa."
+     "s": "Le frequenze più alte sono nelle età avanzate e scendono lentamente verso le età giovani: la coda è a sinistra, quindi asimmetria negativa."
     },
     {
-     "d": "[Da esame] Di che natura sono i caratteri semi-quantitativi?",
+     "d": "Perché con una variabile sconnessa, come il gruppo sanguigno, la forma non si valuta?",
      "o": [
-      "Quantitativa, come i caratteri discreti",
-      "Qualitativa, come i caratteri sconnessi",
-      "Mista, a metà tra qualitative e quantitative",
-      "Numerica, perché ammettono le differenze"
+      "Perché le categorie non hanno frequenze e quindi il grafico non presenta alcun picco",
+      "Perché le categorie si possono mettere in qualsiasi ordine e la forma cambia ogni volta",
+      "Perché la variabilità è sempre massima e tutte le barre del grafico sono alte uguali",
+      "Perché per queste variabili la forma si valuta solo con un indice, cioè la curtosi"
      ],
      "c": 1,
-     "s": "I caratteri semi-quantitativi sono qualitativi: solo i caratteri quantitativi lo sono in senso stretto."
+     "s": "I gruppi sanguigni non hanno un ordine: cambiando l'ordine delle barre cambia la «forma», quindi non si valuta."
     },
     {
-     "d": "Come si chiama una variabile dicotomica codificata con i valori 0 e 1?",
+     "d": "Il grado di dolore di 120 pazienti ha il picco su «assente» e frequenze che scendono verso «molto forte». Che forma ha?",
      "o": [
-      "Politomica",
-      "Ordinale",
-      "Binaria",
-      "Discreta"
-     ],
-     "c": 2,
-     "s": "Le variabili dicotomiche, specialmente se codificate 0–1, sono dette variabili binarie."
-    },
-    {
-     "d": "Che cosa distingue un carattere ordinale ciclico da uno rettilineo?",
-     "o": [
-      "Le sue modalità non hanno alcun ordine e sono soltanto due",
-      "Le sue modalità sono numeri reali che possono avere anche la virgola",
-      "Il suo ordine procede in un'unica direzione, sempre crescente",
-      "Il suo ordine si ripete nel tempo invece di andare in una sola direzione"
+      "Asimmetrica negativa, perché la coda va verso i livelli più deboli",
+      "Non valutabile, perché i livelli di dolore non sono numeri veri",
+      "Simmetrica, perché sono presenti tutti i livelli di dolore",
+      "Asimmetrica positiva, perché la coda va verso i livelli più forti"
      ],
      "c": 3,
-     "s": "Il carattere ordinale ciclico ha un ordine che si ripete nel tempo; quello rettilineo procede in un'unica direzione."
+     "s": "I livelli di dolore hanno un ordine, quindi la forma si valuta: il picco è su «assente» e la coda va a destra."
     },
     {
-     "d": "Quando un carattere quantitativo è discreto?",
+     "d": "[Da esame] Descrivendo la tabella dei decessi per classi di età, qual è la tendenza centrale?",
      "o": [
-      "Quando le modalità corrispondono ai numeri reali, con la virgola",
-      "Quando le modalità sono categorie senza alcun ordine tra loro",
-      "Quando le modalità corrispondono ai numeri naturali, zero incluso",
-      "Quando le modalità sono categorie con un ordine che si ripete"
-     ],
-     "c": 2,
-     "s": "Un carattere è discreto quando le modalità corrispondono ai numeri naturali, incluso lo zero."
-    },
-    {
-     "d": "[Da esame] Che cos'è una variabile continua discretizzata?",
-     "o": [
-      "Una variabile discreta i cui valori sono stati divisi in classi",
-      "Una variabile continua i cui valori sono stati riportati a interi",
-      "Una variabile di conteggio i cui valori sono numeri naturali",
-      "Una variabile qualitativa i cui codici sono numeri interi"
-     ],
-     "c": 1,
-     "s": "È una variabile continua riportata a valori interi, come l'età, il peso in chilogrammi o la pressione arteriosa."
-    },
-    {
-     "d": "Che tipo di variabile si ottiene suddividendo una variabile continua in classi?",
-     "o": [
-      "Una variabile discreta",
-      "Una variabile binaria",
-      "Una variabile ordinale",
-      "Una variabile a rapporti"
-     ],
-     "c": 2,
-     "s": "Le classi hanno un ordine tra loro, quindi la nuova variabile non è più numerica ma ordinale."
-    },
-    {
-     "d": "[Da esame] A che cosa servono i confini delle classi?",
-     "o": [
-      "A rappresentare ogni classe con un unico numero, il valore centrale",
-      "A rendere le classi equispaziate e quindi leggibili nell'istogramma",
-      "A dare continuità ai grafici e ad assegnare le osservazioni intermedie",
-      "A trasformare la variabile ordinale di nuovo in una variabile continua"
-     ],
-     "c": 2,
-     "s": "I confini danno continuità alle rappresentazioni grafiche e permettono di assegnare le osservazioni intermedie."
-    },
-    {
-     "d": "[Da esame] Che cosa sono i limiti e i confini delle classi?",
-     "o": [
-      "Variabili ordinali ottenute dalla divisione in classi",
-      "Metodi, cioè criteri per classificare le variabili continue",
-      "Modalità di una variabile qualitativa sconnessa politomica",
-      "Valori centrali che rappresentano ciascuna classe"
-     ],
-     "c": 1,
-     "s": "Limiti e confini non sono variabili: sono metodi, ossia criteri per classificare le variabili continue."
-    },
-    {
-     "d": "[Da esame] Che rapporto c'è tra la classificazione per scala di misura e quella per tipo di carattere?",
-     "o": [
-      "La sostituisce del tutto quando la prima non è sufficiente",
-      "Vale per le variabili quantitative, l'altra per le qualitative",
-      "Coincide con la precedente, cambiando solo i nomi delle classi",
-      "Non è alternativa alla precedente, ma va integrata con essa"
-     ],
-     "c": 3,
-     "s": "La classificazione per scala di misura non è alternativa ma va integrata con quella per tipo di carattere."
-    },
-    {
-     "d": "[Da esame] Come va classificata ogni variabile statistica che si incontra?",
-     "o": [
-      "Solo per tipo di carattere, perché la scala si ricava da esso",
-      "Solo per scala di misura, perché è più completa del tipo",
-      "Subito secondo entrambe le classificazioni, per tipo e per scala",
-      "Per tipo o per scala, a seconda che sia qualitativa o numerica"
-     ],
-     "c": 2,
-     "s": "Entrambe le classificazioni vanno tenute presenti: ogni variabile va classificata immediatamente secondo entrambe."
-    },
-    {
-     "d": "[Da esame] Che cosa accade salendo dalla scala nominale alla scala di rapporti?",
-     "o": [
-      "Diminuiscono le proprietà, ma aumentano le operazioni ammesse",
-      "Aumentano le proprietà, le relazioni e le operazioni ammesse",
-      "Si perdono le relazioni precedenti e se ne acquistano di nuove",
-      "Restano le stesse operazioni, ma cambia il tipo di zero usato"
-     ],
-     "c": 1,
-     "s": "Salendo di scala aumentano proprietà, relazioni e operazioni: ogni scala ha quelle della precedente più le proprie."
-    },
-    {
-     "d": "Quali sono la relazione e l'operazione ammesse dalla scala nominale?",
-     "o": [
-      "L'ordinamento e il calcolo dei ranghi",
-      "L'identità e il calcolo delle differenze",
-      "L'identità e il conteggio",
-      "L'ordinamento e il calcolo dei rapporti"
-     ],
-     "c": 2,
-     "s": "Nella scala nominale esiste solo la relazione di identità (uguale/diverso) e l'unica operazione è il conteggio."
-    },
-    {
-     "d": "Quali proprietà ha la relazione d'ordine della scala ordinale?",
-     "o": [
-      "È simmetrica e transitiva",
-      "È asimmetrica e transitiva",
-      "È asimmetrica e non transitiva",
-      "È simmetrica e non transitiva"
-     ],
-     "c": 1,
-     "s": "La relazione propria della scala ordinale è la relazione d'ordine asimmetrica e transitiva."
-    },
-    {
-     "d": "[Da esame] Qual è il limite della scala ordinale?",
-     "o": [
-      "Non permette di ordinare le osservazioni dalla più alla meno intensa",
-      "Non permette di contare quante osservazioni ricadono in ogni categoria",
-      "Non permette di distinguere le osservazioni uguali da quelle diverse",
-      "Non permette di quantificare le differenze di intensità tra le osservazioni"
-     ],
-     "c": 3,
-     "s": "In una scala ordinale si può ordinare, ma non quantificare le differenze di intensità tra le osservazioni."
-    },
-    {
-     "d": "Perché nella scala a intervalli non si possono calcolare i rapporti?",
-     "o": [
-      "Perché le modalità sono categorie e non numeri veri e propri",
-      "Perché le modalità hanno un ordine ma non una grandezza",
-      "Perché manca uno zero assoluto: lo zero è una convenzione",
-      "Perché la distanza tra le modalità non si può misurare"
-     ],
-     "c": 2,
-     "s": "Nella scala a intervalli si calcolano le differenze ma non i rapporti, perché manca lo zero assoluto: l'eventuale zero è arbitrario."
-    },
-    {
-     "d": "Che cosa indica lo zero assoluto di una scala?",
-     "o": [
-      "Il punto in cui la scala viene tagliata per convenzione",
-      "Il valore centrale della prima classe di una variabile continua",
-      "Il valore minimo osservato nel campione oggetto di studio",
-      "Il valore sotto cui non si scende: l'assenza della grandezza"
-     ],
-     "c": 3,
-     "s": "Lo zero assoluto è il valore al di sotto del quale non si può scendere e indica l'assenza della grandezza misurata."
-    },
-    {
-     "d": "[Da esame] Se una scala contiene lo zero, che cosa occorre chiedersi per classificarla?",
-     "o": [
-      "Se lo zero è osservato: in tal caso è a intervalli, altrimenti ordinale",
-      "Se lo zero è un numero naturale: in tal caso è discreta, altrimenti continua",
-      "Se lo zero è arbitrario: in tal caso è di rapporti, altrimenti a intervalli",
-      "Se lo zero è assoluto: in tal caso è di rapporti, altrimenti a intervalli"
-     ],
-     "c": 3,
-     "s": "Regola pratica: se lo zero è assoluto si possono calcolare i rapporti (scala di rapporti), altrimenti no (scala a intervalli)."
-    },
-    {
-     "d": "Che cosa riassume lo scalogramma di Guttmann?",
-     "o": [
-      "Le relazioni e le operazioni ammesse in ciascuna scala di misura",
-      "La classificazione dei caratteri in qualitativi e quantitativi",
-      "Le fasi della sperimentazione clinica di un nuovo farmaco",
-      "Le fonti ufficiali dei dati sanitari, nazionali e internazionali"
+      "Classe modale 75-84 anni, con 1.455 decessi",
+      "Classe modale 65-74 anni, con 1.206 decessi",
+      "Classe modale ≥ 85 anni, con 720 decessi",
+      "Classe modale 55-64 anni, con 722 decessi"
      ],
      "c": 0,
-     "s": "Lo scalogramma di Guttmann riassume le scale di misura con le relazioni e le operazioni ammesse da ciascuna."
+     "s": "La classe con la frequenza più alta è 75-84 anni, con 1.455 decessi."
     }
    ]
   }
