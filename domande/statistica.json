@@ -1,5 +1,980 @@
 {
  "materia": "statistica",
  "nome": "Statistica",
- "lezioni": []
+ "lezioni": [
+  {
+   "n": 1,
+   "titolo": "Prima parte – Introduzione, dati e variabili",
+   "domande": [
+    {
+     "d": "Che cosa si intende per campione?",
+     "o": [
+      "Una sottopopolazione, cioè un insieme più piccolo di unità estratto dalla popolazione",
+      "L'insieme dei valori che una variabile può assumere nel collettivo studiato",
+      "L'elemento portatore dell'informazione, su cui si misurano le caratteristiche",
+      "L'insieme di tutte le unità statistiche che si vogliono studiare nel corso di un'analisi"
+     ],
+     "c": 0,
+     "s": "Il campione è una sottopopolazione: un insieme più piccolo di unità estratto dalla popolazione."
+    },
+    {
+     "d": "Qual è lo scopo della statistica medica?",
+     "o": [
+      "Calcolare il valore esatto della popolazione partendo dai dati raccolti sul campione",
+      "Quantificare l'errore commesso stimando una caratteristica della popolazione da un campione",
+      "Descrivere ogni singolo paziente in forma narrativa, senza ricorrere a numeri e campioni",
+      "Eliminare del tutto l'errore che nasce quando si studia un campione invece della popolazione"
+     ],
+     "c": 1,
+     "s": "Una stima porta sempre con sé un errore; lo scopo della statistica medica è quantificarlo."
+    },
+    {
+     "d": "Che cosa significa fare inferenza?",
+     "o": [
+      "Generalizzare dal particolare al generale, cioè dal campione alla popolazione",
+      "Scegliere con il caso le unità che entreranno nel campione estratto dalla popolazione",
+      "Descrivere i dati raccolti con tabelle, grafici, misure di tendenza centrale e di variabilità",
+      "Dividere la popolazione in strati, per esempio per sesso o fasce d'età, prima di campionare"
+     ],
+     "c": 0,
+     "s": "Fare inferenza significa generalizzare dal particolare (campione) al generale (popolazione)."
+    },
+    {
+     "d": "Quale affermazione sull'unità statistica è corretta?",
+     "o": [
+      "È la caratteristica che si osserva e si misura su ciascun paziente",
+      "È l'insieme di tutte le unità da cui viene estratto il campione",
+      "Coincide necessariamente con una persona fisica sottoposta a misurazione",
+      "Può essere un paziente, ma anche un ospedale, una regione o un Paese"
+     ],
+     "c": 3,
+     "s": "L'unità statistica è l'elemento portatore dell'informazione: spesso il paziente, ma anche ospedale, regione o Paese."
+    },
+    {
+     "d": "Che cosa distingue la statistica da un modello matematico?",
+     "o": [
+      "La statistica introduce l'errore, perché le unità del collettivo non sono tutte uguali",
+      "Il modello matematico prevede l'errore, mentre la statistica fornisce valori esatti",
+      "La statistica studia fenomeni individuali, la matematica invece fenomeni collettivi",
+      "La statistica non usa strumenti matematici, ma soltanto metodi narrativi e qualitativi"
+     ],
+     "c": 0,
+     "s": "Un modello matematico non prevede errore; la statistica lo introduce perché le unità sono diverse tra loro."
+    },
+    {
+     "d": "Come si chiama il fatto che lo stesso paziente cambia nel tempo, per esempio nella pressione arteriosa misurata oggi e fra un mese?",
+     "o": [
+      "Variabilità biologica",
+      "Effetto intervistatore",
+      "Eterogeneità tra individui",
+      "Variabilità campionaria"
+     ],
+     "c": 0,
+     "s": "La variabilità biologica è il cambiamento dello stesso individuo nel tempo; l'eterogeneità è la diversità tra individui."
+    },
+    {
+     "d": "Che cosa accade se un fenomeno non varia e assume sempre lo stesso valore?",
+     "o": [
+      "È un confondente e va eliminato con la restrizione dello studio",
+      "È un concetto latente e va misurato con un indicatore composito",
+      "È una variabile binaria e va codificata con i valori 0 e 1",
+      "È una costante e il problema non è più statistico ma matematico"
+     ],
+     "c": 3,
+     "s": "Senza variabilità il fenomeno è una costante: non c'è nulla da stimare e il problema diventa matematico."
+    },
+    {
+     "d": "In base a che cosa si distinguono l'ambito clinico e l'ambito sanitario della statistica medica?",
+     "o": [
+      "In base alla parte di statistica usata: descrittiva oppure inferenziale",
+      "In base alla fonte dei dati: nazionale nel primo, internazionale nel secondo",
+      "In base a chi è l'unità statistica: il paziente oppure il sistema sanitario",
+      "In base al metodo usato: qualitativo nel primo, quantitativo nel secondo"
+     ],
+     "c": 2,
+     "s": "In ambito clinico al centro c'è il paziente, in ambito sanitario il sistema sanitario (ospedale, regione, Paese)."
+    },
+    {
+     "d": "Che cos'è il placebo in uno studio clinico sperimentale?",
+     "o": [
+      "Il trattamento standard già in uso per la malattia, dato al gruppo sperimentale",
+      "Una preparazione con il principio attivo, usata solo negli studi sugli animali",
+      "Il nuovo farmaco da sperimentare, somministrato al gruppo sperimentale",
+      "Una preparazione priva del principio attivo, data al gruppo di controllo"
+     ],
+     "c": 3,
+     "s": "Il placebo è una preparazione priva del principio attivo, uno dei due possibili farmaci di controllo."
+    },
+    {
+     "d": "Che cosa si studia nella fase 3 della sperimentazione di un farmaco?",
+     "o": [
+      "Se il farmaco funziona, cioè se è efficace e produce un primo effetto",
+      "L'efficacia, quantificata meglio su un campione di volontari più ampio",
+      "Il periodo che segue la messa in commercio del farmaco già approvato",
+      "La farmacocinetica e la tossicità del farmaco nell'organismo dei volontari"
+     ],
+     "c": 1,
+     "s": "Nella fase 3 l'efficacia viene quantificata meglio su un campione di volontari più ampio."
+    },
+    {
+     "d": "In uno studio i pazienti con il nuovo farmaco sopravvivono in media 11 mesi, quelli con il farmaco tradizionale 10 mesi. Perché non si può ancora concludere che il nuovo farmaco sia migliore?",
+     "o": [
+      "Perché la differenza potrebbe dipendere dai soggetti capitati nel campione",
+      "Perché una differenza di un solo mese è troppo piccola per essere misurata",
+      "Perché la sopravvivenza in mesi non è una grandezza misurabile in modo diretto",
+      "Perché i due gruppi ricevono lo stesso farmaco e quindi non sono confrontabili"
+     ],
+     "c": 0,
+     "s": "Con altri campioni il risultato cambierebbe: una parte della differenza può essere dovuta al caso."
+    },
+    {
+     "d": "Quando un risultato di uno studio clinico si dice significativo?",
+     "o": [
+      "Quando ottenere quella differenza per puro caso, senza un vero effetto, sarebbe molto improbabile",
+      "Quando la differenza osservata tra il gruppo sperimentale e quello di controllo supera un mese",
+      "Quando il gruppo sperimentale e il gruppo di controllo ottengono risultati perfettamente identici",
+      "Quando il campione è abbastanza grande da eliminare del tutto l'effetto del caso sul risultato"
+     ],
+     "c": 0,
+     "s": "Se la probabilità di ottenere quella differenza solo per caso è molto piccola, il risultato è significativo."
+    },
+    {
+     "d": "Che cosa indica il rapporto di rischio tra due profili di pazienti?",
+     "o": [
+      "La quota di ammalati che muore della malattia sul totale degli infetti",
+      "La differenza in mesi di sopravvivenza tra trattati e gruppo di controllo",
+      "Quante volte il rischio di un profilo è più alto o più basso dell'altro",
+      "La probabilità che un singolo soggetto sviluppi la malattia nel tempo"
+     ],
+     "c": 2,
+     "s": "Il rapporto di rischio dice quante volte il rischio di un profilo è più alto o più basso di quello dell'altro."
+    },
+    {
+     "d": "Che cosa richiede l'Evidence-Based Medicine al medico?",
+     "o": [
+      "Di affiancare alla formazione universitaria una formazione continua",
+      "Di mantenere i metodi di diagnosi e cura appresi da studente",
+      "Di curare basandosi sulle conoscenze apprese durante gli studi universitari",
+      "Di aggiornarsi soprattutto tramite l'informatore scientifico"
+     ],
+     "c": 0,
+     "s": "Secondo l'EBM il medico non deve mai smettere di studiare: alla formazione va affiancata una formazione continua."
+    },
+    {
+     "d": "Come si calcola il tasso di letalità?",
+     "o": [
+      "Morti per la malattia diviso la popolazione residente",
+      "Infetti diviso il totale della popolazione residente",
+      "Morti per la malattia diviso il totale degli infetti",
+      "Infetti diviso il totale dei morti per la malattia"
+     ],
+     "c": 2,
+     "s": "La letalità misura quanti muoiono tra gli ammalati; la mortalità si calcola sulla popolazione residente."
+    },
+    {
+     "d": "Che cos'è il paradosso di Simpson?",
+     "o": [
+      "La situazione in cui un semplice indice viene riconosciuto anche come indicatore",
+      "La situazione in cui dato aggregato e dati stratificati portano a conclusioni opposte",
+      "La situazione in cui la popolazione campionaria non coincide con la popolazione obiettivo",
+      "La situazione in cui un'associazione statistica non ha alcun meccanismo biologico"
+     ],
+     "c": 1,
+     "s": "Nel paradosso di Simpson il dato aggregato indica una conclusione e i dati stratificati quella opposta."
+    },
+    {
+     "d": "A inizio pandemia la letalità da COVID-19 complessiva risultava più alta in Italia che in Cina, ma in ogni classe di età era più bassa. Da che cosa dipendeva il dato complessivo italiano?",
+     "o": [
+      "Dalla quota maggiore di anziani in Italia, più colpiti dalla malattia",
+      "Dall'uso del tasso di mortalità al posto del tasso di letalità nel solo dato italiano",
+      "Da un sistema sanitario italiano meno efficace di quello cinese a parità di età",
+      "Da un errore di stima dovuto alla dimensione troppo piccola del campione cinese"
+     ],
+     "c": 0,
+     "s": "L'età è un fattore di rischio e la popolazione italiana è più anziana: il dato aggregato risultava più alto per questo."
+    },
+    {
+     "d": "Che cosa bisogna fare quando una variabile sottostante, come l'età, spiega il dato aggregato?",
+     "o": [
+      "Aumentare la dimensione del campione fino a eliminare l'effetto di quella variabile",
+      "Sostituire il tasso di letalità con il tasso di mortalità calcolato sui residenti",
+      "Stratificare per quella variabile, senza presentare il dato aggregato come assoluto",
+      "Presentare il dato aggregato come informazione generale, valida per tutte le età"
+     ],
+     "c": 2,
+     "s": "Se un fattore sottostante spiega il dato aggregato, bisogna stratificare per quella variabile."
+    },
+    {
+     "d": "In che cosa i metodi quantitativi si differenziano da quelli qualitativi?",
+     "o": [
+      "Descrivono il fenomeno con numeri: misure di sintesi, indici, tabelle, grafici",
+      "Descrivono il fenomeno in forma narrativa, cioè a parole, senza usare i numeri",
+      "Studiano il singolo paziente invece del fenomeno collettivo nel suo insieme",
+      "Si usano in medicina, mentre economia e ingegneria usano quelli qualitativi"
+     ],
+     "c": 0,
+     "s": "I metodi qualitativi descrivono a parole; quelli quantitativi con numeri, indici, tabelle e grafici."
+    },
+    {
+     "d": "A che cosa serve la statistica in ambito sanitario?",
+     "o": [
+      "A stimare il rischio individuale di malattia di un singolo paziente con un certo profilo",
+      "A valutare la sensibilità e la specificità dei test diagnostici usati sul singolo paziente",
+      "A confrontare categorie di pazienti rispetto a uno o più parametri ematici misurati",
+      "A valutare efficienza ed efficacia dei servizi, appropriatezza e tempestività delle cure"
+     ],
+     "c": 3,
+     "s": "In ambito sanitario l'unità è il sistema sanitario: si valutano servizi e cure; le altre sono applicazioni cliniche."
+    },
+    {
+     "d": "Che cos'è un indice?",
+     "o": [
+      "Una grandezza misurabile che indica un concetto non osservabile",
+      "Un dato elaborato che riguarda una grandezza direttamente misurabile",
+      "Un concetto che non si può misurare in modo diretto con uno strumento",
+      "L'insieme delle informazioni che spiegano perché un indicatore è scelto"
+     ],
+     "c": 1,
+     "s": "Un indice è un dato elaborato su una grandezza direttamente misurabile, come il numero di decessi."
+    },
+    {
+     "d": "Quando servono gli indicatori?",
+     "o": [
+      "Quando la grandezza si può contare direttamente, come il numero di decessi",
+      "Quando il concetto da misurare è latente, cioè non direttamente misurabile",
+      "Quando i dati provengono dai giornali invece che dalle fonti ufficiali",
+      "Quando si studia l'intera popolazione attraverso un'indagine censuaria"
+     ],
+     "c": 1,
+     "s": "Gli indicatori sono grandezze misurabili che indicano un concetto latente, non osservabile direttamente."
+    },
+    {
+     "d": "Perché la qualità della vita è definita un concetto multifattoriale?",
+     "o": [
+      "Perché è fatta di più dimensioni, come sanità, economia, mobilità e tempo libero",
+      "Perché coincide con il livello di inquinamento e di smog presente nella città",
+      "Perché si può misurare direttamente con un solo strumento, come la temperatura",
+      "Perché viene rilevata in ogni comune italiano con un censimento ogni dieci anni"
+     ],
+     "c": 0,
+     "s": "La qualità della vita è multifattoriale perché è composta da più dimensioni."
+    },
+    {
+     "d": "Quale sequenza descrive la costruzione di un indicatore composito?",
+     "o": [
+      "Divisione in sotto-aree, combinazione in un unico indicatore, scelta dei sotto-indicatori",
+      "Divisione in sotto-aree, scelta dei sotto-indicatori, combinazione in un unico indicatore",
+      "Combinazione in un unico indicatore, divisione in sotto-aree, scelta dei sotto-indicatori",
+      "Scelta dei sotto-indicatori, combinazione in un unico indicatore, divisione in sotto-aree"
+     ],
+     "c": 1,
+     "s": "Si divide il concetto in sotto-aree, si scelgono sotto-indicatori misurabili e li si combina in un indicatore composito."
+    },
+    {
+     "d": "Perché il tasso di mortalità infantile è allo stesso tempo un indice e un indicatore?",
+     "o": [
+      "Misura in modo diretto la qualità della vita, con uno strumento simile a un termometro",
+      "Si ottiene combinando più sotto-indicatori con l'analisi delle componenti in un unico valore",
+      "Si calcola sugli infetti, mentre il tasso di mortalità generale si calcola sulla popolazione",
+      "Conta i decessi ed è riconosciuto come indicatore del benessere di un Paese"
+     ],
+     "c": 3,
+     "s": "È un indice perché conta i decessi; è un indicatore perché esprime il benessere socio-economico, sanitario e ambientale."
+    },
+    {
+     "d": "Che cosa sono i metadati?",
+     "o": [
+      "Le classifiche annuali delle città italiane in base alla qualità della vita",
+      "Le grandezze misurabili usate al posto di un concetto non osservabile",
+      "Le informazioni che spiegano perché un indicatore è scelto e che cosa misura",
+      "I dati grezzi raccolti dal rilevatore con il questionario del censimento"
+     ],
+     "c": 2,
+     "s": "I metadati descrivono un indicatore: perché è stato scelto, che cosa rappresenta e che cosa misura."
+    },
+    {
+     "d": "Qual è la principale fonte di dati sanitari a livello internazionale?",
+     "o": [
+      "L'Organizzazione Mondiale della Sanità",
+      "L'Istituto Nazionale di Statistica (ISTAT)",
+      "Il Ministero della Salute",
+      "L'Istituto Superiore di Sanità"
+     ],
+     "c": 0,
+     "s": "La principale fonte internazionale di dati sanitari è l'OMS; ISTAT, ISS e Ministero sono fonti nazionali."
+    },
+    {
+     "d": "Quale difetto viene attribuito al censimento tradizionale?",
+     "o": [
+      "La variabilità campionaria tra una rilevazione e la successiva",
+      "La scarsa ricchezza di informazione raccolta sulle famiglie",
+      "Le distorsioni nelle risposte dovute all'effetto intervistatore",
+      "La mancanza di dettaglio territoriale a livello di quartiere"
+     ],
+     "c": 2,
+     "s": "Tra i difetti del censimento ci sono costi, tempi lunghi, cadenza decennale e distorsioni da effetto intervistatore."
+    },
+    {
+     "d": "Che cos'è l'effetto intervistatore?",
+     "o": [
+      "Il costo aggiuntivo dovuto al pagamento di migliaia di rilevatori sul territorio",
+      "La difformità tra la popolazione obiettivo e quella da cui si estrae il campione",
+      "La distorsione delle risposte causata da chi conduce l'intervista",
+      "L'errore dovuto al fatto che un altro campione può dare risultati diversi"
+     ],
+     "c": 2,
+     "s": "L'effetto intervistatore è la distorsione delle risposte causata da chi conduce l'intervista."
+    },
+    {
+     "d": "Quale tra questi è un pregio dell'indagine campionaria rispetto a quella censuaria?",
+     "o": [
+      "La completezza, perché riguarda tutta la popolazione e tutti gli ambiti",
+      "Il dettaglio territoriale, che arriva fino al quartiere e al condominio",
+      "L'assenza di variabilità tra i risultati di un campione e di un altro",
+      "La rapidità e il risparmio, con la possibilità di ripeterla quando serve"
+     ],
+     "c": 3,
+     "s": "L'indagine campionaria è rapida, economica e frequente; completezza e dettaglio sono pregi del censimento."
+    },
+    {
+     "d": "Quale difetto è proprio dell'indagine campionaria?",
+     "o": [
+      "I tempi di analisi molto lunghi per i questionari voluminosi raccolti",
+      "La variabilità campionaria: un altro campione può dare risultati diversi",
+      "La cadenza solo decennale con cui la rilevazione può essere ripetuta",
+      "I costi elevati dovuti all'impiego di migliaia di intervistatori"
+     ],
+     "c": 1,
+     "s": "La variabilità campionaria è un difetto dell'indagine campionaria; gli altri sono difetti del censimento."
+    },
+    {
+     "d": "Che relazione c'è tra la dimensione del campione e l'errore di stima?",
+     "o": [
+      "L'errore resta uguale qualunque sia il numero di unità del campione",
+      "Più grande è il campione, minore è l'errore che si commette nella stima",
+      "L'errore si annulla del tutto quando il campione supera le 100 unità",
+      "Più grande è il campione, più si allarga la variabilità della stima"
+     ],
+     "c": 1,
+     "s": "La dimensione campionaria riduce l'errore: con 1000 unità la stima è più precisa che con 100."
+    },
+    {
+     "d": "In che cosa consiste il controllo dell'errore campionario?",
+     "o": [
+      "Estrarre più campioni e tenere quello con il risultato più vicino a quello atteso",
+      "Calcolare dopo l'indagine l'errore esatto confrontando la stima con il valore vero",
+      "Ripetere ogni dieci anni un'indagine censuaria per correggere le stime campionarie",
+      "Fissare prima l'errore accettabile e da esso ricavare quanti soggetti servono"
+     ],
+     "c": 3,
+     "s": "Si stabilisce prima la soglia di errore che ci si può permettere e da essa si ricava il numero di soggetti."
+    },
+    {
+     "d": "Come dovrebbe essere il campionamento perché i risultati si possano estendere alla popolazione?",
+     "o": [
+      "Limitato a una sottopopolazione scelta per una sua caratteristica",
+      "Stratificato, ma con i soggetti scelti dal ricercatore e non dal caso",
+      "Probabilistico e, preferibilmente, stratificato per sesso o fasce d'età",
+      "Deterministico, scegliendo i soggetti più facili da raggiungere"
+     ],
+     "c": 2,
+     "s": "Chi entra nel campione deve essere scelto dal caso; il campionamento stratificato è la soluzione preferibile."
+    },
+    {
+     "d": "Perché un'indagine condotta solo sulle piccole e medie imprese non è un'indagine campionaria?",
+     "o": [
+      "Perché il numero di imprese esaminate è troppo piccolo per stimare l'errore commesso",
+      "Perché le imprese formano una popolazione infinita, come i lanci di una moneta",
+      "Perché le imprese non possono essere considerate unità statistiche di una popolazione",
+      "Perché la sottopopolazione è scelta per una caratteristica e non è rappresentativa"
+     ],
+     "c": 3,
+     "s": "È un'indagine parziale: la sottopopolazione è scelta per una caratteristica e non è rappresentativa."
+    },
+    {
+     "d": "Che cosa succede se la popolazione campionaria è diversa dalla popolazione obiettivo?",
+     "o": [
+      "I risultati non sono più generalizzabili alla popolazione obiettivo",
+      "Si ottiene un'indagine censuaria al posto di un'indagine campionaria",
+      "L'errore si riduce, purché il campione estratto sia molto ampio",
+      "I risultati diventano più precisi, perché il campione è più omogeneo"
+     ],
+     "c": 0,
+     "s": "Popolazione obiettivo e campionaria devono coincidere; altrimenti i risultati non sono generalizzabili."
+    },
+    {
+     "d": "In uno studio sull'artrite reumatoide il campione è formato dai pazienti in Day Hospital di un ospedale. Perché i risultati non valgono per tutti i malati?",
+     "o": [
+      "Perché i pazienti in Day Hospital sono troppi per essere analizzati",
+      "Perché i pazienti sono individuati con i DRG, a fini amministrativi",
+      "Perché l'artrite reumatoide è un concetto latente non misurabile",
+      "Perché in ospedale arrivano i pazienti più gravi, non tutti i malati"
+     ],
+     "c": 3,
+     "s": "Il campione rappresenta solo i più gravi: c'è difformità tra popolazione target e popolazione campionaria."
+    },
+    {
+     "d": "Che cos'è il censimento?",
+     "o": [
+      "L'indagine condotta su un campione ridotto, estratto con criteri probabilistici",
+      "L'indagine online ripetuta ogni volta che serve su un gruppo di volontari",
+      "L'indagine condotta su una sottopopolazione scelta per una sua caratteristica",
+      "L'indagine completa e totale su tutta la popolazione oggetto di studio"
+     ],
+     "c": 3,
+     "s": "Il censimento (rilevazione censuaria, completa o totale) riguarda tutta la popolazione."
+    },
+    {
+     "d": "Quando una popolazione si dice infinita?",
+     "o": [
+      "Quando coincide con l'intera popolazione italiana o con una popolazione universale",
+      "Quando le sue unità sono persone fisiche e non oggetti come sedie od ospedali",
+      "Quando il numero delle sue unità è infinito, come i lanci ripetuti di una moneta",
+      "Quando le sue unità presentano valori tutti diversi per ogni variabile osservata"
+     ],
+     "c": 2,
+     "s": "Una popolazione è infinita se il numero di unità è infinito, come i pezzi di una fabbrica a ciclo continuo o i lanci di una moneta."
+    },
+    {
+     "d": "Che cosa sono le modalità di una variabile?",
+     "o": [
+      "I modi in cui la variabile si manifesta, cioè i valori che può assumere",
+      "Gli elementi su cui si osservano e si misurano le caratteristiche",
+      "Le posizioni occupate dalle osservazioni in un ordinamento",
+      "I criteri usati per suddividere una variabile continua in classi"
+     ],
+     "c": 0,
+     "s": "Le modalità sono i modi in cui una variabile si manifesta, cioè i valori che può assumere."
+    },
+    {
+     "d": "Se le modalità di una variabile sono codici numerici (0, 1, 2) che non misurano una quantità, la variabile è:",
+     "o": [
+      "Su scala di rapporti",
+      "Quantitativa continua",
+      "Qualitativa",
+      "Quantitativa discreta"
+     ],
+     "c": 2,
+     "s": "Alcuni numeri sono solo etichette: se non misurano una quantità, la variabile resta qualitativa."
+    },
+    {
+     "d": "Come vanno intesi i caratteri detti semi-quantitativi?",
+     "o": [
+      "Come caratteri qualitativi sconnessi",
+      "Come caratteri quantitativi continui",
+      "Come caratteri quantitativi discreti",
+      "Come caratteri qualitativi ordinali"
+     ],
+     "c": 3,
+     "s": "I semi-quantitativi sono in realtà qualitativi: sono i caratteri ordinali."
+    },
+    {
+     "d": "Come si classifica il gruppo sanguigno in base alle modalità?",
+     "o": [
+      "Qualitativo sconnesso politomico",
+      "Qualitativo sconnesso dicotomico",
+      "Qualitativo ordinale rettilineo",
+      "Quantitativo discreto"
+     ],
+     "c": 0,
+     "s": "Ha più di due modalità senza alcun ordine: è sconnesso politomico."
+    },
+    {
+     "d": "Quale variabile è un carattere ordinale ciclico?",
+     "o": [
+      "La qualità di un'immagine",
+      "I giorni della settimana",
+      "Il titolo di studio",
+      "La causa di morte"
+     ],
+     "c": 1,
+     "s": "Nei caratteri ciclici l'ordine si ripete: dopo domenica si ricomincia da lunedì."
+    },
+    {
+     "d": "Perché le modalità di una variabile ordinale, come il grado di dolore, si possono ordinare ma non se ne conosce la distanza?",
+     "o": [
+      "Perché hanno uno zero assoluto che impedisce di calcolare le loro differenze",
+      "Perché sono codici numerici usati come semplici etichette, senza alcun ordine",
+      "Perché dividono in categorie un continuum latente non misurabile direttamente",
+      "Perché derivano da una variabile discreta che conta il numero di eventi"
+     ],
+     "c": 2,
+     "s": "Sotto la variabile ordinale c'è una variabile latente continua (l'intensità del dolore) non misurabile."
+    },
+    {
+     "d": "Quando un carattere quantitativo è discreto?",
+     "o": [
+      "Quando le modalità hanno un ordine che si ripete nel tempo",
+      "Quando le modalità corrispondono ai numeri naturali, zero compreso",
+      "Quando le modalità corrispondono ai numeri reali, cioè con la virgola",
+      "Quando le modalità sono espresse a parole come categorie o livelli"
+     ],
+     "c": 1,
+     "s": "Sono discrete le variabili di conteggio, con modalità corrispondenti ai numeri naturali, zero compreso."
+    },
+    {
+     "d": "Perché l'età registrata in anni interi resta una variabile continua?",
+     "o": [
+      "Perché la grandezza sottostante è continua: gli anni interi la discretizzano",
+      "Perché ha uno zero convenzionale e quindi non ammette il calcolo dei rapporti",
+      "Perché le sue modalità corrispondono ai numeri naturali, zero compreso",
+      "Perché si divide in classi ordinate, ciascuna con il proprio valore centrale"
+     ],
+     "c": 0,
+     "s": "L'età è continua ma viene discretizzata, cioè registrata in anni interi per comodità."
+    },
+    {
+     "d": "Perché nella suddivisione in classi si preferiscono i confini ai limiti?",
+     "o": [
+      "Perché eliminano la necessità di calcolare il valore centrale delle classi",
+      "Perché trasformano la variabile continua in una quantitativa discreta",
+      "Perché permettono a uno stesso valore di appartenere a due classi vicine",
+      "Perché danno continuità ai grafici e collocano le osservazioni intermedie"
+     ],
+     "c": 3,
+     "s": "I confini (es. 155,5) danno continuità alle rappresentazioni e collocano valori come 160,8."
+    },
+    {
+     "d": "Con le classi definite dai limiti 151–155 e 156–160, qual è il confine tra le due classi?",
+     "o": [
+      "157,5",
+      "155",
+      "155,5",
+      "156"
+     ],
+     "c": 2,
+     "s": "Il confine sta a metà tra il limite 155 e il limite 156: 155,5."
+    },
+    {
+     "d": "Nella notazione ISTAT «155 –| 160», che cosa indica la barra verticale?",
+     "o": [
+      "Che il valore 160, accanto alla barra, è incluso nella classe",
+      "Che la classe non ha un estremo inferiore e comprende i valori minori",
+      "Che la classe ha un'ampiezza diversa da quella delle classi vicine",
+      "Che il valore 155 è incluso nella classe e il valore 160 escluso"
+     ],
+     "c": 0,
+     "s": "La barra indica che il valore accanto a essa è incluso; 155 appartiene alla classe precedente."
+    },
+    {
+     "d": "Che cosa si ottiene assegnando i codici 0 e 1 alle due modalità di una variabile dicotomica?",
+     "o": [
+      "Una variabile binaria",
+      "Una variabile politomica",
+      "Una variabile discretizzata",
+      "Una variabile ordinale ciclica"
+     ],
+     "c": 0,
+     "s": "Una dicotomica codificata 0–1 è binaria: l'informazione non cambia, ma è più comoda nei calcoli."
+    },
+    {
+     "d": "Secondo la prima classificazione, per tipo di modalità, come si classifica l'anno di nascita?",
+     "o": [
+      "Ordinale rettilinea",
+      "Quantitativa discreta",
+      "Quantitativa continua",
+      "Ordinale ciclica"
+     ],
+     "c": 0,
+     "s": "Non è né continua né discreta; le modalità sono ordinate, quindi è ordinale rettilinea."
+    },
+    {
+     "d": "Perché l'anno di nascita non è una variabile quantitativa discreta?",
+     "o": [
+      "Perché un anno non è un punto sulla linea del tempo ma un intervallo di dodici mesi",
+      "Perché a ritroso si arriva agli anni avanti Cristo, cioè a numeri negativi",
+      "Perché le sue modalità sono codici numerici usati come semplici etichette di gruppo",
+      "Perché il suo ordine si ripete nel tempo, come quello dei mesi e delle stagioni"
+     ],
+     "c": 1,
+     "s": "Per essere discreta dovrebbe corrispondere ai numeri naturali; l'intervallo spiega invece perché non è continua."
+    },
+    {
+     "d": "Qual è l'ordine delle scale di misura, dalla più bassa alla più alta?",
+     "o": [
+      "Ordinale, nominale, a intervalli, di rapporti",
+      "Nominale, ordinale, a intervalli, di rapporti",
+      "Nominale, a intervalli, ordinale, di rapporti",
+      "Nominale, ordinale, di rapporti, a intervalli"
+     ],
+     "c": 1,
+     "s": "Le quattro scale, dalla più bassa: nominale, ordinale, a intervalli, di rapporti."
+    },
+    {
+     "d": "Che cosa accade salendo dalla scala nominale verso la scala di rapporti?",
+     "o": [
+      "Le relazioni restano le stesse e cambiano soltanto le unità di misura usate",
+      "Aumentano relazioni e operazioni ammesse, e ogni scala conserva le precedenti",
+      "Diminuiscono relazioni e operazioni ammesse, perché aumenta la precisione",
+      "Ogni scala sostituisce le proprietà della precedente con proprietà nuove"
+     ],
+     "c": 1,
+     "s": "Ogni scala conserva le proprietà della precedente e ne aggiunge di nuove."
+    },
+    {
+     "d": "Quali sono l'unica relazione e l'unica operazione ammesse nella scala nominale?",
+     "o": [
+      "L'ordinamento e il calcolo dei ranghi",
+      "L'ordinamento e il conteggio",
+      "L'identità e il conteggio",
+      "L'identità e il calcolo delle differenze"
+     ],
+     "c": 2,
+     "s": "Nella scala nominale si può solo dire uguale/diverso e contare."
+    },
+    {
+     "d": "Qual è il limite della scala ordinale?",
+     "o": [
+      "Non si possono ordinare le modalità secondo una successione crescente",
+      "Non si può contare quante osservazioni ricadono in ciascuna modalità",
+      "Non si può assegnare un rango alle singole osservazioni ordinate",
+      "Non si possono quantificare le differenze di intensità tra le osservazioni"
+     ],
+     "c": 3,
+     "s": "C'è un ordine, ma non si può dire di quanto un'osservazione differisce da un'altra."
+    },
+    {
+     "d": "Che cosa caratterizza la scala a intervalli?",
+     "o": [
+      "Si calcolano le differenze ma non i rapporti, perché lo zero è arbitrario",
+      "Si calcolano anche i rapporti, perché lo zero è naturale e non arbitrario",
+      "Comprende caratteri qualitativi le cui modalità non hanno alcun ordine",
+      "Si ordinano le modalità, ma non si misura la distanza tra una e l'altra"
+     ],
+     "c": 0,
+     "s": "Nella scala a intervalli si misura la distanza, ma l'eventuale zero è convenzionale: niente rapporti."
+    },
+    {
+     "d": "Due soggetti, A e B, ottengono 25 e 50 a un test del QI. Che cosa si può affermare?",
+     "o": [
+      "Che la differenza è di 25 punti, ma non che B sia il doppio più intelligente",
+      "Che sono ammesse sia la differenza sia il rapporto, perché il QI ha uno zero assoluto",
+      "Che B è il doppio più intelligente di A, poiché il rapporto 50/25 è uguale a 2",
+      "Che non si può calcolare nemmeno la differenza, trattandosi di una scala ordinale"
+     ],
+     "c": 0,
+     "s": "Il QI è su scala a intervalli: la differenza si calcola, il rapporto no perché manca lo zero assoluto."
+    },
+    {
+     "d": "Che cos'è lo zero assoluto?",
+     "o": [
+      "Il valore centrale della prima classe in cui si divide una variabile continua",
+      "Un valore naturale, sotto il quale non si scende, che indica l'assenza della grandezza",
+      "Un punto in cui la scala è stata tagliata per convenzione, sotto cui si può scendere",
+      "Il codice numerico assegnato alla modalità «assente» di una variabile binaria"
+     ],
+     "c": 1,
+     "s": "Lo zero assoluto è naturale e non arbitrario: indica l'assenza della grandezza misurata."
+    },
+    {
+     "d": "Quale variabile è misurata su scala di rapporti?",
+     "o": [
+      "Il peso",
+      "Il quoziente intellettivo",
+      "L'anno di nascita",
+      "La temperatura in gradi Celsius"
+     ],
+     "c": 0,
+     "s": "Il peso ha uno zero assoluto: 10 kg sono il doppio di 5 kg. Celsius, QI e anno di nascita sono a intervalli."
+    },
+    {
+     "d": "Passando da un'unità di misura a un'altra, che cosa resta uguale nella scala di rapporti ma non in quella a intervalli?",
+     "o": [
+      "L'ordinamento delle singole osservazioni",
+      "I rapporti tra le singole misurazioni",
+      "La relazione di identità",
+      "I rapporti tra le distanze"
+     ],
+     "c": 1,
+     "s": "Nella scala a intervalli restano uguali solo i rapporti tra le distanze; in quella di rapporti anche quelli tra le misure."
+    },
+    {
+     "d": "Come si classifica l'anno di nascita secondo la scala di misura?",
+     "o": [
+      "Nominale",
+      "Ordinale",
+      "A intervalli",
+      "Di rapporti"
+     ],
+     "c": 2,
+     "s": "Ha uno zero convenzionale: le differenze hanno senso, i rapporti no. Per questo le due classificazioni vanno usate insieme."
+    },
+    {
+     "d": "Che cosa riassume lo scalogramma di Guttmann?",
+     "o": [
+      "Le fonti ufficiali dei dati sanitari, internazionali e nazionali",
+      "I tipi di caratteri statistici, dai dicotomici ai continui",
+      "Le quattro scale di misura con le relazioni e le operazioni ammesse",
+      "Le tecniche usate per aggiustare le stime per i confondenti"
+     ],
+     "c": 2,
+     "s": "Lo scalogramma di Guttmann è la tabella delle quattro scale e delle loro proprietà."
+    },
+    {
+     "d": "Come è organizzata la matrice dei dati in statistica medica?",
+     "o": [
+      "Le righe sono le scale di misura e le colonne le operazioni ammesse",
+      "Le righe sono le unità statistiche (i pazienti) e le colonne le variabili",
+      "Le righe sono le modalità della variabile e le colonne le classi di valori",
+      "Le righe sono i campioni estratti e le colonne le popolazioni di origine"
+     ],
+     "c": 1,
+     "s": "Nella matrice dei dati, tipica di un foglio Excel, ogni riga è un paziente e ogni colonna una variabile."
+    },
+    {
+     "d": "Che tipo di variabile si ottiene dividendo in classi una variabile continua, come l'età?",
+     "o": [
+      "Una variabile discreta, con modalità che corrispondono a conteggi",
+      "Una variabile binaria, con due sole modalità codificate 0 e 1",
+      "Una variabile sconnessa, con modalità prive di qualunque ordine",
+      "Una variabile ordinale, con tante modalità quante sono le classi"
+     ],
+     "c": 3,
+     "s": "Le classi sono ordinate tra loro: la nuova variabile può essere considerata ordinale."
+    },
+    {
+     "d": "Quali proprietà ha la relazione d'ordine nella scala ordinale?",
+     "o": [
+      "È asimmetrica ma non transitiva",
+      "È simmetrica ma non transitiva",
+      "È simmetrica e transitiva",
+      "È asimmetrica e transitiva"
+     ],
+     "c": 3,
+     "s": "Se A precede B non vale il contrario (asimmetrica); se A precede B e B precede C, A precede C (transitiva)."
+    },
+    {
+     "d": "Su 10 ecografie ordinate, una sola è «assolutamente benigno» (rango 1) e tre sono «benigno», occupando la 2ª, la 3ª e la 4ª posizione. Quale rango si assegna a ciascuna delle tre?",
+     "o": [
+      "3",
+      "2",
+      "4",
+      "9"
+     ],
+     "c": 0,
+     "s": "A osservazioni con la stessa modalità si assegna la media delle posizioni: (2 + 3 + 4)/3 = 3."
+    },
+    {
+     "d": "Che cos'è la variabile risposta in uno studio clinico?",
+     "o": [
+      "La variabile che esercita una qualche influenza sulle altre variabili dello studio",
+      "La variabile che deve presentarsi prima della malattia in ordine cronologico",
+      "La variabile che dipende dal verificarsi di determinati eventi, cioè dalle altre",
+      "La variabile associata alla malattia senza un meccanismo biologico che la spieghi"
+     ],
+     "c": 2,
+     "s": "La variabile risposta dipende dalle altre; le esplicative la influenzano."
+    },
+    {
+     "d": "Che cosa distingue un fattore di rischio da una variabile confondente?",
+     "o": [
+      "Il fattore di rischio si misura sui pazienti, il confondente sull'intero sistema sanitario",
+      "Il fattore di rischio è una variabile qualitativa, il confondente una variabile quantitativa",
+      "Il fattore di rischio è la variabile risposta, il confondente una delle variabili esplicative",
+      "Il fattore di rischio ha un legame causale, il confondente solo un'associazione"
+     ],
+     "c": 3,
+     "s": "Il fattore di rischio è legato causalmente alla risposta; il confondente mostra solo un'associazione statistica."
+    },
+    {
+     "d": "Che cosa succede se si stima l'effetto di un fattore di rischio ignorando i confondenti?",
+     "o": [
+      "Si ottiene un effetto distorto, che non corrisponde all'effetto reale",
+      "Si ottiene lo stesso effetto stimato con un modello di regressione",
+      "Non si può trovare alcuna associazione tra il fattore e la malattia",
+      "Si ottiene un effetto aggiustato, più veritiero dell'effetto reale"
+     ],
+     "c": 0,
+     "s": "Ignorando i confondenti l'effetto è distorto; tenendone conto è aggiustato."
+    },
+    {
+     "d": "Quali sono le tre condizioni per definire una variabile fattore di rischio?",
+     "o": [
+      "Precedenza cronologica, significatività e misura su scala di rapporti",
+      "Meccanismo biologico, matching dei gruppi e campionamento stratificato",
+      "Associazione statistica, precedenza cronologica e meccanismo biologico",
+      "Associazione statistica, randomizzazione e grande dimensione campionaria"
+     ],
+     "c": 2,
+     "s": "Servono associazione con la risposta, precedenza cronologica e un meccanismo biologico spiegato."
+    },
+    {
+     "d": "Quale condizione del fattore di rischio è soddisfatta anche da un confondente?",
+     "o": [
+      "Il bilanciamento ottenuto con la randomizzazione",
+      "L'associazione statistica con la risposta",
+      "Il legame causale diretto con la variabile risposta",
+      "Il meccanismo biologico che causa la malattia"
+     ],
+     "c": 1,
+     "s": "Il confondente è associato alla risposta, ma manca il meccanismo biologico."
+    },
+    {
+     "d": "Se in un'analisi interessa l'obesità, come si inserisce il BMI?",
+     "o": [
+      "Diviso nelle quattro categorie dei punti di taglio",
+      "Dicotomizzato a 30, cioè sopra 30 / sotto 30",
+      "Come variabile continua, così come è misurato",
+      "Dicotomizzato a 25, cioè sopra 25 / sotto 25"
+     ],
+     "c": 1,
+     "s": "Per l'obesità si usa la versione dicotomizzata del BMI al cut-off di 30."
+    },
+    {
+     "d": "Che cos'è il rischio?",
+     "o": [
+      "Un indicatore composito, ottenuto combinando più sotto-indicatori misurabili",
+      "Un rapporto tra due probabilità, riferito a un gruppo ma stimato sull'individuo",
+      "Una probabilità legata al tempo, riferita all'individuo ma stimata su un gruppo",
+      "Una differenza tra le medie di due gruppi, calcolata alla fine dello studio"
+     ],
+     "c": 2,
+     "s": "Il rischio è una probabilità legata al tempo: si riferisce al singolo ma si stima osservando un gruppo."
+    },
+    {
+     "d": "Si osservano 4000 fumatori per 10 anni e 180 sviluppano la malattia cardiovascolare. Qual è il rischio nei fumatori?",
+     "o": [
+      "4,5% in 10 anni",
+      "45% in 10 anni",
+      "18% in 10 anni",
+      "0,45% in 10 anni"
+     ],
+     "c": 0,
+     "s": "Rischio = 180/4000 = 0,045, cioè 4,5% in 10 anni."
+    },
+    {
+     "d": "Se il rapporto tra il rischio degli esposti e quello dei non esposti vale 1, che cosa significa?",
+     "o": [
+      "Che i due rischi sono uguali e non c'è associazione",
+      "Che l'associazione è massima e di tipo causale",
+      "Che il rischio degli esposti è il doppio dell'altro",
+      "Che il risultato è sicuramente significativo"
+     ],
+     "c": 0,
+     "s": "Un rapporto uguale a 1 indica rischi uguali, quindi nessuna associazione."
+    },
+    {
+     "d": "Il rischio di malattia è 4,5% nei fumatori e circa 2% nei non fumatori. Quanto vale il rapporto dei rischi?",
+     "o": [
+      "2,25",
+      "6,5",
+      "0,44",
+      "2,5"
+     ],
+     "c": 0,
+     "s": "4,5% / 2% = 2,25: nei fumatori il rischio è circa il doppio."
+    },
+    {
+     "d": "Quali sono sinonimi di variabile risposta?",
+     "o": [
+      "Variabile indipendente, predittore, regressore",
+      "Variabile confondente, regressore, variabile esplicativa",
+      "Variabile esplicativa, fattore di rischio, predittore",
+      "Variabile dipendente, outcome, endpoint"
+     ],
+     "c": 3,
+     "s": "La risposta è detta anche dipendente, outcome o endpoint; le X sono indipendenti, esplicative, predittori, regressori."
+    },
+    {
+     "d": "Che cosa significa che due variabili sono associate?",
+     "o": [
+      "Che tra le due variabili non esiste alcuna relazione, né diretta né indiretta",
+      "Che una relazione esiste sicuramente, ma non è dimostrabile che sia causale",
+      "Che una variabile causa l'altra con un meccanismo biologico già dimostrato",
+      "Che le due variabili hanno lo stesso numero di modalità e la stessa scala"
+     ],
+     "c": 1,
+     "s": "Associazione significa che una relazione c'è, ma non si può dimostrare che sia causale."
+    },
+    {
+     "d": "Perché un confondente risulta associato alla variabile risposta?",
+     "o": [
+      "Perché è stato assegnato ai pazienti con una procedura casuale",
+      "Perché è associato al vero fattore di rischio, in modo indiretto",
+      "Perché causa direttamente la malattia con un forte meccanismo biologico",
+      "Perché coincide con la variabile risposta che si vuole studiare"
+     ],
+     "c": 1,
+     "s": "Il confondente è associato sia alla risposta sia al fattore di rischio, attraverso cui passa l'associazione."
+    },
+    {
+     "d": "In uno studio i maschi hanno un rischio di malattia cardiovascolare più alto delle femmine e fumano di più; il fumo è il fattore di rischio e il sesso non ha un meccanismo biologico che spieghi la differenza. Perché l'associazione sesso–malattia è detta spuria?",
+     "o": [
+      "Perché il sesso causa la malattia con un forte meccanismo biologico",
+      "Perché il sesso è la variabile risposta e non una variabile esplicativa",
+      "Perché il sesso si presenta solo dopo la comparsa della malattia",
+      "Perché passa attraverso il fumo, a cui il sesso maschile è associato"
+     ],
+     "c": 3,
+     "s": "Il sesso è associato alla malattia solo perché è associato al fumo, il vero fattore di rischio."
+    },
+    {
+     "d": "Nella malattia cardiovascolare il fumo è un fattore di rischio. In uno studio sul mesotelioma, invece, il fattore di rischio è l'amianto e il fumo risulta soltanto correlato alla malattia. Che cosa mostra questo confronto?",
+     "o": [
+      "Che il fumo è il principale fattore di rischio per tutte le malattie studiate nel corso",
+      "Che l'amianto è un confondente del fumo nello studio della malattia cardiovascolare",
+      "Che il ruolo di una variabile dipende dalla malattia che si sta studiando",
+      "Che un confondente nascosto può essere bilanciato soltanto con il matching dei gruppi"
+     ],
+     "c": 2,
+     "s": "Nel mesotelioma l'amianto è il fattore di rischio e il fumo è un confondente."
+    },
+    {
+     "d": "In che cosa consiste la restrizione come tecnica di aggiustamento?",
+     "o": [
+      "Nell'assegnare i pazienti ai gruppi con una procedura casuale",
+      "Nello studiare un solo sottogruppo, per esempio soltanto i maschi",
+      "Nel costruire gruppi bilanciati per tutti i confondenti raccolti",
+      "Nel condurre analisi distinte per ciascun gruppo del confondente"
+     ],
+     "c": 1,
+     "s": "Con la restrizione lo studio riguarda un solo sottogruppo, così il confondente non può agire."
+    },
+    {
+     "d": "Quale tecnica di aggiustamento è stata applicata nel paradosso di Simpson, calcolando la letalità per ogni classe di età?",
+     "o": [
+      "Il matching",
+      "La stratificazione",
+      "La randomizzazione",
+      "La restrizione"
+     ],
+     "c": 1,
+     "s": "Stratificare significa condurre analisi distinte per ciascun gruppo del confondente."
+    },
+    {
+     "d": "Qual è il difetto del matching?",
+     "o": [
+      "Fornisce una stima valida soltanto per il sottogruppo che è stato studiato",
+      "Richiede un modello in cui inserire la risposta e tutte le esplicative",
+      "Bilancia i confondenti osservati, ma non quelli che non sono stati misurati",
+      "Produce due risultati separati, uno per ciascun gruppo del confondente"
+     ],
+     "c": 2,
+     "s": "Il matching aggiusta solo per i confondenti raccolti: quelli nascosti restano."
+    },
+    {
+     "d": "Perché la randomizzazione bilancia anche i confondenti non osservati?",
+     "o": [
+      "Perché lo studio viene condotto su un solo sottogruppo omogeneo di pazienti",
+      "Perché prima di formare i gruppi si raccolgono ed esaminano tutte le variabili",
+      "Perché il modello inserisce insieme la risposta e tutte le variabili esplicative",
+      "Perché il caso assegna i pazienti senza tenere conto delle loro caratteristiche"
+     ],
+     "c": 3,
+     "s": "Il caso non sa chi è maschio o iperteso: bilancia confondenti osservati e non osservati."
+    },
+    {
+     "d": "Quale tecnica di aggiustamento per i confondenti è multivariabile?",
+     "o": [
+      "La regressione statistica",
+      "La stratificazione per gruppi",
+      "La restrizione a un sottogruppo",
+      "La randomizzazione dei gruppi"
+     ],
+     "c": 0,
+     "s": "La regressione stima l'effetto con un modello che include la risposta e tutte le esplicative."
+    }
+   ]
+  }
+ ]
 }
