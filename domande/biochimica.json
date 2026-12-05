@@ -2863,28 +2863,6 @@
    "titolo": "Formulario",
    "domande": [
     {
-     "d": "Quale molecola viene definita il solvente polare per eccellenza e in che modo circonda i composti solubili?",
-     "o": [
-      "L'ammoniaca, che circonda i composti solubili con legami ionici stabili",
-      "L'etanolo, che circonda i composti solubili con interazioni idrofobiche",
-      "L'acqua, che circonda i composti solubili con un anello di solvatazione",
-      "L'acetone, che circonda i composti solubili con legami covalenti apolari"
-     ],
-     "c": 2,
-     "s": "L'acqua è il solvente polare per eccellenza e circonda i composti solubili con un anello di solvatazione."
-    },
-    {
-     "d": "Da che cosa dipendono, secondo la lezione, la reattività e la solubilità dei composti organici?",
-     "o": [
-      "Dal solo numero di neutroni dei loro atomi",
-      "Dalla sola lunghezza della catena di carboni",
-      "Dal numero di isotopi del carbonio contenuti",
-      "Dai gruppi funzionali presenti nella molecola"
-     ],
-     "c": 3,
-     "s": "Reattività e solubilità dei composti dipendono dai gruppi funzionali che contengono."
-    },
-    {
      "d": "Qual è la formula del gruppo ossidrilico, che può essere scritto anche nella forma HO–?",
      "o": [
       "–SH",
@@ -2973,83 +2951,6 @@
      "s": "Il gruppo solfidrilico o tiolico è –SH: uno zolfo legato a un idrogeno."
     },
     {
-     "d": "Come si chiama il gruppo funzionale con formula –SH?",
-     "o": [
-      "Gruppo carbonilico o chetonico",
-      "Gruppo solfidrilico o tiolico",
-      "Gruppo ossidrilico o idrossile",
-      "Gruppo amminico o ammina"
-     ],
-     "c": 1,
-     "s": "–SH è il gruppo solfidrilico, detto anche tiolico; –OH è l'ossidrilico."
-    },
-    {
-     "d": "Come si chiama il gruppo funzionale con formula –NH2?",
-     "o": [
-      "Gruppo fosfato",
-      "Gruppo amminico",
-      "Gruppo solfidrilico",
-      "Gruppo carbossilico"
-     ],
-     "c": 1,
-     "s": "–NH2 è il gruppo amminico, formato da un azoto legato a due idrogeni."
-    },
-    {
-     "d": "Come si chiama il gruppo funzionale con formula –COOH?",
-     "o": [
-      "Gruppo chetonico",
-      "Gruppo carbossilico",
-      "Gruppo aldeidico",
-      "Gruppo ossidrilico"
-     ],
-     "c": 1,
-     "s": "–COOH è il gruppo carbossilico; l'aldeidico è –CHO e l'ossidrilico è –OH."
-    },
-    {
-     "d": "Come si chiama il gruppo funzionale con formula –OH?",
-     "o": [
-      "Gruppo amminico",
-      "Gruppo ossidrilico",
-      "Gruppo solfidrilico",
-      "Gruppo fosfato"
-     ],
-     "c": 1,
-     "s": "–OH è il gruppo ossidrilico, tipico di alcoli e carboidrati."
-    },
-    {
-     "d": "Come si chiama il gruppo funzionale con formula –CHO?",
-     "o": [
-      "Gruppo aldeidico",
-      "Gruppo ossidrilico",
-      "Gruppo chetonico",
-      "Gruppo carbossilico"
-     ],
-     "c": 0,
-     "s": "–CHO è il gruppo aldeidico: un carbonile il cui carbonio lega almeno un idrogeno."
-    },
-    {
-     "d": "Come si chiama il gruppo funzionale con formula –PO4?",
-     "o": [
-      "Gruppo fosfato",
-      "Gruppo tiolico",
-      "Gruppo amminico",
-      "Gruppo carbonilico"
-     ],
-     "c": 0,
-     "s": "–PO4 è il gruppo fosfato, presente per esempio nell'ATP."
-    },
-    {
-     "d": "Quale gruppo funzionale caratterizza i composti chiamati alcoli?",
-     "o": [
-      "Il gruppo ossidrilico (–OH)",
-      "Il gruppo tiolico (–SH)",
-      "Il gruppo amminico (–NH2)",
-      "Il gruppo aldeidico (–CHO)"
-     ],
-     "c": 0,
-     "s": "Gli alcoli sono i composti che contengono il gruppo ossidrilico –OH."
-    },
-    {
      "d": "Quali classi di composti contengono il gruppo carbonilico (C=O)?",
      "o": [
       "Gli alcoli e i fosfati",
@@ -3061,83 +2962,6 @@
      "s": "Il gruppo carbonilico si trova nelle aldeidi (carbonio legato ad almeno un idrogeno) e nei chetoni (carbonio legato a due carboni)."
     },
     {
-     "d": "Quale gruppo funzionale caratterizza gli acidi carbossilici?",
-     "o": [
-      "Il gruppo –OH",
-      "Il gruppo –COOH",
-      "Il gruppo –NH2",
-      "Il gruppo –CHO"
-     ],
-     "c": 1,
-     "s": "Gli acidi carbossilici sono caratterizzati dal gruppo carbossilico –COOH."
-    },
-    {
-     "d": "Quale gruppo funzionale caratterizza i composti chiamati ammine?",
-     "o": [
-      "Il gruppo ossidrilico (–OH)",
-      "Il gruppo fosfato (–PO4)",
-      "Il gruppo amminico (–NH2)",
-      "Il gruppo carbossilico (–COOH)"
-     ],
-     "c": 2,
-     "s": "Le ammine sono i composti che contengono il gruppo amminico –NH2."
-    },
-    {
-     "d": "Nella tabella dei gruppi funzionali, l'etanolo è riportato come esempio di quale classe di composti e di quale gruppo?",
-     "o": [
-      "Degli alcoli, con il gruppo ossidrilico",
-      "Delle ammine, con il gruppo amminico",
-      "Delle aldeidi, con il gruppo carbonilico",
-      "Dei chetoni, con il gruppo carbonilico"
-     ],
-     "c": 0,
-     "s": "L'etanolo è l'esempio di alcol: contiene il gruppo ossidrilico –OH."
-    },
-    {
-     "d": "Nella tabella dei gruppi funzionali, il propanale è riportato come esempio di quale classe di composti?",
-     "o": [
-      "Delle aldeidi, con il gruppo –CHO",
-      "Degli alcoli, con il gruppo –OH",
-      "Delle ammine, con il gruppo –NH2",
-      "Degli acidi carbossilici, con il –COOH"
-     ],
-     "c": 0,
-     "s": "Il propanale è l'esempio di aldeide: il carbonio del carbonile lega un idrogeno (–CHO)."
-    },
-    {
-     "d": "Nella tabella dei gruppi funzionali, l'acetone è riportato come esempio di quale classe di composti?",
-     "o": [
-      "Delle ammine, perché contiene un gruppo amminico",
-      "Degli alcoli, perché contiene un gruppo ossidrilico",
-      "Dei chetoni, perché il carbonile lega due carboni",
-      "Delle aldeidi, perché il carbonile lega un idrogeno"
-     ],
-     "c": 2,
-     "s": "L'acetone è l'esempio di chetone: il carbonio del C=O è legato ad altri due carboni."
-    },
-    {
-     "d": "Nella tabella dei gruppi funzionali, l'acido acetico è riportato come esempio di quale gruppo?",
-     "o": [
-      "Del gruppo ossidrilico (–OH)",
-      "Del gruppo carbossilico (–COOH)",
-      "Del gruppo fosfato (–PO4)",
-      "Del gruppo aldeidico (–CHO)"
-     ],
-     "c": 1,
-     "s": "L'acido acetico è l'esempio di acido carbossilico, con il gruppo –COOH."
-    },
-    {
-     "d": "Nella tabella dei gruppi funzionali, la metilammina è riportata come esempio di quale gruppo?",
-     "o": [
-      "Del gruppo ossidrilico (–OH)",
-      "Del gruppo tiolico (–SH)",
-      "Del gruppo carbossilico (–COOH)",
-      "Del gruppo amminico (–NH2)"
-     ],
-     "c": 3,
-     "s": "La metilammina è l'esempio di ammina, con il gruppo amminico –NH2."
-    },
-    {
      "d": "Quale proprietà del gruppo ossidrilico rende zuccheri e dolcificanti solubili e osmoticamente attivi?",
      "o": [
       "Il fatto di accettare protoni",
@@ -3147,61 +2971,6 @@
      ],
      "c": 3,
      "s": "Il gruppo ossidrilico è idrofilo: per questo rende zuccheri e dolcificanti solubili e osmoticamente attivi."
-    },
-    {
-     "d": "In quali molecole si trova il gruppo ossidrilico, secondo il testo e la tabella dei gruppi funzionali?",
-     "o": [
-      "Negli alcoli e nei carboidrati come il glucosio, cioè negli zuccheri, e nelle vitamine idrosolubili",
-      "Negli amminoacidi e nelle proteine, dove conta per la reattività e la stabilità della loro struttura",
-      "Nei corpi chetonici eliminati con le urine, che derivano dalla demolizione dei grassi",
-      "Nei nucleotidi come l'ATP e negli acidi nucleici, dove rende la molecola fortemente polare"
-     ],
-     "c": 0,
-     "s": "Il gruppo ossidrilico è tipico di alcoli e carboidrati (es. glucosio); nella tabella è indicato in zuccheri e vitamine idrosolubili."
-    },
-    {
-     "d": "In quali molecole si trova il gruppo aldeidico, secondo la tabella dei gruppi funzionali?",
-     "o": [
-      "In alcuni zuccheri e nella formaldeide, usata come conservante",
-      "Nei corpi chetonici delle urine, derivati dalla demolizione dei grassi",
-      "Nell'urea delle urine, derivata dalla demolizione delle proteine",
-      "Nei nucleotidi come l'ATP e negli acidi nucleici delle cellule"
-     ],
-     "c": 0,
-     "s": "Le aldeidi si trovano in alcuni zuccheri e nella formaldeide (un conservante)."
-    },
-    {
-     "d": "In quali molecole si trova il gruppo chetonico, secondo la tabella dei gruppi funzionali?",
-     "o": [
-      "Negli amminoacidi, nelle proteine e nell'urea derivata dalla demolizione delle proteine",
-      "In alcuni zuccheri e nella formaldeide, una sostanza utilizzata come conservante",
-      "Nei nucleotidi come l'ATP e negli acidi nucleici, dove rende la molecola molto polare",
-      "In alcuni zuccheri e nei corpi chetonici delle urine, derivati dalla demolizione dei grassi"
-     ],
-     "c": 3,
-     "s": "I chetoni si trovano in alcuni zuccheri e nei «corpi chetonici» delle urine, che derivano dalla demolizione dei grassi."
-    },
-    {
-     "d": "Come si comporta in acqua il gruppo carbossilico (–COOH)?",
-     "o": [
-      "Accetta un protone e diventa carico positivamente",
-      "Libera un protone e diventa carico negativamente",
-      "Resta neutro perché è un gruppo del tutto apolare",
-      "Cede un elettrone e diventa un catione stabile"
-     ],
-     "c": 1,
-     "s": "In acqua il gruppo carbossilico libera un protone e diventa negativo."
-    },
-    {
-     "d": "Come si comporta in acqua il gruppo amminico (–NH2)?",
-     "o": [
-      "Cede due idrogeni e diventa un gruppo apolare",
-      "Accetta protoni e diventa carico positivamente",
-      "Resta neutro perché non interagisce con l'acqua",
-      "Libera un protone e diventa carico negativamente"
-     ],
-     "c": 1,
-     "s": "Il gruppo amminico accetta protoni e diventa positivo; è il carbossilico che libera un protone e diventa negativo."
     },
     {
      "d": "In quali molecole si trova il gruppo carbossilico, secondo il testo e la tabella dei gruppi funzionali?",
