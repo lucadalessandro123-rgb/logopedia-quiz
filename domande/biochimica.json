@@ -3912,6 +3912,281 @@
      ],
      "c": 2,
      "s": "Negli amminoacidi ci sono il gruppo carbossilico, che libera un protone e diventa negativo, e il gruppo amminico, che accetta protoni e diventa positivo."
+    },
+    {
+     "d": "Quali sono i cinque gruppi in cui si classificano gli amminoacidi in base al gruppo R?",
+     "o": [
+      "Alifatici non polari, aromatici, polari non carichi, carichi positivamente e carichi negativamente",
+      "Alifatici polari, aromatici carichi, ciclici non carichi, essenziali positivi e non essenziali negativi",
+      "Glucogenici, chetogenici, glucogenici e chetogenici, essenziali e non essenziali, tutti apolari",
+      "Proteinogeni, occasionali, essenziali, non essenziali e condizionatamente essenziali in base al pH"
+     ],
+     "c": 0,
+     "s": "In base al gruppo R gli amminoacidi si dividono in alifatici non polari, aromatici, polari non carichi, carichi positivamente e carichi negativamente."
+    },
+    {
+     "d": "Quali caratteristiche ha il gruppo R degli amminoacidi alifatici non polari?",
+     "o": [
+      "Ha una carica negativa ed è idrofilo",
+      "È privo di carica ed è idrofobico",
+      "Contiene un anello aromatico benzenico",
+      "Ha un gruppo polare che crea dipoli"
+     ],
+     "c": 1,
+     "s": "Gli alifatici non polari sono privi di carica e hanno un gruppo R idrofobico."
+    },
+    {
+     "d": "A quale gruppo appartiene l'alanina, il cui gruppo R è un metile?",
+     "o": [
+      "Alifatici non polari",
+      "Carichi positivamente",
+      "Polari non carichi",
+      "Aromatici"
+     ],
+     "c": 0,
+     "s": "Il gruppo R dell'alanina è un metile, che non interagisce con l'acqua: l'alanina è un alifatico non polare."
+    },
+    {
+     "d": "In quale gruppo è stata classificata a lezione la glicina, che alcuni testi pongono invece tra i polari?",
+     "o": [
+      "Alifatici non polari",
+      "Polari non carichi",
+      "Carichi negativamente",
+      "Aromatici"
+     ],
+     "c": 0,
+     "s": "La glicina, l'amminoacido più semplice, è stata inserita tra gli alifatici non polari, anche se alcuni testi la classificano tra i polari."
+    },
+    {
+     "d": "A quale gruppo appartiene la prolina, con la catena laterale chiusa ad anello sull'azoto?",
+     "o": [
+      "Alifatici non polari",
+      "Polari non carichi",
+      "Aromatici",
+      "Carichi positivamente"
+     ],
+     "c": 0,
+     "s": "La prolina, pur avendo una struttura ciclica, appartiene agli alifatici non polari: il suo anello non è aromatico."
+    },
+    {
+     "d": "Quale terna di amminoacidi appartiene al gruppo degli alifatici non polari?",
+     "o": [
+      "Fenilalanina, tirosina e triptofano",
+      "Lisina, arginina e istidina",
+      "Valina, leucina e isoleucina",
+      "Serina, treonina e cisteina"
+     ],
+     "c": 2,
+     "s": "Valina, leucina e isoleucina, con gruppi R ricchi di carbonio e idrogeno, sono alifatici non polari."
+    },
+    {
+     "d": "Quali sono gli amminoacidi con gruppi R aromatici?",
+     "o": [
+      "Fenilalanina, tirosina e triptofano",
+      "Valina, leucina e isoleucina",
+      "Asparagina, glutammina e serina",
+      "Aspartato, glutammato e lisina"
+     ],
+     "c": 0,
+     "s": "Fenilalanina, tirosina e triptofano hanno un anello aromatico nella catena laterale."
+    },
+    {
+     "d": "Quale amminoacido aromatico è idrofobico, perché il suo anello non può formare legami a idrogeno?",
+     "o": [
+      "Il triptofano",
+      "L'istidina",
+      "La fenilalanina",
+      "La tirosina"
+     ],
+     "c": 2,
+     "s": "La fenilalanina è idrofobica; tirosina (con l'ossidrile) e triptofano (con il gruppo NH) possono formare legami a idrogeno."
+    },
+    {
+     "d": "Quali amminoacidi appartengono al gruppo dei polari non carichi?",
+     "o": [
+      "Lisina, arginina, istidina, aspartato e glutammato",
+      "Serina, treonina, cisteina, asparagina e glutammina",
+      "Fenilalanina, tirosina, triptofano, valina e prolina",
+      "Glicina, alanina, prolina, valina e leucina"
+     ],
+     "c": 1,
+     "s": "Serina, treonina, cisteina, asparagina e glutammina hanno gruppi polari che formano legami a idrogeno, ma non hanno carica netta."
+    },
+    {
+     "d": "Quale gruppo funzionale hanno serina e treonina nella catena laterale?",
+     "o": [
+      "Il gruppo metilico (–CH3)",
+      "Il gruppo ossidrilico (–OH)",
+      "Il gruppo ammidico (–CONH2)",
+      "Il gruppo sulfidrilico (–SH)"
+     ],
+     "c": 1,
+     "s": "Serina e treonina possiedono un gruppo ossidrilico, che le rende polari."
+    },
+    {
+     "d": "A quale gruppo appartiene la cisteina e quale gruppo funzionale porta nella catena laterale?",
+     "o": [
+      "Ai polari non carichi, con un gruppo sulfidrilico (–SH)",
+      "Ai carichi positivamente, con un gruppo amminico (–NH2)",
+      "Agli alifatici non polari, con un gruppo metilico (–CH3)",
+      "Agli aromatici, con un anello legato a un ossidrile (–OH)"
+     ],
+     "c": 0,
+     "s": "La cisteina è un polare non carico e il suo gruppo SH le permette di formare ponti disolfuro."
+    },
+    {
+     "d": "Quale gruppo funzionale caratterizza asparagina e glutammina?",
+     "o": [
+      "Il gruppo ammidico (–CONH2)",
+      "Il gruppo sulfidrilico (–SH)",
+      "Il gruppo metilico (–CH3)",
+      "Il gruppo ossidrilico (–OH)"
+     ],
+     "c": 0,
+     "s": "Asparagina e glutammina, polari non carichi, possiedono un gruppo ammidico."
+    },
+    {
+     "d": "Quali amminoacidi hanno gruppi R carichi positivamente?",
+     "o": [
+      "Glicina, alanina e prolina",
+      "Aspartato e glutammato",
+      "Serina, treonina e tirosina",
+      "Lisina, arginina e istidina"
+     ],
+     "c": 3,
+     "s": "Lisina, arginina e istidina hanno cariche positive nella catena laterale; nell'istidina la carica è meno marcata per la presenza dell'anello."
+    },
+    {
+     "d": "Quali amminoacidi hanno gruppi R carichi negativamente?",
+     "o": [
+      "Serina e treonina",
+      "Aspartato e glutammato",
+      "Asparagina e glutammina",
+      "Lisina e arginina"
+     ],
+     "c": 1,
+     "s": "L'acido aspartico (aspartato) e l'acido glutammico (glutammato) hanno una carica negativa nel gruppo R."
+    },
+    {
+     "d": "Come vengono definiti, rispettivamente, gli amminoacidi con R carico positivamente e quelli con R carico negativamente?",
+     "o": [
+      "Acidi i positivi e basici i negativi",
+      "Basici i positivi e acidi i negativi",
+      "Aromatici i positivi e alifatici i negativi",
+      "Essenziali i positivi e non essenziali i negativi"
+     ],
+     "c": 1,
+     "s": "Gli amminoacidi carichi positivamente sono detti basici, quelli carichi negativamente, come aspartato e glutammato, acidi."
+    },
+    {
+     "d": "Che cosa descrive la struttura primaria di una proteina e quale legame la stabilizza?",
+     "o": [
+      "L'unione di più subunità, stabilizzata da interazioni idrofobiche",
+      "La sequenza degli amminoacidi, stabilizzata dal legame peptidico",
+      "Il ripiegamento locale ad alfa-elica, stabilizzato dai ponti disolfuro",
+      "L'organizzazione nello spazio, stabilizzata dai soli legami a idrogeno"
+     ],
+     "c": 1,
+     "s": "La struttura primaria è la sequenza degli amminoacidi della catena, legati e stabilizzati dal legame peptidico."
+    },
+    {
+     "d": "Quali legami stabilizzano la struttura secondaria e tra quali gruppi si formano?",
+     "o": [
+      "Ponti disolfuro tra i gruppi SH di due cisteine della catena",
+      "Legami peptidici tra il carbossile e l'ammina di due residui",
+      "Legami a idrogeno tra N–H e C=O di legami peptidici diversi",
+      "Ponti salini tra i gruppi R carichi di lisina e aspartato"
+     ],
+     "c": 2,
+     "s": "La struttura secondaria è stabilizzata da legami a idrogeno tra l'idrogeno dell'N–H e l'ossigeno del C=O di due legami peptidici."
+    },
+    {
+     "d": "In quali forme si organizzano i tratti di catena nella struttura secondaria?",
+     "o": [
+      "Dominio catalitico, dominio regolatorio e dominio di membrana dei recettori",
+      "Conformazione tesa, conformazione rilassata e conformazione denaturata",
+      "Dimero, protofilamento e microfibrilla, come nella cheratina dei capelli",
+      "Alfa-elica, foglietto beta e tratti apparentemente casuali (random coil)"
+     ],
+     "c": 3,
+     "s": "La struttura secondaria organizza alcuni tratti della catena ad alfa-elica, a foglietto beta o in modo apparentemente casuale (random coil)."
+    },
+    {
+     "d": "Che cos'è la struttura terziaria di una proteina?",
+     "o": [
+      "L'associazione di almeno due catene polipeptidiche, chiamate anche subunità",
+      "L'organizzazione nello spazio dell'intera catena, necessaria per la funzione biologica",
+      "L'organizzazione locale di alcuni tratti della catena ad alfa-elica o foglietto beta",
+      "La sequenza lineare degli amminoacidi, stabilita dal codice genetico ereditato"
+     ],
+     "c": 1,
+     "s": "Con la struttura terziaria la proteina si organizza ulteriormente nello spazio: senza di essa non ha funzione biologica."
+    },
+    {
+     "d": "Quali gruppi formano i legami che stabilizzano la struttura terziaria?",
+     "o": [
+      "I gruppi N–H e C=O del legame peptidico",
+      "Le estremità N- e C-terminale della catena",
+      "Il gruppo eme e il suo atomo di ferro",
+      "I gruppi R delle catene laterali"
+     ],
+     "c": 3,
+     "s": "Nella terziaria intervengono i gruppi R, che formano soprattutto legami deboli e il ponte disolfuro."
+    },
+    {
+     "d": "Quale abbinamento tra livello strutturale e legami principali è corretto?",
+     "o": [
+      "Primaria: ponti disolfuro; secondaria: gruppi R; terziaria: legami a idrogeno",
+      "Primaria: gruppi R; secondaria: ponti disolfuro; terziaria: legame peptidico",
+      "Primaria: legami a idrogeno; secondaria: legame peptidico; terziaria: gruppi R",
+      "Primaria: legame peptidico; secondaria: legami a idrogeno; terziaria: gruppi R"
+     ],
+     "c": 3,
+     "s": "La primaria si regge sul legame peptidico, la secondaria sui legami a idrogeno tra gruppi del legame peptidico, la terziaria sui legami formati dai gruppi R."
+    },
+    {
+     "d": "A quale livello strutturale si formano domini e motivi?",
+     "o": [
+      "Struttura primaria",
+      "Struttura terziaria",
+      "Struttura secondaria",
+      "Struttura quaternaria"
+     ],
+     "c": 1,
+     "s": "Domini e motivi caratterizzano la struttura terziaria: i motivi sono combinazioni di elementi di struttura secondaria che si organizzano a formare i domini."
+    },
+    {
+     "d": "Quale livello strutturale viene perso con la denaturazione, e perché?",
+     "o": [
+      "La primaria, perché il legame peptidico si rompe con il calore",
+      "La primaria, perché il pH modifica la sequenza degli amminoacidi",
+      "La terziaria, perché è stabilizzata soprattutto da legami deboli",
+      "La quaternaria soltanto, perché la terziaria è tutta covalente"
+     ],
+     "c": 2,
+     "s": "pH, temperatura o variazioni dell'ambiente rompono i legami deboli che reggono la terziaria: la proteina perde la sua struttura e la funzione."
+    },
+    {
+     "d": "Che cosa caratterizza la struttura quaternaria e quali interazioni la stabilizzano?",
+     "o": [
+      "L'unione di due alfa-eliche, tenute da legami a idrogeno lungo l'asse",
+      "L'unione di almeno due subunità, tenute da interazioni soprattutto deboli",
+      "La presenza di quattro subunità, tenute da soli ponti disolfuro covalenti",
+      "La presenza di quattro domini, tenuti da legami peptidici tra le catene"
+     ],
+     "c": 1,
+     "s": "La quaternaria è l'associazione di almeno due catene polipeptidiche, stabilizzata dalle stesse interazioni della terziaria, soprattutto deboli."
+    },
+    {
+     "d": "Quale proteina è l'esempio classico di struttura quaternaria?",
+     "o": [
+      "Il collagene, con un'elica sinistrorsa",
+      "L'emoglobina, con quattro subunità",
+      "La mioglobina, con una sola catena",
+      "La fibroina, con soli foglietti beta"
+     ],
+     "c": 1,
+     "s": "L'emoglobina, formata da quattro subunità, è l'esempio classico di struttura quaternaria."
     }
    ]
   }
