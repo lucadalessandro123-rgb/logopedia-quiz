@@ -915,66 +915,88 @@
      "s": "Nella micella le catene neutre restano all'interno, dove l'acqua manca, mentre le teste cariche sono rivolte verso l'ambiente acquoso."
     },
     {
+     "d": "Quale differenza esiste tra la membrana della cellula e una micella?",
+     "o": [
+      "La membrana è un singolo strato, mentre la micella è formata da un doppio strato",
+      "La membrana è priva di molecole anfipatiche, che invece formano la micella",
+      "La membrana ha le catene rivolte verso l'acqua, al contrario della micella",
+      "La membrana è un doppio strato, mentre la micella è formata da un singolo strato"
+     ],
+     "c": 3,
+     "s": "La micella è alla base della membrana biologica, ma nella cellula la membrana non è un singolo strato: è un doppio strato."
+    },
+    {
      "d": "Che cosa avviene durante una reazione di condensazione tra due monomeri?",
      "o": [
-      "Un polimero viene scisso nei suoi monomeri grazie all'intervento di una molecola d'acqua",
-      "I due monomeri si uniscono con un legame covalente e si perde una molecola d'acqua",
+      "I due monomeri si separano rompendo un legame ionico e liberano un gruppo fosfato",
       "I due monomeri si uniscono con un legame a idrogeno e acquistano una molecola d'acqua",
-      "I due monomeri si separano rompendo un legame ionico e liberano un gruppo fosfato"
+      "Un polimero viene scisso nei suoi monomeri grazie all'intervento di una molecola d'acqua",
+      "I due monomeri si uniscono con un legame covalente e si perde una molecola d'acqua"
      ],
-     "c": 1,
+     "c": 3,
      "s": "Nella condensazione due gruppi opposti dei monomeri formano un legame covalente e si libera una molecola d'acqua (un ossidrile e un idrogeno)."
+    },
+    {
+     "d": "Come si definisce il processo con cui un polimero viene scisso con l'intervento di una molecola d'acqua?",
+     "o": [
+      "Fosforilazione",
+      "Decarbossilazione",
+      "Idrolisi",
+      "Condensazione"
+     ],
+     "c": 2,
+     "s": "L'idrolisi è il processo opposto alla condensazione: il polimero viene scisso grazie a una molecola d'acqua."
     },
     {
      "d": "[Da esame] Perché l'emoglobina non deve essere indicata come proteina plasmatica?",
      "o": [
-      "Perché è una proteina fibrosa presente solo nei connettivi",
       "Perché è una proteina di deposito presente solo nei muscoli",
+      "Perché non si trova nel plasma, ma dentro i globuli rossi",
       "Perché nel plasma si trova soltanto legata agli acidi grassi",
-      "Perché non si trova nel plasma, ma dentro i globuli rossi"
+      "Perché è una proteina fibrosa presente solo nei connettivi"
      ],
-     "c": 3,
+     "c": 1,
      "s": "L'emoglobina si trova all'interno dei globuli rossi, non nel plasma: è un errore frequente all'esame. La proteina plasmatica da ricordare è l'albumina."
     },
     {
      "d": "Quale abbinamento tra funzione delle proteine ed esempi è corretto secondo la lezione?",
      "o": [
-      "Funzione di movimento: ferritina, mioglobina e albumina",
       "Funzione di struttura e sostegno: anticorpi ed emoglobina",
       "Funzione di deposito: actina, miosina e proteine del flagello",
-      "Funzione ormonale: insulina, glucagone e ormone della crescita"
+      "Funzione ormonale: insulina, glucagone e ormone della crescita",
+      "Funzione di movimento: ferritina, mioglobina e albumina"
      ],
-     "c": 3,
+     "c": 2,
      "s": "Insulina, glucagone, ormone della crescita e fattori di crescita sono ormoni proteici; actina e miosina servono al movimento, ferritina e mioglobina al deposito."
     },
     {
      "d": "Che cosa distingue una proteina coniugata da una proteina semplice?",
      "o": [
-      "È formata soltanto da amminoacidi appartenenti alla serie D",
-      "È legata stabilmente a strutture chimiche non amminoacidiche",
       "È formata da più catene polipeptidiche composte di soli amminoacidi",
-      "È priva di struttura terziaria e quindi di funzione biologica"
+      "È priva di struttura terziaria e quindi di funzione biologica",
+      "È legata stabilmente a strutture chimiche non amminoacidiche",
+      "È formata soltanto da amminoacidi appartenenti alla serie D"
      ],
-     "c": 1,
+     "c": 2,
      "s": "Le proteine semplici sono fatte solo di amminoacidi (anche in più catene); le coniugate sono legate stabilmente a componenti non amminoacidiche."
     },
     {
      "d": "Perché nella mioglobina l'ossigeno si lega al gruppo eme e non alla catena proteica?",
      "o": [
-      "Perché l'ossigeno si lega soltanto allo zolfo, e l'eme ha al centro uno zolfo",
       "Perché l'ossigeno non può legarsi agli amminoacidi, e l'eme ha al centro un Fe2+",
       "Perché l'ossigeno si lega soltanto agli zuccheri, e l'eme è una catena glucidica",
-      "Perché l'ossigeno si lega soltanto ai lipidi, e l'eme trasporta gli acidi grassi"
+      "Perché l'ossigeno si lega soltanto ai lipidi, e l'eme trasporta gli acidi grassi",
+      "Perché l'ossigeno si lega soltanto allo zolfo, e l'eme ha al centro uno zolfo"
      ],
-     "c": 1,
+     "c": 0,
      "s": "La componente non amminoacidica serve a precise funzioni: l'ossigeno non si lega agli amminoacidi, ma al gruppo eme, al cui centro c'è un atomo di ferro Fe2+."
     },
     {
      "d": "Perché le proteine che l'organismo può sintetizzare sono molte meno delle combinazioni teoriche?",
      "o": [
-      "Perché l'organismo usa soltanto gli amminoacidi essenziali assunti con la dieta",
       "Perché le catene più lunghe vengono subito degradate dagli enzimi proteolitici della cellula",
       "Perché il ribosoma riesce a unire al massimo venti amminoacidi per catena",
+      "Perché l'organismo usa soltanto gli amminoacidi essenziali assunti con la dieta",
       "Perché solo alcune sequenze sono funzionali e sono state conservate nell'evoluzione"
      ],
      "c": 3,
@@ -983,120 +1005,120 @@
     {
      "d": "[Da esame] Secondo le indicazioni della docente, che cosa sarà richiesto all'esame riguardo agli amminoacidi?",
      "o": [
-      "Associare a ogni amminoacido il suo codice a una e a tre lettere",
+      "Conoscere tutti gli amminoacidi esistenti in natura, compresi i rari",
       "Disegnare la struttura di ciascuno dei venti amminoacidi proteinogeni",
-      "Ragionare sugli amminoacidi e sul loro impatto, memorizzandone solo alcuni",
-      "Conoscere tutti gli amminoacidi esistenti in natura, compresi i rari"
+      "Associare a ogni amminoacido il suo codice a una e a tre lettere",
+      "Ragionare sugli amminoacidi e sul loro impatto, memorizzandone solo alcuni"
      ],
-     "c": 2,
+     "c": 3,
      "s": "All'esame non si chiede di disegnare un amminoacido né di associare le sigle, ma di ragionare sugli amminoacidi; alcuni, però, vanno memorizzati."
     },
     {
-     "d": "Che cosa dimostra l'esistenza della selenocisteina, presente in una sola proteina del nostro organismo?",
+     "d": "Come si definiscono gli amminoacidi che non entrano nelle proteine ma svolgono altri ruoli, ad esempio nel ciclo dell'urea?",
      "o": [
-      "Che nelle proteine umane prevalgono gli amminoacidi appartenenti alla serie D",
-      "Che negli amminoacidi possono essere presenti anche altri atomi, come il selenio",
-      "Che alcuni amminoacidi si trovano soltanto nei microrganismi che usano il metano",
-      "Che tutti gli amminoacidi presenti in natura vengono inseriti nelle proteine"
+      "Chetogenici",
+      "Occasionali",
+      "Proteinogeni",
+      "Essenziali"
      ],
      "c": 1,
-     "s": "La selenocisteina contiene un atomo di selenio: negli amminoacidi possono esserci anche altri atomi. I microrganismi che usano il metano riguardano invece la pirrolisina."
+     "s": "Gli amminoacidi delle proteine sono detti ordinari o proteinogeni; quelli che non vi entrano ma hanno altri ruoli sono detti occasionali."
     },
     {
      "d": "Quali sono i quattro sostituenti legati al carbonio alfa di un amminoacido?",
      "o": [
-      "Un gruppo amminico, un gruppo carbossilico, un idrogeno e un gruppo R",
       "Un gruppo amminico, un gruppo fosfato, un idrogeno e un gruppo metile",
+      "Un gruppo amminico, un gruppo carbossilico, un idrogeno e un gruppo R",
       "Un gruppo ossidrile, un gruppo carbossilico, un metile e un gruppo R",
       "Un gruppo sulfidrilico, un gruppo carbonile, un idrogeno e un gruppo R"
      ],
-     "c": 0,
+     "c": 1,
      "s": "Al Cα sono legati il gruppo amminico (–NH2), il gruppo carbossilico (–COOH), un atomo di idrogeno e la catena laterale R."
     },
     {
      "d": "Perché la glicina, a differenza degli altri amminoacidi, non ha un centro di asimmetria?",
      "o": [
       "Perché ha una struttura ciclica sull'azoto",
+      "Perché il suo gruppo R è un atomo di idrogeno",
       "Perché è priva del gruppo carbossilico",
-      "Perché il suo gruppo R è un gruppo metilico",
-      "Perché il suo gruppo R è un atomo di idrogeno"
+      "Perché il suo gruppo R è un gruppo metilico"
      ],
-     "c": 3,
+     "c": 1,
      "s": "Nella glicina il gruppo R è un idrogeno: il Cα porta due sostituenti uguali e quindi non è chirale."
     },
     {
      "d": "In base a che cosa si stabilisce se un amminoacido appartiene alla serie L o alla serie D?",
      "o": [
-      "Al senso in cui l'amminoacido devia il piano della luce polarizzata, orario o antiorario",
       "Al numero di atomi di carbonio della catena laterale, pari oppure dispari",
+      "Alla posizione del gruppo amminico rispetto al Cα nella proiezione di Fischer",
       "Alla carica del gruppo R, positiva o negativa, in ambiente acquoso",
-      "Alla posizione del gruppo amminico rispetto al Cα nella proiezione di Fischer"
+      "Al senso in cui l'amminoacido devia il piano della luce polarizzata, orario o antiorario"
      ],
-     "c": 3,
+     "c": 1,
      "s": "Nella proiezione di Fischer il gruppo amminico a sinistra indica la serie L, a destra la serie D, indipendentemente dal senso di rotazione della luce."
     },
     {
      "d": "[Da esame] A quale serie appartengono gli amminoacidi inseriti nelle proteine dell'organismo?",
      "o": [
-      "A nessuna delle due serie",
-      "In parte alla L, in parte alla D",
+      "Alla serie D",
       "Alla serie L",
-      "Alla serie D"
+      "In parte alla L, in parte alla D",
+      "A nessuna delle due serie"
      ],
-     "c": 2,
+     "c": 1,
      "s": "Gli amminoacidi inseriti nelle proteine dell'organismo appartengono alla serie L."
     },
     {
      "d": "Che cosa caratterizza gli amminoacidi con gruppi R polari non carichi?",
      "o": [
-      "Non hanno carica e hanno un gruppo R idrofobico, ricco di carbonio e idrogeno",
-      "Hanno una carica negativa nel gruppo R, che li rende compatibili con l'acqua",
+      "Non hanno carica netta, ma un gruppo polare che crea dipoli, cioè cariche parziali",
       "Hanno una carica positiva nel gruppo R, che interagisce con aspartato e glutammato",
-      "Non hanno carica netta, ma un gruppo polare che crea dipoli, cioè cariche parziali"
+      "Hanno una carica negativa nel gruppo R, che li rende compatibili con l'acqua",
+      "Non hanno carica e hanno un gruppo R idrofobico, ricco di carbonio e idrogeno"
      ],
-     "c": 3,
+     "c": 0,
      "s": "I polari non carichi non hanno carica netta, ma possiedono un gruppo polare che genera dipoli; l'ultima opzione descrive gli alifatici non polari."
     },
     {
      "d": "[Da esame] Qual è il gruppo R dell'alanina, uno degli amminoacidi da memorizzare?",
      "o": [
-      "Un gruppo ossidrilico, che forma legami a idrogeno",
       "Un gruppo sulfidrilico, che forma ponti disolfuro",
+      "Un gruppo metilico, che non interagisce con l'acqua",
       "Un gruppo ammidico, che rende l'amminoacido polare",
-      "Un gruppo metilico, che non interagisce con l'acqua"
+      "Un gruppo ossidrilico, che forma legami a idrogeno"
      ],
-     "c": 3,
+     "c": 1,
      "s": "L'alanina, da memorizzare, ha come gruppo R un metile, che non interagisce con l'acqua: è un amminoacido alifatico non polare."
     },
     {
      "d": "In una proteina ripiegata, dove si trovano di solito gli amminoacidi alifatici non polari e quale ruolo svolgono?",
      "o": [
-      "All'esterno, a contatto con l'acqua, dove formano numerosi legami a idrogeno con le sue molecole",
-      "All'esterno, dove formano ponti salini con i gruppi carichi di lisina e arginina",
+      "All'interno, lontano dall'acqua, dove stabilizzano la terziaria con interazioni idrofobiche",
       "All'interno, dove formano legami peptidici con i gruppi R degli amminoacidi vicini",
-      "All'interno, lontano dall'acqua, dove stabilizzano la terziaria con interazioni idrofobiche"
+      "All'esterno, a contatto con l'acqua, dove formano numerosi legami a idrogeno con le sue molecole",
+      "All'esterno, dove formano ponti salini con i gruppi carichi di lisina e arginina"
      ],
-     "c": 3,
+     "c": 0,
      "s": "I loro gruppi R sono catene di carbonio e idrogeno: si raccolgono all'interno, lontano dall'acqua, e stabilizzano la struttura terziaria con interazioni idrofobiche."
     },
     {
      "d": "Come si forma la tirosina?",
      "o": [
-      "Per decarbossilazione del triptofano, cioè con la perdita del gruppo carbossilico",
-      "Per deamminazione dell'alanina, cioè con la perdita del gruppo amminico",
       "Per fosforilazione della serina, cioè con l'aggiunta di un gruppo fosfato",
-      "Per idrossilazione della fenilalanina, cioè con l'aggiunta di un gruppo ossidrilico"
+      "Per idrossilazione della fenilalanina, cioè con l'aggiunta di un gruppo ossidrilico",
+      "Per decarbossilazione del triptofano, cioè con la perdita del gruppo carbossilico",
+      "Per deamminazione dell'alanina, cioè con la perdita del gruppo amminico"
      ],
-     "c": 3,
+     "c": 1,
      "s": "La tirosina deriva dalla fenilalanina idrossilata; se manca l'enzima che catalizza la reazione si sviluppa la fenilchetonuria."
     },
     {
      "d": "Quale neurotrasmettitore ha origine dal triptofano, citato a lezione anche a proposito del desiderio di cioccolato?",
      "o": [
-      "Il GABA",
+      "L'istamina",
       "La serotonina",
       "La dopamina",
-      "L'istamina"
+      "Il GABA"
      ],
      "c": 1,
      "s": "Dal triptofano deriva la serotonina, l'«ormone del buonumore»; il desiderio di cioccolato fondente negli stati depressi sarebbe legato al triptofano che contiene."
@@ -1104,34 +1126,23 @@
     {
      "d": "Quali amminoacidi presentano cariche positive nella catena laterale?",
      "o": [
-      "Serina, treonina e tirosina",
       "Aspartato, glutammato e cisteina",
       "Lisina, arginina e istidina",
+      "Serina, treonina e tirosina",
       "Valina, leucina e isoleucina"
      ],
-     "c": 2,
+     "c": 1,
      "s": "Lisina, arginina e istidina sono gli amminoacidi con gruppi R carichi positivamente, cioè basici."
-    },
-    {
-     "d": "Con quali amminoacidi interagiscono aspartato e glutammato grazie alla loro carica negativa?",
-     "o": [
-      "Con gli amminoacidi basici, carichi positivamente, come la lisina",
-      "Con gli amminoacidi aromatici e idrofobici, come la fenilalanina",
-      "Con gli amminoacidi alifatici e idrofobici, come la leucina",
-      "Con gli amminoacidi polari non carichi, come la serina"
-     ],
-     "c": 0,
-     "s": "Aspartato e glutammato sono carichi negativamente: interagiscono con gli amminoacidi basici, carichi positivamente, con interazioni elettrostatiche."
     },
     {
      "d": "[Da esame] In che cosa si trasforma l'alanina per eliminazione del gruppo amminico?",
      "o": [
       "In ossalacetato",
       "In α-chetoglutarato",
-      "In acido piruvico",
-      "In acido lattico"
+      "In acido lattico",
+      "In acido piruvico"
      ],
-     "c": 2,
+     "c": 3,
      "s": "Per eliminazione del gruppo amminico l'alanina, amminoacido apolare, diventa acido piruvico."
     },
     {
@@ -1148,21 +1159,21 @@
     {
      "d": "[Da esame] In che cosa si trasforma l'acido glutammico per eliminazione del gruppo amminico?",
      "o": [
+      "In ossalacetato",
       "In α-chetoglutarato",
       "In acido piruvico",
-      "In GABA",
-      "In ossalacetato"
+      "In GABA"
      ],
-     "c": 0,
+     "c": 1,
      "s": "Eliminando il gruppo amminico, l'acido glutammico diventa α-chetoglutarato; il GABA si forma invece per decarbossilazione."
     },
     {
      "d": "[Da esame] Che cosa hanno in comune ossalacetato e α-chetoglutarato, derivati da acido aspartico e acido glutammico?",
      "o": [
-      "Sono entrambi corpi chetonici come l'acetone",
+      "Sono entrambi eliminati dal fegato come urea",
       "Sono entrambi intermedi del ciclo di Krebs",
       "Sono entrambi neurotrasmettitori inibitori",
-      "Sono entrambi eliminati dal fegato come urea"
+      "Sono entrambi corpi chetonici come l'acetone"
      ],
      "c": 1,
      "s": "L'ossalacetato (dall'acido aspartico) e l'α-chetoglutarato (dall'acido glutammico) sono intermedi del ciclo di Krebs."
@@ -1170,21 +1181,21 @@
     {
      "d": "Quale ruolo svolgono rispettivamente le chinasi e le fosfatasi?",
      "o": [
-      "Le chinasi idrossilano la fenilalanina, mentre le fosfatasi la decarbossilano",
-      "Le chinasi rimuovono il gruppo fosfato, mentre le fosfatasi lo aggiungono",
+      "Le chinasi rimuovono il gruppo amminico, mentre le fosfatasi lo aggiungono",
       "Le chinasi aggiungono il gruppo fosfato, mentre le fosfatasi lo rimuovono",
-      "Le chinasi rimuovono il gruppo amminico, mentre le fosfatasi lo aggiungono"
+      "Le chinasi idrossilano la fenilalanina, mentre le fosfatasi la decarbossilano",
+      "Le chinasi rimuovono il gruppo fosfato, mentre le fosfatasi lo aggiungono"
      ],
-     "c": 2,
+     "c": 1,
      "s": "Le chinasi catalizzano la fosforilazione aggiungendo il gruppo fosfato; le fosfatasi lo rimuovono (defosforilazione)."
     },
     {
      "d": "Quali amminoacidi si definiscono essenziali?",
      "o": [
       "Quelli che devono essere assunti con la dieta, perché non sintetizzabili",
+      "Quelli che entrano nelle proteine perché sono codificati dal DNA",
       "Quelli che possono dare origine a glucosio tramite l'acido piruvico",
-      "Quelli che svolgono nel sistema nervoso la funzione di neurotrasmettitori",
-      "Quelli che entrano nelle proteine perché sono codificati dal DNA"
+      "Quelli che svolgono nel sistema nervoso la funzione di neurotrasmettitori"
      ],
      "c": 0,
      "s": "Sono essenziali gli amminoacidi che l'organismo non è in grado di sintetizzare e che quindi vanno assunti con la dieta."
@@ -1192,12 +1203,12 @@
     {
      "d": "Nella fenilchetonuria, quale conseguenza deriva dall'impossibilità di convertire la fenilalanina in tirosina?",
      "o": [
-      "La tirosina diventa un amminoacido essenziale",
       "La fenilalanina diventa un amminoacido non essenziale",
       "La tirosina diventa un amminoacido chetogenico",
-      "La fenilalanina diventa un neurotrasmettitore"
+      "La fenilalanina diventa un neurotrasmettitore",
+      "La tirosina diventa un amminoacido essenziale"
      ],
-     "c": 0,
+     "c": 3,
      "s": "Se la fenilalanina non può essere convertita, la tirosina non viene più sintetizzata e deve essere assunta con la dieta: diventa essenziale."
     },
     {
@@ -1205,41 +1216,41 @@
      "o": [
       "Alanina e glicina",
       "Leucina e isoleucina",
-      "Arginina e istidina",
-      "Serina e treonina"
+      "Serina e treonina",
+      "Arginina e istidina"
      ],
-     "c": 2,
+     "c": 3,
      "s": "L'essenzialità non è assoluta: in crescita, gravidanza o alcune patologie la sintesi di arginina e istidina non basta e diventano essenziali."
     },
     {
      "d": "Durante un lavoro muscolare intenso, quale destino ha l'alanina prodotta dal muscolo?",
      "o": [
-      "Viene trasformata nel muscolo in corpi chetonici come l'acetone",
       "Viene inviata al fegato e utilizzata per produrre glucosio",
+      "Viene trasformata nel muscolo in corpi chetonici come l'acetone",
       "Viene trasformata nel rene in urea ed eliminata con le urine",
       "Viene depositata nel muscolo dopo essersi legata alla mioglobina"
      ],
-     "c": 1,
+     "c": 0,
      "s": "Durante un lavoro intenso il muscolo produce, oltre all'acido lattico, alanina, che viene inviata al fegato per produrre glucosio."
     },
     {
      "d": "Quale tipo di amminoacido è solitamente chetogenico, cioè in grado di formare corpi chetonici?",
      "o": [
-      "Un amminoacido polare, come la serina",
       "Un amminoacido acido, come l'aspartato",
-      "Un amminoacido idrofobico, come la leucina",
-      "Un amminoacido basico, come la lisina"
+      "Un amminoacido basico, come la lisina",
+      "Un amminoacido polare, come la serina",
+      "Un amminoacido idrofobico, come la leucina"
      ],
-     "c": 2,
+     "c": 3,
      "s": "Gli amminoacidi chetogenici sono solitamente idrofobici, come la leucina."
     },
     {
      "d": "Quale ruolo svolge l'acido glutammico nel sistema nervoso centrale?",
      "o": [
-      "È il neurotrasmettitore inibitorio connesso con l'ansia, stimolato dalle benzodiazepine",
       "È una molecola che, prodotta per decarbossilazione, è coinvolta nelle reazioni allergiche",
+      "È un ormone che deriva dalla tirosina attraverso l'intermedio L-DOPA, come la dopamina",
       "È il neurotrasmettitore eccitatorio per eccellenza, implicato nel potenziamento della memoria",
-      "È un ormone che deriva dalla tirosina attraverso l'intermedio L-DOPA, come la dopamina"
+      "È il neurotrasmettitore inibitorio connesso con l'ansia, stimolato dalle benzodiazepine"
      ],
      "c": 2,
      "s": "L'acido glutammico è il neurotrasmettitore eccitatorio per eccellenza e nel sistema nervoso centrale è implicato nel potenziamento della memoria."
@@ -1247,12 +1258,12 @@
     {
      "d": "Come si forma il GABA e quale tipo di neurotrasmettitore è?",
      "o": [
-      "Per decarbossilazione dell'istidina; è un neurotrasmettitore inibitorio",
       "Per decarbossilazione dell'acido glutammico; è un neurotrasmettitore inibitorio",
       "Per idrossilazione della tirosina; è un neurotrasmettitore eccitatorio",
-      "Per decarbossilazione del triptofano; è un neurotrasmettitore eccitatorio"
+      "Per decarbossilazione del triptofano; è un neurotrasmettitore eccitatorio",
+      "Per decarbossilazione dell'istidina; è un neurotrasmettitore inibitorio"
      ],
-     "c": 1,
+     "c": 0,
      "s": "Il GABA (acido γ-amminobutirrico) si forma dall'acido glutammico per decarbossilazione ed è un neurotrasmettitore inibitorio."
     },
     {
@@ -1270,8 +1281,8 @@
      "d": "Qual è la sequenza corretta della via di sintesi delle catecolamine?",
      "o": [
       "Triptofano, tirosina, L-DOPA, noradrenalina, dopamina, adrenalina",
-      "Fenilalanina, tirosina, dopamina, L-DOPA, adrenalina, noradrenalina",
       "Tirosina, fenilalanina, L-DOPA, dopamina, adrenalina, noradrenalina",
+      "Fenilalanina, tirosina, dopamina, L-DOPA, adrenalina, noradrenalina",
       "Fenilalanina, tirosina, L-DOPA, dopamina, noradrenalina, adrenalina"
      ],
      "c": 3,
@@ -1280,20 +1291,20 @@
     {
      "d": "[Da esame] Quale elenco riassume correttamente le funzioni degli amminoacidi viste a lezione?",
      "o": [
-      "Formano le proteine, trasportano il gruppo amminico al fegato, hanno funzione energetica e sono mediatori chimici",
       "Formano le proteine, trasportano l'ossigeno nel sangue, depositano il ferro e formano la membrana biologica",
-      "Formano i lipidi, trasportano gli acidi grassi nel plasma, depositano il glucosio e catalizzano le reazioni",
-      "Formano gli acidi nucleici, trasportano il gruppo fosfato al fegato, depositano l'urea e sono ormoni steroidei"
+      "Formano gli acidi nucleici, trasportano il gruppo fosfato al fegato, depositano l'urea e sono ormoni steroidei",
+      "Formano le proteine, trasportano il gruppo amminico al fegato, hanno funzione energetica e sono mediatori chimici",
+      "Formano i lipidi, trasportano gli acidi grassi nel plasma, depositano il glucosio e catalizzano le reazioni"
      ],
-     "c": 0,
+     "c": 2,
      "s": "Gli amminoacidi formano le proteine, trasportano il gruppo amminico al fegato, hanno funzione energetica e sono mediatori chimici e primi messaggeri."
     },
     {
      "d": "[Da esame] Tra le funzioni degli amminoacidi, quale è indicata come funzione primaria?",
      "o": [
+      "La produzione di energia nel ciclo di Krebs",
       "Il trasporto del gruppo amminico al fegato",
       "La comunicazione chimica tra le cellule",
-      "La produzione di energia nel ciclo di Krebs",
       "La formazione delle proteine"
      ],
      "c": 3,
@@ -1303,19 +1314,19 @@
      "d": "[Da esame] Che cosa accade al gruppo amminico che gli amminoacidi trasportano al fegato?",
      "o": [
       "Legato all'albumina, viene depositato nei tessuti",
-      "Liberato come NH3, viene trasformato in urea",
+      "Liberato come NH3, viene trasformato in glucosio",
       "Legato al gruppo eme, viene ceduto ai muscoli",
-      "Liberato come NH3, viene trasformato in glucosio"
+      "Liberato come NH3, viene trasformato in urea"
      ],
-     "c": 1,
+     "c": 3,
      "s": "Il gruppo amminico si libera come NH3 e viene portato al fegato, dove è trasformato in urea ed eliminato."
     },
     {
      "d": "[Da esame] In che cosa consiste la funzione energetica degli amminoacidi?",
      "o": [
-      "Possono trasportare gli acidi grassi nel plasma fino ai tessuti che li consumano",
       "Possono depositare l'ossigeno nei muscoli e cederlo durante il lavoro intenso",
       "Possono formare ATP direttamente sul ribosoma durante la sintesi delle proteine",
+      "Possono trasportare gli acidi grassi nel plasma fino ai tessuti che li consumano",
       "Possono dare origine ad acido piruvico e glucosio ed entrare nel ciclo di Krebs"
      ],
      "c": 3,
@@ -1324,35 +1335,24 @@
     {
      "d": "[Da esame] Quali amminoacidi sono direttamente neurotrasmettitori, secondo il riepilogo delle loro funzioni?",
      "o": [
-      "Tirosina, triptofano e istidina",
       "Istidina e lisina",
       "Acido glutammico e glicina",
-      "Serotonina e dopamina"
+      "Serotonina e dopamina",
+      "Tirosina, triptofano e istidina"
      ],
-     "c": 2,
+     "c": 1,
      "s": "Acido glutammico e glicina sono direttamente neurotrasmettitori; serotonina e dopamina sono derivati di amminoacidi, non amminoacidi."
     },
     {
      "d": "[Da esame] In che modo gli amminoacidi partecipano alla comunicazione tra le cellule come mediatori chimici?",
      "o": [
-      "Formano le giunzioni tra le membrane di cellule adiacenti nei tessuti",
-      "Trasportano nel plasma gli ormoni steroidei fino alle cellule bersaglio",
       "Sono direttamente neurotrasmettitori oppure originano ormoni e neurotrasmettitori",
-      "Formano i recettori di membrana senza mai agire direttamente come messaggeri chimici"
+      "Formano i recettori di membrana senza mai agire direttamente come messaggeri chimici",
+      "Formano le giunzioni tra le membrane di cellule adiacenti nei tessuti",
+      "Trasportano nel plasma gli ormoni steroidei fino alle cellule bersaglio"
      ],
-     "c": 2,
+     "c": 0,
      "s": "Alcuni amminoacidi sono essi stessi neurotrasmettitori (acido glutammico, glicina), altri originano ormoni e neurotrasmettitori come serotonina, ormoni tiroidei e catecolamine."
-    },
-    {
-     "d": "Da quali componenti è formato l'aspartame?",
-     "o": [
-      "Da acido glutammico e tirosina, quest'ultima legata a un gruppo fosfato",
-      "Da glicina e alanina, quest'ultima legata a un gruppo metilico",
-      "Da acido aspartico e triptofano, quest'ultimo legato a un gruppo ossidrilico",
-      "Da acido aspartico e fenilalanina, quest'ultima legata a un gruppo metilico"
-     ],
-     "c": 3,
-     "s": "L'aspartame è formato da acido aspartico e fenilalanina, quest'ultima legata a un gruppo metilico (estere metilico)."
     },
     {
      "d": "Tra quali atomi si forma il legame peptidico?",
@@ -1641,12 +1641,23 @@
      "s": "La conformazione tesa è quella abituale e meno attiva; la rilassata ha meno legami e permette al substrato di entrare più facilmente."
     },
     {
+     "d": "Che cosa accade all'emoglobina nei polmoni, dove arriva l'ossigeno?",
+     "o": [
+      "Passa dallo stato teso allo stato rilassato e lega l'ossigeno",
+      "Passa dallo stato teso allo stato rilassato e cede l'ossigeno",
+      "Perde la struttura quaternaria e rilascia le quattro subunità",
+      "Passa dallo stato rilassato allo stato teso e cede l'ossigeno"
+     ],
+     "c": 0,
+     "s": "Nei polmoni l'emoglobina passa dallo stato teso a quello rilassato, più attivo, e lega l'ossigeno."
+    },
+    {
      "d": "Quali caratteristiche hanno le proteine fibrose?",
      "o": [
       "Sono insolubili, conferiscono resistenza e sono fatte in gran parte da un'unica struttura secondaria",
       "Sono solubili, legano un substrato e cambiano conformazione tra stato teso e rilassato",
-      "Sono insolubili, legano l'ossigeno tramite il gruppo eme e lo depositano nei muscoli scheletrici",
-      "Sono solubili, hanno una superficie idrofila e un interno idrofobico con catene ripiegate"
+      "Sono solubili, hanno una superficie idrofila e un interno idrofobico con catene ripiegate",
+      "Sono insolubili, legano l'ossigeno tramite il gruppo eme e lo depositano nei muscoli scheletrici"
      ],
      "c": 0,
      "s": "Le proteine fibrose conferiscono resistenza, sono costituite in gran parte da un'unica struttura secondaria e sono insolubili in acqua."
@@ -1654,43 +1665,43 @@
     {
      "d": "Perché le proteine globulari sono solubili in acqua?",
      "o": [
-      "Perché hanno una superficie idrofila e un interno idrofobico",
       "Perché le loro catene sono organizzate in fasci o in foglietti",
       "Perché sono fatte in gran parte da un'unica struttura secondaria",
+      "Perché hanno una superficie idrofila e un interno idrofobico",
       "Perché sono ricche di ponti disolfuro tra le cisteine esterne"
      ],
-     "c": 0,
+     "c": 2,
      "s": "Le globulari, con catene ripiegate in struttura terziaria e/o quaternaria, espongono una superficie idrofila e nascondono un interno idrofobico."
     },
     {
      "d": "Come aumenta la resistenza della cheratina, dato che una singola alfa-elica non è molto resistente?",
      "o": [
       "Molti foglietti beta si sovrappongono tra loro, formando strati morbidi e flessibili",
-      "Tre eliche sinistrorse si superavvolgono tra loro, formando filamenti con idrossiprolina",
       "Due alfa-eliche destrorse si superavvolgono tra loro, anch'esse con andamento destrorso",
+      "Tre eliche sinistrorse si superavvolgono tra loro, formando filamenti con idrossiprolina",
       "Quattro subunità si associano tra loro, passando dallo stato teso a quello rilassato"
      ],
-     "c": 2,
+     "c": 1,
      "s": "Due alfa-eliche destrorse si superavvolgono con andamento destrorso: con il superavvolgimento la cheratina passa a una struttura di tipo quaternario."
     },
     {
      "d": "Qual è la corretta sequenza di organizzazione della cheratina?",
      "o": [
-      "Microfibrilla, dimero, protofilamenti",
-      "Dimero, protofilamenti, microfibrilla",
       "Protofilamenti, dimero, microfibrilla",
-      "Dimero, microfibrilla, protofilamenti"
+      "Dimero, microfibrilla, protofilamenti",
+      "Dimero, protofilamenti, microfibrilla",
+      "Microfibrilla, dimero, protofilamenti"
      ],
-     "c": 1,
+     "c": 2,
      "s": "I due filamenti superavvolti formano un dimero; più dimeri formano i protofilamenti, e più protofilamenti la microfibrilla di cheratina."
     },
     {
      "d": "Da che cosa dipende, secondo la lezione, il fatto che un capello sia riccio o liscio?",
      "o": [
-      "Dai ponti disolfuro, la cui formazione è stabilita direttamente dalla sequenza del DNA",
       "Dall'idrossiprolina, la cui formazione dipende dalla quantità di vitamina C della dieta",
+      "Dai foglietti beta, la cui formazione è determinata dalla temperatura del cuoio capelluto",
       "Dai ponti disolfuro, la cui formazione è determinata dalla conformazione del bulbo pilifero",
-      "Dai foglietti beta, la cui formazione è determinata dalla temperatura del cuoio capelluto"
+      "Dai ponti disolfuro, la cui formazione è stabilita direttamente dalla sequenza del DNA"
      ],
      "c": 2,
      "s": "Il riccio dipende dai ponti disolfuro: non è il DNA a stabilirli, ma il bulbo pilifero, che avvicina le catene di cheratina e le loro cisteine."
@@ -1698,35 +1709,24 @@
     {
      "d": "In che cosa si differenzia la struttura del collagene da quella della cheratina?",
      "o": [
-      "Le catene sono ripiegate in forma globulare, con una superficie idrofila e un interno idrofobico",
-      "Le catene sono organizzate solo in foglietti beta sovrapposti, come nella fibroina della seta",
       "Le eliche superavvolte sono tre e la singola catena è un'elica sinistrorsa, non un'alfa-elica",
-      "Le eliche superavvolte sono due e la singola catena è un'alfa-elica destrorsa, come nei capelli"
+      "Le eliche superavvolte sono due e la singola catena è un'alfa-elica destrorsa, come nei capelli",
+      "Le catene sono organizzate solo in foglietti beta sovrapposti, come nella fibroina della seta",
+      "Le catene sono ripiegate in forma globulare, con una superficie idrofila e un interno idrofobico"
      ],
-     "c": 2,
+     "c": 0,
      "s": "Nel collagene si superavvolgono tre eliche, e la singola catena non è un'alfa-elica ma un'elica sinistrorsa."
     },
     {
      "d": "Perché lo scorbuto provoca sanguinamenti e facilità a formare ematomi?",
      "o": [
-      "Perché senza vitamina C la prolil-idrossilasi non funziona e il collagene di gengive e vasi è debole",
       "Perché senza vitamina D il calcio non si deposita nelle ossa e i vasi si rompono facilmente",
+      "Perché senza vitamina C la prolil-idrossilasi non funziona e il collagene di gengive e vasi è debole",
       "Perché un difetto genetico altera la sintesi del collagene e rende fragili le ossa e le sclere",
       "Perché un eccesso di ponti disolfuro rende la cheratina della pelle dura e soggetta a desquamazione"
      ],
-     "c": 0,
-     "s": "Nello scorbuto manca la vitamina C: la prolil-idrossilasi non funziona e il collagene, presente in gengive, denti e vasi, è debole."
-    },
-    {
-     "d": "Perché lo scorbuto non va confuso con il rachitismo?",
-     "o": [
-      "Perché il rachitismo dipende da un deficit di vitamina C che altera la sintesi della cheratina della pelle, senza riguardare le ossa",
-      "Perché il rachitismo dipende da un deficit di vitamina D che altera il deposito di calcio nelle ossa, senza riguardare il collagene",
-      "Perché il rachitismo è una malattia genetica del collagene che causa sclere bluastre, sordità e fratture",
-      "Perché il rachitismo dipende da un eccesso di ponti disolfuro nella cheratina della pelle, con desquamazione"
-     ],
      "c": 1,
-     "s": "Il rachitismo è dovuto a un deficit di vitamina D, che compromette il deposito di calcio nelle ossa e non riguarda il collagene."
+     "s": "Nello scorbuto manca la vitamina C: la prolil-idrossilasi non funziona e il collagene, presente in gengive, denti e vasi, è debole."
     },
     {
      "d": "[Da esame] Che cos'è l'osteogenesi imperfetta?",
