@@ -3,6 +3,892 @@
  "nome": "Biochimica",
  "lezioni": [
   {
+   "n": 1,
+   "titolo": "Introduzione alla biochimica e richiami di chimica generale",
+   "domande": [
+    {
+     "d": "Secondo la definizione data a lezione, di che cosa si occupa la biochimica?",
+     "o": [
+      "Dei soli processi di fermentazione operati da batteri e lieviti nella produzione degli alimenti",
+      "Della sola struttura degli atomi e della loro disposizione nella tavola periodica degli elementi",
+      "Delle molecole degli organismi viventi e delle reazioni chimiche che avvengono al loro interno",
+      "Delle sole malattie genetiche e degli esami di laboratorio con cui il medico le diagnostica"
+     ],
+     "c": 2,
+     "s": "La biochimica studia le molecole degli organismi viventi e le reazioni chimiche che vi avvengono; struttura atomica, malattie e fermentazione sono solo alcuni dei temi che la riguardano."
+    },
+    {
+     "d": "Perché sensazioni come l'innamoramento, il fastidio o la percezione di odori e sapori vengono considerate fenomeni biochimici?",
+     "o": [
+      "Perché sono reazioni dell'organismo avviate da stimoli che attivano i nostri recettori",
+      "Perché dipendono esclusivamente dalla quantità di ATP immagazzinata nel tessuto muscolare",
+      "Perché sono provocate dalla fermentazione degli zuccheri a opera dei batteri intestinali",
+      "Perché derivano soltanto dalla trasmissione nervosa, senza alcuna reazione chimica nelle cellule"
+     ],
+     "c": 0,
+     "s": "Ogni sensazione, emozione o percezione nasce da reazioni biochimiche dell'organismo, avviate da stimoli che attivano i recettori."
+    },
+    {
+     "d": "Per quale motivo la cellula viene definita un sistema semi-aperto?",
+     "o": [
+      "Perché resta completamente isolata dall'ambiente esterno e non scambia materia né segnali",
+      "Perché scambia liberamente con l'esterno qualunque sostanza, senza alcun tipo di selezione",
+      "Perché comunica con l'esterno soltanto quando si divide, aprendo temporaneamente la membrana",
+      "Perché è isolata, ma comunica con l'esterno attraverso una membrana semipermeabile"
+     ],
+     "c": 3,
+     "s": "La cellula è isolata dall'ambiente, ma comunica con l'esterno tramite la membrana semipermeabile: per questo è un sistema semi-aperto."
+    },
+    {
+     "d": "Nella descrizione della cellula come sistema semi-aperto, che cosa fa la cellula in risposta ai segnali percepiti dai recettori di membrana?",
+     "o": [
+      "Sintetizza in modo autonomo tutti gli amminoacidi, senza ricavarli dalle proteine della dieta",
+      "Espelle l'ossigeno e assorbe anidride carbonica per produrre nuove proteine di membrana",
+      "Assorbe sostanze da cui ricavare energia ed elimina gli scarti, come nella respirazione",
+      "Blocca ogni scambio con l'esterno finché il segnale non viene completamente rimosso"
+     ],
+     "c": 2,
+     "s": "In risposta ai segnali la cellula assorbe sostanze per ricavarne energia ed elimina gli scarti: nella respirazione assorbe ossigeno ed espelle CO2."
+    },
+    {
+     "d": "Quali molecole, tra quelle citate a lezione, entrano nella cellula con meccanismi come il trasporto per diffusione?",
+     "o": [
+      "Proteine intere della dieta, DNA e trigliceridi",
+      "Glucosio, acqua, acidi grassi e amminoacidi",
+      "Solo glucosio e ossigeno, ma non acqua né lipidi",
+      "Ammoniaca, anidride carbonica e acido urico"
+     ],
+     "c": 1,
+     "s": "Per diffusione entrano il glucosio (energia), l'acqua (citoplasma acquoso), gli acidi grassi e gli amminoacidi."
+    },
+    {
+     "d": "Da dove ricava la cellula gli amminoacidi con cui costruisce le proprie proteine?",
+     "o": [
+      "Dai trigliceridi di riserva, che vengono convertiti in amminoacidi in caso di necessità",
+      "Dall'anidride carbonica assorbita con la respirazione, unita all'acqua del citoplasma",
+      "Dall'amido della pasta, che viene trasformato direttamente in amminoacidi nel citoplasma",
+      "Dalle proteine introdotte con la dieta, che vengono scomposte nei loro amminoacidi"
+     ],
+     "c": 3,
+     "s": "Gli amminoacidi derivano dalle proteine della dieta, che la cellula scompone per costruire le proprie."
+    },
+    {
+     "d": "Su che cosa si basano processi pratici come la panificazione e la produzione di vino, birra e formaggi?",
+     "o": [
+      "Sulla sola cottura degli alimenti ad alte temperature",
+      "Sulla formazione di legami ionici tra sodio e cloro",
+      "Sull'aggiunta di vitamine come coenzimi negli impasti",
+      "Sull'attività enzimatica di batteri e lieviti"
+     ],
+     "c": 3,
+     "s": "La biochimica ha valenza pratica: panificazione, vino, birra e formaggi si basano sull'attività enzimatica di batteri e lieviti."
+    },
+    {
+     "d": "Come viene definita a lezione la fermentazione e quali prodotti si ottengono dalla degradazione del glucosio?",
+     "o": [
+      "È la catena respiratoria e produce trigliceridi e lattato",
+      "È la glicolisi aerobica e produce acqua, ATP e acido urico",
+      "È il ciclo di Krebs e produce piruvato, ossigeno e acqua",
+      "È la glicolisi anaerobica e produce anidride carbonica e alcol"
+     ],
+     "c": 3,
+     "s": "La fermentazione è la glicolisi anaerobica: il glucosio viene degradato in anidride carbonica e alcol."
+    },
+    {
+     "d": "Quale contributo viene attribuito a Louis Pasteur nello studio della fermentazione?",
+     "o": [
+      "Ha dimostrato che nel lievito sono gli enzimi i veri catalizzatori delle reazioni",
+      "Ha individuato nell'ATP la moneta energetica utilizzata da tutte le cellule",
+      "Ha scoperto che, in ogni reazione, la massa dei reagenti è sempre uguale a quella dei prodotti",
+      "Ha descritto per primo la sostituzione amminoacidica dell'anemia falciforme"
+     ],
+     "c": 0,
+     "s": "Pasteur evidenziò per primo gli enzimi nel lievito, dimostrando che sono i veri catalizzatori; la conservazione della massa è invece la legge di Lavoisier."
+    },
+    {
+     "d": "Che cos'è il metabolismo e quale molecola ne rappresenta la moneta energetica?",
+     "o": [
+      "È la sola digestione degli alimenti nell'intestino; la moneta energetica è il glucosio libero",
+      "È il passaggio dell'informazione dal DNA all'RNA; la moneta energetica è l'acido piruvico",
+      "È l'insieme dei legami deboli tra macromolecole; la moneta energetica è la vitamina B",
+      "È l'insieme delle trasformazioni chimiche che producono energia; la moneta energetica è l'ATP"
+     ],
+     "c": 3,
+     "s": "Il metabolismo è l'insieme delle trasformazioni chimiche che producono energia e la sua moneta energetica è l'ATP: è per produrlo che elaboriamo il cibo."
+    },
+    {
+     "d": "Dal punto di vista chimico, a quale classe di molecole appartiene l'ATP (adenosina trifosfato)?",
+     "o": [
+      "È una proteina plasmatica sintetizzata dal fegato",
+      "È un amminoacido essenziale contenente un gruppo tiolico",
+      "È un nucleotide trifosfato, cioè con tre gruppi fosfato",
+      "È un acido grasso saturo con una lunga catena apolare"
+     ],
+     "c": 2,
+     "s": "L'ATP (adenosina trifosfato) è un nucleotide trifosfato; il gruppo fosfato è infatti tipico dei nucleotidi."
+    },
+    {
+     "d": "Per quali tipi di lavoro cellulare viene utilizzata l'energia dell'ATP?",
+     "o": [
+      "Per la diffusione dell'acqua e del glucosio, che senza ATP non potrebbero mai entrare nella cellula",
+      "Per attivare molecole, per il lavoro meccanico (contrazione muscolare) e per quello chimico e osmotico",
+      "Solo per riscaldare l'organismo, liberando calore come avviene nella combustione del metano",
+      "Solo per la sintesi del DNA e per la duplicazione dei cromosomi durante la divisione cellulare"
+     ],
+     "c": 1,
+     "s": "L'ATP serve ad attivare molecole, al lavoro meccanico (contrazione muscolare) e al lavoro chimico e osmotico (pompe di membrana)."
+    },
+    {
+     "d": "Che cosa accade ai carboidrati introdotti con l'alimentazione in eccesso rispetto al fabbisogno?",
+     "o": [
+      "Vengono convertiti in vitamine del gruppo B utilizzate come coenzimi",
+      "Vengono immagazzinati come trigliceridi, con eliminazione di scarti come la CO2",
+      "Vengono eliminati interamente con le urine senza subire alcuna trasformazione",
+      "Vengono trasformati in proteine plasmatiche come l'albumina dal fegato"
+     ],
+     "c": 1,
+     "s": "L'amido della pasta è in parte usato per produrre ATP, mentre i carboidrati in eccesso vengono immagazzinati come trigliceridi, eliminando scarti come la CO2."
+    },
+    {
+     "d": "Oltre ai nutrienti, che cosa introduciamo con il cibo secondo quanto detto a lezione?",
+     "o": [
+      "Esclusivamente ATP già pronto, che viene assorbito dall'intestino senza alcuna trasformazione",
+      "Enzimi già attivi del lievito, che sostituiscono in modo definitivo quelli prodotti dalle nostre cellule",
+      "Composti tossici come inquinanti, pesticidi e profumi, che vengono anch'essi scomposti e trasformati",
+      "Soltanto acqua e sali minerali, perché tutte le altre sostanze vengono eliminate con le feci"
+     ],
+     "c": 2,
+     "s": "Con il cibo introduciamo nutrienti e composti tossici (inquinanti, pesticidi, profumi), che il sistema digerente scompone in frammenti poi assorbiti e trasformati."
+    },
+    {
+     "d": "Che cosa accade agli atomi durante una reazione chimica in cui i reagenti A + B danno i prodotti C + D?",
+     "o": [
+      "Gli atomi dei reagenti vengono distrutti e sostituiti da atomi completamente nuovi",
+      "Gli atomi perdono i neutroni del nucleo e si trasformano negli isotopi dei prodotti",
+      "Gli atomi restano legati come prima e cambia soltanto il loro stato fisico",
+      "Gli atomi vengono riordinati: si rompono i legami iniziali e se ne formano di nuovi"
+     ],
+     "c": 3,
+     "s": "Le reazioni chimiche riordinano gli atomi: si rompono i legami dei reagenti e si formano nuovi legami nei prodotti."
+    },
+    {
+     "d": "Che cosa afferma la legge di Lavoisier a proposito di una reazione chimica?",
+     "o": [
+      "Che la massa dei prodotti è sempre maggiore di quella dei reagenti, per l'energia liberata",
+      "Che la materia non si crea e non si distrugge, quindi la massa di reagenti e prodotti è uguale",
+      "Che solo gli enzimi possono rompere i legami primari, perché richiedono troppa energia",
+      "Che gli elementi dello stesso gruppo hanno proprietà simili, avendo uguali elettroni di valenza"
+     ],
+     "c": 1,
+     "s": "Per la legge di Lavoisier la materia non si crea e non si distrugge: la massa dei reagenti è sempre uguale a quella dei prodotti."
+    },
+    {
+     "d": "Quale esempio di specializzazione cellulare viene riportato a lezione a proposito del fegato?",
+     "o": [
+      "Il fegato coordina i fabbisogni degli altri distretti, come muscoli e sistema nervoso centrale",
+      "Il fegato secerne gli enzimi digestivi che raggiungono l'intestino attraverso il muco",
+      "Il fegato produce l'insulina necessaria a regolare la glicemia, al posto delle cellule beta",
+      "Il fegato è l'unico organo che utilizza ATP, mentre gli altri tessuti usano solo glucosio"
+     ],
+     "c": 0,
+     "s": "Ogni cellula è specializzata: il fegato coordina i fabbisogni degli altri distretti, come muscoli e sistema nervoso centrale."
+    },
+    {
+     "d": "In che modo la biochimica aiuta a spiegare le patologie in medicina?",
+     "o": [
+      "Mostra che le malattie nascono solo dalla rottura dei legami deboli dell'acqua corporea",
+      "Mostra che le malattie dipendono solo da agenti esterni, mai da alterazioni dell'organismo",
+      "Mostra che alterazioni spesso genetiche compromettono sintesi o degradazione delle proteine",
+      "Mostra che tutte le malattie derivano da una carenza di ATP nel sistema nervoso centrale"
+     ],
+     "c": 2,
+     "s": "In medicina la biochimica spiega le patologie: alterazioni spesso genetiche compromettono la sintesi o la degradazione delle proteine e alterano i processi normali."
+    },
+    {
+     "d": "Perché un'alterazione del DNA si riflette sulla struttura e sulla funzione delle proteine?",
+     "o": [
+      "Perché il DNA trasporta nel sangue le proteine plasmatiche prodotte dal fegato",
+      "Perché l'informazione genetica passa dal DNA all'RNA fino alla sintesi delle proteine",
+      "Perché il DNA fornisce l'ATP necessario a mantenere la struttura tridimensionale delle proteine",
+      "Perché le proteine sono formate direttamente da molecole di DNA unite con legami ionici"
+     ],
+     "c": 1,
+     "s": "L'informazione genetica passa dal DNA all'RNA fino alla sintesi delle proteine, responsabili di quasi tutte le funzioni: ogni alterazione del DNA si riflette quindi sulle proteine."
+    },
+    {
+     "d": "Quale alterazione molecolare è alla base dell'anemia falciforme, secondo quanto spiegato a lezione?",
+     "o": [
+      "La formazione di autoanticorpi contro le cellule beta del pancreas, con azzeramento dell'insulina",
+      "La mancanza dell'enzima fenilalanina idrossilasi, con accumulo di fenilalanina nel sangue",
+      "L'alterazione del trasportatore di membrana per il cloro, con secrezioni dense e disidratate",
+      "La sostituzione di un solo amminoacido dell'emoglobina: l'acido glutammico con la valina"
+     ],
+     "c": 3,
+     "s": "Nell'anemia falciforme la sostituzione di un solo amminoacido (acido glutammico con valina) altera l'emoglobina e compromette i globuli rossi."
+    },
+    {
+     "d": "Perché anche i tumori vengono considerati malattie con una base genetica?",
+     "o": [
+      "Perché derivano da una carenza alimentare di amminoacidi essenziali di origine animale",
+      "Perché sono causati da autoanticorpi che distruggono la guaina mielinica dei nervi",
+      "Perché le mutazioni deregolano la proliferazione e la morte cellulare programmata",
+      "Perché dipendono da un'esotossina batterica che altera interi distretti dell'organismo"
+     ],
+     "c": 2,
+     "s": "Anche i tumori hanno base genetica: le mutazioni deregolano proliferazione e morte cellulare programmata."
+    },
+    {
+     "d": "Quali conseguenze può avere l'alterazione del metabolismo degli acidi grassi e del colesterolo?",
+     "o": [
+      "Può causare lo scorbuto e il rachitismo nei bambini",
+      "Può causare aterosclerosi e portare all'obesità",
+      "Può causare l'anemia falciforme e la pertosse",
+      "Può causare la fibrosi cistica e l'infertilità"
+     ],
+     "c": 1,
+     "s": "I lipidi sono fatti soprattutto di acidi grassi: l'alterazione del loro metabolismo e del colesterolo causa aterosclerosi e può portare all'obesità."
+    },
+    {
+     "d": "Come si sviluppa il diabete di tipo 2 secondo il meccanismo descritto a lezione?",
+     "o": [
+      "La mancanza di un trasportatore per il cloro impedisce al pancreas di secernere l'insulina",
+      "Molti carboidrati a rapido assorbimento stimolano di continuo l'insulina e le cellule beta si esauriscono",
+      "Dopo un grande intervento chirurgico compare un'insulino-resistenza solo transitoria",
+      "Autoanticorpi distruggono le cellule beta del pancreas fin dalla nascita, azzerando del tutto la produzione di insulina"
+     ],
+     "c": 1,
+     "s": "Nel tipo 2 l'eccesso di carboidrati a rapido assorbimento stimola continuamente l'insulina finché le cellule beta si esauriscono; negli obesi si crea insulino-resistenza."
+    },
+    {
+     "d": "Che cosa caratterizza la forma di diabete dell'anziano descritta a lezione?",
+     "o": [
+      "Un esaurimento definitivo delle cellule beta dovuto alla mancanza di vitamina D nella dieta",
+      "Un'insulino-resistenza transitoria che compare dopo grandi interventi chirurgici o allettamento",
+      "Un accumulo tossico di fenilalanina che blocca la produzione di insulina nel pancreas",
+      "Una distruzione autoimmune delle cellule beta che insorge dalla nascita o in età giovanile"
+     ],
+     "c": 1,
+     "s": "Nell'anziano, dopo grandi interventi chirurgici o allettamento, compare un'insulino-resistenza transitoria."
+    },
+    {
+     "d": "Quale meccanismo è alla base del diabete di tipo 1?",
+     "o": [
+      "Un'insulino-resistenza temporanea che compare dopo un lungo periodo di allettamento o di immobilità",
+      "Un'alimentazione ricca di carboidrati a rapido assorbimento che esaurisce progressivamente le cellule beta",
+      "Una forma autoimmune: in soggetti predisposti si formano autoanticorpi contro le cellule beta, che muoiono",
+      "Una mutazione dei recettori delle lipoproteine che impedisce al pancreas di produrre l'insulina"
+     ],
+     "c": 2,
+     "s": "Il tipo 1 è autoimmune: insorge dalla nascita o in età giovanile, si formano autoanticorpi contro le cellule beta, che muoiono, e l'insulina si azzera."
+    },
+    {
+     "d": "Che cosa accomuna la sclerosi multipla al diabete di tipo 1 e quale struttura viene danneggiata?",
+     "o": [
+      "Entrambe sono carenze proteiche; viene danneggiata la parete dei vasi sanguigni",
+      "Entrambe sono autoimmuni con base genetica; viene danneggiata la guaina mielinica",
+      "Entrambe derivano da tossine batteriche; viene danneggiata la mucosa dell'intestino",
+      "Entrambe derivano da un deficit di vitamine; viene danneggiato il collagene delle ossa"
+     ],
+     "c": 1,
+     "s": "Anche la sclerosi multipla è autoimmune con base genetica: viene danneggiata la guaina mielinica e si altera la trasmissione nervosa."
+    },
+    {
+     "d": "Qual è la funzione principale delle vitamine nelle reazioni metaboliche?",
+     "o": [
+      "Fare da coenzimi, cioè affiancare gli enzimi nelle reazioni metaboliche",
+      "Fornire direttamente energia all'organismo al posto dell'ATP prodotto dal cibo",
+      "Trasportare il colesterolo nel sangue come fanno le lipoproteine plasmatiche",
+      "Costituire la struttura delle membrane cellulari insieme agli acidi grassi"
+     ],
+     "c": 0,
+     "s": "Le vitamine sono micronutrienti essenziali per l'omeostasi e la loro funzione principale è fare da coenzimi, affiancando gli enzimi."
+    },
+    {
+     "d": "Quale ruolo svolge la vitamina D e quale malattia causa la sua carenza nei bambini?",
+     "o": [
+      "Favorisce la coagulazione del sangue come coenzima; la carenza causa emorragie gravi",
+      "Favorisce l'assorbimento intestinale di calcio e fosfato; la carenza causa il rachitismo",
+      "Favorisce la sintesi del collagene ed è antiossidante; la carenza causa lo scorbuto",
+      "Favorisce la trasmissione nervosa proteggendo la mielina; la carenza causa la sclerosi multipla"
+     ],
+     "c": 1,
+     "s": "La vitamina D favorisce l'assorbimento intestinale di calcio e fosfato per la calcificazione ossea; la carenza nei bambini causa rachitismo. La sintesi del collagene riguarda invece la vitamina C."
+    },
+    {
+     "d": "Quali funzioni vengono attribuite alla vitamina C e quale malattia, tipica dei marinai, ne deriva in caso di carenza?",
+     "o": [
+      "È coenzima degli enzimi della coagulazione e dà cariche negative alle proteine; la carenza causa emorragie",
+      "Favorisce l'assorbimento di calcio e fosfato e la calcificazione ossea; la carenza causa il rachitismo",
+      "È coenzima di moltissime reazioni e serve al sistema nervoso; la carenza causa la sclerosi multipla",
+      "È antiossidante, sostiene il sistema immunitario ed è coenzima per il collagene; la carenza causa lo scorbuto"
+     ],
+     "c": 3,
+     "s": "La vitamina C è antiossidante contro lo stress ossidativo, sostiene il sistema immunitario ed è coenzima per la sintesi del collagene; la sua carenza causa lo scorbuto, ormai debellato."
+    },
+    {
+     "d": "In che modo la vitamina K contribuisce alla coagulazione del sangue?",
+     "o": [
+      "È coenzima degli enzimi che aggiungono residui di acido carbossilico alle proteine, dando cariche negative",
+      "Favorisce l'assorbimento intestinale del calcio, indispensabile alla calcificazione delle ossa nei bambini",
+      "Protegge le piastrine dallo stress ossidativo, comportandosi come un potente antiossidante",
+      "Stimola il fegato a produrre albumina, che trattiene i liquidi all'interno dei vasi sanguigni"
+     ],
+     "c": 0,
+     "s": "La vitamina K è coenzima degli enzimi che aggiungono residui di acido carbossilico alle proteine, conferendo le cariche negative utili alle cascate della coagulazione."
+    },
+    {
+     "d": "Quale ruolo viene attribuito alle vitamine del gruppo B?",
+     "o": [
+      "Sono proteine plasmatiche che generano la pressione oncotica nei vasi",
+      "Servono esclusivamente alla calcificazione delle ossa durante l'infanzia",
+      "Sono i principali antiossidanti e la loro carenza provoca lo scorbuto",
+      "Sono coenzimi in moltissime reazioni metaboliche e servono al sistema nervoso"
+     ],
+     "c": 3,
+     "s": "Le vitamine del gruppo B sono coenzimi in moltissime reazioni metaboliche e servono al sistema nervoso."
+    },
+    {
+     "d": "Nel confronto tra diete vegetariana, vegana e onnivora, quale viene indicato come punto chiave?",
+     "o": [
+      "La quantità di amido, che deve essere sempre superiore a quella di tutti gli altri nutrienti",
+      "Il contenuto di vitamina K, che si trova esclusivamente negli alimenti di origine vegetale",
+      "Gli amminoacidi essenziali, che sono abbondanti soprattutto nelle proteine di origine animale",
+      "La quantità di acqua, che deve corrispondere al 70% del peso degli alimenti consumati"
+     ],
+     "c": 2,
+     "s": "Nel confronto tra le diete il punto chiave sono gli amminoacidi essenziali, abbondanti nelle proteine animali."
+    },
+    {
+     "d": "Che cos'è il Kwashiorkor e dove è tipicamente diffuso?",
+     "o": [
+      "Un'infezione intestinale da esotossina batterica, diffusa nelle zone con acqua non potabile",
+      "Una malattia genetica dovuta alla mancanza di un enzima epatico, diagnosticata con lo screening neonatale al tallone",
+      "Una grave carenza da deficit di proteine alimentari, tipica delle zone rurali dei paesi in via di sviluppo",
+      "Una carenza di vitamina C, tipica dei marinai che affrontavano lunghi viaggi senza frutta fresca"
+     ],
+     "c": 2,
+     "s": "Il Kwashiorkor («malattia del secondo genito») è una grave carenza da deficit di proteine alimentari, tipica delle zone rurali dei paesi in via di sviluppo, come l'Africa subsahariana."
+    },
+    {
+     "d": "Perché il Kwashiorkor viene chiamato «malattia del secondo genito»?",
+     "o": [
+      "Perché alla nascita del secondo figlio la madre smette di allattare il primogenito",
+      "Perché si manifesta solo dopo il secondo anno di vita, quando termina lo svezzamento",
+      "Perché colpisce soltanto il secondo figlio, che eredita la mutazione genetica dalla madre",
+      "Perché il secondo figlio riceve un latte materno privo di proteine e di zuccheri"
+     ],
+     "c": 0,
+     "s": "Alla nascita del secondo figlio la madre smette di allattare il primogenito, che passa a una dieta di cereali e semi senza proteine animali."
+    },
+    {
+     "d": "Nel Kwashiorkor, quale conseguenza ha sul fegato la mancanza di amminoacidi essenziali nella nuova dieta?",
+     "o": [
+      "Il fegato accumula fenilalanina e non riesce più a produrre tirosina",
+      "Il fegato produce un eccesso di colesterolo che forma placche nelle arterie",
+      "Il fegato smette di sintetizzare le proteine plasmatiche, come l'albumina",
+      "Il fegato trasforma tutti i carboidrati in trigliceridi di riserva"
+     ],
+     "c": 2,
+     "s": "Senza amminoacidi essenziali il fegato non sintetizza più le proteine plasmatiche, come l'albumina."
+    },
+    {
+     "d": "Che cos'è la pressione oncotica e quale funzione svolge?",
+     "o": [
+      "È la pressione osmotica colloidale delle proteine plasmatiche, che trattiene i liquidi nei vasi",
+      "È la pressione con cui il muco denso ostruisce i dotti del pancreas e dei polmoni nella fibrosi cistica",
+      "È la pressione con cui il cuore spinge il sangue all'interno delle arterie elastiche",
+      "È la pressione che le placche aterosclerotiche esercitano sulla parete dei vasi"
+     ],
+     "c": 0,
+     "s": "Le proteine plasmatiche creano la pressione oncotica (osmotica colloidale), che distribuisce l'acqua tra vasi e interstizi trattenendo i liquidi nei vasi."
+    },
+    {
+     "d": "Attraverso quale sequenza di eventi si forma il tipico «pancino gonfio» dei bambini con Kwashiorkor?",
+     "o": [
+      "Calano le proteine plasmatiche e la pressione oncotica, l'acqua esce dai vasi e si forma un edema",
+      "Si accumulano trigliceridi nell'addome a causa dell'eccesso di carboidrati nella dieta di cereali",
+      "Aumenta la sintesi di albumina, il sangue diventa più denso e l'intestino si riempie di gas",
+      "Il muco diventa denso, blocca gli enzimi digestivi e il cibo non digerito ristagna nell'intestino"
+     ],
+     "c": 0,
+     "s": "Crolla la sintesi epatica delle proteine plasmatiche, la pressione oncotica si riduce, l'acqua migra negli interstizi e si forma l'edema, cioè il «pancino gonfio»."
+    },
+    {
+     "d": "In quale altra situazione, secondo la lezione, i liquidi escono dai vasi con un meccanismo analogo a quello del Kwashiorkor?",
+     "o": [
+      "Nella fenilchetonuria, dove manca la tirosina nel sangue",
+      "Nel diabete di tipo 1, dove l'insulina si azzera del tutto",
+      "Nel rachitismo, dove le ossa non vengono calcificate",
+      "Nei traumi, dove la rottura dei vasi fa uscire i liquidi"
+     ],
+     "c": 3,
+     "s": "Un meccanismo analogo si ha nei traumi, dove la rottura dei vasi fa uscire i liquidi."
+    },
+    {
+     "d": "Che cosa accade alle arterie nell'aterosclerosi e a quale alterazione metabolica è dovuta?",
+     "o": [
+      "Diventano più elastiche per un eccesso di proteine plasmatiche come l'albumina",
+      "Perdono elasticità e si induriscono per un'alterazione del metabolismo del colesterolo",
+      "Si dilatano e lasciano uscire liquidi per un calo della pressione oncotica del sangue",
+      "Si ostruiscono per un muco denso dovuto all'alterazione del trasportatore del cloro"
+     ],
+     "c": 1,
+     "s": "Nell'aterosclerosi le arterie perdono elasticità e si induriscono per un'alterazione del metabolismo del colesterolo."
+    },
+    {
+     "d": "Quale esempio di base genetica dell'aterosclerosi viene citato a lezione?",
+     "o": [
+      "Le mutazioni dei recettori delle lipoproteine, i «contenitori» del colesterolo nel sangue",
+      "Le mutazioni del gene CFTR, che codifica il trasportatore di membrana per il cloro",
+      "La sostituzione dell'acido glutammico con la valina nella catena dell'emoglobina",
+      "La mancanza dell'enzima che trasforma la fenilalanina in tirosina nelle cellule del fegato"
+     ],
+     "c": 0,
+     "s": "L'aterosclerosi ha una base genetica, come le mutazioni dei recettori delle lipoproteine, i «contenitori» del colesterolo nel sangue."
+    },
+    {
+     "d": "In che cosa consiste la base comportamentale dell'aterosclerosi, riassunta nella frase «noi siamo ciò che mangiamo»?",
+     "o": [
+      "Un maggiore introito alimentare o una maggiore sintesi endogena di colesterolo portano a più placche",
+      "Un eccesso di vitamina K nella dieta favorisce la coagulazione e quindi la chiusura progressiva delle arterie",
+      "Una dieta povera di proteine animali impedisce al fegato di sintetizzare le lipoproteine",
+      "Un'alimentazione ricca di cereali e semi riduce la pressione oncotica e indurisce le arterie"
+     ],
+     "c": 0,
+     "s": "Più introito alimentare o sintesi endogena di colesterolo significano più placche aterosclerotiche: ogni sostanza ha effetti precisi, guidati dalla chimica."
+    },
+    {
+     "d": "Quale reazione catalizza la fenilalanina idrossilasi, l'enzima coinvolto nella fenilchetonuria?",
+     "o": [
+      "Converte la fenilalanina in dopamina e ormoni tiroidei",
+      "Trasforma il piruvato in acido fenilpiruvico nei neuroni",
+      "Aggiunge un –OH alla fenilalanina e la trasforma in tirosina",
+      "Toglie un –OH alla tirosina e la trasforma in fenilalanina"
+     ],
+     "c": 2,
+     "s": "La fenilalanina idrossilasi aggiunge un –OH alla fenilalanina e la trasforma in tirosina."
+    },
+    {
+     "d": "Perché la fenilalanina è un amminoacido essenziale, mentre la tirosina è considerata non essenziale?",
+     "o": [
+      "Perché la fenilalanina è usata per l'ATP, mentre la tirosina non ha alcuna funzione",
+      "Perché la fenilalanina contiene un gruppo fosfato, mentre la tirosina ne è priva",
+      "Perché la fenilalanina viene prodotta dal fegato, mentre la tirosina arriva solo con la dieta",
+      "Perché la fenilalanina deve arrivare con la dieta, mentre la tirosina deriva dalla fenilalanina"
+     ],
+     "c": 3,
+     "s": "La fenilalanina è essenziale e arriva con la dieta; la tirosina è non essenziale perché l'organismo la ricava dalla fenilalanina."
+    },
+    {
+     "d": "Per la sintesi di quali molecole serve la tirosina, secondo quanto spiegato a lezione?",
+     "o": [
+      "Per la guaina mielinica dei nervi e per il collagene del tessuto connettivo",
+      "Per i trigliceridi di riserva e per le lipoproteine che trasportano il colesterolo",
+      "Per le catecolamine (dopamina, adrenalina, noradrenalina) e gli ormoni tiroidei",
+      "Per l'insulina prodotta dalle cellule beta e per l'albumina prodotta dal fegato"
+     ],
+     "c": 2,
+     "s": "La tirosina serve per la sintesi delle catecolamine (dopamina, adrenalina, noradrenalina) e degli ormoni tiroidei."
+    },
+    {
+     "d": "Nella fenilchetonuria, quale conseguenza biochimica diretta deriva dalla mancanza della fenilalanina idrossilasi?",
+     "o": [
+      "Un eccesso di tirosina e una carenza di fenilalanina nel sangue",
+      "Un accumulo di colesterolo e una carenza di lipoproteine",
+      "Una carenza di albumina e un accumulo di liquidi negli interstizi",
+      "Una carenza di tirosina e un accumulo tossico di fenilalanina"
+     ],
+     "c": 3,
+     "s": "Nella PKU l'enzima manca: la fenilalanina non viene trasformata, quindi si ha carenza di tirosina e accumulo tossico di fenilalanina."
+    },
+    {
+     "d": "Nella fenilchetonuria, che cosa provoca la fenilalanina in eccesso a livello della barriera emato-encefalica?",
+     "o": [
+      "Viene trasformata in tirosina in eccesso, che danneggia la guaina mielinica",
+      "Usa trasportatori condivisi e impedisce l'ingresso degli altri amminoacidi essenziali",
+      "Blocca il passaggio dell'ossigeno, impedendo la combustione del glucosio nei neuroni",
+      "Ne provoca la rottura, facendo uscire i liquidi dai vasi del cervello"
+     ],
+     "c": 1,
+     "s": "La fenilalanina in eccesso supera la barriera emato-encefalica con trasportatori condivisi e impedisce l'ingresso nel cervello degli altri amminoacidi essenziali."
+    },
+    {
+     "d": "Nella fenilchetonuria, perché l'acido fenilpiruvico danneggia il sistema nervoso centrale?",
+     "o": [
+      "Perché distrugge la guaina mielinica dei neuroni come fanno gli autoanticorpi",
+      "Perché compete con il piruvato e blocca il ciclo di Krebs, riducendo la produzione di ATP",
+      "Perché si lega al cloro e rende denso e disidratato il liquido che circonda i neuroni del cervello",
+      "Perché aumenta la pressione oncotica del sangue e provoca un edema cerebrale"
+     ],
+     "c": 1,
+     "s": "L'acido fenilpiruvico compete con il piruvato e blocca il ciclo di Krebs nei neuroni: il SNC produce poco ATP e ne derivano danni neurologici e ritardo mentale."
+    },
+    {
+     "d": "Come si diagnostica la fenilchetonuria e in che modo si previene il ritardo mentale?",
+     "o": [
+      "Con una radiografia del cranio e con l'aggiunta di tirosina nel latte materno",
+      "Con un esame genetico eseguito in età adulta e con una terapia a base di vitamine del gruppo B",
+      "Con il dosaggio dell'insulina nel sangue e con una dieta povera di carboidrati",
+      "Con lo screening neonatale al tallone e con una dieta a rigoroso controllo di fenilalanina"
+     ],
+     "c": 3,
+     "s": "La PKU si diagnostica nei primi giorni di vita con lo screening neonatale (il «puncetto» al tallone); diagnosi precoce e dieta a rigoroso controllo di fenilalanina prevengono il ritardo mentale."
+    },
+    {
+     "d": "Quale alterazione genetica è alla base della fibrosi cistica e quale effetto ha sulle secrezioni?",
+     "o": [
+      "La mancanza di un enzima del fegato, che rende le secrezioni troppo acide",
+      "L'alterazione del trasportatore CFTR per il cloro, che rende muco e secrezioni densi",
+      "La sostituzione di un amminoacido dell'emoglobina, che rende il sangue più fluido",
+      "Una mutazione dei recettori delle lipoproteine, che rende il muco ricco di colesterolo"
+     ],
+     "c": 1,
+     "s": "La fibrosi cistica è dovuta all'alterazione genetica di un trasportatore di membrana per il cloro (CFTR): muco e secrezioni diventano densi e disidratati."
+    },
+    {
+     "d": "Nella fibrosi cistica, perché il muco denso danneggia anche il pancreas?",
+     "o": [
+      "Perché distrugge le cellule beta con un meccanismo autoimmune, azzerando l'insulina",
+      "Perché impedisce l'assorbimento di calcio e fosfato nell'intestino",
+      "Perché blocca il passaggio degli enzimi digestivi verso l'intestino",
+      "Perché provoca l'accumulo di fenilalanina nelle cellule pancreatiche"
+     ],
+     "c": 2,
+     "s": "Il muco denso danneggia polmoni, apparato genitale e pancreas, perché blocca il passaggio degli enzimi digestivi nell'intestino."
+    },
+    {
+     "d": "Quali agenti esterni vengono citati a lezione come capaci di alterare processi cellulari e interi distretti dell'organismo?",
+     "o": [
+      "Il colesterolo, le lipoproteine e i trigliceridi di riserva",
+      "La vitamina K, la vitamina D e le vitamine del gruppo B",
+      "Gli autoanticorpi, la fenilalanina e l'acido fenilpiruvico",
+      "La tossina pertossica, la tossina colerica e il SARS-CoV-2"
+     ],
+     "c": 3,
+     "s": "Oltre ai difetti genetici contano gli agenti esterni: tossina pertossica, tossina colerica e SARS-CoV-2 alterano processi cellulari e interi distretti."
+    },
+    {
+     "d": "Nel riepilogo delle malattie e delle relative cause, a che cosa è dovuto il colera e quale distretto colpisce?",
+     "o": [
+      "A un deficit di vitamina C, che colpisce le gengive e il collagene dei tessuti",
+      "A un meccanismo autoimmune, che colpisce la guaina mielinica del sistema nervoso",
+      "A una mutazione del gene CFTR, che colpisce i polmoni e il pancreas",
+      "A un'esotossina di Vibrio cholerae, che colpisce l'intestino con grave disidratazione"
+     ],
+     "c": 3,
+     "s": "Il colera è causato dall'esotossina di Vibrio cholerae e altera l'intestino, provocando grave disidratazione."
+    },
+    {
+     "d": "Come sono distribuite le particelle che compongono l'atomo?",
+     "o": [
+      "Nel nucleo ci sono solo neutroni, mentre all'esterno orbitano protoni ed elettroni",
+      "Nel nucleo ci sono elettroni e protoni, mentre all'esterno orbitano i neutroni",
+      "Nel nucleo ci sono solo elettroni, mentre all'esterno orbitano protoni e neutroni",
+      "Nel nucleo ci sono protoni e neutroni, mentre all'esterno orbitano gli elettroni"
+     ],
+     "c": 3,
+     "s": "L'atomo ha un nucleo con protoni (positivi) e neutroni (neutri); all'esterno orbitano gli elettroni (negativi)."
+    },
+    {
+     "d": "Che cosa indicano il numero atomico (Z) e il numero di massa (A) di un elemento?",
+     "o": [
+      "Z indica la somma di protoni e neutroni, A il numero di protoni",
+      "Z indica il numero di elettroni di valenza, A il numero di orbitali",
+      "Z indica il numero di neutroni, A la somma di neutroni ed elettroni",
+      "Z indica il numero di protoni, A la somma di protoni e neutroni"
+     ],
+     "c": 3,
+     "s": "Il numero atomico Z è il numero di protoni; il numero di massa A è la somma di protoni e neutroni."
+    },
+    {
+     "d": "Che cosa distingue tra loro gli isotopi di uno stesso elemento, come 12C, 13C e 14C?",
+     "o": [
+      "Hanno lo stesso numero di neutroni ma un diverso numero di protoni, quindi diverso numero atomico",
+      "Hanno lo stesso numero di massa ma un diverso numero di elettroni, quindi diversa carica",
+      "Hanno lo stesso numero di protoni ma appartengono a gruppi diversi della tavola periodica",
+      "Hanno lo stesso numero di protoni ed elettroni ma un diverso numero di neutroni, quindi diverso A"
+     ],
+     "c": 3,
+     "s": "Gli isotopi hanno uguale Z (stessi protoni ed elettroni) ma diverso numero di neutroni, quindi diverso A; quelli del carbonio servono anche per la datazione."
+    },
+    {
+     "d": "Tra le molecole di interesse biochimico, quale ruolo viene attribuito all'acqua e quale all'ammoniaca?",
+     "o": [
+      "L'acqua è il prodotto della fermentazione insieme all'alcol; l'ammoniaca è la moneta energetica della cellula",
+      "L'acqua nasce dalla combustione dei soli lipidi; l'ammoniaca è il prodotto della glicolisi anaerobica del glucosio",
+      "L'acqua è uno scarto del catabolismo degli amminoacidi; l'ammoniaca è il prodotto finale della catena respiratoria",
+      "L'acqua è il prodotto finale della catena respiratoria; l'ammoniaca è uno scarto del catabolismo degli amminoacidi"
+     ],
+     "c": 3,
+     "s": "L'acqua è il prodotto finale della catena respiratoria/ossidativa, mentre l'ammoniaca (NH3) è uno scarto azotato del catabolismo degli amminoacidi."
+    },
+    {
+     "d": "Da quale processo deriva l'anidride carbonica prodotta dalle cellule?",
+     "o": [
+      "Dalla formazione dei legami a idrogeno tra le molecole d'acqua presenti nel citoplasma",
+      "Dalla sintesi delle proteine plasmatiche nel fegato a partire dagli amminoacidi essenziali",
+      "Dalla trasformazione della fenilalanina in tirosina a opera della fenilalanina idrossilasi",
+      "Dalla combustione/ossidazione cellulare dei nutrienti, che richiede ossigeno e libera energia"
+     ],
+     "c": 3,
+     "s": "La CO2 nasce dalla combustione/ossidazione cellulare dei nutrienti, che richiede ossigeno e libera energia."
+    },
+    {
+     "d": "In che cosa le «combustioni biologiche» dell'organismo somigliano alla combustione del metano e in che cosa se ne distinguono?",
+     "o": [
+      "Entrambe richiedono ossigeno e producono CO2 e acqua, ma le combustioni biologiche producono anche energia chimica (ATP)",
+      "Entrambe consumano CO2 e liberano ossigeno, ma le combustioni biologiche producono anche proteine plasmatiche",
+      "Entrambe producono solo calore, ma le combustioni biologiche avvengono esclusivamente nel tessuto muscolare scheletrico",
+      "Entrambe avvengono senza ossigeno e producono alcol, ma le combustioni biologiche producono anche acido fenilpiruvico"
+     ],
+     "c": 0,
+     "s": "La combustione degrada un composto con O2 producendo CO2, acqua e calore; nell'organismo le combustioni biologiche producono CO2, acqua ed energia chimica sotto forma di ATP."
+    },
+    {
+     "d": "Nella tavola periodica, che cosa indicano i gruppi (colonne) e perché gli elementi dello stesso gruppo si somigliano?",
+     "o": [
+      "Indicano il numero di neutroni; gli elementi si somigliano perché hanno la stessa massa",
+      "Indicano gli elettroni di valenza, che decidono proprietà chimiche e legami",
+      "Indicano il numero di isotopi; gli elementi si somigliano perché servono alla datazione",
+      "Indicano il tipo di orbitale esterno; gli elementi si somigliano perché hanno lo stesso Z"
+     ],
+     "c": 1,
+     "s": "I gruppi indicano gli elettroni di valenza, cioè quelli dell'orbitale più esterno: poiché decidono proprietà chimiche e legami, gli elementi dello stesso gruppo si somigliano."
+    },
+    {
+     "d": "Che cosa indicano i periodi (righe) della tavola periodica?",
+     "o": [
+      "Il tipo di orbitale esterno e la variazione graduale delle proprietà fisiche e chimiche",
+      "Il numero di neutroni del nucleo, che resta costante lungo tutta la stessa riga",
+      "Il numero di elettroni di valenza, uguale per tutti gli elementi della stessa riga",
+      "L'elettronegatività degli elementi, identica per tutti gli atomi dello stesso periodo"
+     ],
+     "c": 0,
+     "s": "I periodi indicano il tipo di orbitale esterno e la variazione graduale delle proprietà fisiche e chimiche; gli elettroni di valenza sono invece indicati dai gruppi."
+    },
+    {
+     "d": "Che cos'è l'elettronegatività di un atomo?",
+     "o": [
+      "La capacità di attrarre a sé gli elettroni di legame",
+      "Il numero di elettroni presenti nell'orbitale più esterno",
+      "La capacità di cedere protoni quando si trova in acqua",
+      "La quantità di neutroni presenti all'interno del nucleo"
+     ],
+     "c": 0,
+     "s": "L'elettronegatività è la capacità di un atomo di attrarre gli elettroni di legame: l'atomo più elettronegativo («più prepotente») li attira di più."
+    },
+    {
+     "d": "Perché la molecola d'acqua è polare?",
+     "o": [
+      "Perché l'ossigeno strappa completamente un elettrone a ciascun idrogeno, formando due legami ionici",
+      "Perché carbonio e idrogeno hanno elettronegatività quasi uguale e condividono gli elettroni in modo equo",
+      "Perché l'ossigeno, molto più elettronegativo, attira gli elettroni e diventa δ−, mentre gli idrogeni diventano δ+",
+      "Perché gli idrogeni sono più elettronegativi dell'ossigeno e trattengono gli elettroni di legame vicino al loro nucleo"
+     ],
+     "c": 2,
+     "s": "Nell'acqua l'ossigeno, molto più elettronegativo, tiene gli elettroni vicini al proprio nucleo: diventa δ− e gli idrogeni δ+, e questo «tiro alla fune» rende l'acqua polare."
+    },
+    {
+     "d": "Perché il legame tra carbonio e idrogeno (C–H) è considerato apolare e quale conseguenza ha per i lipidi?",
+     "o": [
+      "L'idrogeno è molto più elettronegativo; le catene C–H formano legami a idrogeno con le molecole d'acqua circostanti",
+      "Il legame è ionico e molto forte; le catene C–H possono essere rotte soltanto con l'intervento degli enzimi",
+      "La differenza di elettronegatività è quasi nulla; le catene C–H non interagiscono con l'acqua e danno interazioni idrofobiche",
+      "Il carbonio strappa un elettrone all'idrogeno; le catene C–H si sciolgono bene in acqua grazie all'anello di solvatazione"
+     ],
+     "c": 2,
+     "s": "Tra C e H la differenza di elettronegatività è praticamente nulla: il legame è apolare e le catene degli acidi grassi, non interagendo con l'acqua, danno le interazioni idrofobiche che formano le membrane."
+    },
+    {
+     "d": "Quali caratteristiche hanno i legami primari rispetto a quelli secondari?",
+     "o": [
+      "Sono legami tra molecole diverse, che da soli bastano a stabilizzare la forma delle macromolecole",
+      "Sono deboli, si formano con poca energia e si rompono anche con piccole variazioni di temperatura o di pH",
+      "Sono forti, richiedono molta energia per essere rotti e determinano la struttura di base delle molecole",
+      "Sono momentanei, dovuti a fluttuazioni degli elettroni che creano dipoli indotti tra gruppi vicini"
+     ],
+     "c": 2,
+     "s": "I legami primari sono forti: richiedono molta energia per essere rotti e determinano la struttura di base di molecole come proteine e acidi nucleici."
+    },
+    {
+     "d": "Che cosa distingue un legame covalente polare da un legame covalente non polare?",
+     "o": [
+      "Nel polare gli elettroni sono condivisi in modo perfettamente equo e non si formano cariche",
+      "Nel polare un atomo strappa completamente l'elettrone all'altro e si formano un catione e un anione",
+      "Nel polare il legame si forma solo tra due atomi di carbonio legati con un doppio legame",
+      "Nel polare c'è una certa differenza di elettronegatività e si formano cariche parziali δ+ e δ−"
+     ],
+     "c": 3,
+     "s": "Nel covalente polare c'è una certa differenza di elettronegatività senza trasferimento netto di elettroni: un atomo diventa δ− e l'altro δ+, come nell'acqua."
+    },
+    {
+     "d": "Come si forma un legame ionico, come quello tra sodio e cloro?",
+     "o": [
+      "Le fluttuazioni momentanee degli elettroni creano dipoli indotti tra i due atomi molto vicini",
+      "I due atomi condividono gli elettroni in modo perfettamente equo, perché hanno un'elettronegatività quasi uguale",
+      "Un idrogeno legato all'ossigeno interagisce con un altro atomo elettronegativo libero vicino",
+      "Il non metallo strappa l'elettrone al metallo: il metallo diventa catione (Na+) e il non metallo anione (Cl−)"
+     ],
+     "c": 3,
+     "s": "Nel legame ionico, tra metallo e non metallo, la differenza di elettronegatività è tale che un atomo strappa l'elettrone all'altro: il metallo diventa catione (Na+), il non metallo anione (Cl−)."
+    },
+    {
+     "d": "Perché il cloruro di sodio e gli altri composti ionici si sciolgono bene in acqua?",
+     "o": [
+      "Perché gli ioni formano interazioni idrofobiche con l'acqua e si raggruppano tra loro",
+      "Perché le molecole d'acqua circondano gli ioni con un «anello di solvatazione» e li separano",
+      "Perché il sodio e il cloro hanno la stessa elettronegatività e restano neutri in soluzione",
+      "Perché l'acqua rompe i legami covalenti apolari tra il sodio e il cloro con l'aiuto degli enzimi"
+     ],
+     "c": 1,
+     "s": "I composti ionici si sciolgono bene in acqua perché le molecole d'acqua circondano gli ioni con un «anello di solvatazione» e li separano."
+    },
+    {
+     "d": "Perché i legami secondari si rompono facilmente?",
+     "o": [
+      "Perché sono molto deboli e si formano con poca energia, quindi risentono di temperatura, pH e ambiente",
+      "Perché sono legami ionici che in acqua vengono sempre separati dall'anello di solvatazione",
+      "Perché si formano solo tra atomi di carbonio e idrogeno, che hanno elettronegatività molto diversa",
+      "Perché per formarsi richiedono molta energia, che viene liberata non appena cambia la temperatura"
+     ],
+     "c": 0,
+     "s": "I legami secondari sono molto più deboli e si formano con poca energia, quindi si rompono facilmente con variazioni di temperatura, pH o ambiente."
+    },
+    {
+     "d": "Come si forma un legame a idrogeno?",
+     "o": [
+      "Un idrogeno cede definitivamente il suo elettrone a un metallo, diventando un catione",
+      "Un idrogeno legato a O o N interagisce con un altro atomo elettronegativo libero",
+      "Un idrogeno legato al carbonio si raggruppa con altre catene apolari lontano dall'acqua",
+      "Due atomi di idrogeno condividono equamente i loro elettroni formando un legame forte"
+     ],
+     "c": 1,
+     "s": "Nel legame a idrogeno un idrogeno legato a O o N interagisce con un altro atomo elettronegativo libero; è fondamentale per l'acqua e le macromolecole."
+    },
+    {
+     "d": "A che cosa sono dovute le forze di Van der Waals?",
+     "o": [
+      "Al trasferimento completo di un elettrone da un metallo a un non metallo vicino",
+      "A fluttuazioni momentanee degli elettroni, che creano dipoli indotti tra gruppi molto vicini",
+      "Alla condivisione equa di elettroni tra atomi con elettronegatività quasi uguale",
+      "All'attrazione stabile e permanente tra un gruppo carbossilico negativo e un gruppo amminico positivo"
+     ],
+     "c": 1,
+     "s": "Le forze di Van der Waals sono attrazioni deboli e momentanee dovute a fluttuazioni degli elettroni, che creano dipoli indotti tra gruppi molto vicini."
+    },
+    {
+     "d": "Tra quali elementi si stabiliscono le interazioni elettrostatiche, secondo l'esempio fatto a lezione?",
+     "o": [
+      "Tra due atomi di carbonio legati da un doppio legame rigido che piega la catena",
+      "Tra due atomi con la stessa elettronegatività che condividono equamente gli elettroni",
+      "Tra cariche opposte, ad esempio un carbossile negativo e una carica parziale positiva",
+      "Tra due catene idrocarburiche apolari che si raggruppano per evitare il contatto con l'acqua"
+     ],
+     "c": 2,
+     "s": "Le interazioni elettrostatiche si stabiliscono tra cariche opposte, ad esempio tra un carbossile negativo e una carica parziale positiva."
+    },
+    {
+     "d": "Che cosa sono le interazioni idrofobiche?",
+     "o": [
+      "L'attrazione tra un idrogeno legato all'ossigeno e un altro atomo elettronegativo libero nelle vicinanze",
+      "Il trasferimento completo di un elettrone da un metallo a un non metallo, con formazione di un catione e un anione",
+      "La tendenza delle molecole apolari, come i grassi, a raggrupparsi tra loro per ridurre il contatto con l'acqua",
+      "La capacità delle molecole d'acqua di circondare gli ioni con un anello di solvatazione e separarli"
+     ],
+     "c": 2,
+     "s": "Le molecole apolari (C e H), come i grassi, non si legano all'acqua e si raggruppano tra loro per ridurne il contatto: sono le interazioni idrofobiche."
+    },
+    {
+     "d": "Perché il burro, ricco di grassi saturi, è solido a temperatura ambiente, mentre l'olio, ricco di grassi insaturi, è liquido?",
+     "o": [
+      "Le catene sature contengono doppi legami rigidi che le uniscono; le catene dell'olio hanno solo legami semplici flessibili",
+      "Le catene sature sono lineari e si compattano; i doppi legami C=C dell'olio piegano la catena e impediscono di compattarsi",
+      "Il burro è formato da legami ionici tra sodio e cloro; l'olio è formato soltanto da legami a idrogeno",
+      "Il burro contiene molti gruppi ossidrilici idrofili che lo legano all'acqua; l'olio non ne contiene affatto"
+     ],
+     "c": 1,
+     "s": "Nel burro le catene sature, con soli legami semplici, sono lineari e si compattano; nell'olio i doppi legami C=C piegano la catena, le molecole non si compattano e le interazioni sono più deboli."
+    },
+    {
+     "d": "Che differenza c'è tra legami intramolecolari e intermolecolari nella struttura di una macromolecola?",
+     "o": [
+      "Gli intramolecolari sono tutti ionici; gli intermolecolari sono tutti covalenti non polari",
+      "Gli intramolecolari si formano soltanto in ambiente acquoso; gli intermolecolari si formano soltanto tra catene idrocarburiche apolari",
+      "Gli intramolecolari sono primari e uniscono stabilmente gli atomi; gli intermolecolari sono deboli e si alterano con temperatura o pH",
+      "Gli intramolecolari sono deboli e determinano soltanto il ripiegamento; gli intermolecolari sono forti e uniscono stabilmente gli atomi"
+     ],
+     "c": 2,
+     "s": "I legami intramolecolari (primari) costruiscono la molecola unendo stabilmente gli atomi; quelli intermolecolari (deboli) da soli si alterano con temperatura o pH."
+    },
+    {
+     "d": "Che cosa vuole spiegare l'esempio dei gechi che camminano sui muri, riassunto con «l'unione fa la forza»?",
+     "o": [
+      "Che le molecole apolari si sciolgono bene in acqua grazie all'anello di solvatazione",
+      "Che un solo legame ionico è sufficiente, da solo, a mantenere stabile la struttura di una grande proteina",
+      "Che moltissimi legami deboli sommati stabilizzano le macromolecole e ne determinano la conformazione",
+      "Che i legami covalenti si rompono facilmente quando aumentano la temperatura e il pH"
+     ],
+     "c": 2,
+     "s": "Come i gechi camminano sui muri grazie a tantissime forze di Van der Waals sommate, così moltissimi legami deboli stabilizzano le macromolecole e ne determinano ripiegamento e conformazione."
+    },
+    {
+     "d": "Perché il gruppo ossidrilico (–OH) rende zuccheri e dolcificanti solubili in acqua?",
+     "o": [
+      "Perché è idrofilo e rende queste molecole solubili e osmoticamente attive",
+      "Perché è apolare e forma interazioni idrofobiche con le molecole d'acqua",
+      "Perché in acqua cede sempre un protone e diventa carico negativamente",
+      "Perché contiene fosforo, che rende la molecola molto polare e reattiva"
+     ],
+     "c": 0,
+     "s": "Il gruppo ossidrilico, tipico di alcoli e carboidrati come il glucosio, è idrofilo e rende zuccheri e dolcificanti solubili e osmoticamente attivi."
+    },
+    {
+     "d": "Nel gruppo carbonilico (C=O), che cosa distingue un'aldeide da un chetone?",
+     "o": [
+      "Nell'aldeide il carbonio lega due atomi di ossigeno; nel chetone lega un gruppo amminico",
+      "Nell'aldeide il carbonio lega altri due carboni; nel chetone lega almeno un idrogeno",
+      "Nell'aldeide il carbonio lega almeno un idrogeno (–CHO); nel chetone lega altri due carboni",
+      "Nell'aldeide il carbonio lega un gruppo fosfato; nel chetone lega un gruppo solfidrilico"
+     ],
+     "c": 2,
+     "s": "Il gruppo carbonilico è aldeidico se il carbonio lega almeno un idrogeno (–CHO), chetonico se lega altri due carboni."
+    },
+    {
+     "d": "Come si comportano in acqua il gruppo carbossilico (–COOH) e il gruppo amminico (–NH2) degli amminoacidi?",
+     "o": [
+      "Entrambi liberano protoni e diventano negativi, rendendo l'amminoacido fortemente acido",
+      "Il carbossilico libera un protone e diventa negativo; l'amminico accetta protoni e diventa positivo",
+      "Entrambi restano neutri, perché sono gruppi apolari formati soltanto da legami C–H",
+      "Il carbossilico accetta protoni e diventa positivo; l'amminico libera un protone e diventa negativo"
+     ],
+     "c": 1,
+     "s": "In acqua il gruppo carbossilico libera un protone e diventa negativo, mentre il gruppo amminico accetta protoni e diventa positivo."
+    },
+    {
+     "d": "In quali molecole si trova il gruppo fosfato (–PO4) e quale caratteristica possiede?",
+     "o": [
+      "È idrofobico e si trova solo nel colesterolo trasportato dalle lipoproteine",
+      "È molto polare e si trova nei nucleotidi, come l'ATP, e negli acidi nucleici",
+      "È poco reattivo e si trova soltanto negli zuccheri, come il glucosio e l'amido",
+      "È apolare e si trova nelle catene degli acidi grassi saturi, come quelle del burro"
+     ],
+     "c": 1,
+     "s": "Il gruppo fosfato è molto polare ed è presente nei nucleotidi (es. ATP) e negli acidi nucleici."
+    },
+    {
+     "d": "Dove si trova il gruppo solfidrilico o tiolico (–SH) e perché è importante?",
+     "o": [
+      "Si trova in alcuni amminoacidi e conta per la reattività e la stabilità delle proteine",
+      "Si trova negli alcoli e nei carboidrati e li rende solubili e osmoticamente attivi",
+      "Si trova nei nucleotidi e negli acidi nucleici, di cui determina la forte polarità",
+      "Si trova negli acidi grassi e in acqua libera un protone diventando carico negativamente"
+     ],
+     "c": 0,
+     "s": "Il gruppo solfidrilico o tiolico (–SH) è presente in alcuni amminoacidi e conta per la reattività e la stabilità delle proteine."
+    }
+   ]
+  },
+  {
    "n": 7,
    "titolo": "Le membrane biologiche e il trasporto di membrana",
    "domande": [
