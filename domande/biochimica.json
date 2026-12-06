@@ -1775,6 +1775,991 @@
    ]
   },
   {
+   "n": 3,
+   "titolo": "Misfolding, prioni ed enzimi",
+   "domande": [
+    {
+     "d": "[Da esame] Secondo il riepilogo della lezione, quale livello strutturale deve possedere almeno una proteina per avere attività biologica?",
+     "o": [
+      "La struttura secondaria, stabilizzata dai soli legami a idrogeno",
+      "La struttura quaternaria, formata da almeno due catene polipeptidiche",
+      "La struttura primaria, cioè la sola sequenza lineare di amminoacidi",
+      "La struttura terziaria, che riguarda l'intera proteina nello spazio"
+     ],
+     "c": 3,
+     "s": "Non tutte le proteine hanno una struttura quaternaria, ma tutte, per avere attività biologica, devono avere almeno la struttura terziaria."
+    },
+    {
+     "d": "[Da esame] Che cosa si intende per struttura quaternaria di una proteina?",
+     "o": [
+      "L'associazione di almeno due catene polipeptidiche",
+      "Un tratto della catena ripiegato ad α-elica o foglietto β",
+      "Il superavvolgimento nello spazio di una singola catena",
+      "L'intera catena lineare di amminoacidi della proteina"
+     ],
+     "c": 0,
+     "s": "La struttura quaternaria è l'associazione di almeno due catene polipeptidiche; la catena intera è la primaria, il superavvolgimento la terziaria."
+    },
+    {
+     "d": "[Da esame] Quale affermazione sulla struttura secondaria delle proteine è corretta?",
+     "o": [
+      "È stabilizzata da legami a idrogeno e riguarda solo tratti della catena",
+      "È stabilizzata da ponti salini e riguarda sempre l'intera proteina",
+      "Corrisponde all'intera sequenza di amminoacidi legati tra loro",
+      "Nasce dall'associazione di più catene polipeptidiche distinte"
+     ],
+     "c": 0,
+     "s": "La struttura secondaria (α-elica o foglietto β) è stabilizzata da legami a idrogeno e riguarda tratti della catena, non la proteina intera."
+    },
+    {
+     "d": "Quali legami stabilizzano la struttura terziaria di una proteina, secondo il riepilogo della lezione?",
+     "o": [
+      "Soltanto i legami a idrogeno tipici dei tratti ad α-elica e a foglietto β della catena",
+      "Soltanto legami covalenti forti, che si formano con il consumo di una molecola di ATP",
+      "Legami deboli: legami a idrogeno, ponti salini, forze di van der Waals e interazioni idrofobiche",
+      "Soltanto legami peptidici rigidi e planari tra i gruppi amminici e i gruppi carbossilici"
+     ],
+     "c": 2,
+     "s": "La struttura terziaria è stabilizzata da legami deboli: legami a idrogeno, ponti salini, forze di van der Waals e interazioni idrofobiche."
+    },
+    {
+     "d": "Nella classificazione degli amminoacidi in base al gruppo R, a quale categoria appartengono valina, isoleucina e leucina, ricordati come fondamentali per il muscolo?",
+     "o": [
+      "Amminoacidi basici",
+      "Amminoacidi acidi",
+      "Amminoacidi polari privi di carica",
+      "Amminoacidi apolari"
+     ],
+     "c": 3,
+     "s": "Valina, isoleucina e leucina sono amminoacidi apolari; per questo partecipano alle interazioni idrofobiche della struttura terziaria."
+    },
+    {
+     "d": "[Da esame] Per quale relazione la docente indica di ricordare l'alanina?",
+     "o": [
+      "Per la sua relazione con l'acido lattico",
+      "Per la sua relazione con la serotonina",
+      "Per la sua relazione con l'acido piruvico",
+      "Per la sua relazione con la tirosina"
+     ],
+     "c": 2,
+     "s": "La docente ha indicato di ricordare l'alanina per la sua relazione con l'acido piruvico."
+    },
+    {
+     "d": "Come si ottiene la serotonina, il cosiddetto «ormone del buonumore»?",
+     "o": [
+      "Dall'alanina, per trasformazione diretta nel suo derivato aromatico",
+      "Dalla tirosina, per decarbossilazione e successiva idrossilazione",
+      "Dal triptofano, per idrossilazione e successiva decarbossilazione",
+      "Dalla fenilalanina, per aggiunta di un gruppo ossidrilico all'anello"
+     ],
+     "c": 2,
+     "s": "La serotonina deriva dal triptofano, che subisce prima un'idrossilazione e poi una decarbossilazione."
+    },
+    {
+     "d": "Quali caratteristiche hanno le proteine fibrose come cheratina e collagene?",
+     "o": [
+      "Hanno in genere un'unica struttura secondaria e sono insolubili in acqua",
+      "Hanno solo struttura primaria e svolgono soprattutto attività enzimatica",
+      "Hanno struttura terziaria e si trovano di solito in ambiente acquoso",
+      "Hanno sempre struttura quaternaria e sono solubili nel plasma sanguigno"
+     ],
+     "c": 0,
+     "s": "Le proteine fibrose hanno tendenzialmente un'unica struttura secondaria, sono insolubili in acqua e conferiscono resistenza; le globulari invece hanno struttura terziaria e stanno in ambiente acquoso."
+    },
+    {
+     "d": "Tra le patologie del collagene, quale viene citata come patologia acquisita, dovuta a carenza di vitamina C da alimentazione scorretta?",
+     "o": [
+      "L'osteogenesi imperfetta",
+      "Lo scorbuto",
+      "La pellagra",
+      "L'anemia falciforme"
+     ],
+     "c": 1,
+     "s": "Lo scorbuto è una patologia acquisita del collagene da carenza di vitamina C; l'osteogenesi imperfetta è invece una patologia genetica."
+    },
+    {
+     "d": "Quale ruolo svolgono gli chaperon, tra cui le HSP (heat shock proteins), quando la proteina esce dal ribosoma?",
+     "o": [
+      "La trasportano da un lato all'altro della membrana",
+      "Ne degradano le forme alterate, come fa il proteasoma",
+      "Le permettono di organizzarsi correttamente nello spazio",
+      "Ne catalizzano la formazione dei legami peptidici"
+     ],
+     "c": 2,
+     "s": "Gli chaperon accompagnano la proteina all'uscita dal ribosoma e le permettono di raggiungere la conformazione nativa."
+    },
+    {
+     "d": "Perché una proteina mal avvolta tende a formare aggregati come le placche amiloidi?",
+     "o": [
+      "Perché assume una struttura quaternaria anomala formata da quattro catene identiche",
+      "Perché espone all'acqua amminoacidi idrofobici che la fanno aderire alle proteine vicine",
+      "Perché perde i legami peptidici e libera amminoacidi che precipitano nella cellula",
+      "Perché resta legata agli chaperon e forma con loro complessi insolubili e stabili"
+     ],
+     "c": 1,
+     "s": "Una proteina mal avvolta espone all'acqua amminoacidi, soprattutto idrofobici, che non dovrebbero trovarsi lì: per questo aderisce alle proteine vicine e forma aggregati."
+    },
+    {
+     "d": "Nel diabete di tipo 2, quale proteina forma depositi amiloidi associati alla disfunzione del pancreas?",
+     "o": [
+      "La proteina tau, iperfosforilata nelle cellule β",
+      "La β-amiloide, accumulata soprattutto nei neuroni",
+      "L'amilina, secreta con l'insulina dalle cellule β",
+      "L'α-sinucleina, prodotta dalle cellule del pancreas"
+     ],
+     "c": 2,
+     "s": "Nel diabete di tipo 2 si formano depositi amiloidi di amilina, ormone peptidico secreto insieme all'insulina dalle cellule β: il misfolding non colpisce solo il sistema nervoso."
+    },
+    {
+     "d": "Perché le patologie neurodegenerative si manifestano soprattutto nell'anziano?",
+     "o": [
+      "Perché il neurone non si divide e invecchia insieme all'individuo, accumulando danni",
+      "Perché con l'età il neurone si rigenera come le cellule epiteliali e perde le sinapsi",
+      "Perché il neurone si divide di continuo e accumula nuove mutazioni a ogni divisione",
+      "Perché nell'anziano mancano gli chaperon e le proteine non vengono più sintetizzate"
+     ],
+     "c": 0,
+     "s": "Il neurone non si divide e non si rigenera come le cellule epiteliali: invecchia con l'individuo e le sue proteine sono più esposte allo stress."
+    },
+    {
+     "d": "Che cosa si intende per stress ossidativo, principale causa del danno alle proteine del neurone che invecchia?",
+     "o": [
+      "L'eccesso di protoni prodotti dall'anidrasi carbonica nelle cellule nervose",
+      "L'accumulo di glucosio 6-fosfato, che blocca l'attività dell'esochinasi neuronale",
+      "La mancanza di ossigeno nel tessuto, con forte produzione di acido lattico",
+      "La produzione di specie reattive dell'ossigeno (ROS) che danneggiano le proteine"
+     ],
+     "c": 3,
+     "s": "Lo stress ossidativo è la produzione di specie reattive dell'ossigeno (ROS), che danneggiano le proteine del neurone."
+    },
+    {
+     "d": "Quali proteine si accumulano rispettivamente nell'Alzheimer e nel Parkinson?",
+     "o": [
+      "Proteina prionica nell'Alzheimer, β-amiloide e α-sinucleina nel Parkinson",
+      "β-amiloide e amilina nell'Alzheimer, tau iperfosforilata nel Parkinson",
+      "α-sinucleina e tau iperfosforilata nell'Alzheimer, β-amiloide nel Parkinson",
+      "β-amiloide e tau iperfosforilata nell'Alzheimer, α-sinucleina nel Parkinson"
+     ],
+     "c": 3,
+     "s": "Nell'Alzheimer si accumulano β-amiloide e proteina tau iperfosforilata; nel Parkinson la proteina coinvolta è l'α-sinucleina."
+    },
+    {
+     "d": "Quale sostituzione amminoacidica dell'emoglobina è alla base dell'anemia falciforme?",
+     "o": [
+      "L'acido glutammico è sostituito dalla valina",
+      "La valina è sostituita dall'acido glutammico",
+      "L'acido aspartico è sostituito dalla leucina",
+      "La serina è sostituita dalla fenilalanina"
+     ],
+     "c": 0,
+     "s": "Nell'anemia falciforme l'acido glutammico, compatibile con l'acqua, è sostituito dalla valina, idrofobica, che crea siti «appiccicosi»."
+    },
+    {
+     "d": "Nell'anemia falciforme, in quale condizione le molecole di emoglobina aderiscono tra loro formando filamenti?",
+     "o": [
+      "Quando l'emoglobina è deossigenata, a livello delle valine",
+      "Quando l'emoglobina è ossigenata, a livello delle serine",
+      "Quando il pH del sangue aumenta, a livello delle arginine",
+      "Quando il globulo rosso è giovane, a livello del gruppo eme"
+     ],
+     "c": 0,
+     "s": "Quando l'emoglobina è deossigenata le molecole aderiscono a livello delle valine: si formano filamenti che cristallizzano e danneggiano il globulo rosso."
+    },
+    {
+     "d": "Quali funzioni sembra svolgere la proteina prionica normale, presente soprattutto sulla membrana delle cellule del sistema nervoso centrale?",
+     "o": [
+      "Catalizza la formazione di acido carbonico da anidride carbonica e acqua",
+      "Trasporta il glucosio nel neurone anche quando la glicemia è molto bassa",
+      "Accompagna le proteine neosintetizzate durante l'uscita dal ribosoma",
+      "Mantiene l'omeostasi di ioni come il rame e protegge la vita del neurone"
+     ],
+     "c": 3,
+     "s": "La proteina prionica normale sembra mantenere l'omeostasi di vari ioni, tra cui il rame, e ha funzione antiapoptotica, cioè protegge la vita del neurone."
+    },
+    {
+     "d": "Quale differenza strutturale distingue la forma normale della proteina prionica (PrPC) dalla forma alterata (PrPSc)?",
+     "o": [
+      "La PrPC è una glicoproteina virale, la PrPSc è invece una proteina batterica",
+      "La PrPC ha struttura quaternaria, la PrPSc possiede soltanto struttura primaria",
+      "La PrPC è prevalentemente ad α-elica, la PrPSc prevalentemente a foglietto β",
+      "La PrPC è prevalentemente a foglietto β, la PrPSc prevalentemente ad α-elica"
+     ],
+     "c": 2,
+     "s": "La forma cellulare PrPC è prevalentemente ad α-elica; per una modifica ambientale o genetica diventa PrPSc (scrapie), prevalentemente a foglietto β."
+    },
+    {
+     "d": "Che cosa accade quando la forma alterata PrPSc incontra la forma normale PrPC?",
+     "o": [
+      "Si lega a essa e ne ripristina la conformazione nativa",
+      "Ne induce la modifica, rendendola a sua volta alterata",
+      "Viene riconosciuta come estranea e subito degradata",
+      "Ne blocca la sintesi a livello dei ribosomi del neurone"
+     ],
+     "c": 1,
+     "s": "La PrPSc induce la modifica conformazionale della PrPC, che diventa a sua volta alterata: per questo il processo si propaga."
+    },
+    {
+     "d": "Perché le malattie prioniche acquisite mangiando carne infetta costituiscono un problema rilevante?",
+     "o": [
+      "Perché gli antibiotici attivi sui prioni sono molto tossici",
+      "Perché gli antivirali agiscono solo nelle fasi iniziali",
+      "Perché non esistono a oggi farmaci contro la proteina prionica",
+      "Perché i vaccini disponibili proteggono solo gli animali"
+     ],
+     "c": 2,
+     "s": "Mentre per batteri e virus esistono antibiotici e antivirali, contro la proteina prionica non esistono a oggi farmaci."
+    },
+    {
+     "d": "Come raggiunge il sistema nervoso centrale la proteina prionica alterata introdotta con il cibo?",
+     "o": [
+      "Non viene digerita e, tramite il sistema nervoso enterico, arriva al sistema nervoso centrale",
+      "Viene digerita in amminoacidi, che il fegato riassembla poi nella forma alterata della proteina",
+      "Passa nel sangue legata all'emoglobina e viene trasportata fino ai neuroni del cervello",
+      "Viene assorbita dai polmoni e raggiunge il cervello tramite la circolazione sanguigna"
+     ],
+     "c": 0,
+     "s": "La proteina introdotta non viene digerita: attraversa stomaco e intestino e, tramite il sistema nervoso enterico, raggiunge il sistema nervoso centrale."
+    },
+    {
+     "d": "Quali conseguenze ha sul cervello la formazione di fibre di proteina prionica alterata?",
+     "o": [
+      "Il cervello diventa una sorta di spugna e si perdono le interconnessioni",
+      "Il cervello aumenta di volume per l'accumulo di acqua dentro i neuroni",
+      "Si formano placche di amilina che bloccano la secrezione di insulina",
+      "I neuroni si dividono in modo incontrollato e formano nuove sinapsi"
+     ],
+     "c": 0,
+     "s": "Le fibre fanno perdere al cervello la conformazione normale: diventa una sorta di spugna, si perdono le interconnessioni e compaiono movimenti alterati e insonnia."
+    },
+    {
+     "d": "Perché la BSE («mucca pazza») si trasmette all'uomo con la carne bovina infetta?",
+     "o": [
+      "Perché l'omologia di sequenza permette l'interazione tra le proteine e quella introdotta non è riconosciuta come estranea",
+      "Perché la proteina bovina viene digerita nello stomaco e i suoi amminoacidi formano direttamente le placche nel cervello",
+      "Perché la proteina bovina è prevalentemente ad α-elica e quindi resiste a tutti gli enzimi digestivi dello stomaco",
+      "Perché la carne bovina contiene batteri resistenti che trasportano la proteina prionica alterata fino al cervello umano"
+     ],
+     "c": 0,
+     "s": "La proteina prionica umana ha elevata omologia con quella bovina: questo consente l'interazione e la proteina introdotta non viene riconosciuta come estranea."
+    },
+    {
+     "d": "Che cosa indica il termine «prione»?",
+     "o": [
+      "Un batterio resistente ai trattamenti antibiotici",
+      "Un'infezione di natura esclusivamente proteica",
+      "Un virus privo di involucro che infetta il SNC",
+      "Una proteina di membrana che sposta molecole"
+     ],
+     "c": 1,
+     "s": "Prione è un acronimo che indica un'infezione di natura esclusivamente proteica, senza acido nucleico."
+    },
+    {
+     "d": "Da quali fattori possono dipendere, in generale, le alterazioni delle proteine?",
+     "o": [
+      "Da mancanza di ribosomi, eccesso di glucosio o carenza di ioni rame",
+      "Da fattori genetici, stress ossidativo o malfunzionamento del proteasoma",
+      "Da infezioni batteriche, carenza di vitamina C o eccesso di ATP nel neurone",
+      "Da eccesso di chaperon, ipoglicemia grave o carenza di vitamina B3 (PP)"
+     ],
+     "c": 1,
+     "s": "Le alterazioni delle proteine possono dipendere da fattori genetici, da stress ossidativo o dal malfunzionamento dei sistemi che degradano le proteine alterate, come il proteasoma."
+    },
+    {
+     "d": "Come si ottengono le proteine sintetiche, come l'insulina usata nella terapia del diabete?",
+     "o": [
+      "Per idrolisi delle proteine della carne operata dalle proteasi digestive",
+      "Per sintesi chimica con catalizzatori metallici non specifici e in grandi quantità",
+      "Unendo amminoacidi della serie D con l'aiuto di ligasi purificate",
+      "Tramite organismi ospiti come Escherichia coli, lieviti o cellule di mammifero"
+     ],
+     "c": 3,
+     "s": "Le proteine sintetiche (transgeniche) si producono in ospiti come batteri (Escherichia coli), lieviti, cellule di insetti e di mammifero e organismi transgenici."
+    },
+    {
+     "d": "[Da esame] Come sono definiti gli enzimi e di che natura sono?",
+     "o": [
+      "Molecole di natura lipidica che spostano l'equilibrio delle reazioni",
+      "Catalizzatori biologici di natura proteica che velocizzano le reazioni",
+      "Catalizzatori chimici di natura metallica che si consumano nella reazione",
+      "Vitamine di natura organica che forniscono energia alle reazioni"
+     ],
+     "c": 1,
+     "s": "Gli enzimi sono catalizzatori biologici di natura proteica: possono avere solo una parte proteica o anche cofattori non proteici."
+    },
+    {
+     "d": "[Da esame] Quale differenza principale distingue un enzima da un catalizzatore chimico?",
+     "o": [
+      "L'enzima è specifico, il catalizzatore chimico no",
+      "L'enzima si consuma nella reazione, il catalizzatore chimico no",
+      "L'enzima è un singolo atomo metallico, il catalizzatore chimico no",
+      "L'enzima serve in grandi quantità, il catalizzatore chimico in piccole"
+     ],
+     "c": 0,
+     "s": "Né l'enzima né il catalizzatore chimico si consumano, ma solo l'enzima è specifico; inoltre l'enzima serve in piccole quantità ed è molto grande."
+    },
+    {
+     "d": "[Da esame] Quale effetto hanno gli enzimi sulla velocità e sull'equilibrio di una reazione?",
+     "o": [
+      "Aumentano la velocità senza modificare l'equilibrio",
+      "Spostano l'equilibrio senza modificare la velocità",
+      "Aumentano la velocità e spostano anche l'equilibrio",
+      "Rallentano la reazione e spostano l'equilibrio"
+     ],
+     "c": 0,
+     "s": "Gli enzimi rendono la reazione più veloce, ma non ne influenzano l'equilibrio, che dipende dalla formazione e dall'eliminazione dei prodotti."
+    },
+    {
+     "d": "Quali enzimi intervengono rispettivamente sull'amido, sulle proteine della carne e sui trigliceridi?",
+     "o": [
+      "Lipasi, amilasi e proteasi",
+      "Amilasi, proteasi e lipasi",
+      "Proteasi, lipasi e amilasi",
+      "Amilasi, lipasi e proteasi"
+     ],
+     "c": 1,
+     "s": "L'amido è substrato dell'amilasi, le proteine della carne delle proteasi (che liberano amminoacidi) e i trigliceridi delle lipasi."
+    },
+    {
+     "d": "Perché la presenza nel plasma di enzimi intracellulari, come le transaminasi epatiche, ha valore diagnostico?",
+     "o": [
+      "Perché indica un danno tissutale con fuoriuscita degli enzimi dalle cellule",
+      "Perché indica che gli enzimi della coagulazione sono stati tutti consumati",
+      "Perché indica che il sangue sta svolgendo da solo la glicolisi del fegato",
+      "Perché indica una carenza di vitamine che blocca l'attività degli enzimi"
+     ],
+     "c": 0,
+     "s": "Gli enzimi stanno dentro le cellule: se si ritrovano nel plasma diventano marcatori diagnostici, perché indicano un danno tissutale con fuoriuscita dalle cellule."
+    },
+    {
+     "d": "Perché gli enzimi sono definiti stereospecifici?",
+     "o": [
+      "Perché formano con il substrato legami covalenti stabili, che non si rompono più",
+      "Perché riconoscono solo gli amminoacidi della serie D, con gruppo amminico a destra",
+      "Perché riconoscono indifferentemente gli amminoacidi della serie L e quelli della serie D",
+      "Perché riconoscono il singolo stereoisomero, ad esempio solo gli amminoacidi della serie L"
+     ],
+     "c": 3,
+     "s": "Gli enzimi che costruiscono la catena riconoscono solo gli amminoacidi della serie L, non quelli della serie D: riconoscono quindi il singolo stereoisomero."
+    },
+    {
+     "d": "[Da esame] Quale reazione catalizza l'anidrasi carbonica?",
+     "o": [
+      "Glucosio + Pi → Glucosio 6-fosfato",
+      "CO2 + H2O ⇌ HCl ⇌ H+ + Cl− + O2",
+      "CO2 + H2O ⇌ H2CO3 ⇌ H+ + HCO3−",
+      "Acido piruvico → Acetaldeide + CO2"
+     ],
+     "c": 2,
+     "s": "L'anidrasi carbonica forma acido carbonico da CO2 e acqua; l'acido carbonico, acido debole, si dissocia in protoni e ione bicarbonato."
+    },
+    {
+     "d": "[Da esame] Di quante volte, circa, l'anidrasi carbonica velocizza la reazione che catalizza?",
+     "o": [
+      "Circa 10² volte",
+      "Circa 10³ volte",
+      "Circa 10⁷ volte",
+      "Circa 10⁴ volte"
+     ],
+     "c": 2,
+     "s": "L'anidrasi carbonica velocizza la reazione di circa 10⁷ volte: senza di essa la reazione avverrebbe comunque, ma troppo lentamente per le cellule."
+    },
+    {
+     "d": "[Da esame] Perché l'anidrasi carbonica è stata scelta a lezione come esempio di enzima?",
+     "o": [
+      "Perché catalizza una reazione che senza enzima non potrebbe avvenire in alcun modo",
+      "Perché i suoi substrati sono molecole comunissime: anidride carbonica e acqua",
+      "Perché è l'unico enzima del sangue coinvolto sia nella coagulazione sia nell'anticoagulazione",
+      "Perché è il primo enzima della glicolisi, sia nel neurone sia nell'epatocita"
+     ],
+     "c": 1,
+     "s": "È un enzima particolare con substrati noti a tutti, CO2 e acqua; la reazione avverrebbe anche spontaneamente, ma nelle cellule deve essere veloce."
+    },
+    {
+     "d": "[Da esame] Quale ruolo ha la reazione dell'anidrasi carbonica nel globulo rosso?",
+     "o": [
+      "Modula il rilascio dell'ossigeno, favorendone la cessione dall'emoglobina ai tessuti",
+      "Fosforila il glucosio, per avviare la glicolisi anche in condizioni di ipoglicemia",
+      "Produce il bicarbonato, che viene poi eliminato direttamente con le urine acide",
+      "Fornisce i protoni necessari alla sintesi dell'acido cloridrico nel globulo rosso"
+     ],
+     "c": 0,
+     "s": "Nel globulo rosso la reazione modula il rilascio dell'ossigeno e ne favorisce la cessione ai tessuti, ad esempio al muscolo; consente anche l'eliminazione della CO2."
+    },
+    {
+     "d": "[Da esame] Nelle cellule parietali delle ghiandole ossintiche dello stomaco, a che cosa servono i protoni prodotti dall'anidrasi carbonica?",
+     "o": [
+      "A favorire la cessione dell'ossigeno dall'emoglobina al tessuto muscolare",
+      "A sintetizzare l'acido cloridrico, che abbassa il pH e favorisce la digestione",
+      "A ridurre l'acido piruvico ad acido lattico in assenza di ossigeno nel tessuto",
+      "A produrre bicarbonato, che passa nel plasma per tamponare le specie acide"
+     ],
+     "c": 1,
+     "s": "Nello stomaco i protoni servono a sintetizzare l'HCl, che abbassa il pH e favorisce la digestione; senza un enzima così veloce il cibo «resterebbe sullo stomaco»."
+    },
+    {
+     "d": "[Da esame] Nel rene, quale funzione svolge la reazione catalizzata dall'anidrasi carbonica?",
+     "o": [
+      "Produce ossigeno, che viene ceduto alle cellule dei tubuli renali per produrre ATP",
+      "Produce acido cloridrico, che viene eliminato con le urine rendendole molto acide",
+      "Produce glucosio, che viene riassorbito e passa nel plasma in caso di iperglicemia",
+      "Produce bicarbonato, un sistema tampone, mentre i protoni sono eliminati con le urine"
+     ],
+     "c": 3,
+     "s": "Nel rene la reazione produce bicarbonato, uno dei principali sistemi tampone, che passa nel plasma; i protoni sono eliminati con le urine, che sono acide."
+    },
+    {
+     "d": "[Da esame] Perché l'equilibrio della reazione dell'anidrasi carbonica si sposta verso la forma dissociata?",
+     "o": [
+      "Perché l'enzima modifica l'equilibrio della reazione",
+      "Perché CO2 e acqua vengono legate in modo stabile",
+      "Perché l'acido carbonico è un acido forte e si dissocia",
+      "Perché H+ e HCO3− vengono continuamente rimossi"
+     ],
+     "c": 3,
+     "s": "Gli enzimi non modificano l'equilibrio: si sposta verso H+ e HCO3− perché queste specie vengono continuamente rimosse; l'acido carbonico è infatti un acido debole."
+    },
+    {
+     "d": "[Da esame] Come accelera l'anidrasi carbonica la formazione di acido carbonico all'interno del sito attivo?",
+     "o": [
+      "Sposta l'equilibrio verso l'acido carbonico, impedendone la dissociazione",
+      "Fornisce energia con l'idrolisi dell'ATP, necessaria per unire CO2 e acqua",
+      "Un sito specifico riconosce l'acqua e uno la CO2, che vengono così orientate",
+      "Lega CO2 e acqua con legami covalenti stabili, che poi non si rompono più"
+     ],
+     "c": 2,
+     "s": "Disciolte, acqua e CO2 potrebbero interagire con qualunque molecola; nell'enzima invece un sito riconosce l'acqua e uno la CO2, che vengono orientate e reagiscono rapidamente."
+    },
+    {
+     "d": "Quale affermazione sul sito attivo di un enzima è corretta?",
+     "o": [
+      "È una piccola parte dell'enzima che lega il substrato con legami deboli",
+      "Occupa la maggior parte dell'enzima e lega il substrato con legami covalenti",
+      "Si trova sempre su una subunità separata, distinta dall'apoenzima",
+      "È una regione idrofila che attira l'acqua per favorire la reazione"
+     ],
+     "c": 0,
+     "s": "Il sito attivo è una piccola parte dell'enzima in cui amminoacidi specifici legano il substrato tramite legami deboli."
+    },
+    {
+     "d": "Perché il sito attivo deve essere spesso una tasca idrofobica?",
+     "o": [
+      "Perché l'acqua è un prodotto che deve essere espulso dopo ogni reazione",
+      "Perché solo così l'enzima può legare il substrato con legami covalenti",
+      "Perché l'acqua, legandosi al substrato, ne maschera i siti di interazione",
+      "Perché il substrato è sempre una molecola apolare, come i trigliceridi"
+     ],
+     "c": 2,
+     "s": "L'acqua interagisce con tutte le molecole e fa da «disturbatore»: legandosi al substrato ne maschera i siti di interazione, quindi la tasca idrofobica la allontana."
+    },
+    {
+     "d": "Da che cosa è formato un oloenzima?",
+     "o": [
+      "Da due o più apoenzimi associati in una struttura quaternaria",
+      "Da un apoenzima proteico e da un cofattore non amminoacidico",
+      "Da un coenzima vitaminico e da un gruppo prostetico eme",
+      "Da una sola catena di amminoacidi priva di cofattori"
+     ],
+     "c": 1,
+     "s": "Oloenzima = apoenzima (parte proteica) + cofattore (parte non amminoacidica); gli enzimi fatti solo di amminoacidi sono esclusivamente proteici."
+    },
+    {
+     "d": "Quali sono i tre tipi di cofattore descritti a lezione?",
+     "o": [
+      "Substrato, prodotto e complesso enzima-substrato",
+      "Ione metallico, gruppo prostetico e coenzima",
+      "Gruppo di riconoscimento, gruppo catalitico e dominio",
+      "Apoenzima, oloenzima e gruppo prostetico"
+     ],
+     "c": 1,
+     "s": "Il cofattore può essere uno ione metallico (es. ferro, rame), un gruppo prostetico (es. FMN, eme) o un coenzima (es. NAD)."
+    },
+    {
+     "d": "Che cosa distingue un gruppo prostetico, come l'FMN o il gruppo eme, da un coenzima?",
+     "o": [
+      "Il gruppo prostetico è amminoacidico, il coenzima fa parte dell'apoenzima",
+      "Il gruppo prostetico è legato debolmente all'enzima, il coenzima saldamente",
+      "Il gruppo prostetico è legato saldamente all'enzima, il coenzima debolmente",
+      "Il gruppo prostetico è un singolo atomo metallico, il coenzima una vitamina"
+     ],
+     "c": 2,
+     "s": "Il gruppo prostetico è un gruppo chimico più grande legato saldamente all'enzima; il coenzima è legato debolmente e può spostarsi."
+    },
+    {
+     "d": "[Da esame] Quale molecola è l'esempio classico di coenzima, e perché può spostarsi?",
+     "o": [
+      "L'FMN, perché è un gruppo prostetico legato saldamente all'enzima",
+      "Il rame, perché è un singolo ione metallico che forma complessi",
+      "Il NAD, perché permette la reazione senza essere legato stabilmente",
+      "Il gruppo eme, perché è presente anche in proteine che non sono enzimi"
+     ],
+     "c": 2,
+     "s": "Il NAD è l'esempio classico di coenzima: è legato debolmente, permette la reazione senza essere legato stabilmente e quindi può spostarsi."
+    },
+    {
+     "d": "Da che cosa derivano di solito i coenzimi?",
+     "o": [
+      "Dagli amminoacidi della serie D",
+      "Dalle vitamine",
+      "Dagli ioni metallici",
+      "Dai trigliceridi della dieta"
+     ],
+     "c": 1,
+     "s": "I coenzimi sono composti organici che di solito derivano dalle vitamine: per questo le vitamine sono importanti per l'attività enzimatica."
+    },
+    {
+     "d": "Quali vitamine sono, secondo la lezione, le uniche a non partecipare alle attività enzimatiche?",
+     "o": [
+      "Le vitamine del gruppo B",
+      "La vitamina A e la vitamina D",
+      "La vitamina C e la vitamina PP",
+      "La vitamina B3 e la vitamina C"
+     ],
+     "c": 1,
+     "s": "Le uniche vitamine che non partecipano alle attività enzimatiche sono la A e la D; tutte quelle del gruppo B, ad esempio, hanno attività coenzimatica."
+    },
+    {
+     "d": "Da quale vitamina deriva il NAD, e quale patologia è causata dalla sua carenza?",
+     "o": [
+      "Dalla vitamina D; la sua carenza causa l'osteogenesi imperfetta",
+      "Dalla vitamina A; la sua carenza causa la pellagra",
+      "Dalla vitamina C; la sua carenza causa lo scorbuto",
+      "Dalla vitamina B3 (PP); la sua carenza causa la pellagra"
+     ],
+     "c": 3,
+     "s": "Il NAD, che permette le ossidoriduzioni, deriva dalla vitamina B3, detta anche PP perché la sua carenza causa la pellagra."
+    },
+    {
+     "d": "Nel sito attivo, quale funzione svolgono i gruppi catalitici, a differenza dei gruppi di riconoscimento?",
+     "o": [
+      "Legano il coenzima in modo stabile alla parte proteica dell'enzima",
+      "Allontanano il prodotto dal sito attivo una volta finita la reazione",
+      "Riconoscono e legano in modo specifico il substrato nel sito attivo",
+      "Fanno avvenire la reazione, rompendo un legame e formandone un altro"
+     ],
+     "c": 3,
+     "s": "I gruppi di riconoscimento interagiscono con il substrato e ne permettono il legame; i gruppi catalitici fanno avvenire la reazione vera e propria."
+    },
+    {
+     "d": "Con quali interazioni substrato ed enzima interagiscono nel sito attivo?",
+     "o": [
+      "Legami covalenti stabili che si rompono solo con il consumo di ATP",
+      "Legami peptidici rigidi e planari tra gruppi amminici e carbossilici",
+      "Legami fosfoanidridici stabilizzati da uno ione magnesio",
+      "Legami elettrostatici, legami a idrogeno e interazioni idrofobiche"
+     ],
+     "c": 3,
+     "s": "Substrato ed enzima interagiscono con interazioni deboli (elettrostatiche, legami a idrogeno, idrofobiche), scelte in base alla natura del substrato."
+    },
+    {
+     "d": "Qual è il limite del modello chiave-serratura di Fischer?",
+     "o": [
+      "Con una complementarità così alta il substrato resterebbe legato senza essere modificato",
+      "Non riesce a spiegare perché ogni enzima riconosca soltanto il proprio substrato specifico",
+      "Prevede che il substrato si leghi con legami covalenti stabili ai gruppi del sito catalitico",
+      "Prevede che l'enzima si modifichi troppo, perdendo in modo definitivo la sua conformazione"
+     ],
+     "c": 0,
+     "s": "Il modello spiega la specificità, ma con una complementarità perfetta il substrato resterebbe legato senza essere modificato, con difficoltà anche nel rilascio."
+    },
+    {
+     "d": "Come funziona il modello dell'adattamento indotto?",
+     "o": [
+      "Il substrato si modifica in modo permanente per entrare in un sito attivo rigido",
+      "A contatto con il substrato l'enzima si modifica in modo transitorio per accoglierlo",
+      "L'enzima ha una forma rigida, perfettamente complementare a quella del substrato",
+      "L'enzima si modifica in modo permanente e non torna più alla forma di partenza"
+     ],
+     "c": 1,
+     "s": "Come un guanto nuovo che si adatta alla mano, l'enzima si modifica a contatto con il substrato; la modifica è transitoria, perché il prodotto si stacca e l'enzima torna alla sua conformazione."
+    },
+    {
+     "d": "Perché il modello dell'adattamento indotto è considerato il più valido?",
+     "o": [
+      "Perché spiega come gli enzimi si consumino durante la reazione",
+      "Perché giustifica anche il fatto che gli enzimi siano modulabili",
+      "Perché dimostra che gli enzimi spostano l'equilibrio delle reazioni",
+      "Perché prevede che gli enzimi lavorino a intensità sempre costante"
+     ],
+     "c": 1,
+     "s": "L'adattamento indotto spiega la modulazione: ad esempio la glicolisi si attiva quando serve energia e non quando l'organismo non ne ha bisogno."
+    },
+    {
+     "d": "Nell'organismo, sotto quale forma viaggiano gli elettroni nelle reazioni di ossidoriduzione?",
+     "o": [
+      "Sotto forma di ioni metallici, come il rame e il ferro",
+      "Sotto forma di idrogeno, cioè un protone più un elettrone",
+      "Sotto forma di gruppo fosfato ceduto dall'ATP all'enzima",
+      "Da soli, come elettroni liberi trasferiti tra le molecole"
+     ],
+     "c": 1,
+     "s": "Nell'organismo gli elettroni non viaggiano da soli, ma come idrogeno (H+ più un elettrone): una molecola che lo acquista si riduce, una che lo perde si ossida."
+    },
+    {
+     "d": "Quali sono, rispettivamente, la forma ossidata e la forma ridotta del NAD?",
+     "o": [
+      "NAD+ è la forma ossidata, NADH + H+ la forma ridotta",
+      "NADH + H+ è la forma ossidata, NAD+ la forma ridotta",
+      "NAD+ e NADH + H+ sono entrambe forme ossidate del NAD",
+      "NAD+ è la forma ossidata, ADP + Pi la forma ridotta"
+     ],
+     "c": 0,
+     "s": "Il NAD+ è la forma ossidata; acquistando equivalenti riducenti diventa NADH + H+, la forma ridotta."
+    },
+    {
+     "d": "Che cosa fanno le transferasi, e dove finisce il gruppo tolto al substrato?",
+     "o": [
+      "Rompono legami con l'acqua; il gruppo rimosso resta legato in modo stabile all'enzima",
+      "Trasferiscono gruppi con C, N o P; il gruppo passa a un coenzima, non all'enzima",
+      "Spostano elettroni tra molecole; il gruppo rimosso viene eliminato sotto forma di CO2",
+      "Uniscono due molecole con l'ATP; il gruppo rimosso viene liberato come pirofosfato"
+     ],
+     "c": 1,
+     "s": "Le transferasi trasferiscono gruppi contenenti carbonio, azoto o fosforo; ciò che viene tolto passa a un coenzima (es. tetraidrofolato, piridossal fosfato), perché l'enzima non trattiene nulla."
+    },
+    {
+     "d": "Perché le reazioni delle idrolasi, come la rottura del legame peptidico, sono unidirezionali?",
+     "o": [
+      "Perché l'enzima si consuma alla fine di ogni singola reazione",
+      "Perché l'acqua prodotta non può essere più utilizzata dalla cellula",
+      "Perché il prodotto resta legato in modo stabile al sito dell'idrolasi",
+      "Perché la reazione opposta richiede enzimi diversi e consumo di ATP"
+     ],
+     "c": 3,
+     "s": "Il legame peptidico si rompe per idrolisi, ma si forma per condensazione: la reazione opposta richiede enzimi diversi e soprattutto consumo di ATP."
+    },
+    {
+     "d": "Che cosa caratterizza le liasi, come la piruvato decarbossilasi dei lieviti?",
+     "o": [
+      "Rompono un legame usando l'acqua come substrato",
+      "Creano un nuovo legame covalente consumando ATP",
+      "Riorganizzano la molecola senza rompere legami",
+      "Rompono un legame senza l'intervento dell'acqua"
+     ],
+     "c": 3,
+     "s": "Le liasi rompono un legame (carbonio-carbonio o carbonio-azoto) senza l'intervento dell'acqua, a differenza delle idrolasi."
+    },
+    {
+     "d": "Quali prodotti libera la piruvato decarbossilasi dei lieviti?",
+     "o": [
+      "Acido lattico e NAD+, dalla riduzione del piruvato",
+      "Glucosio 6-fosfato e ADP, da glucosio e ATP",
+      "Acido carbonico, che si dissocia in H+ e bicarbonato",
+      "CO2 e acetaldeide, che viene poi ridotta a etanolo"
+     ],
+     "c": 3,
+     "s": "La piruvato decarbossilasi è una liasi dei lieviti: libera CO2 e acetaldeide, che viene poi ridotta a etanolo."
+    },
+    {
+     "d": "Quale reazione è citata come esempio di isomerasi, e che cosa cambia tra substrato e prodotto?",
+     "o": [
+      "Glucosio → glucosio 6-fosfato: si aggiunge un gruppo fosfato in posizione 6",
+      "Glucosio 6-fosfato → fruttosio 6-fosfato: il gruppo aldeidico diventa chetonico",
+      "Acido piruvico → acido lattico: il chetoacido diventa un idrossiacido",
+      "Acido piruvico → acetaldeide: la molecola perde una molecola di CO2"
+     ],
+     "c": 1,
+     "s": "Glucosio 6-fosfato e fruttosio 6-fosfato sono isomeri: stessi atomi, ma il glucosio ha un gruppo aldeidico e il fruttosio un gruppo chetonico."
+    },
+    {
+     "d": "Perché nelle reazioni catalizzate dalle ligasi compare l'ATP?",
+     "o": [
+      "Perché rompono un legame usando l'acqua e liberano così energia",
+      "Perché creano un nuovo legame covalente forte, che richiede energia",
+      "Perché trasferiscono gruppi fosfato dal substrato a un coenzima",
+      "Perché spostano molecole da un lato all'altro della membrana"
+     ],
+     "c": 1,
+     "s": "Le ligasi catalizzano condensazioni unidirezionali che creano un legame covalente forte: bisogna fornire energia, e per questo interviene l'ATP."
+    },
+    {
+     "d": "Che cosa sono le traslocasi, aggiunte oggi dai libri di testo come settima classe di enzimi?",
+     "o": [
+      "Proteine che accompagnano le catene neosintetizzate all'uscita dal ribosoma",
+      "Proteine di membrana che spostano molecole da un lato all'altro della membrana",
+      "Enzimi che spostano un gruppo funzionale all'interno della stessa molecola",
+      "Enzimi che trasferiscono gruppi amminici da un amminoacido a un'altra molecola"
+     ],
+     "c": 1,
+     "s": "Le traslocasi sono proteine di membrana che spostano molecole tra citoplasma ed esterno e mantengono l'asimmetria della membrana."
+    },
+    {
+     "d": "Che cosa sono gli isoenzimi?",
+     "o": [
+      "Enzimi formati da subunità identiche che lavorano solo nel citoplasma",
+      "Enzimi che catalizzano la conversione di un isomero nell'altro isomero",
+      "Enzimi che svolgono la stessa reazione in cellule, distretti o specie diversi",
+      "Enzimi che svolgono reazioni diverse ma usano lo stesso identico substrato"
+     ],
+     "c": 2,
+     "s": "Gli isoenzimi svolgono la stessa reazione in cellule, distretti cellulari o specie diversi, con sequenza simile e attività modulata in base alla sede."
+    },
+    {
+     "d": "Perché l'esochinasi, primo enzima della glicolisi, appartiene alla classe delle transferasi?",
+     "o": [
+      "Perché aggiunge al glucosio un gruppo fosfato in posizione 6",
+      "Perché converte il glucosio nel suo isomero, il fruttosio",
+      "Perché rompe il glucosio usando l'acqua come substrato",
+      "Perché sposta elettroni dal glucosio al NAD+ riducendolo"
+     ],
+     "c": 0,
+     "s": "L'esochinasi aggiunge un gruppo fosfato al glucosio in posizione 6: è quindi una chinasi, cioè una transferasi."
+    },
+    {
+     "d": "Come si comportano l'esochinasi del neurone e la glucochinasi dell'epatocita?",
+     "o": [
+      "Entrambe lavorano solo in iperglicemia, per rimuovere il glucosio in eccesso dal sangue",
+      "L'esochinasi lavora soprattutto in iperglicemia, la glucochinasi anche con poco glucosio",
+      "L'esochinasi lavora anche con poco glucosio, la glucochinasi soprattutto in iperglicemia",
+      "Entrambe lavorano a velocità costante, qualunque sia la concentrazione di glucosio"
+     ],
+     "c": 2,
+     "s": "Il neurone deve avviare sempre la glicolisi, quindi l'esochinasi lavora anche con pochissimo glucosio; la glucochinasi epatica rimuove il glucosio in eccesso ed è più attiva in iperglicemia."
+    },
+    {
+     "d": "Quando rallenta l'attività dell'esochinasi nel neurone?",
+     "o": [
+      "Quando nel citoplasma si accumula molto acido lattico",
+      "Quando la concentrazione di glucosio diventa molto bassa",
+      "Quando si accumula il suo prodotto, il glucosio 6-fosfato",
+      "Quando la glicemia sale oltre i valori di iperglicemia"
+     ],
+     "c": 2,
+     "s": "L'esochinasi neuronale è quasi sempre attiva e rallenta solo quando si accumula il glucosio 6-fosfato, cioè quando serve poca energia."
+    },
+    {
+     "d": "[Da esame] Quale reazione catalizza la lattico deidrogenasi (LDH)?",
+     "o": [
+      "Acido piruvico + NADH + H+ ⇌ Acido lattico + NAD+",
+      "Acido piruvico + NAD+ ⇌ Acido lattico + NADH + H+",
+      "Acido piruvico + ATP ⇌ Acido lattico + ADP + Pi",
+      "Acido lattico + NADH + H+ ⇌ Acido piruvico + NAD+"
+     ],
+     "c": 0,
+     "s": "La LDH trasforma l'acido piruvico, ultimo prodotto della glicolisi, in acido lattico, usando NADH + H+ che si riossida a NAD+."
+    },
+    {
+     "d": "[Da esame] Nella reazione della lattico deidrogenasi, che cosa accade all'acido piruvico e al NAD?",
+     "o": [
+      "L'acido piruvico viene ridotto ad acido lattico e il NAD si riossida",
+      "L'acido piruvico perde CO2 e diventa acetaldeide, e il NAD si riduce",
+      "L'acido piruvico viene ossidato ad acido lattico e il NAD si riduce",
+      "L'acido piruvico viene fosforilato e il NAD resta legato all'enzima"
+     ],
+     "c": 0,
+     "s": "L'acido piruvico acquista equivalenti riducenti dal NADH + H+ e viene ridotto ad acido lattico, mentre il NAD si riossida a NAD+."
+    },
+    {
+     "d": "[Da esame] Perché l'acido piruvico è un chetoacido e l'acido lattico un idrossiacido?",
+     "o": [
+      "Il piruvico ha un gruppo amminico, il lattico un carbossile al suo posto",
+      "Il piruvico ha un gruppo ossidrilico, il lattico un carbonile al suo posto",
+      "Il piruvico ha un gruppo carbonilico, il lattico un ossidrile al suo posto",
+      "Il piruvico ha un gruppo fosfato, il lattico un ossidrile al suo posto"
+     ],
+     "c": 2,
+     "s": "L'acido piruvico ha un gruppo carbonilico (chetoacido); nell'acido lattico, sullo stesso carbonio, c'è un gruppo ossidrilico al posto del carbonile (idrossiacido)."
+    },
+    {
+     "d": "Secondo la lezione, a che cosa è dovuto in realtà il dolore muscolare dopo l'attività fisica?",
+     "o": [
+      "All'accumulo di acido piruvico",
+      "A un danno delle fibre muscolari",
+      "All'accumulo di acido lattico",
+      "Alla carenza di glucosio nel muscolo"
+     ],
+     "c": 1,
+     "s": "Il dolore muscolare viene spesso attribuito all'acido lattico, ma in realtà è dovuto a un danno delle fibre muscolari."
+    },
+    {
+     "d": "[Da esame] Quale caratteristica strutturale della lattico deidrogenasi bisogna ricordare?",
+     "o": [
+      "È un monomero con un'unica forma in tutti i tessuti",
+      "È un oloenzima con un gruppo eme legato saldamente",
+      "È un tetramero e ne esistono diverse isoforme",
+      "È un dimero presente soltanto nel cuore e nel muscolo"
+     ],
+     "c": 2,
+     "s": "Non serve ricordare la composizione delle subunità: occorre sapere che la LDH è un tetramero e che ne esistono diverse isoforme."
+    },
+    {
+     "d": "Perché nell'infarto aumenta nel plasma la LDH1?",
+     "o": [
+      "Il muscolo scheletrico affaticato rilascia LDH1 dopo uno sforzo fisico intenso",
+      "Le cellule del sangue si moltiplicano e producono grandi quantità di LDH1",
+      "Il cuore senza ossigeno produce molto acido lattico, si danneggia e rilascia LDH1",
+      "Il fegato danneggiato rilascia LDH1 nel plasma insieme alle transaminasi epatiche"
+     ],
+     "c": 2,
+     "s": "Nell'infarto il cuore cerca di produrre ATP senza ossigeno e forma molto acido lattico; il tessuto si danneggia e la LDH1 aumenta nel plasma (ma per la diagnosi servono anche ECG o altri esami)."
+    },
+    {
+     "d": "Di quali condizioni è marcatore diagnostico la LDH2?",
+     "o": [
+      "Delle leucemie, ed è utile per monitorare l'efficacia della chemioterapia",
+      "Dell'infarto, da valutare insieme all'elettrocardiogramma e ad altri esami",
+      "Della distrofia muscolare, dovuta a un'alterazione genetica della distrofina",
+      "Del danno epatico, insieme alle transaminasi che si ritrovano nel plasma"
+     ],
+     "c": 0,
+     "s": "La LDH2 è presente nelle cellule del sangue e aumenta nelle patologie ematologiche come le leucemie; serve anche a monitorare la chemioterapia."
+    },
+    {
+     "d": "In quali condizioni aumenta la LDH5?",
+     "o": [
+      "Nell'infarto e nei disturbi gastrointestinali che lo accompagnano",
+      "Dopo uno sforzo fisico intenso e nella distrofia muscolare",
+      "Nelle leucemie e durante il monitoraggio della chemioterapia",
+      "Nell'anemia falciforme e nelle altre patologie ematologiche"
+     ],
+     "c": 1,
+     "s": "La LDH5 è muscolare ed epatica: aumenta dopo uno sforzo intenso e nella distrofia muscolare, quando la fibra danneggiata rilascia l'enzima."
+    },
+    {
+     "d": "Che cosa indica una variazione di energia libera ΔG < 0?",
+     "o": [
+      "Una reazione all'equilibrio, senza variazioni",
+      "Una reazione che avviene solo con l'ATP",
+      "Una reazione non spontanea, detta endoergonica",
+      "Una reazione spontanea, detta esoergonica"
+     ],
+     "c": 3,
+     "s": "Con ΔG < 0 i reagenti si trasformano spontaneamente nei prodotti (reazione esoergonica); con ΔG > 0 serve energia, con ΔG = 0 si è all'equilibrio."
+    },
+    {
+     "d": "Secondo l'esempio del masso e della carrucola, in che modo l'ATP rende possibili le reazioni endoergoniche?",
+     "o": [
+      "Abbassa l'energia di attivazione della reazione senza modificarne il ΔG complessivo",
+      "L'energia liberata dalla sua idrolisi viene usata dalla reazione che richiede energia",
+      "Trasforma la reazione endoergonica in una reazione all'equilibrio, con ΔG pari a 0",
+      "Sposta l'equilibrio della reazione endoergonica legandosi stabilmente al prodotto"
+     ],
+     "c": 1,
+     "s": "Come il masso che scende solleva l'altro tramite la carrucola, l'idrolisi dell'ATP libera energia che viene usata per la reazione endoergonica: è una reazione accoppiata."
+    },
+    {
+     "d": "Qual è il ΔG°' complessivo della reazione glucosio + ATP → glucosio 6-fosfato + ADP?",
+     "o": [
+      "+44,3 kJ/mol",
+      "+13,8 kJ/mol",
+      "−30,5 kJ/mol",
+      "−16,7 kJ/mol"
+     ],
+     "c": 3,
+     "s": "Si sommano +13,8 kJ/mol (fosforilazione del glucosio) e −30,5 kJ/mol (idrolisi dell'ATP): il risultato è −16,7 kJ/mol, quindi il processo è esoergonico."
+    },
+    {
+     "d": "Perché la fosforilazione del glucosio, considerata da sola, non potrebbe avvenire?",
+     "o": [
+      "Perché si forma una molecola più complessa, con energia libera più alta",
+      "Perché la reazione ha un ΔG°' negativo, pari a −30,5 kJ/mol",
+      "Perché il fosfato inorganico è sempre un prodotto e mai un substrato",
+      "Perché il glucosio non riesce a entrare nel sito attivo dell'esochinasi"
+     ],
+     "c": 0,
+     "s": "Da sola la fosforilazione del glucosio è endoergonica (ΔG°' = +13,8 kJ/mol): il prodotto è più complesso e ha energia libera più alta."
+    },
+    {
+     "d": "Perché l'idrolisi dell'ATP libera energia?",
+     "o": [
+      "Perché l'ATP contiene uno ione magnesio che si stacca liberando calore",
+      "Perché i fosfati terminali hanno molte cariche negative che si respingono",
+      "Perché l'ATP cede elettroni al NAD+, riducendolo a NADH + H+",
+      "Perché l'ATP è più stabile dei prodotti, cioè ADP e fosfato inorganico"
+     ],
+     "c": 1,
+     "s": "I fosfati terminali, con molte cariche negative che si respingono, rendono l'ATP instabile; rompendo il legame fosfoanidridico si ottengono molecole più stabili e si libera energia."
+    },
+    {
+     "d": "In che modo gli enzimi accelerano le reazioni?",
+     "o": [
+      "Aumentano l'energia libera dei reagenti, rendendoli più reattivi",
+      "Forniscono con l'ATP energia a tutte le reazioni che catalizzano",
+      "Abbassano il ΔG della reazione, senza modificare l'energia di attivazione",
+      "Abbassano l'energia di attivazione, senza modificare il ΔG della reazione"
+     ],
+     "c": 3,
+     "s": "L'enzima abbassa l'energia di attivazione; l'energia libera di reagenti e prodotti, e quindi il ΔG, non cambia."
+    },
+    {
+     "d": "Qual è la principale fonte di energia libera usata dall'enzima per abbassare l'energia di attivazione?",
+     "o": [
+      "L'energia liberata dall'idrolisi di una molecola di ATP nel sito attivo",
+      "L'energia termica fornita da un aumento locale della temperatura",
+      "L'energia di legame, liberata dai legami che l'enzima forma con il substrato",
+      "L'energia potenziale accumulata nei gruppi fosfato del coenzima"
+     ],
+     "c": 2,
+     "s": "L'enzima crea legami con il substrato e la loro formazione libera energia di legame, usata per orientare i gruppi atomici e gli elettroni che devono interagire."
+    },
+    {
+     "d": "[Da esame] Che cosa fa l'enzima con il guscio di solvatazione del substrato, e perché?",
+     "o": [
+      "Lo usa come substrato, perché l'acqua serve a rompere ogni legame",
+      "Lo trasferisce a un coenzima, che lo trattiene fino a fine reazione",
+      "Lo rinforza, perché l'acqua orienta correttamente i gruppi del substrato",
+      "Lo rimuove, perché un gruppo che interagisce con l'acqua si orienta male"
+     ],
+     "c": 3,
+     "s": "L'enzima avvicina i gruppi e rimuove il guscio di solvatazione: un gruppo che interagisce con l'acqua si orienta male, e il sito attivo idrofobico favorisce l'interazione."
+    },
+    {
+     "d": "Quale esempio di carenza enzimatica viene citato a lezione?",
+     "o": [
+      "L'anemia falciforme, dovuta alla carenza di anidrasi carbonica",
+      "Lo scorbuto, dovuto alla carenza di un enzima del collagene",
+      "Il kuru, dovuto alla carenza di un enzima del cervello",
+      "Il favismo, dovuto alla carenza dell'attività di un enzima"
+     ],
+     "c": 3,
+     "s": "Il soggetto fabico ha una carenza dell'attività di un enzima; altre carenze impediscono il metabolismo del galattosio e possono essere mortali se non riconosciute."
+    },
+    {
+     "d": "Che cosa avviene nella catalisi acido-base?",
+     "o": [
+      "Un gruppo nucleofilo forma con il substrato un'interazione covalente transitoria",
+      "Un amminoacido acido o basico protona o deprotona un gruppo del substrato",
+      "L'ATP cede un gruppo fosfato al substrato tramite l'azione di una transferasi",
+      "Uno ione metallico trasferisce o accetta elettroni, consentendo ossidoriduzioni"
+     ],
+     "c": 1,
+     "s": "Nella catalisi acido-base un amminoacido acido o basico del sito attivo protona o deprotona un gruppo specifico del substrato."
+    },
+    {
+     "d": "Nella catalisi covalente, perché l'interazione tra enzima e substrato non deve essere stabile?",
+     "o": [
+      "Perché l'acqua spezzerebbe subito il legame dentro la tasca idrofobica",
+      "Perché con un'affinità troppo alta il substrato resterebbe nel complesso ES",
+      "Perché i legami covalenti stabili richiederebbero troppo ATP per formarsi",
+      "Perché il gruppo nucleofilo dell'enzima si consumerebbe a ogni reazione"
+     ],
+     "c": 1,
+     "s": "L'interazione covalente deve essere transitoria: con affinità troppo alta il substrato resterebbe legato invece di diventare prodotto; è il principio di molti farmaci che bloccano gli enzimi."
+    },
+    {
+     "d": "Quali gruppi sono citati come buoni nucleofili presenti negli enzimi?",
+     "o": [
+      "L'anello aromatico della fenilalanina e del triptofano",
+      "L'azoto imidazolico dell'istidina e il gruppo carbossilico",
+      "Il gruppo ossidrilico della serina e lo ione magnesio",
+      "Il gruppo eme e il gruppo prostetico FMN dell'enzima"
+     ],
+     "c": 1,
+     "s": "Nella catalisi covalente un nucleofilo del sito attivo cede un doppietto elettronico a un elettrofilo del substrato; buoni nucleofili sono l'azoto imidazolico dell'istidina e il gruppo carbossilico."
+    },
+    {
+     "d": "In quali modi intervengono gli ioni metallici nella catalisi?",
+     "o": [
+      "Forniscono energia di legame idrolizzando il pirofosfato",
+      "Protonano o deprotonano gruppi specifici del substrato nel sito",
+      "Formano legami covalenti stabili che bloccano l'attività dell'enzima",
+      "Trasferiscono o accettano elettroni, oppure mascherano altre cariche"
+     ],
+     "c": 3,
+     "s": "Gli ioni metallici interagiscono in modo transitorio: cedono o accettano elettroni, consentendo ossidoriduzioni, oppure mascherano con la loro carica altre cariche."
+    }
+   ]
+  },
+  {
    "n": 7,
    "titolo": "Le membrane biologiche e il trasporto di membrana",
    "domande": [
