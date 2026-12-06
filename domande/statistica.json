@@ -1597,15 +1597,15 @@
      "s": "Per le variabili continue si riportano media e deviazione standard, per le qualitative conteggi e percentuali: saper riconoscere centro, variabilità e forma serve a leggere queste tabelle."
     },
     {
-     "d": "Esempio: nell'istogramma a basi uguali del peso alla nascita di 1260 bambini (classi di 0,25 kg da 1,75 a 5,25 kg), qual è la classe modale e che forma ha la distribuzione?",
+     "d": "Esempio: il peso alla nascita di 1260 bambini è diviso in classi uguali di 0,25 kg, da 1,75 a 5,25 kg. Il numero di bambini cresce dalla prima classe (4 bambini) fino alla classe 3,25–3,50 kg, che è la più numerosa, e poi diminuisce in modo analogo fino all'ultima classe (2 bambini). Come si chiama la classe 3,25–3,50 kg e che forma ha la distribuzione?",
      "o": [
-      "La classe modale è 3,25–3,50 kg e la distribuzione è simmetrica",
-      "La classe modale è 1,75–2,00 kg e la distribuzione è asimmetrica positiva",
-      "La classe modale è 5,00–5,25 kg e la distribuzione è asimmetrica negativa",
-      "La classe modale è 3,25–3,50 kg e la distribuzione è asimmetrica positiva"
+      "È la classe modale, e la distribuzione è simmetrica, perché le due code si estendono in modo uguale",
+      "È la classe modale, e la distribuzione è asimmetrica positiva, perché l'ultima classe ha meno bambini",
+      "È la classe mediana, e la distribuzione è simmetrica, perché la classe cade a metà tra 1,75 e 5,25 kg",
+      "È la classe mediana, e la distribuzione è asimmetrica positiva, perché la coda va verso i pesi alti"
      ],
      "c": 0,
-     "s": "La classe con più bambini è 3,25–3,50 kg e la distribuzione del peso alla nascita è simmetrica. Le prime e le ultime classi contengono pochissimi bambini (per esempio 4 nella prima e 2 nell'ultima)."
+     "s": "La classe con il maggior numero di bambini è la classe modale; poiché le frequenze salgono fino al picco centrale e poi scendono in modo analogo, le due code sono uguali e la distribuzione del peso alla nascita è simmetrica. La piccola differenza tra le classi estreme (4 e 2 bambini) non crea una coda più lunga da un lato."
     },
     {
      "d": "In un istogramma a basi diverse, che cosa si riporta sull'asse x e sull'asse y?",
@@ -1663,15 +1663,15 @@
      "s": "Con le cumulate relative il massimo dell'ogiva è 1 (100%); partendo da 0,5 si legge il valore che lascia prima di sé il 50% dei dati, cioè la mediana."
     },
     {
-     "d": "Esempio: il diagramma lineare dei tassi di natalità in Irlanda dal 1971 al 1997 parte da circa 22 nascite per 1000. Come si descrive il suo andamento?",
+     "d": "Esempio: dal 1971 al 1997 il tasso di natalità in Irlanda parte da circa 22 nascite per 1000. Fino al 1980 sale e scende senza una direzione precisa; dal 1980 al 1989 diminuisce in modo quasi regolare, anno dopo anno; poi torna a salire e scendere, restando su valori più bassi di quelli iniziali. Come si descrive questo andamento?",
      "o": [
-      "Trend crescente: oscillazioni fino al 1980, poi una salita lineare fino al 1989 e una stabilizzazione",
-      "Nessun trend: le oscillazioni sono casuali per tutto il periodo e non mostrano alcuna discesa evidente",
-      "Trend decrescente: oscillazione casuale fino al 1980, calo quasi lineare fino al 1989, poi nuove oscillazioni",
-      "Trend decrescente: discesa lineare continua dal 1971 al 1997, senza oscillazioni né cambiamenti di andamento"
+      "Nessun trend, perché le oscillazioni casuali all'inizio e alla fine prevalgono sul calo avvenuto tra il 1980 e il 1989",
+      "Trend decrescente solo tra il 1980 e il 1989, mentre prima e dopo il trend è crescente a causa delle oscillazioni",
+      "Trend decrescente, con un'oscillazione casuale fino al 1980, un calo quasi lineare fino al 1989 e poi nuove oscillazioni",
+      "Trend crescente fino al 1980, poi decrescente fino al 1989 e infine di nuovo crescente fino all'ultimo anno, il 1997"
      ],
      "c": 2,
-     "s": "Si legge prima il trend, complessivamente decrescente, poi gli scostamenti: fino al 1980 un'oscillazione senza trend chiaro, dal 1980 al 1989 una specie di decadimento lineare, poi di nuovo un'oscillazione."
+     "s": "Una serie storica si legge prima nel trend complessivo, qui decrescente, e poi negli scostamenti: fino al 1980 un'oscillazione senza trend chiaro, dal 1980 al 1989 una specie di decadimento lineare, poi di nuovo un'oscillazione. Le oscillazioni sono scostamenti dal trend, non trend crescenti."
     },
     {
      "d": "Esempio: le piramidi delle età di Afghanistan e Angola hanno la base larga che si restringe salendo. Che cosa indica questa forma?",
