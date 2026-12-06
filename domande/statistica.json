@@ -1529,6 +1529,160 @@
      ],
      "c": 3,
      "s": "La popolazione italiana è vecchia: la base, che dovrebbe essere la parte più larga, è stretta. Afghanistan e Angola sono invece popolazioni in crescita, con base larga, tanti giovani e pochi anziani."
+    },
+    {
+     "d": "Quando una distribuzione di frequenza si dice simmetrica, e serve un calcolo per accorgersene?",
+     "o": [
+      "Quando la moda spicca sulle altre modalità; serve sempre il calcolo di un indice di forma",
+      "Quando il picco è al centro e le due code sono uguali; si può valutare anche solo osservandola",
+      "Quando tutte le frequenze sono uguali tra loro; si può valutare solo calcolando il range",
+      "Quando la coda lunga è rivolta verso i valori alti; si valuta calcolando le frequenze cumulate"
+     ],
+     "c": 1,
+     "s": "In una distribuzione simmetrica (a campana) il picco è al centro e le due code si estendono in modo uguale. La simmetria si può valutare anche solo osservando la distribuzione, senza calcoli."
+    },
+    {
+     "d": "Quanto valgono la somma di tutte le frequenze relative e la somma di tutte le frequenze percentuali di una distribuzione?",
+     "o": [
+      "La somma delle relative vale N; quella delle percentuali vale 100%",
+      "La somma delle relative vale 100; quella delle percentuali vale 1%",
+      "La somma delle relative vale 0,5; quella delle percentuali vale 50%",
+      "La somma delle relative vale 1; quella delle percentuali vale 100%"
+     ],
+     "c": 3,
+     "s": "Ogni frequenza relativa è nᵢ/N, quindi sommandole si ottiene sempre 1; le percentuali sono le relative per 100, quindi sommano sempre al 100%."
+    },
+    {
+     "d": "Esempio: nella tabella dei decessi per età, il totale dei decessi è 4423. Quanto vale l'ultima frequenza cumulata assoluta della colonna, e perché?",
+     "o": [
+      "Vale 4423, perché a quel punto sono state sommate tutte le frequenze",
+      "Vale 1455, perché corrisponde alla classe con il numero più alto di decessi",
+      "Vale 1, perché l'ultima cumulata coincide sempre con la frequenza relativa",
+      "Vale 3, perché la colonna delle cumulate riparte dalla prima frequenza"
+     ],
+     "c": 0,
+     "s": "L'ultima cumulata è uguale al totale (4423), perché somma le frequenze di tutte le modalità. La prima cumulata è invece uguale alla prima frequenza assoluta (3)."
+    },
+    {
+     "d": "Esempio: nella tabella dei decessi l'età non è riportata con i suoi circa 100 valori possibili, ma divisa in circa 10 intervalli ordinati. Come viene trattata la variabile, e che cosa permette?",
+     "o": [
+      "Come variabile nominale, e permette di calcolare solo la moda",
+      "Come variabile ordinale, e permette di calcolare le cumulate",
+      "Come serie storica, e permette di leggerne subito il trend",
+      "Come variabile costante, e permette di non calcolare il range"
+     ],
+     "c": 1,
+     "s": "Divisa in intervalli ordinati, l'età viene trattata come variabile ordinale; poiché c'è un ordine tra le modalità, ha senso calcolare le frequenze cumulate («fino a» una certa età)."
+    },
+    {
+     "d": "Esempio: in un istogramma del grado di dolore (assente, lieve, moderato, forte, notevole) le frequenze dei livelli non sommano a 100 e il livello con più pazienti è «assente». Che cosa si ricava?",
+     "o": [
+      "Le frequenze sono percentuali arrotondate e la moda è il livello «moderato», che sta al centro",
+      "Le frequenze sono relative e la moda non si può individuare, perché la variabile è latente",
+      "Le frequenze sono assolute e la moda è «assente»; calano verso i livelli alti: coda a destra",
+      "Le frequenze sono cumulate e la moda è «notevole», perché è il livello con l'ultima cumulata"
+     ],
+     "c": 2,
+     "s": "Se la somma non è 100 non sono percentuali: sono frequenze assolute. La moda è «assente» e, poiché le frequenze diminuiscono verso i livelli di dolore più alti, la coda è a destra (asimmetria positiva)."
+    },
+    {
+     "d": "Molti articoli scientifici descrivono i pazienti con una tabella descrittiva. Che cosa riportano di solito per le variabili continue e per quelle qualitative?",
+     "o": [
+      "Per le continue la moda e il range; per le qualitative le frequenze cumulate",
+      "Per le continue conteggi e percentuali; per le qualitative media e deviazione standard",
+      "Per le continue la densità di frequenza; per le qualitative la mediana e i quartili",
+      "Per le continue media e deviazione standard; per le qualitative conteggi e percentuali"
+     ],
+     "c": 3,
+     "s": "Per le variabili continue si riportano media e deviazione standard, per le qualitative conteggi e percentuali: saper riconoscere centro, variabilità e forma serve a leggere queste tabelle."
+    },
+    {
+     "d": "Esempio: nell'istogramma a basi uguali del peso alla nascita di 1260 bambini (classi di 0,25 kg da 1,75 a 5,25 kg), qual è la classe modale e che forma ha la distribuzione?",
+     "o": [
+      "La classe modale è 3,25–3,50 kg e la distribuzione è simmetrica",
+      "La classe modale è 1,75–2,00 kg e la distribuzione è asimmetrica positiva",
+      "La classe modale è 5,00–5,25 kg e la distribuzione è asimmetrica negativa",
+      "La classe modale è 3,25–3,50 kg e la distribuzione è asimmetrica positiva"
+     ],
+     "c": 0,
+     "s": "La classe con più bambini è 3,25–3,50 kg e la distribuzione del peso alla nascita è simmetrica. Le prime e le ultime classi contengono pochissimi bambini (per esempio 4 nella prima e 2 nell'ultima)."
+    },
+    {
+     "d": "In un istogramma a basi diverse, che cosa si riporta sull'asse x e sull'asse y?",
+     "o": [
+      "Sull'asse x le modalità staccate; sull'asse y le frequenze assolute delle classi",
+      "Sull'asse x l'ampiezza delle classi; sull'asse y la densità di frequenza",
+      "Sull'asse x le frequenze cumulate; sull'asse y l'ampiezza di ciascuna classe",
+      "Sull'asse x il tempo in anni; sull'asse y la somma delle frequenze unite"
+     ],
+     "c": 1,
+     "s": "Con classi di ampiezza diversa, sull'asse x si riporta l'ampiezza delle classi e sull'asse y la densità di frequenza, così che l'area dei rettangoli sia proporzionale alla frequenza."
+    },
+    {
+     "d": "Esempio: una tabella ha come prima classe «meno di 1», seguita dalle classi 1–2 e 2–5. Quale ampiezza si attribuisce alla classe «meno di 1» per calcolarne la densità?",
+     "o": [
+      "Ampiezza 0, perché la classe non ha un estremo inferiore indicato",
+      "Ampiezza 3, perché si prende l'ampiezza della classe più larga",
+      "Ampiezza 1, perché si assume che l'estremo inferiore sia zero",
+      "Ampiezza 2, perché si prende l'estremo superiore della classe dopo"
+     ],
+     "c": 2,
+     "s": "L'ampiezza è estremo superiore meno estremo inferiore; per «meno di 1» si assume che l'estremo inferiore sia zero, quindi l'ampiezza è 1, come quella della classe 1–2."
+    },
+    {
+     "d": "Esempio: la classe 2–5 (ampiezza 3) ha frequenza relativa 0,250 e la classe 1–2 (ampiezza 1) ha 0,208. Perché nell'istogramma non si usano queste frequenze come altezze?",
+     "o": [
+      "Perché la classe 2–5 sembrerebbe alta quasi quanto la 1–2, pur avendo i casi spalmati su un intervallo tre volte più largo",
+      "Perché la classe 2–5 sembrerebbe più bassa della 1–2, pur avendo una frequenza relativa più alta di quella della 1–2",
+      "Perché le due frequenze relative sommate supererebbero 1, e l'area totale dell'istogramma non sarebbe più uguale a 1",
+      "Perché le frequenze relative si possono usare solo nel diagramma a barre, dove le barre sono staccate tra loro"
+     ],
+     "c": 0,
+     "s": "Dividendo per l'ampiezza si ottiene quanti casi ci sono per ogni unità della variabile: senza la densità la classe 2–5 avrebbe una barra alta 0,250, quasi come la 1–2, e il confronto tra le barre sarebbe falsato."
+    },
+    {
+     "d": "Che cosa succede al poligono di frequenza tracciato su un istogramma a basi diverse, e come lo si corregge?",
+     "o": [
+      "Diventa una curva a S, e lo si corregge usando le frequenze relative al posto delle cumulate",
+      "Risulta irregolare, e lo si liscia con apposite tecniche per farlo somigliare alle distribuzioni teoriche",
+      "Non parte dall'asse x, e lo si corregge prolungandolo fino al valore centrale della classe più ampia",
+      "Diventa simmetrico, e lo si corregge sommando le frequenze delle classi che sono state accorpate"
+     ],
+     "c": 1,
+     "s": "Su un istogramma a basi diverse il poligono di frequenza risulta irregolare; per farlo somigliare alle distribuzioni teoriche lo si liscia con tecniche statistiche, ottenendo una curva liscia."
+    },
+    {
+     "d": "Nell'ogiva costruita con le frequenze cumulate relative, che cosa si ottiene partendo dal valore 0,5 sull'asse y e scendendo dalla curva all'asse x?",
+     "o": [
+      "La moda, cioè il valore che ha la frequenza più alta tra tutte le classi",
+      "Il range, cioè la differenza tra il valore massimo e il valore minimo",
+      "Il valore centrale della classe, cioè la media dei suoi due estremi",
+      "La mediana, cioè il valore che lascia prima di sé il 50% dei dati"
+     ],
+     "c": 3,
+     "s": "Con le cumulate relative il massimo dell'ogiva è 1 (100%); partendo da 0,5 si legge il valore che lascia prima di sé il 50% dei dati, cioè la mediana."
+    },
+    {
+     "d": "Esempio: il diagramma lineare dei tassi di natalità in Irlanda dal 1971 al 1997 parte da circa 22 nascite per 1000. Come si descrive il suo andamento?",
+     "o": [
+      "Trend crescente: oscillazioni fino al 1980, poi una salita lineare fino al 1989 e una stabilizzazione",
+      "Nessun trend: le oscillazioni sono casuali per tutto il periodo e non mostrano alcuna discesa evidente",
+      "Trend decrescente: oscillazione casuale fino al 1980, calo quasi lineare fino al 1989, poi nuove oscillazioni",
+      "Trend decrescente: discesa lineare continua dal 1971 al 1997, senza oscillazioni né cambiamenti di andamento"
+     ],
+     "c": 2,
+     "s": "Si legge prima il trend, complessivamente decrescente, poi gli scostamenti: fino al 1980 un'oscillazione senza trend chiaro, dal 1980 al 1989 una specie di decadimento lineare, poi di nuovo un'oscillazione."
+    },
+    {
+     "d": "Esempio: le piramidi delle età di Afghanistan e Angola hanno la base larga che si restringe salendo. Che cosa indica questa forma?",
+     "o": [
+      "Una popolazione in crescita: molti giovani e ricambio veloce, ma eliminazione per età veloce e pochi anziani",
+      "Una popolazione vecchia: poche nascite e molti anziani, perché le classi adulte sono le più ampie in assoluto",
+      "Una popolazione colpita da uno shock: una guerra ha eliminato le generazioni più anziane della piramide",
+      "Una popolazione stabile: nascite costanti e mortalità bassa, quindi quasi tutti arrivano a età avanzate"
+     ],
+     "c": 0,
+     "s": "La forma a piramide con base larga indica una popolazione in crescita: molti giovani e ricambio generazionale veloce, ma anche un'eliminazione per età veloce, per cui difficilmente si arriva a età avanzate."
     }
    ]
   }
