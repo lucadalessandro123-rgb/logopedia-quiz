@@ -975,6 +975,562 @@
      "s": "La regressione stima l'effetto con un modello che include la risposta e tutte le esplicative."
     }
    ]
+  },
+  {
+   "n": 2,
+   "titolo": "Seconda parte – Distribuzioni di frequenza e rappresentazioni grafiche (capitoli 5 e 6)",
+   "domande": [
+    {
+     "d": "Quali sono i tre strumenti che la statistica descrittiva usa per descrivere una variabile?",
+     "o": [
+      "Le distribuzioni di frequenza, i grafici e le statistiche descrittive",
+      "La popolazione, il campione e l'errore di stima calcolato sui dati del campione estratto",
+      "La tendenza centrale, la variabilità e la forma della distribuzione dei dati osservati",
+      "La matrice dei dati, le scale di misura e la classificazione delle variabili raccolte"
+     ],
+     "c": 0,
+     "s": "Per descrivere una variabile si usano tabelle (distribuzioni di frequenza), grafici e statistiche descrittive. Tendenza centrale, variabilità e forma sono invece gli aspetti da mettere in evidenza con questi strumenti."
+    },
+    {
+     "d": "Quando una variabile statistica si dice sintetizzata?",
+     "o": [
+      "Quando i suoi valori sono stati elencati tutti, uno per uno, nell'ordine di raccolta",
+      "Quando è stata trasformata in una tabella di frequenza con le sole frequenze assolute",
+      "Quando se ne calcola la media aritmetica e la si annota insieme al numero di casi",
+      "Quando se ne descrivono la tendenza centrale, la variabilità e la forma"
+     ],
+     "c": 3,
+     "s": "Una variabile è sintetizzata quando se ne descrivono tre aspetti: tendenza centrale, variabilità e forma. Lo scopo non è mostrare i singoli valori, ma gli aspetti dell'insieme dei dati."
+    },
+    {
+     "d": "Esempio: una classe del primo anno di università ha quasi tutti studenti di circa 19 anni; le persone che ricevono la comunione a una messa vanno invece dai bambini di 8–9 anni agli anziani di 90–100 anni. Che cosa mostra questo confronto?",
+     "o": [
+      "Che la media dell'età è più precisa nel gruppo della comunione, perché contiene più persone di età diverse",
+      "Che la media è più precisa nella classe, perché lì la variabilità è minore e l'età media descrive bene tutti",
+      "Che la media ha la stessa precisione nei due gruppi, perché viene calcolata sempre con la stessa formula",
+      "Che nei due gruppi si dovrebbe usare il range al posto della media, perché la media non ha alcun significato"
+     ],
+     "c": 1,
+     "s": "Nella classe c'è minore variabilità, quindi la media è più precisa; nel gruppo della comunione c'è maggiore variabilità e la media descrive molto peggio il gruppo. La media da sola non basta: serve sapere quanto i dati sono dispersi."
+    },
+    {
+     "d": "Il «pollo di Trilussa» dice che, se in una popolazione spetta in media un pollo a testa, la statistica non mostra che c'è chi ne mangia due e chi nessuno. Quale concetto illustra?",
+     "o": [
+      "Che la media da sola nasconde la variabilità dei dati",
+      "Che la moda è sempre più affidabile della media aritmetica",
+      "Che un campione non coincide mai con la popolazione intera",
+      "Che le frequenze cumulate si calcolano solo su dati ordinali"
+     ],
+     "c": 0,
+     "s": "La media resta un pollo a testa anche se qualcuno ne mangia due e qualcuno nessuno: la media da sola nasconde la variabilità, quindi bisogna capire quale realtà descrive."
+    },
+    {
+     "d": "Che cos'è una distribuzione di frequenza?",
+     "o": [
+      "Il numero di volte con cui si presenta una singola modalità della variabile",
+      "La differenza tra il valore massimo e il valore minimo osservati nei dati",
+      "La tabella che associa a ogni modalità il numero di volte in cui si ripete",
+      "La tavola che descrive l'andamento di un carattere nel tempo, anno per anno"
+     ],
+     "c": 2,
+     "s": "La distribuzione di frequenza è l'intera tabella modalità–frequenza. Il numero di volte in cui compare una singola modalità è invece la frequenza assoluta di quella modalità."
+    },
+    {
+     "d": "Esempio: una variabile X ha 45 osservazioni con valori da 0 a 9; il valore 0 compare 3 volte ed è indicato come x₁. Nella notazione della tabella di frequenza, che cosa indica n₁ = 3?",
+     "o": [
+      "La frequenza relativa della prima modalità, cioè la sua quota sul totale",
+      "La frequenza cumulata, cioè quanti valori sono minori o uguali a x₁",
+      "Il numero di modalità diverse che sono state osservate nella variabile",
+      "La frequenza assoluta della modalità x₁, cioè quante volte compare lo 0"
+     ],
+     "c": 3,
+     "s": "A ogni modalità xᵢ corrisponde la sua frequenza assoluta nᵢ: n₁ = 3 significa che la modalità x₁ (lo 0) compare 3 volte."
+    },
+    {
+     "d": "Esempio: nella tabella delle 45 osservazioni di X (valori da 0 a 9), il valore 3 compare 12 volte, più di qualsiasi altro valore. Quale indice di tendenza centrale vale quindi 3?",
+     "o": [
+      "La mediana",
+      "La moda",
+      "La media aritmetica",
+      "Il range"
+     ],
+     "c": 1,
+     "s": "La moda è la modalità con la frequenza maggiore e si legge direttamente dalla tabella: qui è 3, che compare 12 volte."
+    },
+    {
+     "d": "Esempio: nella tabella delle 45 osservazioni di X, il 3 compare 12 volte e il 7 (modalità vicina) poche volte meno. Se il 3 fosse comparso solo 8 volte, appena più del 7, che cosa si potrebbe dire della moda?",
+     "o": [
+      "Che la moda sarebbe comunque 3, perché basta una frequenza più alta di una sola unità",
+      "Che la moda coinciderebbe con il range, perché le frequenze sarebbero tutte molto vicine",
+      "Che la moda diventerebbe il 7, perché si sceglie sempre la modalità più vicina al centro",
+      "Che non si parlerebbe di moda in senso stretto, perché il 3 non spiccherebbe nettamente"
+     ],
+     "c": 3,
+     "s": "La moda non deve essere soltanto la modalità con la frequenza più alta: deve spiccare nettamente sulle altre. Con 8 contro valori vicini non si parlerebbe di moda in senso stretto."
+    },
+    {
+     "d": "Esempio: tutte le 45 osservazioni della variabile X sono comprese tra 0 e 9. Quanto vale il range e che cosa indica?",
+     "o": [
+      "Vale 9: tutti i valori sono contenuti in un intervallo di ampiezza 9",
+      "Vale 45: indica il numero totale di osservazioni contenute nella tabella",
+      "Vale 4,5: indica il valore centrale attorno a cui si concentrano i dati",
+      "Vale 10: indica il numero di modalità diverse osservate nella variabile"
+     ],
+     "c": 0,
+     "s": "Il range è la differenza tra valore massimo e valore minimo (9 − 0 = 9) e serve a stimare la variabilità: tutti i valori stanno in un intervallo di ampiezza 9."
+    },
+    {
+     "d": "Esempio: in una tabella di frequenza il picco (la frequenza più alta) è vicino ai valori bassi e, dopo il picco, le frequenze scendono lentamente verso i valori alti. Che forma ha la distribuzione?",
+     "o": [
+      "Simmetrica, perché il picco cade sempre al centro esatto della tabella",
+      "Asimmetrica negativa, perché il picco si trova sui valori bassi",
+      "Asimmetrica positiva, perché la coda è rivolta verso i valori alti",
+      "Asimmetrica negativa, perché le frequenze diminuiscono salendo"
+     ],
+     "c": 2,
+     "s": "Il nome dell'asimmetria viene dalla coda, non dal picco: coda rivolta verso i valori crescenti significa asimmetria positiva, o a destra."
+    },
+    {
+     "d": "Da che cosa prende il nome il tipo di asimmetria di una distribuzione, e come si chiama quella con il picco a destra e la coda lunga a sinistra?",
+     "o": [
+      "Dal picco; si chiama asimmetria positiva, perché il picco sta sui valori alti",
+      "Dalla coda; si chiama asimmetria negativa, perché la coda va verso i valori bassi",
+      "Dalla coda; si chiama asimmetria positiva, perché la coda è lunga e prolungata",
+      "Dal picco; si chiama asimmetria negativa, perché il picco sta alla destra del centro"
+     ],
+     "c": 1,
+     "s": "Il nome viene dalla coda: picco a destra e coda lunga a sinistra (verso i valori bassi) danno asimmetria negativa, o a sinistra."
+    },
+    {
+     "d": "Esempio: la tabella dei decessi di un anno divide l'età in classi da 10 anni, dalla classe 15–24 fino all'ultima classe aperta «85 e oltre». Come si calcola il range dell'età?",
+     "o": [
+      "Si pone il minimo a 15, si assume che l'ultima classe arrivi a 100 anni, e il range è 100 − 15 = 85 anni",
+      "Si pone il minimo a 0, si prende 85 come massimo dell'ultima classe, e il range è 85 − 0 = 85 anni",
+      "Si pone il minimo a 24, si assume che l'ultima classe arrivi a 85 anni, e quindi il range è 85 − 24 = 61 anni",
+      "Il range non si può calcolare, perché l'ultima classe è aperta e il valore massimo non è disponibile"
+     ],
+     "c": 0,
+     "s": "Il minimo si pone uguale all'estremo inferiore della prima classe (15); l'ultima classe è aperta e si assume che arrivi a 100 anni: range = 100 − 15 = 85 anni."
+    },
+    {
+     "d": "Esempio: nella tabella dei decessi per classi di età, i decessi sono pochissimi nelle classi giovani (3 nella classe 15–24, 14 nella 25–34) e la classe con più decessi è 75–84 anni. Che forma ha la distribuzione?",
+     "o": [
+      "Asimmetrica positiva, perché la classe modale è una delle ultime classi",
+      "Simmetrica, perché le classi hanno quasi tutte la stessa ampiezza di 10 anni ciascuna",
+      "Asimmetrica positiva, perché i decessi aumentano al crescere dell'età",
+      "Asimmetrica negativa, perché c'è una lunga coda verso i valori bassi dell'età"
+     ],
+     "c": 3,
+     "s": "La coda lunga è verso le età basse, quindi la distribuzione è asimmetrica negativa (a sinistra). Il nome viene dalla coda, non dal picco."
+    },
+    {
+     "d": "Come si ottiene la frequenza relativa fᵢ di una modalità, e tra quali valori è compresa?",
+     "o": [
+      "Moltiplicando la frequenza assoluta per 100; è compresa tra 0 e 100 per cento",
+      "Dividendo la frequenza per l'ampiezza della classe; non ha limiti",
+      "Sommando le frequenze assolute precedenti; è compresa tra 0 e N",
+      "Dividendo la frequenza assoluta per il totale N; è compresa tra 0 e 1"
+     ],
+     "c": 3,
+     "s": "fᵢ = nᵢ / N, quindi è un numero tra 0 e 1. Moltiplicandola per 100 si ottiene la frequenza percentuale pᵢ."
+    },
+    {
+     "d": "Esempio: in un anno ci sono stati 4423 decessi in totale, di cui 1455 nella classe 75–84 anni. Quali sono la frequenza relativa e la frequenza percentuale di questa classe?",
+     "o": [
+      "0,4423 e 44,2%",
+      "0,1455 e 14,6%",
+      "0,3290 e 32,9%",
+      "0,8370 e 83,7%"
+     ],
+     "c": 2,
+     "s": "fᵢ = 1455 / 4423 = 0,3290 e pᵢ = 0,3290 × 100 = 32,9%: quasi un terzo dei decessi è avvenuto nella classe 75–84 anni. L'83,7% è invece la percentuale cumulata."
+    },
+    {
+     "d": "Che cos'è la frequenza cumulata di una modalità?",
+     "o": [
+      "Il numero di casi che presentano quella modalità o una modalità precedente",
+      "Il numero di casi che presentano esattamente quella modalità e nessun'altra",
+      "Il numero di casi che presentano quella modalità diviso per il totale dei casi",
+      "Il numero di casi che presentano quella modalità diviso per l'ampiezza della classe"
+     ],
+     "c": 0,
+     "s": "La cumulata si ottiene sommando la frequenza di quella modalità con tutte le precedenti: cumulare significa sommare. Le altre opzioni descrivono frequenza assoluta, relativa e densità."
+    },
+    {
+     "d": "Esempio: le prime quattro modalità di una variabile hanno frequenze assolute 2, 2, 3 e 3. Quali sono le corrispondenti frequenze cumulate?",
+     "o": [
+      "2, 2, 3, 3",
+      "2, 4, 7, 10",
+      "2, 4, 6, 8",
+      "10, 8, 6, 3"
+     ],
+     "c": 1,
+     "s": "Ogni cumulata somma la frequenza della modalità con tutte le precedenti: 2; 2 + 2 = 4; 4 + 3 = 7; 7 + 3 = 10."
+    },
+    {
+     "d": "Esempio: nella tabella dei decessi le prime tre classi di età hanno 3, 14 e 63 decessi. Che cosa indicano i due numeri 63 e 80 per la classe 35–44?",
+     "o": [
+      "63 è la frequenza cumulata Nᵢ della classe; 80 è la frequenza assoluta nᵢ",
+      "63 è la frequenza relativa fᵢ della classe; 80 è la sua frequenza percentuale",
+      "63 è la frequenza assoluta nᵢ della classe; 80 è la frequenza cumulata Nᵢ",
+      "63 è la frequenza assoluta nᵢ della classe; 80 è la sua densità di frequenza"
+     ],
+     "c": 2,
+     "s": "nᵢ = Freq(X = xᵢ): 63 decessi hanno età 35–44. Nᵢ = Freq(X ≤ xᵢ): 80 = 3 + 14 + 63 decessi hanno età fino a 35–44."
+    },
+    {
+     "d": "Esempio: nella tabella dei decessi per età, la percentuale cumulata della classe 75–84 anni è 83,7%. Quale informazione se ne ricava?",
+     "o": [
+      "Che l'83,7% dei decessi è avvenuto nella sola classe 75–84, e il resto nelle altre classi",
+      "Che l'83,7% dei decessi è avvenuto entro gli 84 anni, quindi il 16,3% oltre gli 84",
+      "Che l'83,7% dei decessi è avvenuto dopo i 75 anni, quindi il 16,3% prima dei 75",
+      "Che l'83,7% delle persone di 75–84 anni è deceduto nel corso dell'anno osservato"
+     ],
+     "c": 1,
+     "s": "La cumulata guarda all'estremo superiore: l'83,7% dei decessi è avvenuto a un'età che non supera gli 84 anni; quindi oltre gli 84 c'è il 100% − 83,7% = 16,3%. La percentuale della sola classe è 32,9%."
+    },
+    {
+     "d": "Per quale tipo di variabile si possono calcolare le frequenze cumulate?",
+     "o": [
+      "Per qualsiasi variabile, purché le modalità siano almeno due, anche se nominali",
+      "Solo per le variabili nominali, come il colore dei capelli o il gruppo sanguigno",
+      "Solo per le variabili che variano nel tempo, come i dimessi di un reparto anno per anno",
+      "Solo per le variabili almeno ordinali, perché la cumulazione richiede un ordine"
+     ],
+     "c": 3,
+     "s": "Le cumulate si calcolano solo se la variabile è almeno ordinale (ordinale o quantitativa): solo allora ha senso dire «fino a». Per il colore dei capelli non ha senso dire «al massimo» un certo colore."
+    },
+    {
+     "d": "Come si chiama una distribuzione a seconda che il carattere sia quantitativo oppure qualitativo (sconnesso)?",
+     "o": [
+      "Seriazione se il carattere è quantitativo, serie se è qualitativo",
+      "Serie se il carattere è quantitativo, seriazione se è qualitativo",
+      "Serie storica se il carattere è quantitativo, serie se è qualitativo",
+      "Seriazione se il carattere è quantitativo, serie storica se è qualitativo"
+     ],
+     "c": 0,
+     "s": "Carattere quantitativo: seriazione. Carattere qualitativo (sconnesso): serie. La serie storica descrive invece l'andamento di un carattere nel tempo."
+    },
+    {
+     "d": "Esempio: i pazienti dimessi da un reparto sono stati 245 nel 2001, 213 nel 2002, 187 nel 2003 e 201 nel 2004. Come va letta questa serie storica?",
+     "o": [
+      "Punto per punto: il dato più importante è il rialzo del 2004, che indica un trend crescente",
+      "Prima il trend complessivo, qui decrescente, poi gli scostamenti, come il piccolo rialzo del 2004",
+      "Calcolando la moda degli anni, cioè l'anno con più dimessi, che riassume da sola tutto l'andamento",
+      "Calcolando le frequenze cumulate degli anni, che indicano quanti dimessi ci sono fino al 2004"
+     ],
+     "c": 1,
+     "s": "Una serie storica non va letta punto per punto: prima si osserva il trend (qui decrescente), poi si notano gli scostamenti rispetto a esso (il piccolo rialzo del 2004)."
+    },
+    {
+     "d": "Che cosa bisogna fare prima di scegliere il grafico con cui rappresentare una variabile?",
+     "o": [
+      "Calcolare la media e la deviazione standard della variabile da rappresentare",
+      "Trasformare tutte le frequenze assolute in densità di frequenza",
+      "Costruire l'ogiva, che è il grafico valido per qualsiasi tipo di variabile osservata",
+      "Classificare la variabile, perché a ogni tipo corrisponde un grafico adatto"
+     ],
+     "c": 3,
+     "s": "Non esiste un grafico valido per tutto: a ogni tipo di variabile corrisponde un grafico adatto, quindi bisogna prima classificare la variabile."
+    },
+    {
+     "d": "Per quale tipo di variabile è adatto il diagramma a barre (o a colonne), e come sono disposte le barre?",
+     "o": [
+      "Per variabili quantitative continue divise in classi, con le barre adiacenti tra loro",
+      "Per variabili qualitative ordinali, con le barre unite per indicare un continuum",
+      "Per variabili qualitative sconnesse, con le barre staccate tra loro",
+      "Per l'andamento di un fenomeno nel tempo, con le barre unite da una linea"
+     ],
+     "c": 2,
+     "s": "Il diagramma a barre è adatto alle variabili qualitative sconnesse: modalità sull'asse x, frequenze sull'asse y, barre staccate. Le barre adiacenti sono invece tipiche dell'istogramma."
+    },
+    {
+     "d": "Esempio: in un diagramma a colonne sui ceppi di HPV, i valori sull'asse y sono decimali (0,02; 0,04; …; 0,12). Che tipo di frequenza è riportato?",
+     "o": [
+      "Frequenze assolute, perché le barre partono tutte dallo zero",
+      "Frequenze percentuali, perché la somma delle altezze fa 100",
+      "Frequenze cumulate, perché le altezze crescono da sinistra a destra",
+      "Frequenze relative: per esempio 0,12 corrisponde al 12%"
+     ],
+     "c": 3,
+     "s": "Le frequenze assolute sarebbero numeri interi e le percentuali sommerebbero a 100; valori decimali come 0,12 sono frequenze relative (0,12 = 12%)."
+    },
+    {
+     "d": "Esempio: un grafico riporta sull'asse x i ceppi del virus HPV (16, 18, 31 e così via) trovati nei migranti dall'Africa subsahariana. Di che tipo di variabile si tratta?",
+     "o": [
+      "Qualitativa sconnessa, perché i ceppi sono etichette e non quantità in ordine",
+      "Quantitativa discreta, perché i ceppi sono indicati con numeri interi crescenti",
+      "Qualitativa ordinale, perché i ceppi seguono un ordine dal 16 in poi",
+      "Quantitativa continua, perché tra due ceppi possono esserci valori intermedi"
+     ],
+     "c": 0,
+     "s": "I numeri dei ceppi sono etichette, come i nomi delle varianti del Covid: non sono quantità e non sono in ordine. La variabile è quindi qualitativa sconnessa."
+    },
+    {
+     "d": "In un diagramma a barre di una variabile qualitativa sconnessa, quando si ha assenza di variabilità?",
+     "o": [
+      "Quando tutte le barre hanno la stessa altezza",
+      "Quando tutte le osservazioni ricadono su un'unica modalità",
+      "Quando il range tra la barra più alta e la più bassa è zero",
+      "Quando alcune modalità non compaiono affatto nel grafico"
+     ],
+     "c": 1,
+     "s": "Con assenza di variabilità c'è un'unica barra e tutte le altre sono a zero: il fenomeno è una costante. Il range non si può usare, perché le modalità non sono numeri."
+    },
+    {
+     "d": "[Da esame] Esempio: su 200 persone, 100 hanno la malattia e 100 non la hanno (variabile «malattia sì/no»). Com'è la variabilità di questa variabile?",
+     "o": [
+      "Nulla, perché le due modalità hanno la stessa frequenza e si annullano tra loro",
+      "Bassa, perché le modalità osservate sono soltanto due, «sì» e «no»",
+      "Non valutabile, perché per una variabile qualitativa non esiste il range",
+      "Massima, perché tutte le modalità sono osservate con la stessa frequenza"
+     ],
+     "c": 3,
+     "s": "Per una variabile qualitativa la massima variabilità si ha quando tutte le modalità sono osservate e rappresentate in modo uguale (barre della stessa altezza): 100 «sì» e 100 «no» è proprio questo caso. Assenza di variabilità si avrebbe con tutti nella stessa modalità."
+    },
+    {
+     "d": "Esempio: nel grafico sui ceppi di HPV nei migranti si osservano molte modalità, ma alcuni ceppi (come il 39 e il 40) non compaiono affatto. Com'è la variabilità?",
+     "o": [
+      "Piuttosto alta ma non massima, perché alcuni ceppi non sono stati osservati",
+      "Massima, perché sono state osservate molte modalità diverse tra loro",
+      "Bassa, perché quasi tutti i migranti si concentrano su due o tre ceppi soltanto",
+      "Nulla, perché alcuni ceppi non compaiono e quindi le barre sono a zero"
+     ],
+     "c": 0,
+     "s": "Si osservano molte modalità, quindi la variabilità è alta; ma la massima variabilità richiede che tutte le modalità siano presenti con la stessa frequenza, e alcuni ceppi mancano."
+    },
+    {
+     "d": "Esempio: nei migranti studiati il ceppo HPV 18 è la moda, ma riguarda solo il 12% dei soggetti e la variabilità è molto alta. È corretto descriverli come «portatori soprattutto del ceppo 18»?",
+     "o": [
+      "Sì, perché la moda è sempre l'indice più rappresentativo per le variabili sconnesse",
+      "Sì, perché il 12% è la frequenza più alta e quindi descrive la maggioranza dei soggetti",
+      "No, perché in un diagramma a barre la moda non si può mai individuare con certezza",
+      "No, perché con variabilità molto alta la moda non è informativa né rappresentativa"
+     ],
+     "c": 3,
+     "s": "Quando la variabilità è molto alta la tendenza centrale non è informativa: il ceppo 18 è la moda, ma con il 12% dei soggetti non rappresenta il gruppo."
+    },
+    {
+     "d": "Perché in un diagramma a barre di una variabile qualitativa sconnessa non si può valutare la forma della distribuzione?",
+     "o": [
+      "Perché le frequenze riportate sono relative e non assolute",
+      "Perché le modalità non hanno un ordine e le barre si possono scambiare a piacere",
+      "Perché le barre sono staccate e non si può tracciare il poligono di frequenza sopra di esse",
+      "Perché la moda non è informativa quando la variabilità è alta"
+     ],
+     "c": 1,
+     "s": "Per valutare la simmetria bisogna ordinare le modalità dal valore più piccolo al più grande; in una variabile sconnessa non c'è ordine e le barre si possono scambiare a piacere."
+    },
+    {
+     "d": "Qual è la differenza tra istogramma e diagramma a barre?",
+     "o": [
+      "Nell'istogramma le barre sono staccate ed è adatto alle variabili sconnesse; nel diagramma a barre sono unite",
+      "Nell'istogramma le barre sono orizzontali; nel diagramma a barre sono sempre verticali, cioè a colonne",
+      "Nell'istogramma le barre sono adiacenti (variabili almeno ordinali); nel diagramma a barre sono staccate",
+      "Nell'istogramma si riportano le cumulate; nel diagramma a barre si riportano le frequenze assolute"
+     ],
+     "c": 2,
+     "s": "L'istogramma ha barre adiacenti ed è adatto a variabili almeno ordinali; il diagramma a barre ha barre staccate ed è adatto solo alle qualitative sconnesse. La versione orizzontale del diagramma a barre si chiama a nastri."
+    },
+    {
+     "d": "Esempio: il grado di dolore è rilevato con 5 livelli (assente, lieve, moderato, forte, molto forte). Perché si rappresenta con barre adiacenti?",
+     "o": [
+      "Perché i livelli sono etichette senza alcun ordine tra loro, come i ceppi di un virus",
+      "Perché il dolore è misurato su una scala di rapporti con uno zero assoluto",
+      "Perché i livelli sono gruppi di uno stesso continuum, l'intensità del dolore",
+      "Perché le frequenze dei livelli sommano sempre a 100"
+     ],
+     "c": 2,
+     "s": "L'adiacenza delle barre comunica continuità: anche se il dolore è un concetto latente, tra i livelli non c'è interruzione, perché sono gruppi dello stesso continuum."
+    },
+    {
+     "d": "Come è costruito il diagramma a torta?",
+     "o": [
+      "Un cerchio diviso in settori di ampiezza proporzionale alle frequenze del carattere",
+      "Una serie di territori colorati con un'intensità proporzionale alla frequenza osservata",
+      "Due istogrammi ruotati con la stessa base, uno per i maschi e uno per le femmine",
+      "Una linea a forma di S che sale man mano che si sommano le frequenze delle classi"
+     ],
+     "c": 0,
+     "s": "Il diagramma a torta è una rappresentazione circolare: il cerchio è diviso in settori di ampiezza proporzionale alle frequenze, ed è adatto soprattutto alle variabili qualitative sconnesse."
+    },
+    {
+     "d": "Quando si usa il cartogramma, e che cosa non può mostrare?",
+     "o": [
+      "Si usa per le serie storiche; non può mostrare il trend del fenomeno nel tempo",
+      "Si usa quando la variabile è un territorio; non dice nulla sulla forma",
+      "Si usa per le variabili ordinali; non può mostrare la moda della distribuzione",
+      "Si usa per le cumulate; non può mostrare le frequenze relative di ogni territorio"
+     ],
+     "c": 1,
+     "s": "Il cartogramma (serie geografica) colora ogni regione, Paese o distretto in base alla frequenza. Le regioni sono modalità sconnesse, senza ordine, quindi il grafico non dice nulla sulla forma."
+    },
+    {
+     "d": "In un istogramma, da che cosa si riconosce la coda della distribuzione e come la si interpreta?",
+     "o": [
+      "Dalla barra più alta: se è a sinistra l'asimmetria è negativa, se è a destra è positiva",
+      "Dalla larghezza delle barre: le barre più larghe indicano dove si trova la coda",
+      "Dal decadimento delle frequenze: verso i valori bassi è negativa, verso i valori alti positiva",
+      "Dal numero di classi: con molte classi la coda è a destra, con poche classi invece è a sinistra"
+     ],
+     "c": 2,
+     "s": "La coda si riconosce dal punto in cui le frequenze calano: decadimento verso i valori bassi = coda a sinistra, asimmetria negativa; verso i valori alti = coda a destra, asimmetria positiva."
+    },
+    {
+     "d": "Nel diagramma lineare usato per una serie storica, che cosa si riporta sui due assi?",
+     "o": [
+      "Sull'asse x il tempo; sull'asse y il fenomeno osservato, anche se non è una frequenza",
+      "Sull'asse x le modalità; sull'asse y le frequenze assolute, con le barre staccate tra loro",
+      "Sull'asse x le frequenze; sull'asse y le classi di età, divise per maschi e femmine",
+      "Sull'asse x il tempo; sull'asse y soltanto frequenze cumulate, che crescono fino al totale"
+     ],
+     "c": 0,
+     "s": "Nel diagramma lineare il tempo (anno, mese o altro periodo) sta sull'asse x; sull'asse y c'è qualsiasi valore rilevato nei diversi periodi, non necessariamente una frequenza."
+    },
+    {
+     "d": "Esempio: il diagramma lineare dei tassi di natalità in Irlanda (1971–1997) mostra un calo marcato dal 1980 al 1989. Che cosa si può concludere sulla causa di questo calo?",
+     "o": [
+      "Che la causa è certamente una sola, e si identifica guardando l'anno in cui inizia la discesa",
+      "Che con dati aggregati si possono solo formulare ipotesi, e le cause possono essere più di una",
+      "Che il calo è casuale, perché un trend decrescente non può mai dipendere da fattori esterni",
+      "Che la causa è certamente la stessa dell'Italia, cioè la legge sull'aborto degli anni Settanta"
+     ],
+     "c": 1,
+     "s": "Con dati aggregati è molto difficile individuare relazioni causali: si formulano ipotesi (crisi economica, conflitto, cambiamento legislativo) da verificare nei dati, e la causa non è necessariamente una sola."
+    },
+    {
+     "d": "Per quali variabili si usa l'istogramma a basi uguali, e quando si parla di «basi uguali»?",
+     "o": [
+      "Per variabili qualitative sconnesse, quando tutte le barre hanno la stessa altezza",
+      "Per variabili ordinali, quando i livelli sono tutti dello stesso numero di soggetti",
+      "Per l'andamento nel tempo, quando gli anni osservati sono tutti consecutivi",
+      "Per variabili quantitative continue in classi, quando le classi hanno la stessa ampiezza"
+     ],
+     "c": 3,
+     "s": "L'istogramma si usa per variabili quantitative continue, almeno su scala a intervalli e divise in classi; si parla di basi uguali quando tutte le classi hanno la stessa ampiezza."
+    },
+    {
+     "d": "Esempio: il peso alla nascita di 1260 bambini è diviso in classi di 0,25 kg, dalla prima (1,75–2,00 kg) all'ultima (5,00–5,25 kg). Quanto vale il range dei pesi?",
+     "o": [
+      "0,25 kg, cioè l'ampiezza di ciascuna classe dell'istogramma",
+      "3,25 kg, cioè la differenza tra 5,00 e 1,75 kg",
+      "3,50 kg, cioè la differenza tra 5,25 e 1,75 kg",
+      "3,00 kg, cioè la differenza tra 5,00 e 2,00 kg"
+     ],
+     "c": 2,
+     "s": "Con dati in classi si sottrae l'estremo inferiore della prima classe all'estremo superiore dell'ultima: 5,25 − 1,75 = 3,5 kg."
+    },
+    {
+     "d": "In un istogramma, se si accorpano due classi vicine in un'unica classe più ampia, perché non si può usare come altezza la somma delle loro frequenze?",
+     "o": [
+      "Perché la barra diventerebbe altissima e il messaggio del grafico cambierebbe; si usa la densità",
+      "Perché la somma supererebbe il totale delle osservazioni; si usa allora la frequenza cumulata della classe",
+      "Perché le classi accorpate diventano sconnesse; si usa allora un diagramma a barre con le barre staccate",
+      "Perché la somma renderebbe il grafico simmetrico; si usa allora la frequenza relativa della prima classe"
+     ],
+     "c": 0,
+     "s": "Regola da non violare: unendo due classi il messaggio non deve cambiare. L'altezza deve essere la densità di frequenza, così che sia l'area del rettangolo, e non la sola altezza, a essere proporzionale alla frequenza."
+    },
+    {
+     "d": "Esempio: una classe va da 2 a 5 e ha frequenza relativa 0,250. Quanto vale la sua densità di frequenza?",
+     "o": [
+      "0,250, perché la densità coincide con la frequenza relativa",
+      "0,750, cioè la frequenza relativa moltiplicata per l'ampiezza 3",
+      "0,083, cioè la frequenza relativa divisa per l'ampiezza 3",
+      "0,050, cioè la frequenza relativa divisa per l'estremo 5"
+     ],
+     "c": 2,
+     "s": "La densità è la frequenza (relativa) divisa per l'ampiezza della classe: l'ampiezza è 5 − 2 = 3, quindi d = 0,250 / 3 = 0,083."
+    },
+    {
+     "d": "Che cos'è il poligono di frequenza?",
+     "o": [
+      "La linea a forma di S che unisce le frequenze cumulate delle classi fino a raggiungere il totale",
+      "La linea che unisce nel tempo i valori di un fenomeno, come i tassi di natalità",
+      "La spezzata che unisce i valori centrali delle classi, presi all'altezza della loro frequenza",
+      "La linea che unisce gli estremi superiori delle classi, presi all'altezza della loro densità"
+     ],
+     "c": 2,
+     "s": "Il poligono di frequenza unisce i valori centrali delle classi all'altezza della frequenza (o della densità, con classi di ampiezza diversa) ed è prolungato fino all'asse x; serve a evidenziare la forma."
+    },
+    {
+     "d": "Quanto vale l'area sotto l'istogramma delle frequenze relative, e quindi sotto il poligono di frequenza?",
+     "o": [
+      "È pari al numero totale delle osservazioni N",
+      "È pari a 1, cioè al 100%",
+      "È pari al range della variabile osservata",
+      "È pari a 0,5, cioè al 50%"
+     ],
+     "c": 1,
+     "s": "L'area sotto l'istogramma delle frequenze relative e sotto il poligono vale 1 (100%); per questo, tagliando con una retta verticale, si sa quale percentuale di soggetti sta prima e dopo un valore."
+    },
+    {
+     "d": "Che cosa rappresenta l'ogiva, e perché ha una forma a S?",
+     "o": [
+      "Le frequenze cumulate: la curva sale e poi resta piatta dopo aver raggiunto il totale",
+      "Le frequenze relative: la curva sale fino alla moda e poi riscende di nuovo verso l'asse x",
+      "Le densità di frequenza: la curva è a S perché le classi hanno ampiezze diverse",
+      "L'andamento nel tempo: la curva è a S perché il trend prima cresce e poi decresce"
+     ],
+     "c": 0,
+     "s": "L'ogiva è il grafico delle frequenze cumulate: sale man mano che si cumulano le frequenze e, raggiunto il totale (o il 100%), si stabilizza perché non si aggiungono altre osservazioni."
+    },
+    {
+     "d": "Esempio: nell'ogiva del peso alla nascita di 1260 bambini, partendo dal 90% sull'asse y e scendendo dalla curva all'asse x si legge circa 4 kg. Che cosa significa?",
+     "o": [
+      "Che il 90% dei bambini pesa almeno 4 kg alla nascita",
+      "Che il 90% dei bambini pesa al massimo 4 kg alla nascita",
+      "Che 4 kg è il peso più frequente nel 90% dei casi osservati",
+      "Che il 10% dei bambini pesa esattamente 4 kg alla nascita"
+     ],
+     "c": 1,
+     "s": "L'ogiva riporta le cumulate, cioè quanti casi ci sono «fino a» un valore: il 90% dei bambini pesa al massimo 4 kg. Allo stesso modo, partendo da 0,5 si legge la mediana."
+    },
+    {
+     "d": "Com'è costruita la piramide delle età?",
+     "o": [
+      "Un cerchio diviso in settori, uno per ogni classe di età, distinti per sesso",
+      "Due istogrammi ruotati con base comune: maschi a sinistra, femmine a destra, età sull'asse y",
+      "Due diagrammi lineari sovrapposti: uno per le nascite e uno per i decessi avvenuti negli anni",
+      "Due istogrammi affiancati: femmine a sinistra, maschi a destra, età sull'asse x"
+     ],
+     "c": 1,
+     "s": "La piramide descrive la struttura per sesso ed età: due istogrammi ruotati con la stessa base, per convenzione maschi a sinistra e femmine a destra, classi di età sull'asse y e frequenze sull'asse x."
+    },
+    {
+     "d": "Nella piramide delle età, che cosa indicano la base e l'inclinazione dei lati?",
+     "o": [
+      "La base indica la mortalità; i lati indicano il flusso delle nascite",
+      "La base indica gli shock come guerre ed epidemie; i lati indicano le nascite",
+      "La base indica il flusso delle nascite; i lati indicano l'eliminazione per morte",
+      "La base indica la popolazione anziana; i lati indicano il ricambio generazionale"
+     ],
+     "c": 2,
+     "s": "Base larga = nascite in forte aumento, base stretta = nascite in diminuzione; lati molto obliqui = alta mortalità, poco obliqui = bassa mortalità."
+    },
+    {
+     "d": "Nella piramide delle età, che cosa indica una strozzatura in una classe di età?",
+     "o": [
+      "Uno shock che ha eliminato una generazione, come una guerra o un'epidemia",
+      "Un forte aumento delle nascite avvenuto in quegli anni nella popolazione",
+      "Una mortalità molto bassa, che fa sopravvivere gran parte di quella classe",
+      "Un errore di rilevazione, perché le classi devono avere tutte la stessa ampiezza"
+     ],
+     "c": 0,
+     "s": "Le strozzature sono legate a shock che hanno eliminato una generazione: per esempio la prima guerra mondiale, in cui morirono moltissimi ventenni."
+    },
+    {
+     "d": "Esempio: la piramide delle età dell'Italia ha la base molto stretta, le classi adulte (35–49 anni) più ampie e le classi anziane ben rappresentate. Che tipo di popolazione descrive?",
+     "o": [
+      "Una popolazione in crescita, con ricambio generazionale veloce, come l'Angola",
+      "Una popolazione in crescita, con molte nascite e pochi anziani, come l'Afghanistan",
+      "Una popolazione stabile, con nascite e decessi uguali in ogni classe di età",
+      "Una popolazione vecchia, perché la base che garantisce il ricambio è molto stretta"
+     ],
+     "c": 3,
+     "s": "La popolazione italiana è vecchia: la base, che dovrebbe essere la parte più larga, è stretta. Afghanistan e Angola sono invece popolazioni in crescita, con base larga, tanti giovani e pochi anziani."
+    }
+   ]
   }
  ]
 }
