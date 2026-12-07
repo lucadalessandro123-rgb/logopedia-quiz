@@ -2760,6 +2760,1002 @@
    ]
   },
   {
+   "n": 4,
+   "titolo": "Cinetica enzimatica, inibizione e regolazione degli enzimi",
+   "domande": [
+    {
+     "d": "Nella catalisi acido-base, richiamata all'inizio della lezione, quale ruolo svolge il gruppo R di un amminoacido dell'enzima?",
+     "o": [
+      "Orienta il substrato legandosi a esso tramite uno ione metallico",
+      "Cede doppietti elettronici a un carbonio elettrofilo del substrato",
+      "Partecipa a un'ossidoriduzione e stabilizza le cariche del substrato",
+      "Dona o accetta protoni, partecipando direttamente alla reazione"
+     ],
+     "c": 3,
+     "s": "Nella catalisi acido-base il gruppo R dona o accetta protoni; la cessione di doppietti elettronici a un carbonio elettrofilo caratterizza invece la catalisi covalente."
+    },
+    {
+     "d": "Nella formazione del complesso enzima-substrato (ES), quale costante cinetica guida la sua formazione e quale la reazione opposta?",
+     "o": [
+      "k1 guida la formazione di ES, mentre k−1 guida la sua dissociazione in E + S",
+      "k−1 guida la formazione di ES, mentre k1 guida la sua dissociazione in E + S",
+      "k1 guida la formazione di ES, mentre k2 guida la sua dissociazione in E + S",
+      "k2 guida la formazione di ES, mentre k−2 guida la sua dissociazione in E + S"
+     ],
+     "c": 0,
+     "s": "La formazione di ES è guidata da k1 e la reazione opposta da k−1; k2 e k−2 governano invece la fase decisiva che porta a E + P."
+    },
+    {
+     "d": "Perché, nella reazione semplificata E + S ⇌ ES → E + P, la reazione inversa da E + P verso ES viene considerata trascurabile?",
+     "o": [
+      "Perché la concentrazione dell'enzima diminuisce nel tempo, mentre quella del substrato aumenta",
+      "Perché il prodotto ha per il sito attivo un'affinità molto più elevata di quella del substrato iniziale",
+      "Perché il prodotto, appena formato, viene subito allontanato (ad esempio in circolo) e smaltito",
+      "Perché il complesso enzima-prodotto è molto stabile e non libera il prodotto in tempi utili"
+     ],
+     "c": 2,
+     "s": "La reazione inversa è trascurabile perché il prodotto viene subito allontanato e smaltito; anche il passaggio al complesso enzima-prodotto è trascurabile, perché si arriva subito a E + P."
+    },
+    {
+     "d": "Nelle condizioni sperimentali di Michaelis e Menten, come variavano la quantità di enzima e la concentrazione del substrato?",
+     "o": [
+      "Restavano entrambe costanti, mentre si facevano variare la temperatura e il pH della soluzione",
+      "La quantità di enzima restava costante, mentre la concentrazione del substrato veniva aumentata",
+      "Venivano aumentate entrambe nella stessa misura, così da mantenere costante il loro rapporto",
+      "La quantità di enzima veniva aumentata, mentre la concentrazione del substrato restava costante"
+     ],
+     "c": 1,
+     "s": "Michaelis e Menten tenevano costante la quantità di enzima e aumentavano nel tempo la concentrazione del substrato, misurando la comparsa del prodotto."
+    },
+    {
+     "d": "Perché negli esperimenti di Michaelis e Menten temperatura, pressione e pH venivano mantenuti invariati?",
+     "o": [
+      "Perché modificano la concentrazione del substrato; la pressione, in particolare, ne riduce la solubilità",
+      "Perché modificano la comparsa del prodotto; la temperatura, in particolare, allontana il prodotto in circolo",
+      "Perché modificano la quantità di enzima presente; il pH, in particolare, ne provoca la degradazione",
+      "Perché modificano la formazione di ES; il pH, in particolare, cambia lo stato di ionizzazione dei gruppi R"
+     ],
+     "c": 3,
+     "s": "Temperatura, pressione e pH modificano la formazione del complesso ES; il pH cambia lo stato di ionizzazione dei gruppi R dell'enzima."
+    },
+    {
+     "d": "[Da esame] Nel grafico della cinetica di Michaelis-Menten, quali grandezze si riportano sui due assi?",
+     "o": [
+      "In ordinata la velocità iniziale V0, in ascissa la concentrazione del substrato [S]",
+      "In ordinata la velocità massima Vmax, in ascissa il tempo trascorso dall'inizio",
+      "In ordinata la concentrazione del substrato [S], in ascissa la velocità iniziale V0",
+      "In ordinata la velocità iniziale V0, in ascissa la concentrazione dell'enzima [E]"
+     ],
+     "c": 0,
+     "s": "Il grafico richiesto all'esame riporta la velocità iniziale V0 in ordinata e la concentrazione del substrato [S] in ascissa."
+    },
+    {
+     "d": "[Da esame] Quale forma ha la curva della velocità iniziale in funzione di [S] per un enzima michaeliano?",
+     "o": [
+      "Una parabola con un massimo",
+      "Una retta che passa per l'origine",
+      "Una sigmoide (a S italica)",
+      "Un'iperbole equilatera"
+     ],
+     "c": 3,
+     "s": "Per un enzima michaeliano la curva V0/[S] è un'iperbole equilatera; la curva sigmoidale è tipica degli enzimi allosterici."
+    },
+    {
+     "d": "[Da esame] Come si comporta la velocità iniziale quando la concentrazione del substrato è bassa?",
+     "o": [
+      "È direttamente proporzionale alla concentrazione del substrato",
+      "È inversamente proporzionale alla concentrazione del substrato",
+      "È indipendente dalla concentrazione del substrato e resta costante",
+      "È già uguale alla velocità massima che l'enzima può raggiungere"
+     ],
+     "c": 0,
+     "s": "A basse concentrazioni di substrato la velocità cresce in modo direttamente proporzionale a [S]; solo più avanti l'enzima si satura."
+    },
+    {
+     "d": "[Da esame] Perché, oltre un certo valore di [S], la curva della velocità iniziale si appiattisce?",
+     "o": [
+      "Perché l'enzima si satura e si raggiunge la velocità massima (Vmax)",
+      "Perché il substrato in eccesso si comporta da inibitore competitivo",
+      "Perché l'enzima viene degradato dal proteasoma ad alte concentrazioni",
+      "Perché il prodotto accumulato ritorna a formare il complesso ES"
+     ],
+     "c": 0,
+     "s": "Oltre un certo punto la velocità non cresce più perché l'enzima è saturo: si è raggiunta la Vmax e la curva si appiattisce."
+    },
+    {
+     "d": "Da quale relazione è data la velocità iniziale V0 di una reazione enzimatica?",
+     "o": [
+      "V0 = k2 [ES], cioè la costante di formazione del prodotto per la concentrazione di ES",
+      "V0 = k−1 [E], cioè la costante di dissociazione di ES per la concentrazione di E",
+      "V0 = k2 [S], cioè la costante di formazione del prodotto per la concentrazione di S",
+      "V0 = k1 [ES], cioè la costante di formazione del complesso ES per la concentrazione di ES"
+     ],
+     "c": 0,
+     "s": "La velocità dipende dalla demolizione di ES in prodotto, quindi è data dalla costante di formazione del prodotto (k2) per la concentrazione di ES."
+    },
+    {
+     "d": "In quale condizione si ottiene la velocità iniziale massima di una reazione enzimatica?",
+     "o": [
+      "Quando metà dell'enzima è in forma ES, cioè con [S] uguale alla Km dell'enzima",
+      "Quando tutto il prodotto torna a ES, cioè con [P] molto elevata rispetto all'enzima",
+      "Quando tutto l'enzima è in forma ES, cioè con [S] molto elevata rispetto all'enzima",
+      "Quando tutto l'enzima è libero, cioè con [S] molto bassa rispetto all'enzima"
+     ],
+     "c": 2,
+     "s": "La velocità iniziale è massima quando tutto l'enzima è complessato con il substrato, cioè quando [S] è molto elevata rispetto all'enzima."
+    },
+    {
+     "d": "[Da esame] Qual è l'equazione di Michaelis-Menten?",
+     "o": [
+      "V0 = Vmax · [S] / (Km − [S])",
+      "V0 = Vmax · Km / (Km + [S])",
+      "V0 = Km · [S] / (Vmax + [S])",
+      "V0 = Vmax · [S] / (Km + [S])"
+     ],
+     "c": 3,
+     "s": "L'equazione di Michaelis-Menten, da ricordare per l'esame, è V0 = Vmax · [S] / (Km + [S])."
+    },
+    {
+     "d": "[Da esame] Che cosa bisogna sapere della Km in termini di costanti cinetiche?",
+     "o": [
+      "Che è una velocità che dipende dal substrato, data dal prodotto tra le costanti che guidano la reazione",
+      "Che è una costante uguale per tutti gli enzimi, data dalla somma delle costanti che guidano la reazione",
+      "Che è una costante che dipende dalla quantità di enzima, data dalla sola costante di formazione di ES",
+      "Che è una costante che dipende dall'enzima, data dal rapporto tra le costanti che guidano la reazione"
+     ],
+     "c": 3,
+     "s": "Non serve ricordare la formula in termini di costanti: basta sapere che la Km dipende dall'enzima ed è il rapporto tra le costanti che guidano la reazione."
+    },
+    {
+     "d": "[Da esame] Quale significato ha la Km, ricavato ponendo V0 uguale a ½ Vmax nell'equazione di Michaelis-Menten?",
+     "o": [
+      "È la velocità raggiunta alla concentrazione di substrato più elevata",
+      "È la concentrazione del substrato alla quale la velocità è semimassimale",
+      "È la concentrazione dell'enzima alla quale la velocità è semimassimale",
+      "È la concentrazione del substrato alla quale l'enzima è del tutto saturo"
+     ],
+     "c": 1,
+     "s": "Risolvendo l'equazione con V0 = ½ Vmax si ottiene Km = [S]: la Km è la concentrazione di substrato a cui la velocità è metà della massima."
+    },
+    {
+     "d": "[Da esame] Che relazione c'è tra la Km di un enzima e la sua affinità per il substrato?",
+     "o": [
+      "Sono direttamente proporzionali: quanto più alta è la Km, tanto più alta è anche l'affinità",
+      "Coincidono: la Km esprime le molecole di substrato legate per molecola di enzima",
+      "Sono indipendenti: la Km dipende dal substrato, l'affinità dalla quantità di enzima",
+      "Sono inversamente proporzionali: quanto più bassa è la Km, tanto più alta è l'affinità"
+     ],
+     "c": 3,
+     "s": "Un enzima che raggiunge la velocità semimassimale a bassa [S] riconosce subito il substrato: Km bassa significa affinità alta."
+    },
+    {
+     "d": "[Da esame] Nell'esempio di esochinasi e glucochinasi, quale enzima è più affine al glucosio e perché?",
+     "o": [
+      "La glucochinasi, perché lavora il glucosio quando è più alto, come accade nelle cellule del fegato",
+      "L'esochinasi, perché lavora il glucosio solo ad alte concentrazioni, come accade nel tessuto nervoso",
+      "L'esochinasi, perché lavora il glucosio anche a basse concentrazioni, come serve nel tessuto nervoso",
+      "La glucochinasi, perché lavora il glucosio anche a basse concentrazioni, come serve nel fegato"
+     ],
+     "c": 2,
+     "s": "L'esochinasi elabora il glucosio anche a basse concentrazioni (ha Km più bassa), quindi è più affine; la glucochinasi del fegato lavora quando il glucosio è alto."
+    },
+    {
+     "d": "[Da esame] Da che cosa dipende la velocità massima (Vmax) di una reazione enzimatica?",
+     "o": [
+      "Dalla quantità di prodotto: accumulandosi, rallenta la formazione di ES e la Vmax si abbassa",
+      "Dalla concentrazione del substrato: aumentandola, l'enzima si satura più tardi e la Vmax si sposta",
+      "Dalla concentrazione dell'enzima: aumentandola, l'enzima si satura più tardi e la Vmax si sposta",
+      "Dal valore della Km: diminuendola, l'enzima si satura più tardi e la Vmax si sposta verso l'alto"
+     ],
+     "c": 2,
+     "s": "La Vmax non dipende da [S] ma dalla concentrazione dell'enzima: con più enzima la saturazione arriva più tardi e la Vmax si sposta."
+    },
+    {
+     "d": "Che cosa accade alla Km se, oltre al substrato, si aumenta anche la concentrazione dell'enzima?",
+     "o": [
+      "Resta invariata, perché è indipendente dalla concentrazione dell'enzima",
+      "Raddoppia, perché la Vmax si sposta e la sua metà richiede più substrato",
+      "Aumenta, perché l'enzima si satura più tardi e serve più substrato",
+      "Diminuisce, perché più enzima significa maggiore affinità per il substrato"
+     ],
+     "c": 0,
+     "s": "Aumentando l'enzima cambia la Vmax, mentre la Km, che dipende dall'enzima e non dalla sua quantità, resta invariata."
+    },
+    {
+     "d": "Che cosa indica il numero di turnover, spesso usato al posto della Vmax?",
+     "o": [
+      "Il numero di molecole di substrato convertite in prodotto per molecola di enzima",
+      "Il numero di volte in cui un enzima viene risintetizzato dopo un'inibizione",
+      "Il numero di molecole di enzima necessarie per convertire una molecola di substrato",
+      "Il numero di substrati diversi che un enzima riconosce nel proprio sito attivo"
+     ],
+     "c": 0,
+     "s": "Il numero di turnover è il numero di molecole di substrato trasformate in prodotto per molecola di enzima; va specificata l'unità di enzima usata."
+    },
+    {
+     "d": "In quali due modi principali può avvenire la trasformazione nelle reazioni enzimatiche con più substrati?",
+     "o": [
+      "In modo costitutivo oppure inducibile",
+      "In modo sequenziale oppure a ping-pong",
+      "In modo competitivo oppure incompetitivo",
+      "In modo simmetrico oppure sequenziale"
+     ],
+     "c": 1,
+     "s": "Con più substrati la trasformazione può essere sequenziale (ordinata o random) oppure a ping-pong; simmetrico e sequenziale sono invece i modelli degli enzimi allosterici."
+    },
+    {
+     "d": "[Da esame] Che cosa caratterizza le reazioni sequenziali ordinate con più substrati?",
+     "o": [
+      "I substrati entrano sempre nello stesso ordine (prima A, poi B) e i prodotti escono anch'essi in ordine",
+      "Può entrare per primo l'uno o l'altro substrato e può uscire per primo l'uno o l'altro prodotto",
+      "I substrati entrano insieme nel sito attivo e i prodotti escono in ordine inverso rispetto a quello di entrata",
+      "Il primo substrato esce come prodotto prima che il secondo substrato entri nel sito attivo"
+     ],
+     "c": 0,
+     "s": "Nelle reazioni ordinate entra prima A (complesso EA), poi B (EAB), e anche i prodotti escono in un ordine definito; l'ingresso libero caratterizza le random."
+    },
+    {
+     "d": "[Da esame] Perché nelle reazioni sequenziali random può entrare per primo l'uno o l'altro substrato?",
+     "o": [
+      "Perché il secondo substrato agisce da modulatore allosterico e si lega a un sito diverso dal sito attivo",
+      "Perché non serve un primo legame che modifichi il sito attivo per accogliere il secondo substrato",
+      "Perché il primo substrato cede subito un gruppo al coenzima e lascia libero il sito attivo",
+      "Perché i due substrati sono identici tra loro e l'enzima non riesce a distinguerli"
+     ],
+     "c": 1,
+     "s": "Nelle reazioni random l'ordine è libero perché non è necessario che un primo legame modifichi il sito attivo; cedere un gruppo al coenzima è tipico del ping-pong."
+    },
+    {
+     "d": "Quali enzimi sono l'esempio di reazione a ping-pong, e perché in biochimica clinica si dosano ALT e AST?",
+     "o": [
+      "Le fosfatasi, che rimuovono un gruppo amminico dagli amminoacidi; ALT e AST valutano la funzionalità dell'osso",
+      "Le chinasi, che spostano un gruppo fosfato tra molecole; ALT e AST valutano la funzionalità del pancreas",
+      "Le transaminasi, che spostano un gruppo amminico tra amminoacidi; ALT e AST valutano la funzionalità del fegato",
+      "Le transaminasi, che spostano un gruppo fosfato tra amminoacidi; ALT e AST valutano la funzionalità dello stomaco"
+     ],
+     "c": 2,
+     "s": "Le transaminasi spostano il gruppo amminico tra amminoacidi con meccanismo a ping-pong; ALT e AST si dosano per valutare la funzionalità epatica."
+    },
+    {
+     "d": "Nella reazione a ping-pong delle transaminasi, in che stato si trova l'enzima dopo l'uscita del primo prodotto (il chetoacido X)?",
+     "o": [
+      "È inattivo in modo irreversibile, perché il gruppo amminico vi si è legato in modo covalente",
+      "È modificato, perché il gruppo amminico ceduto dall'amminoacido si trova nel suo coenzima",
+      "È tornato allo stato originale, perché il gruppo amminico è già passato al secondo chetoacido",
+      "È modificato, perché ha perso il proprio coenzima, che è uscito insieme al primo prodotto"
+     ],
+     "c": 1,
+     "s": "Uscito il chetoacido X, l'enzima resta modificato con il gruppo amminico nel coenzima; torna allo stato originale solo dopo averlo ceduto al secondo chetoacido."
+    },
+    {
+     "d": "Da che cosa deriva il nome «ping-pong» dato alle reazioni delle transaminasi?",
+     "o": [
+      "Dalla sequenza in cui le subunità passano una dopo l'altra dalla forma tesa T alla forma rilassata R",
+      "Dalla sequenza in cui un substrato entra e diventa prodotto, e solo dopo entra il secondo",
+      "Dalla sequenza in cui l'enzima viene fosforilato e defosforilato in modo alternato",
+      "Dalla sequenza in cui due substrati entrano insieme ed escono insieme come prodotti"
+     ],
+     "c": 1,
+     "s": "Il nome descrive l'alternanza: il primo substrato entra ed esce come prodotto, e solo dopo la sua uscita entra il secondo substrato."
+    },
+    {
+     "d": "Nella reazione delle transaminasi, perché le due coppie amminoacido/chetoacido devono essere diverse?",
+     "o": [
+      "Perché con coppie uguali il coenzima non potrebbe più accettare il gruppo amminico",
+      "Perché se rientrasse lo stesso chetoacido appena prodotto si avrebbe un ciclo futile",
+      "Perché con coppie uguali la reazione diventerebbe una reazione sequenziale random",
+      "Perché se rientrasse lo stesso chetoacido appena prodotto l'enzima verrebbe inibito dal prodotto"
+     ],
+     "c": 1,
+     "s": "Se, ad esempio, dopo l'α-chetoglutarato rientrasse proprio l'α-chetoglutarato, la reazione riporterebbe al punto di partenza: sarebbe un ciclo futile."
+    },
+    {
+     "d": "[Da esame] In quale chetoacido si trasforma l'alanina quando cede il gruppo amminico?",
+     "o": [
+      "α-chetoglutarato",
+      "Acido ossalacetico",
+      "Acido piruvico",
+      "Acido aspartico"
+     ],
+     "c": 2,
+     "s": "La coppia da ricordare è alanina/acido piruvico; l'acido ossalacetico deriva dall'acido aspartico e l'α-chetoglutarato dall'acido glutammico."
+    },
+    {
+     "d": "[Da esame] In quale chetoacido si trasforma l'acido aspartico quando cede il gruppo amminico?",
+     "o": [
+      "α-chetoglutarato",
+      "Acido ossalacetico",
+      "Acido piruvico",
+      "Acido glutammico"
+     ],
+     "c": 1,
+     "s": "La coppia da ricordare è acido aspartico/acido ossalacetico; l'acido ossalacetico, acquistando un gruppo amminico, ridiventa acido aspartico."
+    },
+    {
+     "d": "[Da esame] In quale chetoacido si trasforma l'acido glutammico quando cede il gruppo amminico?",
+     "o": [
+      "Acido ossalacetico",
+      "α-chetoglutarato",
+      "Acido piruvico",
+      "Acido aspartico"
+     ],
+     "c": 1,
+     "s": "La coppia da ricordare è acido glutammico/α-chetoglutarato, usata a lezione anche come esempio di transaminazione."
+    },
+    {
+     "d": "[Da esame] Quanti atomi di carbonio hanno rispettivamente acido piruvico, acido ossalacetico e α-chetoglutarato?",
+     "o": [
+      "4, 5 e 3",
+      "3, 5 e 4",
+      "5, 4 e 3",
+      "3, 4 e 5"
+     ],
+     "c": 3,
+     "s": "L'acido piruvico (dall'alanina) ha 3 atomi di carbonio, l'acido ossalacetico (dall'acido aspartico) 4 e l'α-chetoglutarato (dall'acido glutammico) 5."
+    },
+    {
+     "d": "Perché la molecola che si forma quando un amminoacido perde il gruppo amminico si chiama «chetoacido»?",
+     "o": [
+      "Il carbonio alfa acquista un gruppo fosfato, mentre la molecola perde il proprio gruppo carbossilico",
+      "Il carbonio alfa, perso anche il carbossile, diventa un carbonile aldeidico, e resta il gruppo amminico",
+      "Il carbonio alfa, perso anche l'idrogeno, diventa un carbonile chetonico, e resta il gruppo carbossilico",
+      "Il carbonio alfa acquista un secondo gruppo R, mentre la molecola conserva il proprio gruppo amminico"
+     ],
+     "c": 2,
+     "s": "«Cheto» indica il gruppo carbonilico chetonico (C=O legato a due gruppi R) che si forma sul carbonio alfa; «acido» indica il gruppo carbossilico conservato."
+    },
+    {
+     "d": "Qual è la differenza tra inibizione enzimatica reversibile e irreversibile?",
+     "o": [
+      "Nella reversibile l'enzima va risintetizzato dopo l'allontanamento dell'inibitore; nell'irreversibile torna a funzionare da solo",
+      "Nella reversibile l'inibitore si lega con una modifica covalente e l'enzima si riattiva da solo; nell'irreversibile si lega fuori dal sito attivo dell'enzima",
+      "Nella reversibile l'inibitore si lega solo al complesso ES; nell'irreversibile si lega solo all'enzima libero e ne abbassa la Km",
+      "Nella reversibile, allontanato l'inibitore, l'enzima torna a funzionare; nell'irreversibile c'è una modifica covalente e l'enzima va risintetizzato"
+     ],
+     "c": 3,
+     "s": "L'inibizione è reversibile se l'enzima riprende a funzionare una volta allontanato l'inibitore; è irreversibile se l'inibitore lo modifica covalentemente, rendendo necessaria una nuova sintesi."
+    },
+    {
+     "d": "In quali tipi si divide l'inibizione enzimatica reversibile?",
+     "o": [
+      "Ordinata, random e a ping-pong",
+      "Omotropica, eterotropica e non competitiva",
+      "Competitiva, retroinibizione e incompetitiva",
+      "Competitiva, non competitiva e incompetitiva"
+     ],
+     "c": 3,
+     "s": "L'inibizione reversibile si divide in competitiva, non competitiva e incompetitiva; l'inibizione suicida è invece irreversibile."
+    },
+    {
+     "d": "Nell'inibizione competitiva, dove si lega l'inibitore e quale parametro cinetico cambia?",
+     "o": [
+      "Compete con il substrato per il sito attivo; diminuisce la Km (Km apparente)",
+      "Si lega a un sito diverso dal sito attivo; si abbassa la Vmax e la Km non varia",
+      "Compete con il substrato per il sito attivo; aumenta la Km (Km apparente)",
+      "Si lega solo al complesso ES; si abbassano sia la Vmax sia la Km dell'enzima"
+     ],
+     "c": 2,
+     "s": "L'inibitore competitivo occupa il sito attivo: è come se il substrato diventasse meno affine, per cui la Km aumenta (Km apparente) senza che l'enzima sia modificato."
+    },
+    {
+     "d": "In presenza di un inibitore competitivo, come si può ottenere lo stesso effetto che si avrebbe senza inibitore?",
+     "o": [
+      "Aggiungendo un modulatore eterotropico, che così porta l'enzima in forma R",
+      "Aumentando la temperatura, che così rompe il legame covalente dell'inibitore",
+      "Aumentando la concentrazione del substrato, che così «supera» l'inibitore",
+      "Riducendo la concentrazione dell'enzima, che così si satura più rapidamente"
+     ],
+     "c": 2,
+     "s": "Poiché substrato e inibitore competono per lo stesso sito, aumentando il substrato questo prevale sull'inibitore."
+    },
+    {
+     "d": "Quali effetti ha l'inibizione non competitiva su Vmax e Km?",
+     "o": [
+      "La Vmax si abbassa e la Km non varia",
+      "Aumentano sia la Vmax sia la Km",
+      "Si abbassano sia la Vmax sia la Km",
+      "La Km aumenta mentre la Vmax non varia"
+     ],
+     "c": 0,
+     "s": "L'inibitore non competitivo si lega a un sito diverso dal sito attivo: abbassa la Vmax, mentre la Km resta invariata."
+    },
+    {
+     "d": "Nell'inibizione incompetitiva, perché si abbassa anche la Km oltre alla Vmax?",
+     "o": [
+      "Perché l'inibitore si lega solo all'enzima libero e occupa il sito attivo, come se il substrato fosse meno affine",
+      "Perché l'inibitore si lega solo a ES e rende il legame stabile, come se enzima e substrato fossero più affini",
+      "Perché l'inibitore acetila un amminoacido strategico del sito attivo e ne blocca per sempre l'attività",
+      "Perché l'inibitore si lega a un sito diverso dal sito attivo e riduce la quantità di enzima funzionante"
+     ],
+     "c": 1,
+     "s": "L'inibitore incompetitivo si lega solo al complesso ES e lo stabilizza: si riduce la formazione del prodotto (Vmax) ed è come se l'affinità aumentasse (Km più bassa)."
+    },
+    {
+     "d": "Nell'inibizione mista, in cui l'inibitore si lega sia all'enzima libero sia a ES, in quale caso si abbassa la Km?",
+     "o": [
+      "Quando aumenta la quantità di enzima funzionante; altrimenti la Km aumenta",
+      "Quando l'inibitore si lega a ES; se si lega all'enzima libero la Km non varia",
+      "Quando l'inibitore si lega al sito attivo; se si lega fuori la Km aumenta",
+      "Quando l'inibitore si lega all'enzima libero; se invece si lega a ES la Km aumenta"
+     ],
+     "c": 1,
+     "s": "Nell'inibizione mista la Vmax si abbassa perché c'è meno enzima funzionante; la Km non varia se l'inibitore si lega all'enzima libero e si abbassa se si lega a ES."
+    },
+    {
+     "d": "Su quale enzima agiscono, come inibitori competitivi, alcuni chemioterapici?",
+     "o": [
+      "Su un enzima della biosintesi dei nucleotidi",
+      "Sull'HMG-CoA reduttasi della sintesi del colesterolo",
+      "Sulla fosfolipasi A2 delle membrane cellulari",
+      "Sulla glicopeptide transpeptidasi della parete batterica"
+     ],
+     "c": 0,
+     "s": "Alcuni chemioterapici inibiscono competitivamente un enzima della biosintesi dei nucleotidi; l'HMG-CoA reduttasi è il bersaglio delle statine."
+    },
+    {
+     "d": "Perché il metanolo, presente nelle bevande alcoliche adulterate, è pericoloso?",
+     "o": [
+      "Perché blocca le monoammina ossidasi e fa salire bruscamente i livelli di dopamina e serotonina",
+      "Perché diventa formaldeide, tossica, che raggiunge il sistema nervoso centrale e porta a coma e morte",
+      "Perché inibisce in modo irreversibile l'alcol deidrogenasi, che non può più smaltire l'etanolo",
+      "Perché diventa acetaldeide, tossica, che raggiunge il sistema nervoso centrale e provoca il Parkinson"
+     ],
+     "c": 1,
+     "s": "Il metanolo viene trasformato in formaldeide, tossica per il sistema nervoso centrale; l'acetaldeide deriva invece dall'etanolo ed è responsabile della nausea."
+    },
+    {
+     "d": "Perché, in ospedale, a chi ha assunto metanolo si somministra etanolo per via endovenosa?",
+     "o": [
+      "Perché l'etanolo compete con il metanolo per il sito attivo dell'alcol deidrogenasi e riduce la formaldeide prodotta",
+      "Perché l'etanolo attiva l'alcol deidrogenasi come modulatore positivo e accelera lo smaltimento del metanolo",
+      "Perché l'etanolo si lega alla formaldeide già prodotta e la trasforma in acetaldeide, che viene poi subito smaltita",
+      "Perché l'etanolo inibisce in modo irreversibile l'alcol deidrogenasi e blocca del tutto il metabolismo del metanolo"
+     ],
+     "c": 0,
+     "s": "Metanolo ed etanolo sono smaltiti dallo stesso enzima (ADH): l'etanolo compete per il sito attivo, così si produce meno formaldeide."
+    },
+    {
+     "d": "Su quale enzima agiscono le statine, e con quale tipo di inibizione?",
+     "o": [
+      "Sulla fosfolipasi A2, come inibitori competitivi",
+      "Sulla cicloossigenasi, come inibitori irreversibili",
+      "Sull'HMG-CoA reduttasi, come inibitori competitivi",
+      "Sull'HMG-CoA reduttasi, come inibitori suicidi"
+     ],
+     "c": 2,
+     "s": "Le statine sono inibitori competitivi dell'HMG-CoA reduttasi, l'enzima che permette la sintesi del colesterolo, ad esempio dal glucosio."
+    },
+    {
+     "d": "Perché le statine, usate contro l'ipercolesterolemia, possono creare problemi?",
+     "o": [
+      "Perché l'HMG-CoA reduttasi serve anche a produrre altre molecole importanti",
+      "Perché inibiscono in modo irreversibile l'enzima, che va poi risintetizzato",
+      "Perché aumentano il colesterolo trasportato dalle LDL, che resta in circolo",
+      "Perché bloccano anche le COX-1, che proteggono la parete dello stomaco"
+     ],
+     "c": 0,
+     "s": "Inibendo l'HMG-CoA reduttasi, le statine riducono anche la produzione di altre molecole importanti che dipendono da questo enzima."
+    },
+    {
+     "d": "Quali agenti sono citati a lezione come inibitori irreversibili che modificano l'enzima?",
+     "o": [
+      "Ioni metallici, molecole come gli insetticidi e radiazioni chimico-fisiche",
+      "Il cortisolo, l'insulina e i regolatori allosterici omotropici",
+      "Statine, chemioterapici e farmaci come l'ibuprofene e l'etanolo",
+      "ADP e AMP, il fruttosio 2,6-bisfosfato e i modulatori allosterici eterotropici"
+     ],
+     "c": 0,
+     "s": "Ioni metallici, insetticidi (che modificano i gruppi chimici dell'enzima) e radiazioni bloccano l'enzima per sempre, rendendo necessaria una nuova sintesi."
+    },
+    {
+     "d": "Perché alcuni inibitori irreversibili vengono definiti «suicidi»?",
+     "o": [
+      "Perché, come un modulatore, si staccano dall'enzima dopo averne cambiato forma",
+      "Perché, come un kamikaze, si «sacrificano» insieme all'enzima che bloccano",
+      "Perché, come un substrato, vengono trasformati in prodotto e poi allontanati",
+      "Perché, come un coenzima, si consumano e vanno sintetizzati ogni volta"
+     ],
+     "c": 1,
+     "s": "Gli inibitori suicidi si legano all'enzima in modo irreversibile e restano bloccati con esso, «sacrificandosi» come un kamikaze."
+    },
+    {
+     "d": "Come agiscono i farmaci a base di N,N-dimetilpropargilammina sulle monoammina ossidasi (MAO)?",
+     "o": [
+      "Sono modulatori allosterici: si legano fuori dal sito attivo e portano la MAO nella forma tesa",
+      "Sono inibitori suicidi: con un'alchilazione formano un legame covalente con il gruppo del sito attivo",
+      "Sono inibitori irreversibili: acetilano un amminoacido strategico della MAO e ne bloccano così l'attività",
+      "Sono inibitori competitivi: occupano il sito attivo al posto della dopamina senza legami covalenti"
+     ],
+     "c": 1,
+     "s": "Questi farmaci alchilano il gruppo del sito attivo delle MAO (la struttura a tre anelli), legandosi covalentemente: sono inibitori suicidi. L'acetilazione è il meccanismo dell'aspirina."
+    },
+    {
+     "d": "Perché inibire le MAO aumenta i livelli di dopamina e serotonina?",
+     "o": [
+      "Perché le MAO sono gli enzimi che degradano la dopamina e la serotonina",
+      "Perché le MAO sono gli enzimi che decarbossilano il triptofano",
+      "Perché le MAO sono gli enzimi che sintetizzano la dopamina e la serotonina",
+      "Perché le MAO sono i recettori su cui agisce la cocaina nel cervello"
+     ],
+     "c": 0,
+     "s": "Le MAO degradano dopamina e serotonina: bloccandole, queste molecole restano più a lungo e i loro livelli aumentano."
+    },
+    {
+     "d": "Nel Parkinson, quale terapia viene associata all'inibizione delle MAO, e qual è il limite delle terapie attuali?",
+     "o": [
+      "Si somministra serotonina; la terapia è risolutiva perché ripristina la modulazione dei passi",
+      "Si somministra triptofano; la terapia è risolutiva se iniziata nelle prime fasi della malattia",
+      "Si somministrano statine; la malattia si può solo rallentare, come accade per l'Alzheimer",
+      "Si somministra L-DOPA; non ci sono terapie risolutive e la malattia si può solo rallentare"
+     ],
+     "c": 3,
+     "s": "Nel Parkinson la dopamina è bassa: si inibiscono le MAO e si somministra L-DOPA, ma la malattia, come l'Alzheimer, si può solo rallentare."
+    },
+    {
+     "d": "Tra le cause di riduzione della serotonina, in che cosa consiste la competizione tra amminoacidi?",
+     "o": [
+      "I batteri intestinali competono con il triptofano per l'enzima che lo decarbossila",
+      "Gli amminoacidi a catena ramificata competono con la serotonina per il sito attivo delle MAO nel cervello",
+      "La dopamina compete con la serotonina per i recettori legati al senso della ricompensa",
+      "Gli amminoacidi a catena ramificata competono con il triptofano nel superare la barriera ematoencefalica"
+     ],
+     "c": 3,
+     "s": "La serotonina deriva dal triptofano, che deve superare la barriera ematoencefalica; gli amminoacidi a catena ramificata competono con lui e ne impediscono l'ingresso."
+    },
+    {
+     "d": "Su quale enzima agisce la penicillina e qual è la funzione di questo enzima?",
+     "o": [
+      "La glicopeptide transpeptidasi, che costruisce la parete batterica con legami crociati",
+      "La β-lattamasi, che costruisce la parete batterica rompendo il proprio anello β-lattamico",
+      "La glicopeptide transpeptidasi, che degrada la parete batterica tramite il proteasoma",
+      "L'HMG-CoA reduttasi, che sintetizza i lipidi della membrana batterica dal glucosio"
+     ],
+     "c": 0,
+     "s": "La penicillina, inibitore irreversibile, blocca la glicopeptide transpeptidasi, che costruisce la parete batterica formando legami crociati."
+    },
+    {
+     "d": "Perché la transpeptidasi legata alla penicillina non riesce a creare il legame crociato, e con quale conseguenza?",
+     "o": [
+      "La penicillina, legata come un substrato tramite l'anello β-lattamico, non ha le estremità per il legame peptidico: il batterio va in lisi",
+      "La penicillina acetila un amminoacido strategico dell'enzima senza legarsi al sito attivo: la parete si completa ma senza legami crociati",
+      "La penicillina si lega fuori dal sito attivo e porta l'enzima nella forma tesa, poco affine al substrato: il batterio smette così di dividersi",
+      "La penicillina compete con il substrato e viene subito allontanata, lasciando l'enzima libero ma inattivo: il batterio diventa resistente"
+     ],
+     "c": 0,
+     "s": "Legata tramite l'anello β-lattamico, alla penicillina mancano le estremità per il legame peptidico: la parete non si completa e il batterio, non più protetto dall'osmosi, va in lisi."
+    },
+    {
+     "d": "Da che cosa nasce la resistenza alla penicillina, e come la si contrasta?",
+     "o": [
+      "Dalla transpeptidasi modificata, che non lega più l'anello β-lattamico; si aumenta allora la dose di penicillina",
+      "Dalla β-lattamasi, che rinforza l'anello β-lattamico; si associa un farmaco che attiva la transpeptidasi",
+      "Dalla penicillinasi, una β-lattamasi che rompe l'anello β-lattamico; si associa un inibitore della β-lattamasi",
+      "Dalla penicillinasi, una transpeptidasi che rompe la parete batterica; si associa un inibitore delle MAO"
+     ],
+     "c": 2,
+     "s": "La penicillinasi è una β-lattamasi che rompe l'anello β-lattamico: per questo si usano antibiotici combinati con un inibitore della β-lattamasi."
+    },
+    {
+     "d": "Che cosa avviene quando, con un segnale pro-infiammatorio, si attiva la fosfolipasi A2?",
+     "o": [
+      "Stacca i trombossani dai fosfolipidi di membrana, e le COX li trasformano in acido arachidonico",
+      "Stacca l'acido arachidonico dalle prostaglandine, e le COX lo trasformano in fosfolipidi di membrana",
+      "Stacca il colesterolo dai fosfolipidi di membrana, e l'HMG-CoA reduttasi lo trasforma in trombossani e prostaglandine",
+      "Stacca l'acido arachidonico dai fosfolipidi di membrana, e le COX lo trasformano in trombossani e prostaglandine"
+     ],
+     "c": 3,
+     "s": "La fosfolipasi A2 libera l'acido arachidonico dai fosfolipidi; le COX lo convertono in trombossani (coagulazione) e prostaglandine (dolore e infiammazione)."
+    },
+    {
+     "d": "Qual è la differenza tra COX-1 e COX-2?",
+     "o": [
+      "Le COX-1 sono costitutive e, con la mucina, proteggono lo stomaco; le COX-2 sono inducibili e potenziano l'infiammazione",
+      "Le COX-1 sono costitutive e regolano la temperatura nell'ipotalamo; le COX-2 sono inducibili e producono trombossani",
+      "Le COX-1 sono inducibili e producono l'acido arachidonico; le COX-2 sono costitutive e servono alla coagulazione",
+      "Le COX-1 sono inducibili e potenziano l'infiammazione; le COX-2 sono costitutive e, con la mucina, proteggono lo stomaco"
+     ],
+     "c": 0,
+     "s": "Le COX-1, costitutive, producono di continuo prostaglandine che con la mucina proteggono lo stomaco; le COX-2 si inducono (febbre, infezione, ciclo) e potenziano l'infiammazione."
+    },
+    {
+     "d": "In che cosa differisce il meccanismo dell'aspirina da quello dell'ibuprofene sulla COX?",
+     "o": [
+      "L'ibuprofene acetila un amminoacido strategico ed è irreversibile; l'aspirina occupa il sito attivo come inibitore competitivo",
+      "L'ibuprofene occupa il sito attivo come inibitore competitivo; l'aspirina acetila un amminoacido strategico ed è irreversibile",
+      "L'ibuprofene si lega solo al complesso ES come incompetitivo; l'aspirina si lega fuori dal sito attivo",
+      "L'ibuprofene agisce sulla COX-3 dell'ipotalamo; l'aspirina fa sintetizzare un inibitore della fosfolipasi A2"
+     ],
+     "c": 1,
+     "s": "Entrambi riducono le prostaglandine, ma l'ibuprofene compete con l'acido arachidonico per il sito attivo, mentre l'aspirina acetila la COX bloccandola in modo irreversibile."
+    },
+    {
+     "d": "Perché i FANS, come ibuprofene e aspirina, richiedono un gastroprotettore?",
+     "o": [
+      "Perché, attivando le COX, aumentano le prostaglandine che stimolano l'acido cloridrico",
+      "Perché, bloccando la pompa protonica, aumentano l'acidità e danneggiano lo stomaco",
+      "Perché, essendo steroidei, riducono la sintesi della mucina e la protezione gastrica",
+      "Perché, bloccando le COX, riducono le prostaglandine che proteggono la parete dello stomaco"
+     ],
+     "c": 3,
+     "s": "I FANS inibiscono le COX e quindi anche le prostaglandine prodotte di continuo per proteggere lo stomaco; per questo si associa un gastroprotettore."
+    },
+    {
+     "d": "Perché la tachipirina è considerata un antipiretico e non un antinfiammatorio?",
+     "o": [
+      "Perché agisce sulla COX-1 dello stomaco, che forma il film protettivo con la mucina",
+      "Perché agisce sulla COX-3 dell'ipotalamo, che sembra regolare la temperatura",
+      "Perché inibisce la fosfolipasi A2 e impedisce il rilascio dell'acido arachidonico",
+      "Perché acetila la COX-2 inducibile, che compare durante lo stato febbrile"
+     ],
+     "c": 1,
+     "s": "La tachipirina agisce sulla COX-3 dell'ipotalamo, coinvolta nella regolazione della temperatura: abbassa la febbre ma non è un antinfiammatorio."
+    },
+    {
+     "d": "Come agiscono i cortisonici (steroidei), usati per infiammazione cronica, rigetto o allergia?",
+     "o": [
+      "Sono inibitori suicidi: il cortisolo si lega alla COX-3 dell'ipotalamo e si sacrifica insieme all'enzima",
+      "Sono inibitori competitivi: il cortisolo occupa il sito attivo delle COX al posto dell'acido arachidonico, che non viene trasformato",
+      "Non sono inibitori: il cortisolo fa sintetizzare un inibitore della fosfolipasi A2, così non si libera l'acido arachidonico",
+      "Sono inibitori irreversibili: il cortisolo acetila la fosfolipasi A2 e ne blocca per sempre l'attività"
+     ],
+     "c": 2,
+     "s": "I cortisonici agiscono modulando la sintesi proteica: il cortisolo induce la sintesi di un inibitore della fosfolipasi A2, e l'acido arachidonico non viene rilasciato."
+    },
+    {
+     "d": "Come agisce l'omeprazolo, associato a FANS e steroidei per proteggere lo stomaco?",
+     "o": [
+      "Forma un film sulla parete gastrica insieme alla mucina delle COX-1",
+      "Inibisce la pompa protonica e blocca la produzione di acido cloridrico",
+      "Inibisce le COX-2 inducibili e riduce le prostaglandine dello stomaco",
+      "Tampona l'acidità gastrica come fa il bicarbonato prodotto dal pancreas"
+     ],
+     "c": 1,
+     "s": "L'omeprazolo è un inibitore della pompa protonica: blocca la produzione di acido cloridrico; altri protettori gastrici, invece, formano un film."
+    },
+    {
+     "d": "[Da esame] Alla domanda «Come viene regolato un enzima?», quale risposta corrisponde a quella indicata a lezione?",
+     "o": [
+      "Mediante inibizione competitiva, non competitiva e incompetitiva, numero di turnover dell'enzima e valore della sua Km",
+      "Mediante reazioni sequenziali ordinate, reazioni sequenziali random e reazioni a ping-pong",
+      "Mediante catalisi acido-base, catalisi covalente e catalisi mediata da ioni metallici che stabilizzano le cariche",
+      "Mediante modifiche covalenti, associazione e dissociazione di subunità, allosterismo, meccanismi proteolitici e induzione genica"
+     ],
+     "c": 3,
+     "s": "La risposta indicata a lezione elenca modifiche covalenti, associazione e dissociazione di subunità, allosterismo, meccanismi proteolitici e induzione genica."
+    },
+    {
+     "d": "[Da esame] Quale dei seguenti è uno dei meccanismi di regolazione enzimatica che rispondono alla domanda «Come viene regolato un enzima?»",
+     "o": [
+      "L'associazione e la dissociazione di subunità",
+      "La reazione sequenziale di tipo random tra più substrati",
+      "La catalisi mediata da ioni metallici",
+      "Il numero di turnover dell'enzima"
+     ],
+     "c": 0,
+     "s": "L'associazione e la dissociazione di subunità sono uno dei meccanismi di regolazione; le altre opzioni riguardano la catalisi o la cinetica, non la regolazione."
+    },
+    {
+     "d": "[Da esame] In che cosa consiste l'induzione genica come meccanismo di regolazione di un enzima?",
+     "o": [
+      "Si degrada l'enzima nel proteasoma, come fa l'insulina quando il glucosio nel sangue è alto",
+      "Si lega un gruppo fosfato all'enzima tramite una chinasi, come accade nella regolazione degli enzimi della glicolisi",
+      "Si stimola la trascrizione dal DNA all'RNA e quindi la sintesi dell'enzima, come fa l'insulina nell'iperglicemia",
+      "Si taglia una sequenza peptidica dello zimogeno, come accade per gli enzimi della digestione"
+     ],
+     "c": 2,
+     "s": "Con l'induzione genica aumenta l'espressione dell'enzima (come per le COX-2); nell'iperglicemia, ad esempio, l'insulina attiva la sintesi di un enzima che degrada il glucosio."
+    },
+    {
+     "d": "[Da esame] Con quale meccanismo proteolitico si può «spegnere» un enzima?",
+     "o": [
+      "Con la degradazione nel proteasoma",
+      "Con il taglio dello zimogeno in forma attiva",
+      "Con il passaggio dalla forma rilassata a quella tesa",
+      "Con la defosforilazione da parte della fosfatasi"
+     ],
+     "c": 0,
+     "s": "Per spegnere un enzima lo si degrada con meccanismi proteolitici, nel proteasoma; il taglio dello zimogeno, al contrario, lo attiva."
+    },
+    {
+     "d": "[Da esame] Come si attivano gli enzimi della digestione e della coagulazione?",
+     "o": [
+      "Nascono in forma tesa e si attivano quando un modulatore omotropico li porta in forma rilassata",
+      "Nascono come zimogeni e si attivano con un taglio proteolitico che elimina una sequenza peptidica",
+      "Nascono come zimogeni e si attivano con la fosforilazione catalizzata da una chinasi a loro specifica",
+      "Nascono in forma inattiva e si attivano quando vengono spostati fuori dal loro compartimento"
+     ],
+     "c": 1,
+     "s": "Gli enzimi della digestione e della coagulazione sono prodotti come zimogeni e diventano attivi con l'attivazione proteolitica, cioè eliminando una sequenza peptidica."
+    },
+    {
+     "d": "Perché un enzima smette di funzionare se la temperatura aumenta troppo?",
+     "o": [
+      "Perché cambiano lo stato di ionizzazione e i legami deboli dell'enzima",
+      "Perché il prodotto si accumula e torna a formare il complesso ES",
+      "Perché l'enzima si lega in modo covalente al substrato in eccesso",
+      "Perché aumenta la quantità di enzima e la Vmax si sposta verso l'alto"
+     ],
+     "c": 0,
+     "s": "Una temperatura troppo alta altera lo stato di ionizzazione e i legami deboli dell'enzima; i nostri enzimi lavorano a 37 °C."
+    },
+    {
+     "d": "A quale pH lavorano gli enzimi dello stomaco e quelli dell'intestino?",
+     "o": [
+      "Quelli dello stomaco a pH circa 2; quelli dell'intestino a pH 9-10, come la fosfatasi alcalina dell'osso",
+      "Quelli dello stomaco a pH 9-10; quelli dell'intestino a pH circa 2, per l'acido cloridrico del pancreas",
+      "Quelli dello stomaco a pH circa 2; quelli dell'intestino a pH un po' più alto, per il bicarbonato del pancreas",
+      "Quelli dello stomaco a pH circa 7,4; quelli dell'intestino a pH circa 2, per l'acido cloridrico che vi è prodotto"
+     ],
+     "c": 2,
+     "s": "Gli enzimi gastrici lavorano a pH circa 2 per l'acido cloridrico; nell'intestino il pH è un po' più alto perché il bicarbonato del pancreas tampona l'acidità."
+    },
+    {
+     "d": "A quale pH lavora la maggior parte degli enzimi, e che cosa succede se il pH varia, come nell'acidosi o nell'alcalosi metabolica?",
+     "o": [
+      "Al pH acido di circa 2; se il pH varia gli enzimi diventano più affini",
+      "Al pH fisiologico di 7,4; se il pH varia gli enzimi smettono di funzionare",
+      "Al pH basico di 9-10; se il pH varia gli enzimi vengono risintetizzati",
+      "Al pH fisiologico di 7,4; se il pH varia gli enzimi aumentano la Vmax"
+     ],
+     "c": 1,
+     "s": "La maggior parte degli enzimi lavora a pH 7,4; profili diversi riguardano enzimi come le fosfatasi acida e alcalina. In acidosi o alcalosi gli enzimi smettono di funzionare."
+    },
+    {
+     "d": "[Da esame] Quale cinetica presentano gli enzimi allosterici, e come si comportano all'inizio con il substrato?",
+     "o": [
+      "Una cinetica iperbolica: all'inizio la velocità è direttamente proporzionale a [S], poi l'enzima si satura e raggiunge la sua Vmax",
+      "Una cinetica sigmoidale: all'inizio riconoscono il substrato in modo molto efficiente, poi la velocità crolla per inibizione",
+      "Una cinetica lineare: la velocità cresce in proporzione a [S], perché i modulatori impediscono la saturazione dell'enzima",
+      "Una cinetica sigmoidale: all'inizio riconoscono il substrato in modo poco efficiente, poi raggiungono una velocità paragonabile"
+     ],
+     "c": 3,
+     "s": "Gli enzimi allosterici, i più regolati, hanno cinetica sigmoidale (a S italica): partono lenti nel riconoscere il substrato e poi raggiungono una velocità paragonabile."
+    },
+    {
+     "d": "[Da esame] Perché gli enzimi allosterici non hanno una Km costante?",
+     "o": [
+      "Perché lavorano con più substrati che entrano nel sito attivo in modo ordinato o random",
+      "Perché il loro substrato viene allontanato in circolo e smaltito subito dopo la fine della reazione",
+      "Perché sono legati in modo covalente a un inibitore e devono essere risintetizzati",
+      "Perché sono modulati da regolatori allosterici e accelerano o rallentano in base all'ambiente"
+     ],
+     "c": 3,
+     "s": "Gli enzimi allosterici sono come «frenati» e, grazie ai regolatori allosterici, accelerano o rallentano secondo ciò che accade nell'ambiente: per questo la Km non è costante."
+    },
+    {
+     "d": "[Da esame] Che cosa distingue la forma T (tesa) dalla forma R (rilassata) di un enzima allosterico?",
+     "o": [
+      "La T è legata in modo covalente a un gruppo fosfato e lavora lentamente; la R è defosforilata ed è più affine",
+      "La T ha più interazioni elettrostatiche e legami deboli, quindi lavora lentamente; la R è più attiva e ad alta affinità",
+      "La T ha una cinetica iperbolica e lavora lentamente; la R ha una cinetica sigmoidale ed è ad alta affinità",
+      "La T ha meno interazioni elettrostatiche e legami deboli, quindi è più attiva; la R lavora lentamente e a bassa affinità"
+     ],
+     "c": 1,
+     "s": "Nella forma tesa le numerose interazioni elettrostatiche e i legami deboli ostacolano l'ingresso del substrato (bassa affinità); la forma rilassata è più attiva (alta affinità)."
+    },
+    {
+     "d": "[Da esame] Che cosa accade quando un modulatore attivatore si lega a un enzima allosterico in forma tesa?",
+     "o": [
+      "Il modulatore occupa il sito attivo e compete con il substrato, aumentando la Km apparente",
+      "Il modulatore si lega in modo covalente all'enzima, che deve poi essere risintetizzato",
+      "Si formano nuove interazioni deboli e l'enzima passa dalla forma rilassata a quella tesa",
+      "Si rompono le interazioni della forma tesa e l'enzima passa alla forma rilassata, più attiva"
+     ],
+     "c": 3,
+     "s": "Il regolatore, legandosi, induce una modifica conformazionale: l'attivatore rompe i legami della forma tesa e porta l'enzima nella forma rilassata, più attiva."
+    },
+    {
+     "d": "[Da esame] Quando un modulatore allosterico si definisce omotropico e quando eterotropico?",
+     "o": [
+      "Omotropico se è un attivatore, eterotropico se è un inibitore dell'enzima allosterico",
+      "Omotropico se si lega al sito attivo, eterotropico se si lega all'enzima in modo covalente",
+      "Omotropico se coincide con il substrato, eterotropico se è una molecola diversa dal substrato",
+      "Omotropico se coincide con il prodotto, eterotropico se coincide con il substrato"
+     ],
+     "c": 2,
+     "s": "I modulatori, positivi o negativi, sono omotropici se coincidono con il substrato ed eterotropici se sono molecole diverse."
+    },
+    {
+     "d": "[Da esame] Quale struttura hanno di solito gli enzimi allosterici?",
+     "o": [
+      "Una struttura terziaria",
+      "Una struttura secondaria",
+      "Una struttura primaria",
+      "Una struttura quaternaria"
+     ],
+     "c": 3,
+     "s": "Gli enzimi allosterici hanno di solito struttura quaternaria, cioè più subunità, che rende possibili i modelli simmetrico e sequenziale."
+    },
+    {
+     "d": "[Da esame] Che cosa prevede il modello simmetrico degli enzimi allosterici?",
+     "o": [
+      "Le subunità si separano quando si lega il modulatore, e ciascuna lavora poi come un enzima michaeliano",
+      "La modifica parte da una subunità e si trasmette alle adiacenti (RRTT e così via), fino a uno stato tutto rilassato",
+      "Le subunità sono tutte tese o tutte rilassate (TTTT o RRRR); i modulatori cambiano quanta proteina è in ciascuna forma",
+      "Le subunità sono metà tese e metà rilassate (TTRR); i modulatori spostano il substrato da una subunità all'altra"
+     ],
+     "c": 2,
+     "s": "Nel modello simmetrico le subunità sono tutte nella stessa forma; i modulatori cambiano la quantità di proteina tesa o rilassata. La trasmissione da una subunità alle altre è invece il modello sequenziale."
+    },
+    {
+     "d": "[Da esame] Nel modello sequenziale degli enzimi allosterici, che cosa si intende per cooperatività?",
+     "o": [
+      "La transizione delle subunità dalla forma tesa a quella rilassata, guidata da una prima subunità",
+      "La collaborazione tra una chinasi e una fosfatasi che regolano lo stesso enzima in modo opposto",
+      "La transizione contemporanea di tutte le subunità dalla forma tesa a quella rilassata, senza ordine",
+      "L'ingresso ordinato di due substrati nel sito attivo, prima il primo e poi il secondo substrato"
+     ],
+     "c": 0,
+     "s": "Nel modello sequenziale una subunità cambia per prima e, essendo legata alle adiacenti, ne induce la modifica: questa transizione guidata è la cooperatività."
+    },
+    {
+     "d": "[Da esame] Perché si dice che gli enzimi allosterici non sono mai del tutto inattivi?",
+     "o": [
+      "Perché non possono essere degradati dal proteasoma e restano nella cellula per tutta la sua vita",
+      "Perché restano in forma rilassata, e i modulatori cambiano soltanto la loro velocità massima",
+      "Perché attivatori e inibitori li fanno passare da meno attivi a più attivi e viceversa, spostando la curva",
+      "Perché i loro inibitori sono competitivi e vengono superati aumentando la concentrazione di substrato"
+     ],
+     "c": 2,
+     "s": "Gli attivatori spostano la curva verso un'affinità maggiore (basta meno substrato), gli inibitori verso la forma meno attiva: l'enzima oscilla tra meno attivo e più attivo."
+    },
+    {
+     "d": "In quali meccanismi agiscono più comunemente i regolatori allosterici?",
+     "o": [
+      "Nell'inibizione da prodotto, nella retroinibizione e nella regolazione da carica energetica",
+      "Nell'inibizione competitiva, nell'inibizione suicida e nell'attivazione proteolitica",
+      "Nella fosforilazione, nella defosforilazione e nella compartimentalizzazione dell'enzima",
+      "Nell'induzione genica, nella degradazione nel proteasoma e nella sintesi degli zimogeni"
+     ],
+     "c": 0,
+     "s": "I regolatori allosterici più comuni agiscono nell'inibizione da prodotto, nella retroinibizione e nella regolazione da carica energetica."
+    },
+    {
+     "d": "[Da esame] Di quale via la fosfofruttochinasi è l'enzima chiave, e che cosa fa questa via?",
+     "o": [
+      "Della glicolisi, che nei mitocondri delle sole cellule animali scinde il glucosio in due di acetaldeide",
+      "Della sintesi del colesterolo, che nel fegato trasforma il glucosio in colesterolo tramite l'HMG-CoA",
+      "Della sintesi del glicogeno, che nel fegato trasforma il glucosio in eccesso in glicogeno di riserva",
+      "Della glicolisi, che nel citoplasma di tutte le cellule scinde una molecola di glucosio in due di piruvato"
+     ],
+     "c": 3,
+     "s": "La fosfofruttochinasi è l'enzima chiave della glicolisi, che in tutte le cellule, batteri compresi, scinde nel citoplasma il glucosio in due molecole di piruvato."
+    },
+    {
+     "d": "[Da esame] Perché l'ATP è un regolatore allosterico negativo della fosfofruttochinasi?",
+     "o": [
+      "Perché l'ATP compete con il glucosio per il sito attivo e aumenta la Km apparente della glicolisi",
+      "Perché l'ATP non si può conservare: se ce n'è molto non serve produrne altro, e la glicolisi rallenta",
+      "Perché l'ATP si lega in modo covalente all'enzima e lo blocca, così da conservare il glucosio",
+      "Perché l'ATP indica che la cellula ha consumato energia e deve rallentare per risparmiare glucosio"
+     ],
+     "c": 1,
+     "s": "L'ATP non si può immagazzinare (il glucosio in eccesso diventa glicogeno): quando abbonda, l'ATP rallenta la glicolisi agendo da regolatore allosterico negativo."
+    },
+    {
+     "d": "[Da esame] Perché ADP e AMP sono regolatori allosterici positivi della fosfofruttochinasi?",
+     "o": [
+      "Perché sono i substrati della fosfofruttochinasi e si legano al suo sito attivo",
+      "Perché indicano che il glucosio è basso e la cellula deve produrre altro glucosio",
+      "Perché indicano che l'ATP è stato consumato e la cellula ha bisogno di energia",
+      "Perché indicano che l'ATP è abbondante e la cellula può immagazzinare glicogeno"
+     ],
+     "c": 2,
+     "s": "ADP e AMP segnalano che l'ATP è stato utilizzato e che serve energia: per questo attivano la fosfofruttochinasi e la glicolisi."
+    },
+    {
+     "d": "[Da esame] Quali altri regolatori della fosfofruttochinasi agiscono nel fegato?",
+     "o": [
+      "L'insulina come regolatore negativo e l'acido arachidonico come regolatore positivo",
+      "Il piruvato come regolatore negativo e l'α-chetoglutarato come regolatore positivo",
+      "Il citrato come regolatore positivo e il fruttosio 2,6-bisfosfato come negativo",
+      "Il citrato come regolatore negativo e il fruttosio 2,6-bisfosfato come positivo"
+     ],
+     "c": 3,
+     "s": "Nel fegato la fosfofruttochinasi è regolata anche dal citrato (negativo) e dal fruttosio 2,6-bisfosfato (positivo)."
+    },
+    {
+     "d": "Perché l'ATP è un effettore allosterico positivo dell'aspartato transcarbamilasi, mentre inibisce la fosfofruttochinasi?",
+     "o": [
+      "Perché è un enzima di una via catabolica, che produce ATP quando la cellula ne ha bisogno",
+      "Perché è un enzima allosterico omotropico, il cui substrato coincide proprio con l'ATP",
+      "Perché è un enzima di una via di sintesi (anabolica), che ha bisogno di ATP per funzionare",
+      "Perché è un enzima della glicolisi, che viene attivato quando l'ATP si accumula nella cellula"
+     ],
+     "c": 2,
+     "s": "L'ATP inibisce gli enzimi delle vie cataboliche, che lo producono, e attiva quelli delle vie anaboliche, che lo consumano, come l'aspartato transcarbamilasi."
+    },
+    {
+     "d": "Che differenza c'è tra inibizione da prodotto e retroinibizione?",
+     "o": [
+      "Nella prima il prodotto inibisce l'enzima che lo ha prodotto; nella seconda l'ultimo prodotto di una via inibisce uno dei primi enzimi",
+      "Nella prima il prodotto attiva l'enzima che lo ha prodotto; nella seconda il substrato inibisce l'ultimo enzima della via metabolica",
+      "Nella prima l'ultimo prodotto di una via inibisce uno dei primi enzimi; nella seconda il prodotto inibisce l'enzima che lo ha prodotto",
+      "Nella prima l'inibitore si lega in modo covalente all'enzima; nella seconda si lega fuori dal sito attivo e ne abbassa la Vmax"
+     ],
+     "c": 0,
+     "s": "Nell'inibizione da prodotto B inibisce l'enzima che lo ha formato; nella retroinibizione (feedback negativo) l'ultimo prodotto di una lunga via, come la glicolisi, inibisce uno dei primi enzimi evitando intermedi inutili."
+    },
+    {
+     "d": "Che cosa si intende per carica energetica nella regolazione allosterica?",
+     "o": [
+      "Il numero di molecole di substrato convertite per molecola di enzima",
+      "La quantità di glucosio conservata come glicogeno nel fegato",
+      "La carica elettrica dei gruppi R nel sito attivo dell'enzima",
+      "Il rapporto tra ATP, ADP e AMP (non una carica elettrica)"
+     ],
+     "c": 3,
+     "s": "La carica energetica, che non è una carica elettrica, è il rapporto ATP/ADP/AMP e indica quanta energia è disponibile per la cellula."
+    },
+    {
+     "d": "[Da esame] In che cosa consiste una modifica covalente di un enzima, e quale gruppo è il più usato?",
+     "o": [
+      "Nel legame covalente di un inibitore suicida al sito attivo (come nelle MAO); il più usato è l'acetile",
+      "Nel legame covalente di un gruppo all'enzima (fosfato, acetile o metile); il più usato è il metile",
+      "Nel legame debole di un modulatore fuori dal sito attivo (ATP, ADP o AMP); il più usato è l'ATP",
+      "Nel legame covalente di un gruppo all'enzima (fosfato, acetile o metile); il più usato è il fosfato"
+     ],
+     "c": 3,
+     "s": "La modifica covalente lega all'enzima un gruppo fosfato, acetile o metile; il fosfato è il più usato e regola la maggior parte degli enzimi."
+    },
+    {
+     "d": "[Da esame] Che cosa si intende per fosforilazione e defosforilazione di un enzima?",
+     "o": [
+      "La rimozione e l'aggiunta di un gruppo fosfato",
+      "L'aggiunta e la rimozione di un gruppo fosfato",
+      "L'aggiunta e la rimozione di una molecola di ATP",
+      "L'aggiunta e la rimozione di un gruppo metile"
+     ],
+     "c": 1,
+     "s": "La fosforilazione è l'aggiunta di un gruppo fosfato all'enzima, la defosforilazione la sua rimozione."
+    },
+    {
+     "d": "[Da esame] Quale enzima catalizza la fosforilazione e quale la defosforilazione?",
+     "o": [
+      "La fosforilazione è catalizzata dalla transaminasi, la defosforilazione dalla lipasi",
+      "La fosforilazione è catalizzata dalla chinasi, la defosforilazione dal proteasoma",
+      "La fosforilazione è catalizzata dalla chinasi, la defosforilazione dalla fosfatasi",
+      "La fosforilazione è catalizzata dalla fosfatasi, la defosforilazione dalla chinasi"
+     ],
+     "c": 2,
+     "s": "La chinasi aggiunge il fosfato (fosforilazione), la fosfatasi lo rimuove (defosforilazione): sono termini da ricordare per l'esame."
+    },
+    {
+     "d": "Un enzima regolato per fosforilazione è attivo quando è fosforilato o quando è defosforilato?",
+     "o": [
+      "Da defosforilato, perché il fosfato lo porta nella forma tesa e poco affine",
+      "Dipende dall'enzima: alcuni sono attivi da fosforilati, altri da defosforilati",
+      "Da fosforilato, perché il fosfato lo porta nella forma rilassata e più affine",
+      "Da defosforilato, perché il fosfato occupa il sito attivo come un inibitore"
+     ],
+     "c": 1,
+     "s": "Il fosfato provoca una modifica conformazionale, ma l'effetto dipende dall'enzima: alcuni sono attivi da fosforilati, altri da defosforilati."
+    },
+    {
+     "d": "Se un enzima è attivo da fosforilato, come si comporta di solito l'enzima che catalizza la reazione opposta, e perché?",
+     "o": [
+      "Non risponde al fosfato, perché le reazioni opposte sono regolate dall'induzione genica e non dal fosfato",
+      "È anch'esso attivo da fosforilato, perché le reazioni opposte devono procedere alla stessa velocità",
+      "È inattivo da fosforilato, perché reazioni e reazioni opposte avvengono insieme per mantenere l'omeostasi",
+      "È inattivo da defosforilato, perché le due reazioni non possono avvenire nello stesso compartimento"
+     ],
+     "c": 2,
+     "s": "Nell'organismo reazioni opposte coesistono per mantenere l'omeostasi: se un enzima è attivo da fosforilato, quello della reazione opposta sarà inattivo da fosforilato."
+    },
+    {
+     "d": "In che cosa consiste la compartimentalizzazione come meccanismo di regolazione enzimatica?",
+     "o": [
+      "L'enzima viene diviso in subunità separate, che si riassociano quando serve la sua attività",
+      "L'enzima lavora in tutti i compartimenti, ma con un pH ottimale diverso in ciascuno",
+      "L'enzima è attivo solo nel suo compartimento e, se viene spostato, smette di funzionare",
+      "L'enzima viene racchiuso nel proteasoma, dove resta inattivo finché non viene richiesto"
+     ],
+     "c": 2,
+     "s": "Con la compartimentalizzazione l'enzima funziona soltanto nel compartimento in cui si trova: spostato altrove, smette di lavorare."
+    }
+   ]
+  },
+  {
    "n": 7,
    "titolo": "Le membrane biologiche e il trasporto di membrana",
    "domande": [
