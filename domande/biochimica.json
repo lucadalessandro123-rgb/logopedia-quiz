@@ -3756,6 +3756,1002 @@
    ]
   },
   {
+   "n": 5,
+   "titolo": "Regolazione degli enzimi, emoglobina e carboidrati",
+   "domande": [
+    {
+     "d": "[Da esame] Secondo quanto ricordato a lezione, che cosa sono gli enzimi e in che modo rendono rapide le reazioni cellulari?",
+     "o": [
+      "Sono catalizzatori biologici che abbassano l'energia di attivazione delle reazioni",
+      "Sono proteine leganti che si uniscono al substrato senza trasformarlo in un prodotto",
+      "Sono gruppi prostetici che spostano l'equilibrio della reazione verso il substrato",
+      "Sono regolatori allosterici che alzano l'energia di attivazione delle reazioni"
+     ],
+     "c": 0,
+     "s": "Gli enzimi sono catalizzatori biologici: abbassando l'energia di attivazione favoriscono e facilitano le reazioni. Le proteine che legano una molecola senza trasformarla, come l'emoglobina, sono proteine leganti e non enzimi."
+    },
+    {
+     "d": "[Da esame] Alla domanda d'esame «come vengono regolati gli enzimi», quale elenco riporta i meccanismi di regolazione trattati nel capitolo?",
+     "o": [
+      "Effetto Bohr, scambio cloruro-bicarbonato, legame del 2,3-BPG e ingombro sterico dell'istidina",
+      "Ossidazione del ferro a ferrico, formazione di AGE, idrolisi dei legami β e formazione di corpi chetonici",
+      "Glicazione non enzimatica, mutarotazione, ciclizzazione degli zuccheri e formazione di emiacetali",
+      "Variazione della quantità di enzima, modifiche covalenti, regolazione allosterica e taglio proteolitico"
+     ],
+     "c": 3,
+     "s": "Un enzima si regola variandone la quantità (sintesi e degradazione), con modifiche covalenti come la fosforilazione, con i regolatori allosterici e attivandolo per taglio proteolitico. Gli altri elenchi riguardano l'emoglobina e i carboidrati."
+    },
+    {
+     "d": "Perché, secondo il capitolo, l'attività degli enzimi deve essere regolata?",
+     "o": [
+      "Perché senza regolazione perderebbero la struttura terziaria e smetterebbero di funzionare alla temperatura di 37 °C",
+      "Perché sono presenti nella cellula solo quando servono e, una volta svolta la reazione, vengono subito degradati",
+      "Perché in assenza dei regolatori allosterici non riescono ad abbassare l'energia di attivazione delle reazioni",
+      "Perché portano avanti tutte le reazioni cellulari e, se sempre attivi e senza controllo, creerebbero gravi squilibri"
+     ],
+     "c": 3,
+     "s": "Poiché gli enzimi portano avanti tutte le reazioni cellulari, un enzima sempre attivo e senza controllo creerebbe gravi squilibri. La presenza solo quando servono riguarda gli enzimi inducibili, non tutti gli enzimi."
+    },
+    {
+     "d": "Che cosa indica la Km di un enzima michaeliano, e come si collega all'affinità dell'enzima per il substrato?",
+     "o": [
+      "La velocità raggiunta a metà della concentrazione massima di substrato; una Km alta indica affinità alta",
+      "La concentrazione di substrato a cui si raggiunge metà della Vmax; una Km bassa indica affinità alta",
+      "La concentrazione di substrato a cui si raggiunge l'intera Vmax; una Km bassa indica affinità alta",
+      "La concentrazione di substrato a cui si raggiunge metà della Vmax; una Km alta indica affinità alta"
+     ],
+     "c": 1,
+     "s": "La Km è la concentrazione di substrato a cui l'enzima raggiunge metà della Vmax ed è inversamente proporzionale all'affinità: se basta poco substrato (Km bassa), l'affinità è alta."
+    },
+    {
+     "d": "Che cosa caratterizza gli enzimi costitutivi, e quale esempio ne viene riportato nel capitolo?",
+     "o": [
+      "Sono prodotti solo in risposta a un segnale perché la loro presenza costante sarebbe dannosa, come l'HMG-CoA reduttasi",
+      "Sono sempre presenti perché svolgono funzioni da garantire in ogni momento, come gli enzimi della glicolisi",
+      "Nascono inattivi e si attivano quando viene tagliato un peptide, come gli enzimi della coagulazione",
+      "Sono attivi solo se defosforilati perché il fosfato ne modifica il sito attivo, come la glicogeno sintasi"
+     ],
+     "c": 1,
+     "s": "Gli enzimi costitutivi sono sempre presenti perché svolgono funzioni che vanno garantite in ogni momento, come gli enzimi della glicolisi. Gli enzimi che nascono inattivi e vanno tagliati sono invece gli zimogeni."
+    },
+    {
+     "d": "Perché alcuni enzimi, detti inducibili, vengono prodotti soltanto quando servono?",
+     "o": [
+      "Perché funzionano solo quando sono fosforilati; un esempio è la glicogeno fosforilasi",
+      "Perché il loro stesso prodotto li inibisce subito; un esempio è l'esochinasi",
+      "Perché la loro presenza costante creerebbe problemi; un esempio è la glucochinasi",
+      "Perché sono pericolosi se attivi al momento sbagliato; un esempio sono gli enzimi della digestione"
+     ],
+     "c": 2,
+     "s": "Gli enzimi inducibili sono sintetizzati solo quando servono perché la loro presenza costante creerebbe problemi (es. glucochinasi). Gli enzimi della digestione sono invece regolati come zimogeni, attivati per taglio proteolitico."
+    },
+    {
+     "d": "Nella regolazione per fosforilazione, come si comportano la glicogeno fosforilasi e la glicogeno sintasi?",
+     "o": [
+      "Entrambe sono attive se fosforilate, perché il fosfato attiva sempre l'enzima",
+      "La fosforilasi è attiva se fosforilata, la sintasi è attiva se defosforilata",
+      "La fosforilasi è attiva se defosforilata, la sintasi è attiva se fosforilata",
+      "Entrambe sono attive se defosforilate, perché il fosfato blocca il sito attivo"
+     ],
+     "c": 1,
+     "s": "La fosforilazione non attiva sempre l'enzima: dipende dall'enzima. La glicogeno fosforilasi è attiva quando è fosforilata, la glicogeno sintasi quando è defosforilata."
+    },
+    {
+     "d": "Quale esempio di inibizione da prodotto viene riportato nel capitolo?",
+     "o": [
+      "Un enzima della glicolisi, inibito dal citrato prodotto nel ciclo di Krebs",
+      "Un enzima a valle, potenziato dal substrato accumulato a monte della via",
+      "L'esochinasi, inibita dal glucosio 6-fosfato che essa stessa produce",
+      "La glicogeno sintasi, inibita quando viene fosforilata da una chinasi"
+     ],
+     "c": 2,
+     "s": "Nell'inibizione da prodotto è il prodotto stesso a frenare l'enzima che lo forma: l'esochinasi è inibita dal glucosio 6-fosfato. L'inibizione da parte del citrato è invece un esempio di retroinibizione."
+    },
+    {
+     "d": "In che cosa consiste la retroinibizione (inibizione a feedback), e quale esempio riguarda il colesterolo?",
+     "o": [
+      "Una molecola a valle, o di una via collegata, inibisce enzimi a monte: il colesterolo inibisce l'HMG-CoA reduttasi",
+      "Il fosfato ceduto dall'ATP modifica la struttura terziaria dell'enzima: il colesterolo fosforila l'HMG-CoA reduttasi",
+      "Il prodotto frena l'enzima che lo forma subito prima: il colesterolo inibisce l'esochinasi nella sua stessa sintesi",
+      "Un substrato accumulato potenzia un enzima a valle come regolatore positivo eterotropico: il colesterolo ne è l'esempio"
+     ],
+     "c": 0,
+     "s": "Nella retroinibizione una molecola a valle, o di una via collegata, inibisce enzimi a monte: il colesterolo inibisce l'HMG-CoA reduttasi della sua sintesi, il citrato del ciclo di Krebs un enzima della glicolisi."
+    },
+    {
+     "d": "Perché l'ossigeno è indispensabile al metabolismo energetico delle cellule?",
+     "o": [
+      "È il cofattore del ciclo di Krebs, che lo lega nella matrice mitocondriale per produrre CO2 e protoni",
+      "È il substrato principale della glicolisi, che lo utilizza nel citoplasma per produrre quasi tutto l'ATP della cellula",
+      "È l'accettore finale degli elettroni della catena respiratoria, al quarto complesso della fosforilazione ossidativa",
+      "È il donatore iniziale degli elettroni della catena respiratoria, al primo complesso della fosforilazione ossidativa"
+     ],
+     "c": 2,
+     "s": "L'O2 è l'accettore finale degli elettroni della catena respiratoria (membrana mitocondriale interna, quarto complesso), da cui deriva quasi tutto l'ATP: senza ossigeno si blocca tutto, anche l'anaerobiosi."
+    },
+    {
+     "d": "Perché l'organismo ha bisogno di trasportatori dedicati per l'ossigeno, come l'emoglobina?",
+     "o": [
+      "Perché l'ossigeno libero nel sangue è tossico e va sequestrato, come il ferro nell'eme",
+      "Perché l'ossigeno si lega agli amminoacidi del plasma e da solo resterebbe bloccato lì",
+      "Perché l'ossigeno nel plasma si trasforma subito in CO2 e non arriverebbe ai tessuti",
+      "Perché l'ossigeno è poco solubile nel sangue e deve comunque raggiungere tutti i tessuti"
+     ],
+     "c": 3,
+     "s": "L'ossigeno è poco solubile nel sangue ma deve raggiungere tutti i tessuti: per questo servono trasportatori dedicati, soprattutto l'emoglobina. È il ferro libero, non l'ossigeno, a dover essere sequestrato nell'eme."
+    },
+    {
+     "d": "A che cosa si lega l'ossigeno in emoglobina, mioglobina e neuroglobina, e perché sono dette proteine emiche?",
+     "o": [
+      "Agli amminoacidi idrofobici della globina, che formano attorno all'ossigeno una tasca protettiva",
+      "Agli anelli pirrolici dell'eme, che lo coordinano con i loro quattro atomi di azoto",
+      "Al ferro del gruppo eme, perché l'ossigeno non lega gli amminoacidi ma lega bene i metalli",
+      "All'istidina distale E7, che lo lega con il suo azoto all'interno della tasca della globina"
+     ],
+     "c": 2,
+     "s": "L'ossigeno non si lega ai venti amminoacidi ma al ferro del gruppo eme, perché lega bene i metalli: per questo sono proteine emiche. Gli azoti pirrolici legano il ferro, non l'ossigeno."
+    },
+    {
+     "d": "[Da esame] In quali cellule si trova l'emoglobina?",
+     "o": [
+      "Nelle cellule del muscolo scheletrico e cardiaco",
+      "Nelle cellule degli alveoli polmonari",
+      "Nei globuli rossi del sangue",
+      "Nei neuroni del sistema nervoso centrale"
+     ],
+     "c": 2,
+     "s": "L'emoglobina si trova nei globuli rossi: la prof sottolinea che non saperlo all'esame è grave. Il muscolo scheletrico e cardiaco contiene la mioglobina, il sistema nervoso la neuroglobina."
+    },
+    {
+     "d": "[Da esame] Qual è la funzione dell'emoglobina?",
+     "o": [
+      "Immagazzina l'ossigeno nei polmoni e lo cede al sangue durante l'espirazione",
+      "Trasporta l'ossigeno: si carica nei polmoni e lo porta ai tessuti tramite le arterie",
+      "Protegge i neuroni legando le specie reattive dell'ossigeno e dell'azoto",
+      "Fa da deposito di ossigeno nel muscolo e lo cede solo quando la pO2 è quasi zero"
+     ],
+     "c": 1,
+     "s": "L'emoglobina è la proteina di trasporto: si carica di ossigeno nei polmoni, ossigena i tessuti tramite le arterie e torna deossigenata con le vene. Il deposito è il ruolo della mioglobina, la protezione quello della neuroglobina."
+    },
+    {
+     "d": "Quali caratteristiche ha la mioglobina, a confronto con l'emoglobina?",
+     "o": [
+      "È una proteina di protezione del sistema nervoso, che lega le specie reattive dell'ossigeno",
+      "È una proteina di deposito del muscolo scheletrico e cardiaco, con struttura terziaria",
+      "È una proteina di trasporto dei globuli rossi, con struttura quaternaria a quattro globine",
+      "È una proteina di deposito del fegato, con struttura quaternaria e regolazione allosterica"
+     ],
+     "c": 1,
+     "s": "La mioglobina è la proteina di deposito (riserva) dell'ossigeno nel muscolo scheletrico e cardiaco e ha struttura terziaria, cioè una sola catena; l'emoglobina è invece quaternaria e allosterica."
+    },
+    {
+     "d": "Quale ruolo sembra avere la neuroglobina nel sistema nervoso?",
+     "o": [
+      "Un ruolo enzimatico: catalizza l'uscita del citocromo c dal mitocondrio e induce la morte dei neuroni",
+      "Un ruolo soprattutto protettivo: lega le specie reattive dell'ossigeno e dell'azoto e ne rallenta gli effetti",
+      "Un ruolo di deposito: conserva l'ossigeno e lo cede ai neuroni solo quando la pO2 scende quasi a zero",
+      "Un ruolo di trasporto: porta l'ossigeno dai capillari ai neuroni grazie alla cooperatività tra le subunità"
+     ],
+     "c": 1,
+     "s": "Nel SNC la carenza di ossigeno genera specie reattive e fa uscire il citocromo c, che induce morte neuronale; la neuroglobina lega le specie tossiche e ne rallenta gli effetti, tanto che nell'ictus più neuroglobina significa danni minori."
+    },
+    {
+     "d": "Da quante globine è formata l'emoglobina dell'adulto, e quante molecole di ossigeno può legare?",
+     "o": [
+      "Quattro globine, due α e due γ (α2γ2), e lega due molecole di O2",
+      "Quattro globine, due α e due β (α2β2), e lega quattro molecole di O2",
+      "Due globine, una α e una β (αβ), e lega due molecole di O2",
+      "Una sola globina con un gruppo eme, e lega una sola molecola di O2"
+     ],
+     "c": 1,
+     "s": "L'emoglobina dell'adulto ha quattro globine, due α e due β, ognuna con un gruppo eme: lega quindi 4 O2. Una sola globina è la mioglobina; α2γ2 è l'emoglobina fetale."
+    },
+    {
+     "d": "Come è organizzata ciascuna globina, e in che cosa differiscono le varie globine tra loro?",
+     "o": [
+      "Ha 6 α-eliche indicate con le lettere da A a F; le globine differiscono solo per la forma della tasca",
+      "Ha 8 α-eliche indicate con le lettere da A a H; le globine differiscono solo per il numero di amminoacidi",
+      "Ha 4 foglietti β indicati con le lettere da A a D; le globine differiscono per il numero di gruppi eme",
+      "Ha 8 α-eliche indicate con i numeri da 1 a 8; le globine differiscono per lo stato di ossidazione del ferro"
+     ],
+     "c": 1,
+     "s": "Ogni globina ha 8 α-eliche (A-H), unite da tratti irregolari (random coil) che prendono il nome delle eliche collegate; le globine differiscono solo per il numero di amminoacidi (la mioglobina ne ha 153)."
+    },
+    {
+     "d": "Perché il gruppo eme è alloggiato in una tasca idrofobica formata dalle eliche della globina?",
+     "o": [
+      "Perché in acqua l'ossigeno diventerebbe anione superossido prima ancora di raggiungere il ferro",
+      "Perché in acqua l'eme si scinderebbe nei quattro anelli pirrolici e il ferro verrebbe subito eliminato",
+      "Perché in acqua il ferro si ossiderebbe, come un ferro che arrugginisce, e non legherebbe più l'ossigeno",
+      "Perché in acqua il ferro legherebbe il monossido di carbonio, che non si staccherebbe più dall'eme"
+     ],
+     "c": 2,
+     "s": "Ripiegandosi, le eliche formano una tasca idrofobica che protegge l'eme: in acqua il ferro si ossiderebbe (come un ferro che arrugginisce) e non legherebbe più l'ossigeno."
+    },
+    {
+     "d": "Perché il ferro si trova all'interno di un gruppo non amminoacidico, l'eme (protoporfirina IX)?",
+     "o": [
+      "Perché l'ossigeno lega bene i metalli e non gli amminoacidi, e il ferro libero è tossico e va sequestrato",
+      "Perché il ferro libero lega il CO meglio dell'ossigeno, e solo nell'eme questo legame diventa reversibile",
+      "Perché il ferro libero serve alla glicolisi e va conservato nell'eme come riserva per il muscolo scheletrico",
+      "Perché l'ossigeno lega bene gli amminoacidi idrofobici, ma il ferro dell'eme ne aumenta molto l'affinità"
+     ],
+     "c": 0,
+     "s": "L'eme ospita il ferro perché l'ossigeno non lega i venti amminoacidi ma lega bene i metalli; inoltre il ferro libero è tossico, quindi resta «sequestrato» nell'eme."
+    },
+    {
+     "d": "Come è strutturato l'eme attorno al ferro centrale?",
+     "o": [
+      "Quattro α-eliche con istidine, unite da tratti random coil, formano una struttura tetramerica",
+      "Sei anelli piranosici con ossigeno, uniti da legami glicosidici, formano una struttura esagonale",
+      "Quattro anelli pirrolici con azoto, uniti da ponti CH, formano una struttura tetrapirrolica",
+      "Due anelli furanosici con azoto, uniti da ponti salini, formano una struttura a dimero"
+     ],
+     "c": 2,
+     "s": "Al centro dell'eme c'è il ferro, circondato da quattro anelli pirrolici (contenenti azoto) uniti da ponti CH: è una struttura tetrapirrolica."
+    },
+    {
+     "d": "Quanti legami di coordinazione forma il ferro dell'eme, e quanti di questi con gli azoti dei pirroli?",
+     "o": [
+      "Quattro legami, tutti con gli azoti degli anelli pirrolici",
+      "Sei legami, di cui quattro con gli azoti degli anelli pirrolici",
+      "Sei legami, di cui due con gli azoti degli anelli pirrolici",
+      "Cinque legami, di cui quattro con gli azoti degli anelli pirrolici"
+     ],
+     "c": 1,
+     "s": "Il ferro forma 6 legami di coordinazione: 4 con gli azoti pirrolici, il quinto con l'istidina prossimale e il sesto con l'ossigeno."
+    },
+    {
+     "d": "[Da esame] In quale stato di ossidazione si trova il ferro funzionante dell'emoglobina e della mioglobina?",
+     "o": [
+      "Stato +2, detto ferrico (Fe²⁺)",
+      "Stato +3, detto ferroso (Fe³⁺)",
+      "Stato +3, detto ferrico (Fe³⁺)",
+      "Stato +2, detto ferroso (Fe²⁺)"
+     ],
+     "c": 3,
+     "s": "Il ferro funzionante, sia nell'emoglobina sia nella mioglobina, è nello stato +2, detto ferroso; lo stato +3 è il ferrico, che non lega l'ossigeno."
+    },
+    {
+     "d": "Che cosa accade quando il ferro dell'eme perde un elettrone?",
+     "o": [
+      "Diventa ferrico (Fe³⁺) e lega il glucosio; l'emoglobina diventa emoglobina glicata",
+      "Diventa ferrico (Fe³⁺) e non lega più l'ossigeno; l'emoglobina diventa metaemoglobina",
+      "Diventa ferroso (Fe²⁺) e lega più ossigeno; l'emoglobina diventa ossiemoglobina",
+      "Entra nel piano dell'eme e trascina l'elica F; l'emoglobina passa alla forma R"
+     ],
+     "c": 1,
+     "s": "Perdendo un elettrone (che può essere strappato dall'ossigeno stesso, trasformato in anione superossido) il ferro diventa ferrico e non lega più l'ossigeno: l'emoglobina con Fe³⁺ è la metaemoglobina."
+    },
+    {
+     "d": "[Da esame] Quale istidina si lega al ferro dell'eme, formando il suo quinto legame di coordinazione?",
+     "o": [
+      "L'istidina F8, detta prossimale, ottavo amminoacido dell'elica F",
+      "L'istidina E8, detta prossimale, ottavo amminoacido dell'elica E",
+      "L'istidina E7, detta distale, settimo amminoacido dell'elica E",
+      "L'istidina F7, detta distale, settimo amminoacido dell'elica F"
+     ],
+     "c": 0,
+     "s": "Il quinto legame del ferro è con l'azoto dell'istidina F8 (prossimale), ottavo amminoacido dell'elica F; dall'altro lato del piano dell'eme si lega l'ossigeno. L'istidina E7 non tocca il ferro."
+    },
+    {
+     "d": "[Da esame] Quale ruolo svolge l'istidina E7 (distale) nella mioglobina e nell'emoglobina?",
+     "o": [
+      "Non si lega al ferro, ma con il suo ingombro sterico riduce l'affinità dell'eme per l'O2",
+      "Si lega al 2,3-BPG nella cavità centrale e stabilizza la forma tesa dell'emoglobina",
+      "Si lega al ferro dal lato opposto all'ossigeno e lo mantiene nello stato ferroso (Fe²⁺)",
+      "Non si lega al ferro, ma con il suo ingombro sterico riduce l'affinità dell'eme per il CO"
+     ],
+     "c": 3,
+     "s": "L'istidina E7, settimo amminoacido dell'elica E, non tocca il ferro: crea un ingombro sterico che diminuisce l'affinità di mioglobina ed emoglobina per il monossido di carbonio, mentre stabilizza il legame dell'O2."
+    },
+    {
+     "d": "Perché il monossido di carbonio (CO) è così pericoloso per l'organismo?",
+     "o": [
+      "Stabilizza la forma R dell'emoglobina, che così non riesce più a legare l'ossigeno negli alveoli",
+      "Compete con l'ossigeno ma, una volta legato, non si stacca più: si blocca la fosforilazione ossidativa",
+      "Si lega al bicarbonato nel plasma e impedisce lo scambio con il cloruro tramite la proteina banda 3",
+      "Ossida il ferro allo stato ferrico e trasforma tutta l'emoglobina del sangue in emoglobina glicata"
+     ],
+     "c": 1,
+     "s": "Il CO compete con l'ossigeno ma non si stacca più: i tessuti restano senza ossigeno, si blocca la fosforilazione ossidativa e non si produce ATP. Accade soprattutto d'inverno con le stufe in ambienti poco areati."
+    },
+    {
+     "d": "Perché per mioglobina ed emoglobina si parla di cinetica di saturazione e non di cinetica enzimatica?",
+     "o": [
+      "Perché sono zimogeni: si attivano solo dopo il taglio proteolitico di un peptide",
+      "Perché sono enzimi allosterici: trasformano l'ossigeno in CO2 con una curva sigmoide",
+      "Perché sono enzimi michaeliani: trasformano l'ossigeno fino alla velocità massima",
+      "Perché sono proteine leganti: legano l'ossigeno senza trasformarlo in un prodotto"
+     ],
+     "c": 3,
+     "s": "Mioglobina ed emoglobina non sono enzimi ma proteine leganti: legano l'ossigeno senza trasformarlo, quindi si studia quanti siti sono occupati (saturazione) e non la velocità di formazione di un prodotto."
+    },
+    {
+     "d": "[Da esame] Nei grafici di saturazione di mioglobina ed emoglobina, quali grandezze vanno riportate sui due assi?",
+     "o": [
+      "In ascissa la pressione parziale di O2 (mmHg), in ordinata la percentuale di saturazione",
+      "In ascissa la concentrazione di O2 (mM), in ordinata la velocità iniziale di reazione",
+      "In ascissa la pressione parziale di O2 (mmHg), in ordinata la velocità iniziale (V0)",
+      "In ascissa la percentuale di saturazione, in ordinata la pressione parziale di O2 (mmHg)"
+     ],
+     "c": 0,
+     "s": "Per un gas si usa la pressione e non la concentrazione, quindi in ascissa va la pO2 in mmHg; poiché si tratta di proteine leganti, in ordinata va la percentuale di saturazione e non la velocità."
+    },
+    {
+     "d": "Quale curva di saturazione presenta la mioglobina, e a quale pO2 raggiunge il 50% di saturazione?",
+     "o": [
+      "Sigmoide, con il 50% di saturazione a circa 100 mmHg",
+      "Iperbolica, con il 50% di saturazione a circa 1-2 mmHg",
+      "Sigmoide, con il 50% di saturazione a circa 20 mmHg",
+      "Iperbolica, con il 50% di saturazione a circa 20 mmHg"
+     ],
+     "c": 1,
+     "s": "La mioglobina, a struttura terziaria e non allosterica, ha una curva iperbolica come un enzima michaeliano e si satura a pressioni bassissime: il 50% già a 1-2 mmHg. Il 50% a circa 20 mmHg è dell'emoglobina."
+    },
+    {
+     "d": "A quale pO2 l'emoglobina raggiunge la saturazione completa, e a che cosa corrisponde questo valore?",
+     "o": [
+      "Circa 1-2 mmHg, la pressione parziale dell'ossigeno nel muscolo",
+      "Circa 100 mmHg, la pressione parziale dell'ossigeno nei polmoni",
+      "Circa 20 mmHg, la pressione parziale dell'ossigeno nei tessuti",
+      "Circa 40 mmHg, la pressione parziale dell'ossigeno nelle vene"
+     ],
+     "c": 1,
+     "s": "L'emoglobina, con curva sigmoide, è al 50% a circa 20 mmHg e si satura completamente a 100 mmHg, che è la pressione dell'ossigeno nei polmoni."
+    },
+    {
+     "d": "Che cosa accade a mioglobina ed emoglobina nei tessuti, dove la pO2 è di circa 20-40 mmHg?",
+     "o": [
+      "L'emoglobina trattiene l'ossigeno, mentre la mioglobina ne ha già ceduto buona parte",
+      "Sia la mioglobina sia l'emoglobina restano completamente sature, come negli alveoli",
+      "La mioglobina trattiene l'ossigeno, mentre l'emoglobina ne ha già ceduto buona parte",
+      "Sia la mioglobina sia l'emoglobina hanno già ceduto quasi tutto il loro ossigeno"
+     ],
+     "c": 2,
+     "s": "Negli alveoli entrambe sono sature; nei tessuti (20-40 mmHg) la mioglobina, molto affine, trattiene l'ossigeno, mentre l'emoglobina ne ha già ceduto buona parte: così l'emoglobina rifornisce i tessuti e la mioglobina immagazzina."
+    },
+    {
+     "d": "Durante un infarto, perché la mioglobina del cuore cede la sua riserva di ossigeno?",
+     "o": [
+      "Perché l'ostruzione blocca l'arrivo di ossigeno e la pO2 nel muscolo cardiaco scende quasi a zero",
+      "Perché l'adrenalina accelera il battito e porta la mioglobina nella forma tesa a bassa affinità",
+      "Perché gli H⁺ dell'acido lattico rompono i ponti salini tra le quattro subunità della mioglobina",
+      "Perché il 2,3-BPG prodotto nel cuore si lega alla mioglobina e ne riduce l'affinità per l'ossigeno"
+     ],
+     "c": 0,
+     "s": "La mioglobina non è allosterica e cede ossigeno solo quando la pO2 nel muscolo è quasi zero: nell'infarto l'ostruzione blocca l'arrivo di ossigeno e la mioglobina libera la riserva per sostenere il battito."
+    },
+    {
+     "d": "All'inizio improvviso di uno sforzo (ad esempio la fuga da un terremoto), perché è la mioglobina a fornire ossigeno al muscolo scheletrico?",
+     "o": [
+      "Perché il cuore non ha ancora aumentato la circolazione: il muscolo è ipossico e la pO2 crolla",
+      "Perché l'adrenalina stimola direttamente la mioglobina a liberare ossigeno a pO2 normale",
+      "Perché l'emoglobina cede ossigeno solo quando nel muscolo la pO2 scende quasi fino a zero",
+      "Perché l'emoglobina è bloccata nella forma R finché l'adrenalina non arriva al globulo rosso"
+     ],
+     "c": 0,
+     "s": "All'inizio dello sforzo la circolazione non è ancora aumentata, il muscolo diventa ipossico e la pO2 crolla, così la mioglobina libera la sua riserva; poi l'adrenalina accelera il cuore e l'emoglobina riprende a cedere ossigeno."
+    },
+    {
+     "d": "Quali sono le due forme in equilibrio dell'emoglobina, e quale affinità per l'ossigeno ha ciascuna?",
+     "o": [
+      "Forma α, a bassa affinità (deossiemoglobina), e forma β, ad alta affinità (ossiemoglobina)",
+      "Forma T, a bassa affinità (metaemoglobina), e forma R, ad alta affinità (emoglobina glicata)",
+      "Forma T, ad alta affinità (ossiemoglobina), e forma R, a bassa affinità (deossiemoglobina)",
+      "Forma T, a bassa affinità (deossiemoglobina), e forma R, ad alta affinità (ossiemoglobina)"
+     ],
+     "c": 3,
+     "s": "Essendo allosterica, l'emoglobina oscilla tra la forma tesa (T), a bassa affinità, che corrisponde alla deossiemoglobina, e la forma rilassata (R), ad alta affinità, che corrisponde all'ossiemoglobina."
+    },
+    {
+     "d": "Che tipo di regolatore allosterico è l'ossigeno per l'emoglobina, e dove agisce?",
+     "o": [
+      "Negativo eterotropico, perché è un'altra sostanza: porta l'emoglobina da R a T nei tessuti",
+      "Negativo omotropico, perché è il substrato: porta l'emoglobina da R a T nei polmoni",
+      "Positivo omotropico, perché è il substrato: porta l'emoglobina da T a R nei polmoni",
+      "Positivo eterotropico, perché è un'altra sostanza: porta l'emoglobina da T a R nei tessuti"
+     ],
+     "c": 2,
+     "s": "L'ossigeno è il substrato dell'emoglobina, quindi è un regolatore omotropico; poiché ne aumenta l'affinità portandola da T a R è positivo, e agisce nei polmoni."
+    },
+    {
+     "d": "Quali sono i regolatori allosterici negativi dell'emoglobina, e che cosa segnalano?",
+     "o": [
+      "H⁺, CO2 e 2,3-BPG: tutti segnali che la cellula sta lavorando e ha bisogno di ossigeno",
+      "CO, superossido e citocromo c: tutti segnali che la cellula subisce uno stress ossidativo",
+      "Bicarbonato, cloruro e glucosio: tutti segnali che il sangue è tornato ai polmoni",
+      "O2, ATP e AMP: tutti segnali che la cellula ha abbondante energia e non richiede ossigeno"
+     ],
+     "c": 0,
+     "s": "H⁺ (acido lattico nello sforzo), CO2 (scarto del metabolismo) e 2,3-BPG spostano l'emoglobina verso T nei tessuti: l'effetto allosterico è negativo, ma per le cellule è positivo perché ricevono ossigeno dove serve."
+    },
+    {
+     "d": "Nella deossiemoglobina, perché il ferro si trova fuori dal piano dell'eme?",
+     "o": [
+      "Perché è nello stato ferrico (Fe³⁺) e viene respinto dagli azoti degli anelli pirrolici",
+      "Perché il 2,3-BPG lo attrae verso la cavità centrale con le sue cariche negative",
+      "Perché ha alcuni elettroni non impegnati in legami e quindi un volume atomico maggiore",
+      "Perché l'istidina E7 lo spinge fuori con il suo ingombro sterico dal lato dell'ossigeno"
+     ],
+     "c": 2,
+     "s": "Senza ossigeno il ferro ha elettroni non impegnati in legami, quindi un volume atomico maggiore, e sta fuori dal piano dell'eme; legando l'ossigeno il volume si riduce e il ferro entra nel piano."
+    },
+    {
+     "d": "Quando il ferro lega l'ossigeno ed entra nel piano dell'eme, come si trasmette il cambiamento alla globina?",
+     "o": [
+      "Cede un elettrone all'ossigeno, che diventa superossido: la globina passa dalla forma R alla forma T",
+      "Trascina l'istidina E7 e l'intera elica E, formando nuovi ponti salini: la globina passa da R a T",
+      "Libera il 2,3-BPG dalla cavità centrale, che si sposta sulle catene α: la globina passa da T a R",
+      "Trascina l'istidina F8 e l'intera elica F, rompendo le interazioni deboli: la globina passa da T a R"
+     ],
+     "c": 3,
+     "s": "Entrando nel piano, il ferro trascina l'istidina F8 e con essa l'intera elica F, collegata alle altre: lo spostamento rompe le interazioni deboli della struttura terziaria e la globina passa da T a R."
+    },
+    {
+     "d": "Che cosa accade ai ponti salini tra le catene quando l'emoglobina lega l'ossigeno?",
+     "o": [
+      "Si rompono e l'emoglobina cede la CO2, che passa nel plasma sotto forma di bicarbonato",
+      "Si formano e l'emoglobina acquista protoni, stabilizzando così la forma tesa (T)",
+      "Restano invariati, perché il cambio di forma riguarda soltanto la struttura terziaria",
+      "Si rompono e l'emoglobina cede protoni, come se legando l'ossigeno «respirasse»"
+     ],
+     "c": 3,
+     "s": "Con il passaggio a R si rompono anche i ponti salini tra le catene e l'emoglobina cede protoni: è come se, legando l'ossigeno, «respirasse». Nei tessuti gli H⁺ ricreano poi quei ponti salini."
+    },
+    {
+     "d": "In che cosa consiste la cooperatività nel legame dell'ossigeno all'emoglobina?",
+     "o": [
+      "L'O2 legato a una subunità aumenta l'affinità delle altre: il primo legame è il più difficile",
+      "L'O2 si lega insieme a tutte e quattro le subunità, ma solo a una pO2 di circa 100 mmHg",
+      "L'O2 legato a una subunità riduce l'affinità delle altre: il primo legame è il più facile",
+      "Ogni subunità lega l'O2 in modo indipendente: tutti i legami hanno la stessa difficoltà"
+     ],
+     "c": 0,
+     "s": "La modifica di una globina fa cambiare forma alle subunità vicine: l'O2 legato a una subunità aumenta l'affinità delle altre, il primo legame è il più difficile e i successivi sono facilitati (come i francobolli attaccati). È ciò che dà alla curva la forma a S."
+    },
+    {
+     "d": "Che cosa prevede il modello simmetrico di Monod per le proteine allosteriche?",
+     "o": [
+      "T e R si alternano, e il legame del 2,3-BPG cambia la struttura quaternaria delle subunità",
+      "Esiste solo la forma R, e il legame dell'O2 aumenta il numero di siti di ogni subunità",
+      "T e R coesistono, e il legame dell'O2 cambia quante proteine si trovano in ciascuna forma",
+      "Si parte da T, e la subunità che lega l'O2 trasmette la modifica alle altre una dopo l'altra"
+     ],
+     "c": 2,
+     "s": "Nel modello simmetrico di Monod le forme T e R coesistono e il legame dell'ossigeno cambia la quantità di proteine presenti in ciascuna forma. La trasmissione da una subunità all'altra è invece il modello sequenziale."
+    },
+    {
+     "d": "Quale modello delle proteine allosteriche è considerato il più accreditato, e come funziona?",
+     "o": [
+      "Il sequenziale di Monod: le subunità passano a T una dopo l'altra, ciascuna inibendo le altre",
+      "Il sequenziale di Koshland: le subunità passano a R una dopo l'altra, ciascuna favorendo le altre",
+      "Il simmetrico di Monod: le subunità passano a R tutte insieme, con un unico cambio di forma",
+      "Il simmetrico di Koshland: le subunità restano in T finché il 2,3-BPG non entra nella cavità"
+     ],
+     "c": 1,
+     "s": "Nel modello sequenziale di Koshland, il più accreditato, si parte da T: la subunità che lega l'ossigeno cambia forma e trasmette la modifica alle altre aumentandone l'affinità, così tutte passano a R una dopo l'altra."
+    },
+    {
+     "d": "Nei tessuti, come avviene il rilascio dell'ossigeno da parte dell'emoglobina?",
+     "o": [
+      "A una pO2 vicina a zero l'O2 si stacca e passa alle cellule legato al bicarbonato",
+      "A una pO2 di circa 25 mmHg l'O2 si stacca e passa alle cellule per diffusione semplice",
+      "A una pO2 di circa 25 mmHg l'O2 si stacca e passa alle cellule tramite la banda 3",
+      "A una pO2 di circa 100 mmHg l'O2 si stacca e passa alle cellule tramite la banda 3"
+     ],
+     "c": 1,
+     "s": "Nel muscolo che lavora la pO2 scende a circa 25 mmHg: l'emoglobina rilascia l'ossigeno, che entra nelle cellule per diffusione semplice, e passa da R a T. La banda 3 scambia invece bicarbonato e cloruro."
+    },
+    {
+     "d": "Quale reazione catalizza l'anidrasi carbonica nel globulo rosso, a livello dei tessuti?",
+     "o": [
+      "HCO3⁻ + H⁺ → H2CO3 → CO2 + H2O",
+      "O2 + H2O → H2CO3 → HCO3⁻ + H⁺",
+      "CO2 + H2O → H2CO3 → HCO3⁻ + H⁺",
+      "CO2 + H⁺ → H2CO3 → HCO3⁻ + H2O"
+     ],
+     "c": 2,
+     "s": "Nei tessuti l'anidrasi carbonica unisce CO2 e acqua in acido carbonico, acido debole che si dissocia in bicarbonato e H⁺. La reazione inversa avviene nei polmoni."
+    },
+    {
+     "d": "Che funzione ha la proteina della banda 3 nella membrana del globulo rosso, a livello dei tessuti?",
+     "o": [
+      "Fa uscire i protoni in cambio di cloruro, così il pH del globulo rosso resta stabile intorno a 7,4",
+      "Fa uscire il bicarbonato in cambio di cloruro, così la reazione resta spostata verso nuovo bicarbonato",
+      "Fa uscire l'ossigeno in cambio di CO2, così l'emoglobina passa più rapidamente dalla forma R alla T",
+      "Fa uscire il glucosio in cambio di bicarbonato, così l'emoglobina non viene glicata nel globulo rosso"
+     ],
+     "c": 1,
+     "s": "La banda 3 scambia bicarbonato e cloruro: nei tessuti il bicarbonato esce nel plasma in cambio di Cl⁻ e, poiché viene sempre allontanato, la reazione dell'anidrasi carbonica resta spostata verso la formazione di nuovo bicarbonato."
+    },
+    {
+     "d": "Nei tessuti, che cosa fanno i protoni (H⁺) che si legano all'emoglobina?",
+     "o": [
+      "Si legano al cloruro nel globulo rosso e formano acido cloridrico, eliminato poi dai polmoni",
+      "Ossidano il ferro dell'eme a Fe³⁺, formano metaemoglobina e completano il rilascio dell'O2",
+      "Rompono i ponti salini formati durante il legame dell'O2, stabilizzano R e bloccano il rilascio",
+      "Ricreano i ponti salini rotti durante il legame dell'O2, stabilizzano T e completano il rilascio"
+     ],
+     "c": 3,
+     "s": "Gli H⁺ (dall'acido carbonico e dal catabolismo) si legano all'emoglobina e ricreano i ponti salini rotti al momento del legame dell'ossigeno: così stabilizzano la forma T e completano il rilascio."
+    },
+    {
+     "d": "Che cos'è l'effetto Bohr?",
+     "o": [
+      "L'effetto per cui il 2,3-BPG, legandosi alle catene γ, aumenta l'affinità dell'emoglobina fetale",
+      "L'effetto per cui gli H⁺, cioè l'acidità, favoriscono il passaggio da R a T e il rilascio di O2",
+      "L'effetto per cui l'alcalosi favorisce il passaggio da T a R e il rilascio di O2 nei tessuti",
+      "L'effetto per cui l'O2 legato a una subunità aumenta l'affinità delle altre tre subunità"
+     ],
+     "c": 1,
+     "s": "L'effetto Bohr è l'effetto per cui l'acidità (H⁺) favorisce il passaggio da R a T e quindi il rilascio dell'ossigeno nei tessuti; anche la CO2 vi contribuisce abbassando il pH tramite l'acido carbonico."
+    },
+    {
+     "d": "Negli alveoli polmonari (circa 100 mmHg), che cosa avviene dopo che l'ossigeno ha portato l'emoglobina da T a R?",
+     "o": [
+      "L'emoglobina rilascia H⁺ e CO2; bicarbonato e H⁺ riformano acido carbonico, scisso in acqua e CO2",
+      "L'emoglobina rilascia O2 e H⁺; la CO2 resta legata agli amminoacidi e torna verso i tessuti",
+      "L'emoglobina lega H⁺ e CO2; il bicarbonato esce nel plasma in cambio di cloruro tramite la banda 3",
+      "L'emoglobina lega il 2,3-BPG; la CO2 viene trasformata in bicarbonato e trattenuta nel sangue"
+     ],
+     "c": 0,
+     "s": "Nei polmoni l'emoglobina passa a R e rilascia H⁺ e la CO2 legata direttamente; il bicarbonato rientra (esce il cloruro) e con gli H⁺ riforma acido carbonico, che l'anidrasi carbonica scinde in acqua e CO2, eliminata con l'espirazione."
+    },
+    {
+     "d": "[Da esame] Quali sono le due funzioni dell'emoglobina che emergono dallo studio degli scambi tra tessuti e polmoni?",
+     "o": [
+      "Ossigena i tessuti e consente all'organismo di eliminare la CO2",
+      "Elimina la CO2 e protegge i neuroni dalle specie reattive",
+      "Ossigena i tessuti e fa da riserva di ossigeno per il muscolo",
+      "Trasporta il glucosio e consente di eliminare la bilirubina"
+     ],
+     "c": 0,
+     "s": "L'emoglobina porta l'ossigeno ai tessuti e trasporta CO2 e protoni verso i polmoni, dove vengono eliminati: svolge quindi due funzioni, ossigenare i tessuti e permettere l'eliminazione della CO2."
+    },
+    {
+     "d": "Qual è il pH normale del sangue, e da quale rapporto dipende il suo mantenimento?",
+     "o": [
+      "Circa 7,4 (7,35-7,45), mantenuto finché [H2CO3]/[HCO3⁻] resta vicino a 20",
+      "Circa 7,4 (7,35-7,45), mantenuto finché [HCO3⁻]/[H2CO3] resta vicino a 20",
+      "Circa 7,0 (6,95-7,05), mantenuto finché [HCO3⁻]/[H2CO3] resta vicino a 1",
+      "Circa 7,8 (7,75-7,85), mantenuto finché [HCO3⁻]/[H2CO3] resta vicino a 10"
+     ],
+     "c": 1,
+     "s": "Il pH del sangue è circa 7,4 (7,35-7,45): sotto si parla di acidosi, sopra di alcalosi. Resta 7,4 finché il rapporto tra bicarbonato e acido carbonico rimane vicino a 20."
+    },
+    {
+     "d": "[Da esame] Come si modifica la respirazione in caso di acidosi metabolica?",
+     "o": [
+      "Si iperventila, cioè si respira più velocemente per trattenere la CO2",
+      "Si ipoventila, cioè si respira più lentamente per eliminare più CO2",
+      "Si ipoventila, cioè si respira più lentamente per trattenere la CO2",
+      "Si iperventila, cioè si respira più velocemente per eliminare più CO2"
+     ],
+     "c": 3,
+     "s": "Grazie all'emoglobina i polmoni fanno da sistema tampone: in acidosi metabolica si iperventila per eliminare più CO2 (e quindi più acido carbonico) e riportare il pH verso 7,4."
+    },
+    {
+     "d": "[Da esame] Come si modifica la respirazione in caso di alcalosi?",
+     "o": [
+      "Si iperventila, cioè si respira più velocemente per trattenere la CO2",
+      "Si ipoventila, cioè si respira più lentamente per trattenere la CO2",
+      "Si iperventila, cioè si respira più velocemente per eliminare più CO2",
+      "Si ipoventila, cioè si respira più lentamente per eliminare più CO2"
+     ],
+     "c": 1,
+     "s": "In alcalosi si ipoventila: respirando più lentamente si trattiene la CO2 nell'organismo, così aumenta l'acidità del sangue e il pH torna verso il valore normale."
+    },
+    {
+     "d": "Perché una dieta ricca di acidi grassi e amminoacidi e povera di zuccheri può causare acidosi?",
+     "o": [
+      "Perché si accumula emoglobina glicata, che libera protoni nel sangue per circa tre mesi",
+      "Perché aumenta il 2,3-BPG, che abbassa il pH del sangue come avviene in alta quota",
+      "Perché si perde il bicarbonato prodotto dal pancreas, come avviene nella diarrea prolungata",
+      "Perché si formano i corpi chetonici, specie acide, come nella dieta chetogenica e nel diabete"
+     ],
+     "c": 3,
+     "s": "Con pochi zuccheri e molti acidi grassi e amminoacidi si formano i corpi chetonici, specie acide (dieta chetogenica, diabete), che abbassano il pH: è una delle cause metaboliche di acidosi."
+    },
+    {
+     "d": "Perché il vomito può causare alcalosi?",
+     "o": [
+      "Perché ostacola l'eliminazione della CO2 da parte dei polmoni",
+      "Perché aumenta la produzione di corpi chetonici nel fegato",
+      "Perché elimina il contenuto acido dello stomaco, cioè specie acide",
+      "Perché fa assumere bicarbonato e magnesio in eccesso"
+     ],
+     "c": 2,
+     "s": "Il vomito elimina il contenuto acido dello stomaco: la perdita di specie acide sposta il pH del sangue verso l'alcalosi. Le difficoltà polmonari, che trattengono la CO2, causano invece acidosi."
+    },
+    {
+     "d": "Perché la diarrea è tra le cause di acidosi?",
+     "o": [
+      "Perché si riduce la ventilazione polmonare e quindi la CO2 si accumula nel sangue",
+      "Perché si accumula acido lattico nell'intestino e quindi il pH del sangue si abbassa",
+      "Perché si perde il contenuto acido dello stomaco e quindi le specie acide dell'organismo",
+      "Perché si perde il contenuto intestinale e quindi il bicarbonato prodotto dal pancreas"
+     ],
+     "c": 3,
+     "s": "Con la diarrea si perde il contenuto intestinale, che contiene il bicarbonato prodotto dal pancreas: venendo a mancare una base, il sangue tende all'acidosi. La perdita del contenuto acido dello stomaco (vomito) porta invece ad alcalosi."
+    },
+    {
+     "d": "Come agisce il 2,3-BPG sull'emoglobina grazie alle sue cariche negative?",
+     "o": [
+      "Stabilizza la forma T, quindi l'emoglobina perde affinità e cede l'ossigeno ai tessuti",
+      "Rompe i ponti salini, quindi l'emoglobina passa alla forma R e lega più ossigeno",
+      "Stabilizza la forma R, quindi l'emoglobina aumenta l'affinità e trattiene l'ossigeno",
+      "Ossida il ferro a Fe³⁺, quindi l'emoglobina non lega più l'ossigeno negli alveoli"
+     ],
+     "c": 0,
+     "s": "Il 2,3-BPG ha carica negativa (due fosfati) e, legandosi nella cavità centrale, stabilizza la forma T: l'emoglobina perde affinità e cede ossigeno. Per questo è un regolatore allosterico negativo."
+    },
+    {
+     "d": "[Da esame] A quali catene dell'emoglobina si lega il 2,3-BPG?",
+     "o": [
+      "Al ferro dell'eme, al posto dell'istidina prossimale",
+      "Alle catene β, nella cavità centrale tra le subunità",
+      "Alle catene α, nella tasca idrofobica dell'eme",
+      "Alle catene γ, nella cavità centrale tra le subunità"
+     ],
+     "c": 1,
+     "s": "Il 2,3-BPG si colloca nella cavità centrale, carica positivamente, formata dalle catene β della deossiemoglobina; le catene γ dell'emoglobina fetale non lo legano bene."
+    },
+    {
+     "d": "Come si forma il 2,3-BPG all'interno del globulo rosso?",
+     "o": [
+      "Dall'ATP, che cede un fosfato grazie all'azione di una chinasi",
+      "Dal glucosio legato all'emoglobina per glicazione spontanea",
+      "Dall'acido carbonico, convertito dall'anidrasi carbonica",
+      "Da un intermedio della glicolisi, convertito da una mutasi"
+     ],
+     "c": 3,
+     "s": "Il 2,3-BPG si forma nel globulo rosso dalla glicolisi: una mutasi converte un intermedio glicolitico in 2,3-bisfosfoglicerato."
+    },
+    {
+     "d": "In quali condizioni aumenta il 2,3-BPG, e che effetto ha sulla curva di saturazione dell'emoglobina?",
+     "o": [
+      "In alta quota, nella carenza di ossigeno e nell'esercizio fisico; la curva si sposta a destra",
+      "In alta quota, nella carenza di ossigeno e nell'esercizio fisico; la curva si sposta a sinistra",
+      "Nell'alcalosi, nella dieta chetogenica e nell'iperglicemia; la curva diventa iperbolica",
+      "A riposo, a livello del mare e dopo un pasto ricco di zuccheri; la curva si sposta a destra"
+     ],
+     "c": 0,
+     "s": "Il 2,3-BPG aumenta quando l'ossigeno scarseggia o ne serve di più (alta quota, carenza di ossigeno, esercizio): più 2,3-BPG significa minore affinità, più ossigeno ai tessuti e curva spostata a destra."
+    },
+    {
+     "d": "[Da esame] Perché l'emoglobina fetale (HbF) ha un'affinità per l'ossigeno maggiore di quella materna?",
+     "o": [
+      "Perché al posto delle catene β ha catene γ, che non legano bene il 2,3-BPG",
+      "Perché ha una sola globina, come la mioglobina, e una curva iperbolica",
+      "Perché al posto delle catene α ha catene γ, che legano meglio il 2,3-BPG",
+      "Perché il suo ferro è nello stato ferrico, che lega l'ossigeno più saldamente"
+     ],
+     "c": 0,
+     "s": "Il 2,3-BPG si lega alle catene β, assenti nell'emoglobina fetale (α2γ2) ed embrionale (con catene ε): l'HbF passa poco alla forma T e ha quindi un'affinità maggiore per l'ossigeno."
+    },
+    {
+     "d": "[Da esame] Nella placenta, a parità di pO2, in quale direzione passa l'ossigeno tra emoglobina materna e fetale?",
+     "o": [
+      "Dall'ossiemoglobina materna alla deossiemoglobina fetale, più affine",
+      "Dalla mioglobina materna, che lo libera quando la pO2 è quasi zero",
+      "Dall'ossiemoglobina fetale alla deossiemoglobina materna, più affine",
+      "Dai polmoni del feto all'emoglobina fetale, attraverso la respirazione"
+     ],
+     "c": 0,
+     "s": "Il feto non respira e prende l'ossigeno dalla madre: a parità di pO2 l'emoglobina materna, legata al 2,3-BPG, lo cede e quella fetale, più affine, lo «strappa». È una strategia evolutiva."
+    },
+    {
+     "d": "Che cosa sono le talassemie?",
+     "o": [
+      "Un eccesso di emoglobina glicata nel sangue",
+      "Una carenza, più o meno grave, delle globine",
+      "La sostituzione dell'acido glutammico con la valina",
+      "Un accumulo di metaemoglobina con ferro ferrico"
+     ],
+     "c": 1,
+     "s": "Le talassemie sono emoglobinopatie dovute a una carenza, più o meno grave, delle globine. La sostituzione dell'acido glutammico con la valina è invece la causa dell'anemia falciforme."
+    },
+    {
+     "d": "Quale sostituzione amminoacidica è alla base dell'anemia falciforme?",
+     "o": [
+      "L'acido glutammico, carico, è sostituito dalla valina, neutra e idrofobica",
+      "L'istidina prossimale F8 è sostituita dall'istidina distale E7 nella globina",
+      "La valina, neutra e idrofobica, è sostituita dall'acido glutammico, carico",
+      "L'acido glutammico, carico, è sostituito dall'istidina, anch'essa carica"
+     ],
+     "c": 0,
+     "s": "Nell'anemia falciforme l'acido glutammico, carico, è sostituito dalla valina, neutra e idrofobica: è questa differenza di carica a creare il sito «appiccicoso»."
+    },
+    {
+     "d": "Nell'anemia falciforme, perché i globuli rossi vengono danneggiati?",
+     "o": [
+      "Nell'ossiemoglobina l'istidina E7 non crea ingombro e il CO si lega all'eme in modo irreversibile",
+      "Nella deossiemoglobina la valina esposta crea un sito «appiccicoso» e le emoglobine formano filamenti",
+      "Nella deossiemoglobina manca una globina e le catene rimaste non riescono a legare il 2,3-BPG",
+      "Nell'ossiemoglobina il ferro diventa ferrico e le emoglobine si legano al glucosio in modo spontaneo"
+     ],
+     "c": 1,
+     "s": "Nell'emoglobina deossigenata il cambio di forma espone la valina, che crea un sito appiccicoso: le emoglobine si attaccano in filamenti che danneggiano la membrana, il globulo rosso si ancora ai vasi e causa ostruzioni, con forti dolori nei bambini."
+    },
+    {
+     "d": "Su quale caratteristica si basa l'uso dell'emoglobina glicata come marker diagnostico del diabete?",
+     "o": [
+      "Sulla durata di vita dei globuli rossi, circa 120 giorni, durante i quali il glucosio vi si lega",
+      "Sulla capacità dell'insulina di legarsi all'emoglobina e di modificarne l'affinità per l'O2",
+      "Sulla quantità di bilirubina prodotta ogni giorno dalla degradazione dell'eme dei globuli rossi",
+      "Sulla durata di vita dei globuli rossi, circa 30 giorni, durante i quali il glucosio vi si lega"
+     ],
+     "c": 0,
+     "s": "I globuli rossi vivono circa 120 giorni, poi sono degradati (lo scarto dell'eme è la bilirubina): se in quel periodo la glicemia è alta, il glucosio si lega all'emoglobina, che quindi «registra» la glicemia degli ultimi tre mesi."
+    },
+    {
+     "d": "Che cos'è la glicazione dell'emoglobina?",
+     "o": [
+      "Il legame del glucosio all'emoglobina catalizzato da una chinasi specifica",
+      "Il legame del glucosio all'emoglobina in modo non enzimatico, cioè spontaneo",
+      "Il legame del 2,3-BPG alle catene β, prodotto da un intermedio della glicolisi",
+      "L'aggiunta di un fosfato all'emoglobina, ceduto dall'ATP tramite una chinasi"
+     ],
+     "c": 1,
+     "s": "Con la glicemia alta il glucosio si lega all'emoglobina senza enzimi, in modo spontaneo: è la glicazione. L'aggiunta di un fosfato tramite chinasi è invece la fosforilazione."
+    },
+    {
+     "d": "Perché l'emoglobina glicata si accumula soltanto se la glicemia resta alta a lungo?",
+     "o": [
+      "Perché la glicazione avviene solo nei globuli rossi giovani, prodotti all'incirca ogni tre mesi",
+      "Perché la glicazione è un processo rapido, ma i globuli rossi la eliminano subito con la bilirubina",
+      "Perché la glicazione è un processo lento, che può arrivare ai prodotti di glicazione avanzata (AGE)",
+      "Perché la glicazione richiede l'insulina, che nell'iperglicemia viene prodotta solo dopo mesi"
+     ],
+     "c": 2,
+     "s": "La glicazione è lenta e può arrivare ai prodotti di glicazione avanzata (AGE): per questo l'emoglobina glicata si accumula solo se la glicemia resta alta a lungo e indica da quanto tempo c'è iperglicemia."
+    },
+    {
+     "d": "Che cosa aggiunge la misura dell'emoglobina glicata rispetto alla semplice misura della glicemia?",
+     "o": [
+      "La glicemia fotografa il giorno del prelievo, la glicata indica se era alta nei mesi precedenti",
+      "La glicemia indica i mesi precedenti, la glicata fotografa soltanto il giorno del prelievo",
+      "La glicemia indica l'insulino-resistenza, la glicata soltanto il diabete già diagnosticato",
+      "La glicemia misura il glucosio nei globuli rossi, la glicata misura quello libero nel plasma"
+     ],
+     "c": 0,
+     "s": "La glicemia fotografa solo il giorno del prelievo; l'emoglobina glicata, con un semplice prelievo, dice se la glicemia era alta anche nei mesi precedenti e serve a monitorare se un diabetico si cura bene."
+    },
+    {
+     "d": "Quali valori di emoglobina glicata sono considerati normali, e che cosa indica un valore del 7%?",
+     "o": [
+      "Il 7-8% è normale; il 10% indica iperglicemia da almeno tre mesi",
+      "Il 5-6% è normale; il 7% è un valore intermedio non significativo",
+      "L'1-2% è normale; il 7% indica iperglicemia da almeno un mese",
+      "Il 5-6% è normale; il 7% indica iperglicemia da almeno tre mesi"
+     ],
+     "c": 3,
+     "s": "Il valore normale è 5-6%; già il 7% indica iperglicemia da almeno tre mesi. Non esistono valori intermedi: poiché la glicazione richiede tempo, oltre la norma il valore è comunque alto."
+    },
+    {
+     "d": "Come si classificano i monosaccaridi in base al numero di carboni, e quali sono esempi di esosi?",
+     "o": [
+      "Triosi, tetrosi, pentosi, esosi e così via; sono esosi ribosio, gliceraldeide e glucosio",
+      "Triosi, tetrosi, pentosi, esosi e così via; sono esosi glucosio, fruttosio e galattosio",
+      "Aldosi e chetosi, in base al numero di carboni; sono esosi saccarosio, lattosio e maltosio",
+      "Triosi, tetrosi, pentosi, esosi e così via; sono esosi maltosio, lattosio e saccarosio"
+     ],
+     "c": 1,
+     "s": "I monosaccaridi si classificano per numero di carboni: triosi (gliceraldeide, diidrossiacetone), tetrosi, pentosi (ribosio), esosi (glucosio, fruttosio, galattosio), eptosi. Saccarosio, lattosio e maltosio sono disaccaridi."
+    },
+    {
+     "d": "Da quali monosaccaridi è formato il saccarosio, lo zucchero da cucina?",
+     "o": [
+      "Fruttosio + galattosio",
+      "Glucosio + fruttosio",
+      "Glucosio + galattosio",
+      "Glucosio + glucosio"
+     ],
+     "c": 1,
+     "s": "Il saccarosio è formato da glucosio e fruttosio uniti da un legame O-glicosidico; glucosio + glucosio è il maltosio, glucosio + galattosio il lattosio."
+    },
+    {
+     "d": "Da quali monosaccaridi è formato il lattosio?",
+     "o": [
+      "Glucosio + glucosio",
+      "Galattosio + fruttosio",
+      "Glucosio + fruttosio",
+      "Glucosio + galattosio"
+     ],
+     "c": 3,
+     "s": "Il lattosio è formato da glucosio e galattosio; il maltosio, che deriva dalla digestione dell'amido, è formato da due molecole di glucosio."
+    },
+    {
+     "d": "Che differenza c'è tra amido e glicogeno?",
+     "o": [
+      "L'amido è un polisaccaride strutturale, il glicogeno la riserva in muscolo e fegato",
+      "L'amido è fatto di glucosio, il glicogeno di glucosio e fruttosio uniti tra loro",
+      "L'amido è la riserva vegetale, il glicogeno quella animale in muscolo e fegato",
+      "L'amido è la riserva animale, il glicogeno quella vegetale nei tessuti delle piante"
+     ],
+     "c": 2,
+     "s": "L'amido (amilosio + amilopectina) è la riserva dei vegetali, il glicogeno quella degli animali in muscolo e fegato; entrambi sono fatti solo di glucosio. Il polisaccaride strutturale è la cellulosa."
+    },
+    {
+     "d": "Quale funzione svolge la cellulosa nei vegetali?",
+     "o": [
+      "Funzione di messaggero: fa da segnale sull'esterno delle membrane",
+      "Funzione energetica: è la fonte di energia di più rapida utilizzazione",
+      "Funzione di riserva: conserva energia come l'amido e il glicogeno",
+      "Funzione plastica: è un polisaccaride strutturale che dà sostegno"
+     ],
+     "c": 3,
+     "s": "La cellulosa è un polisaccaride strutturale che dà sostegno ai vegetali (funzione plastica); la riserva è svolta da amido e glicogeno, il ruolo di messaggero da glicoproteine e glicolipidi."
+    },
+    {
+     "d": "In che cosa consiste la funzione antichetogenica dei carboidrati?",
+     "o": [
+      "Assumerli favorisce, tramite l'insulina, la produzione di serotonina, con un effetto tranquillante e antidepressivo",
+      "Assumerli aumenta la formazione di corpi chetonici, che sono la fonte di energia di più rapida utilizzazione",
+      "Assumerli evita la formazione di corpi chetonici, che se il processo si protrae diventano tossici e abbassano il pH",
+      "Assumerli fornisce il 2,3-BPG ai globuli rossi, che così cedono più ossigeno ai tessuti che stanno lavorando"
+     ],
+     "c": 2,
+     "s": "Senza carboidrati si formano corpi chetonici che, se il processo non è regolato e si protrae, diventano tossici e abbassano il pH: assumere carboidrati lo evita. L'effetto sulla serotonina è un'altra funzione citata."
+    },
+    {
+     "d": "[Da esame] Come va descritto in modo completo il gruppo aldeidico, tipico degli aldosi?",
+     "o": [
+      "Un carbonio legato con doppio legame all'ossigeno (C=O) e legato anche a un H e a un R",
+      "Un carbonio legato con legame semplice a un ossidrile (C-OH) e legato anche a un H e a un R",
+      "Un carbonio legato con doppio legame all'ossigeno (C=O) e legato anche a due gruppi R",
+      "Un carbonio legato con doppio legame all'azoto (C=N) e legato anche a un H e a un R"
+     ],
+     "c": 0,
+     "s": "Non basta dire «C=O»: nel gruppo aldeidico il carbonio carbonilico, legato con doppio legame all'ossigeno, è legato anche a un H e a un R. Con due R si ha invece il gruppo chetonico."
+    },
+    {
+     "d": "[Da esame] Come va descritto in modo completo il gruppo chetonico, tipico dei chetosi?",
+     "o": [
+      "Un carbonio legato con doppio legame all'ossigeno (C=O) e legato anche a un H e a un R",
+      "Un carbonio legato con doppio legame all'ossigeno (C=O) e legato anche a due gruppi R",
+      "Un carbonio legato con legame semplice a un ossidrile (C-OH) e legato anche a due gruppi R",
+      "Un carbonio legato con doppio legame all'azoto (C=N) e legato anche a due gruppi R"
+     ],
+     "c": 1,
+     "s": "Nel gruppo chetonico il carbonio carbonilico (C=O) usa gli altri due legami per legarsi a due gruppi R; nel gruppo aldeidico è invece legato a un H e a un R."
+    },
+    {
+     "d": "Come si classificano glucosio e fruttosio in base al gruppo carbonilico e alla sua posizione?",
+     "o": [
+      "Il glucosio è un aldopentoso (C=O in 1), il fruttosio un chetopentoso (C=O in 5)",
+      "Il glucosio è un aldoesoso (C=O in 6), il fruttosio un chetoesoso (C=O in 5)",
+      "Il glucosio è un aldoesoso (C=O in 1), il fruttosio un chetoesoso (C=O in 2)",
+      "Il glucosio è un chetoesoso (C=O in 2), il fruttosio un aldoesoso (C=O in 1)"
+     ],
+     "c": 2,
+     "s": "Il glucosio ha il gruppo carbonilico aldeidico in posizione 1 ed è un aldoesoso; il fruttosio ha il gruppo chetonico in posizione 2 ed è un chetoesoso. Entrambi hanno 6 carboni."
+    },
+    {
+     "d": "Quanti stereoisomeri può avere un monosaccaride con n centri chirali?",
+     "o": [
+      "n + 2 stereoisomeri",
+      "2·n stereoisomeri",
+      "n² stereoisomeri",
+      "2ⁿ stereoisomeri"
+     ],
+     "c": 3,
+     "s": "A differenza degli amminoacidi, che hanno un solo carbonio chirale, i monosaccaridi possono avere più centri chirali: con n centri chirali gli stereoisomeri possibili sono 2ⁿ."
+    },
+    {
+     "d": "[Da esame] Che cosa indicano le lettere D e L nella classificazione dei monosaccaridi?",
+     "o": [
+      "La posizione del gruppo carbonilico nella catena: sul carbonio 1 D, sul carbonio 2 L",
+      "La posizione dell'ossidrile sul centro chirale più lontano dal carbonilico: a destra D, a sinistra L",
+      "Il senso in cui la molecola ruota il piano della luce polarizzata: verso destra D, verso sinistra L",
+      "La posizione dell'ossidrile sul C1 dopo la ciclizzazione: sotto il piano D, sopra il piano L"
+     ],
+     "c": 1,
+     "s": "D e L non significano destrogiro e levogiro: indicano soltanto la posizione dell'ossidrile sul centro chirale più lontano dal carbonilico, indipendentemente dalla rotazione della luce polarizzata."
+    },
+    {
+     "d": "Nel glucosio, quale carbonio determina l'appartenenza alla serie D o L, e che relazione c'è tra D- e L-glucosio?",
+     "o": [
+      "Il C6; D- e L-glucosio sono enantiomeri, immagini speculari sovrapponibili",
+      "Il C1; D- e L-glucosio sono anomeri, con l'OH sotto o sopra il piano dell'anello",
+      "Il C5; D- e L-glucosio sono enantiomeri, immagini speculari non sovrapponibili",
+      "Il C2; D- e L-glucosio sono epimeri, che differiscono per un solo carbonio"
+     ],
+     "c": 2,
+     "s": "Nel glucosio conta l'ossidrile sul C5, il centro chirale più lontano dal carbonilico; D- e L-glucosio sono enantiomeri, cioè immagini speculari non sovrapponibili, come le due mani."
+    },
+    {
+     "d": "Perché mannosio e galattosio sono definiti epimeri del glucosio?",
+     "o": [
+      "Perché hanno una formula diversa (C5H10O5) ma la stessa configurazione del glucosio sul C5",
+      "Perché hanno la stessa formula (C6H12O6) e sono immagini speculari non sovrapponibili del glucosio",
+      "Perché hanno la stessa formula (C6H12O6) ma differiscono per un solo carbonio: il C1 e il C5",
+      "Perché hanno la stessa formula (C6H12O6) ma differiscono per un solo carbonio: il C2 e il C4"
+     ],
+     "c": 3,
+     "s": "Gli epimeri differiscono per la configurazione di un solo carbonio: mannosio e galattosio hanno la stessa formula del glucosio, ma il mannosio differisce al C2 e il galattosio al C4."
+    },
+    {
+     "d": "[Da esame] Quali monosaccaridi vengono metabolizzati e utilizzati dal nostro organismo?",
+     "o": [
+      "I monosaccaridi levogiri",
+      "I monosaccaridi della serie D",
+      "I monosaccaridi della serie L",
+      "I monosaccaridi destrogiri"
+     ],
+     "c": 1,
+     "s": "Non è necessario ricordare la posizione dei singoli ossidrili, ma va ricordato che l'organismo metabolizza e utilizza i monosaccaridi della serie D; D non significa destrogiro."
+    },
+    {
+     "d": "Come avviene la ciclizzazione del glucosio?",
+     "o": [
+      "L'ossigeno dell'OH in C5 attacca il C1 carbonilico (attacco nucleofilo) e chiude l'anello",
+      "L'ossigeno del C=O in C2 attacca l'OH in C6 (attacco elettrofilo) e chiude l'anello",
+      "L'ossigeno dell'OH in C1 attacca il C5 carbonilico (attacco nucleofilo) e chiude l'anello",
+      "Due molecole di glucosio si uniscono con un legame O-glicosidico e chiudono un anello"
+     ],
+     "c": 0,
+     "s": "Nel glucosio lineare il C1 è reattivo perché carbonilico, mentre in C5 c'è un ossidrile: la catena si ripiega e l'ossigeno dell'OH in C5 attacca il C1 (attacco nucleofilo), chiudendo l'anello. In acqua prevalgono le forme cicliche."
+    },
+    {
+     "d": "Che cosa si forma quando un gruppo carbonilico reagisce con l'ossidrile di un alcol?",
+     "o": [
+      "Un emichetale se è un'aldeide, un emiacetale se è un chetone",
+      "Un legame O-glicosidico, sia con un'aldeide sia con un chetone",
+      "Un emiacetale se è un'aldeide, un emichetale se è un chetone",
+      "Un estere fosforico se è un'aldeide, un amminozucchero se è un chetone"
+     ],
+     "c": 2,
+     "s": "Carbonilico e ossidrile formano un emiacetale (o semiacetale) se il carbonilico è un'aldeide, un emichetale se è un chetone; nella stessa molecola si parla di emiacetale interno (glucosio) o emichetale interno (fruttosio)."
+    },
+    {
+     "d": "Che cosa distingue l'α-glucosio dal β-glucosio?",
+     "o": [
+      "La posizione dell'OH del C1, nuovo centro chirale: sotto il piano nell'α, sopra nel β",
+      "La posizione dell'OH del C1, nuovo centro chirale: sopra il piano nell'α, sotto nel β",
+      "La posizione dell'OH del C5, centro chirale più lontano: a destra nell'α, a sinistra nel β",
+      "La forma dell'anello che si chiude: esagonale nell'α-glucosio e pentagonale nel β-glucosio"
+     ],
+     "c": 0,
+     "s": "Chiudendo l'anello, il C1 diventa un nuovo centro chirale e il suo OH può stare in due posizioni: sotto il piano nell'α-glucosio, sopra nel β-glucosio."
+    },
+    {
+     "d": "[Da esame] Perché l'uomo riesce a digerire l'amido ma non la cellulosa?",
+     "o": [
+      "L'amido viene frammentato del tutto dalla masticazione; la cellulosa resta intatta perché è troppo robusta per i denti",
+      "L'amido è fatto solo di glucosio, che digeriamo; la cellulosa è fatta di galattosio e fruttosio, che non digeriamo",
+      "L'amido ha legami α, che i nostri enzimi stereospecifici riconoscono; la cellulosa ha legami β, che non riconoscono",
+      "L'amido ha legami β, che i nostri enzimi stereospecifici riconoscono; la cellulosa ha legami α, che non riconoscono"
+     ],
+     "c": 2,
+     "s": "Amido e cellulosa sono entrambi fatti di glucosio, ma l'amido ha legami α e la cellulosa legami β: i nostri enzimi digestivi sono stereospecifici e riconoscono solo i legami α. Ruminanti e termiti la digeriscono grazie a batteri."
+    },
+    {
+     "d": "Perché il fruttosio forma un anello pentagonale (struttura furanosica), mentre il glucosio forma un anello esagonale (piranosica)?",
+     "o": [
+      "Perché il carbonilico del fruttosio è in C1: chiudendosi con l'OH in C4 forma un anello più piccolo",
+      "Perché il carbonilico del fruttosio è in C2: chiudendosi con l'OH in C5 lascia fuori un carbonio in più",
+      "Perché il fruttosio è della serie L e i suoi ossidrili si dispongono in modo da formare un pentagono",
+      "Perché il fruttosio ha solo cinque carboni, come il ribosio, e quindi non può formare un anello a sei"
+     ],
+     "c": 1,
+     "s": "Il fruttosio ha il carbonilico in C2: chiudendosi con l'OH in C5 lascia fuori un carbonio in più rispetto al glucosio e forma un anello a cinque, simile al furano. Il fruttosio è comunque un esoso."
+    },
+    {
+     "d": "Che cosa caratterizza gli amminozuccheri?",
+     "o": [
+      "Gli ossidrili sono esterificati con gruppi fosforici",
+      "Un ossidrile è ridotto e al suo posto resta solo l'idrogeno",
+      "L'OH in posizione 2 è sostituito da un gruppo amminico",
+      "L'OH in posizione 6 è sostituito da un gruppo acetile"
+     ],
+     "c": 2,
+     "s": "Negli amminozuccheri l'OH in posizione 2 è sostituito da un gruppo amminico; nei desossizuccheri, invece, un ossidrile è ridotto e resta solo l'idrogeno. Queste modifiche danno proprietà particolari, come la robustezza della chitina."
+    }
+   ]
+  },
+  {
    "n": 7,
    "titolo": "Le membrane biologiche e il trasporto di membrana",
    "domande": [
