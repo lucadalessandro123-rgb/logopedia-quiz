@@ -4752,6 +4752,1002 @@
    ]
   },
   {
+   "n": 6,
+   "titolo": "Carboidrati, lipidi e membrane biologiche",
+   "domande": [
+    {
+     "d": "[Da esame] Secondo il capitolo, in che cosa differiscono il D-glucosio e l'L-glucosio per quanto riguarda gusto e valore nutritivo?",
+     "o": [
+      "Differiscono solo per l'attività ottica, mentre gusto e valore nutritivo coincidono",
+      "Sono entrambi nutrienti, ma soltanto l'L-glucosio dà la sensazione di dolcezza",
+      "Sono entrambi dolci, ma soltanto il D-glucosio viene metabolizzato per l'energia",
+      "Il D-glucosio è dolce e nutriente, mentre l'L-glucosio è amaro e non nutriente"
+     ],
+     "c": 3,
+     "s": "La diversa posizione di un solo –OH basta a cambiare le proprietà: il D-glucosio, usato dall'organismo, è dolce e nutriente; il suo enantiomero L è amaro e non viene metabolizzato, quindi non ha potere calorico."
+    },
+    {
+     "d": "Che cosa indicano i segni + e − accanto alle lettere D e L, come nel D(+)-glucosio?",
+     "o": [
+      "La carica netta della molecola in acqua: positiva (+) se è fosforilata, negativa (−) se è solfatata",
+      "La posizione dell'–OH sull'ultimo carbonio chirale della catena: a destra (+) o a sinistra (−)",
+      "Il senso in cui la molecola ruota il piano della luce polarizzata: destrogiro (+) o levogiro (−)",
+      "La posizione dell'–OH sul carbonio anomerico: sopra (+) oppure sotto (−) il piano dell'anello"
+     ],
+     "c": 2,
+     "s": "I segni + e − descrivono l'attività ottica, cioè la rotazione del piano della luce polarizzata. D/L descrive invece la struttura (posizione dell'–OH): spesso coincidono, ma sono fenomeni diversi."
+    },
+    {
+     "d": "[Da esame] Nel caso della talidomide, usata in passato contro la nausea, quale differenza c'era tra i due enantiomeri del farmaco?",
+     "o": [
+      "Entrambi erano attivi contro la nausea, ma l'R(+) causava malformazioni nel feto",
+      "L'enantiomero R(+) era attivo contro la nausea, mentre l'S(−) era teratogeno",
+      "L'enantiomero S(−) era attivo contro la nausea, mentre l'R(+) era privo di effetti",
+      "L'enantiomero R(+) era teratogeno, mentre l'S(−) agiva da antinausea più debole"
+     ],
+     "c": 1,
+     "s": "La forma attiva era l'R(+), mentre l'S(−) provoca malformazioni nel feto: il caso dimostra l'importanza della posizione degli elementi chimici nella molecola."
+    },
+    {
+     "d": "[Da esame] Che cosa accade al glucosio quando si trova in soluzione acquosa?",
+     "o": [
+      "Ciclizza: il carbonio carbonilico reagisce con un –OH della stessa molecola e forma un emiacetale interno",
+      "Si isomerizza: l'–OH del carbonio 5 passa da destra a sinistra e la molecola diventa L-glucosio",
+      "Si fosforila: l'–OH in posizione 6 riceve un gruppo fosfato dall'ATP senza bisogno di alcun enzima",
+      "Si idrolizza: il legame tra il carbonio 1 e il carbonio 5 si rompe e la molecola resta in forma lineare"
+     ],
+     "c": 0,
+     "s": "Il carbonio carbonilico, «avido» di elettroni per il doppio legame con l'ossigeno, li riceve da un –OH della stessa catena: si forma spontaneamente un emiacetale interno e il glucosio si chiude ad anello."
+    },
+    {
+     "d": "[Da esame] Che cos'è il carbonio anomerico del glucosio e perché è così importante?",
+     "o": [
+      "È il carbonio 2, il cui –OH viene sostituito dal gruppo amminico nella formazione della glucosammina",
+      "È il carbonio 6, che riceve il gruppo fosfato dall'esochinasi e rende la molecola attiva per il metabolismo",
+      "È il carbonio 5, l'ultimo carbonio chirale, la cui posizione dell'–OH stabilisce se lo zucchero è D oppure L",
+      "È il carbonio 1, che con la ciclizzazione diventa un nuovo centro di asimmetria e il cui –OH forma i legami glicosidici"
+     ],
+     "c": 3,
+     "s": "Con la ciclizzazione il carbonio 1 diventa il carbonio anomerico: dal suo –OH partono le reazioni successive e la formazione di disaccaridi e polisaccaridi. Le altre opzioni descrivono correttamente i carboni 5, 6 e 2."
+    },
+    {
+     "d": "[Da esame] Nel glucosio in forma ciclica, che cosa distingue l'α-glucosio dal β-glucosio?",
+     "o": [
+      "Nell'α il gruppo carbonilico è sul carbonio 1, nel β si trova invece sul carbonio 2",
+      "Nell'α l'–OH del carbonio 5 si trova a destra, nel β lo stesso –OH è a sinistra",
+      "Nell'α l'–OH del carbonio anomerico è sotto il piano dell'anello, nel β è sopra",
+      "Nell'α l'anello ha sei vertici come il pirano, nel β cinque vertici come il furano"
+     ],
+     "c": 2,
+     "s": "Alfa e beta dipendono solo dalla posizione dell'–OH del carbonio anomerico rispetto al piano dell'anello: sotto nell'α, sopra nel β. La posizione dell'–OH del carbonio 5 distingue invece D e L."
+    },
+    {
+     "d": "[Da esame] Quali legami glicosidici è in grado di digerire l'organismo umano, e con quale conseguenza?",
+     "o": [
+      "Sia i legami α sia i β, purché la catena del polisaccaride sia lineare e non ramificata",
+      "Solo i legami α(1→6) delle ramificazioni, mentre i legami α(1→4) lineari restano intatti",
+      "I legami β, per cui il lattosio viene digerito da tutti senza alcuna difficoltà intestinale",
+      "I legami α, per cui l'amido è digeribile mentre la cellulosa, con legami β, non lo è"
+     ],
+     "c": 3,
+     "s": "L'organismo idrolizza i legami α ma non i β: per questo l'amido è digeribile e la cellulosa no; anche il legame β del lattosio richiede enzimi specifici che alcune persone non hanno."
+    },
+    {
+     "d": "Quale forma ciclica assumono, rispettivamente, il glucosio e il fruttosio, e perché sono diverse?",
+     "o": [
+      "Glucosio furanosica (pentagono), fruttosio piranosica (esagono), perché il glucosio ha il carbonile in C2",
+      "Entrambi piranosica (esagono), perché in entrambi il carbonile si trova sul carbonio in posizione 1",
+      "Glucosio piranosica (esagono), fruttosio furanosica (pentagono), perché nel fruttosio il carbonile è in C2",
+      "Glucosio piranosica (esagono), fruttosio furanosica (pentagono), perché il fruttosio è uno zucchero L"
+     ],
+     "c": 2,
+     "s": "Il nome deriva dalla molecola a cui l'anello somiglia: il glucosio chiuso forma un esagono simile al pirano; nel fruttosio il carbonio carbonilico è in posizione 2, quindi l'anello include un carbonio in meno e ha cinque vertici, come il furano."
+    },
+    {
+     "d": "[Da esame] Alla domanda d'esame «come può essere modificato il glucosio», quale elenco riporta le modifiche trattate nel capitolo?",
+     "o": [
+      "Idrolisi, idrogenazione, esterificazione con acidi grassi, ciclizzazione e irrancidimento",
+      "Condensazione, isomerizzazione cis-trans, irrancidimento, defosforilazione e lipolisi",
+      "Fosforilazione, aggiunta di un gruppo amminico, acetilazione, riduzione e aggiunta di solfato",
+      "Esterificazione, idrogenazione, beta-ossidazione, lipolisi e formazione di un legame ammidico"
+     ],
+     "c": 2,
+     "s": "Il glucosio si modifica con fosforilazione (zuccheri fosforilati), gruppo amminico (glucosammina), acetile (N-acetilglucosammina), riduzione (desossizuccheri) e solfato (nei GAG). Gli altri elenchi riguardano soprattutto i lipidi."
+    },
+    {
+     "d": "[Da esame] Quale effetto ha la fosforilazione su uno zucchero e quale enzima la compie nel caso del glucosio?",
+     "o": [
+      "Rende la molecola attiva per il metabolismo; per il glucosio la compie l'esochinasi usando l'ATP",
+      "Rende la molecola più rigida e resistente; per il glucosio la compie la fosfatasi usando l'ATP",
+      "Rende la molecola insolubile in acqua; per il glucosio la compie la glicosiltransferasi epatica",
+      "Rende la molecola un anticoagulante; per il glucosio la compie l'amilasi già a partire dalla bocca"
+     ],
+     "c": 0,
+     "s": "Ogni volta che si aggiunge un fosfato la molecola diventa attiva: le chinasi (per il glucosio l'esochinasi o glucochinasi, con l'ATP come donatore) lo aggiungono, le fosfatasi lo rimuovono."
+    },
+    {
+     "d": "[Da esame] Quale modifica del glucosio porta alla formazione della glucosammina?",
+     "o": [
+      "La sostituzione dell'–OH in posizione 2 con un gruppo amminico (–NH2)",
+      "L'aggiunta di un gruppo solfato all'–OH in posizione 1, con cariche negative",
+      "La perdita dell'ossigeno in posizione 2, che viene sostituito da un idrogeno",
+      "L'aggiunta di un gruppo fosfato all'–OH in posizione 6 da parte di una chinasi"
+     ],
+     "c": 0,
+     "s": "Negli amminozuccheri l'–OH in posizione 2 è sostituito da un gruppo amminico: dal glucosio si forma così la glucosammina. La perdita di un ossigeno sostituito da un idrogeno descrive invece i desossizuccheri."
+    },
+    {
+     "d": "[Da esame] Che cosa si ottiene acetilando la glucosammina e quale proprietà conferisce l'acetile?",
+     "o": [
+      "Il glucosio 6-fosfato; l'acetile rende la molecola attiva per il metabolismo energetico",
+      "L'acido glucuronico; l'acetile dà alla molecola cariche negative che la rendono lubrificante",
+      "Il desossiribosio; l'acetile permette alla molecola di essere inserita nella catena del DNA",
+      "La N-acetilglucosammina; l'acetile conferisce consistenza e resistenza alla molecola"
+     ],
+     "c": 3,
+     "s": "L'aggiunta di un acetile al gruppo amminico forma la N-acetilglucosammina: è proprio l'acetile a dare consistenza e resistenza, come nella chitina."
+    },
+    {
+     "d": "[Da esame] Che cosa caratterizza i desossizuccheri, come il desossiribosio del DNA?",
+     "o": [
+      "Sono zuccheri acetilati, che hanno ricevuto un acetile sul gruppo amminico",
+      "Sono zuccheri fosforilati, che hanno ricevuto un gruppo fosfato in posizione 5",
+      "Sono zuccheri ridotti, che hanno perso un ossigeno sostituito da un idrogeno",
+      "Sono zuccheri solfatati, che hanno acquisito cariche negative dal solfato"
+     ],
+     "c": 2,
+     "s": "Nei desossizuccheri lo zucchero è ridotto: perde un ossigeno e al suo posto resta un idrogeno, come nel desossiribosio, che deriva dal ribosio."
+    },
+    {
+     "d": "[Da esame] Nei glicosamminoglicani, che cosa conferisce agli zuccheri l'aggiunta del gruppo solfato?",
+     "o": [
+      "Insolubilità, che permette ad esempio al glicogeno di non richiamare acqua nella cellula",
+      "Rigidità meccanica, che permette ad esempio alla chitina di formare l'esoscheletro degli artropodi",
+      "Cariche negative, che permettono ad esempio all'eparina di legare proteine della coagulazione",
+      "Attività metabolica, che permette ad esempio al glucosio di essere subito usato per l'energia"
+     ],
+     "c": 2,
+     "s": "Il solfato aggiunto agli amminozuccheri dei GAG dà cariche negative: grazie ai gruppi carichi l'eparina lega proteine che inibiscono la coagulazione."
+    },
+    {
+     "d": "Come si uniscono due monosaccaridi e come si rompe il legame che li unisce?",
+     "o": [
+      "Si uniscono per fosforilazione da parte delle chinasi; il legame si rompe per azione delle fosfatasi",
+      "Si uniscono per esterificazione con il glicerolo; il legame si rompe per lipolisi nel tessuto adiposo",
+      "Si uniscono per idrogenazione dei doppi legami; il legame si rompe per ossidazione con l'ossigeno",
+      "Si uniscono per condensazione, che libera acqua; il legame si rompe per idrolisi, che consuma acqua"
+     ],
+     "c": 3,
+     "s": "La condensazione forma disaccaridi, oligosaccaridi e polisaccaridi liberando acqua; l'idrolisi, ad esempio quella dell'amido da parte delle amilasi durante la digestione, rompe il legame consumando acqua."
+    },
+    {
+     "d": "Che cosa distingue il legame N-glicosidico dal legame O-glicosidico?",
+     "o": [
+      "Nell'N-glicosidico lo zucchero si lega al carbonio 6 di un glucosio, formando una ramificazione",
+      "Nell'N-glicosidico lo zucchero si lega al carbonio 4 di un altro zucchero, formando così un disaccaride",
+      "Nell'N-glicosidico lo zucchero si lega al gruppo amminico di una molecola non zuccherina, come una proteina",
+      "Nell'N-glicosidico lo zucchero si lega al gruppo carbossilico di un acido grasso, formando un estere"
+     ],
+     "c": 2,
+     "s": "Entrambi coinvolgono l'–OH del carbonio 1 anomerico: nell'O-glicosidico reagisce con un altro –OH e il ponte è un ossigeno; nell'N-glicosidico si lega tramite l'idrogeno di un gruppo amminico, da cui il nome (azoto)."
+    },
+    {
+     "d": "Quali monosaccaridi compongono, rispettivamente, saccarosio, maltosio e lattosio?",
+     "o": [
+      "Fruttosio + galattosio; glucosio + glucosio; glucosio + fruttosio",
+      "Glucosio + galattosio; glucosio + fruttosio; glucosio + glucosio",
+      "Glucosio + fruttosio; glucosio + glucosio; glucosio + galattosio",
+      "Glucosio + glucosio; glucosio + galattosio; glucosio + fruttosio"
+     ],
+     "c": 2,
+     "s": "Il saccarosio (zucchero da cucina) è glucosio + fruttosio, il maltosio (unità ripetuta nell'amido) è glucosio + glucosio e il lattosio (zucchero del latte) è glucosio + galattosio."
+    },
+    {
+     "d": "Perché alcune persone hanno difficoltà a digerire il lattosio, e quali disturbi ne derivano?",
+     "o": [
+      "Il lattosio è un polisaccaride insolubile che, come il glicogeno, non viene assorbito: ne deriva un plasma lattescente",
+      "Il galattosio vi è unito con legame β(1→4), che richiede enzimi intestinali specifici: ne derivano diarrea e gonfiore",
+      "Il galattosio è uno zucchero L che, come l'L-glucosio, non viene riconosciuto: ne deriva soltanto un sapore amaro",
+      "Il galattosio vi è unito con legame α(1→6), le cui ramificazioni sfuggono alle amilasi: ne derivano lisi e iperplasia"
+     ],
+     "c": 1,
+     "s": "Il legame β(1→4) del lattosio richiede attività enzimatiche che alcuni non hanno a sufficienza: il lattosio non digerito richiama acqua con i suoi –OH (diarrea) e i batteri intestinali lo usano producendo CO2 (gonfiore)."
+    },
+    {
+     "d": "Che cosa distingue gli omopolisaccaridi dagli eteropolisaccaridi?",
+     "o": [
+      "Gli omopolisaccaridi hanno sempre la stessa unità, gli eteropolisaccaridi monosaccaridi diversi",
+      "Gli omopolisaccaridi sono sempre lineari, mentre gli eteropolisaccaridi sono sempre ramificati",
+      "Gli omopolisaccaridi hanno solo legami α, gli eteropolisaccaridi hanno solo legami β",
+      "Gli omopolisaccaridi sono di riserva, gli eteropolisaccaridi hanno funzione di sostegno"
+     ],
+     "c": 0,
+     "s": "Gli omopolisaccaridi (glicogeno, amido, cellulosa) sono formati sempre dalla stessa unità, di solito glucosio; gli eteropolisaccaridi da monosaccaridi diversi. Entrambi possono essere lineari o ramificati."
+    },
+    {
+     "d": "[Da esame] Da quali molecole è formato l'amido, carboidrato di riserva delle piante?",
+     "o": [
+      "Da glicogeno e cellulosa, due omopolisaccaridi di glucosio che si uniscono in fibre rigide",
+      "Da un'unica molecola ramificata di glucosio, identica al glicogeno degli animali",
+      "Da glucosio e fruttosio alternati, che formano un unico eteropolisaccaride lineare",
+      "Da amilosio e amilopectina, due omopolisaccaridi di glucosio che si uniscono in granuli"
+     ],
+     "c": 3,
+     "s": "L'amido non è una sola molecola: è formato da amilosio e amilopectina, due omopolisaccaridi di α-D-glucopiranosio che si uniscono a formare granuli."
+    },
+    {
+     "d": "[Da esame] Quale struttura e quali legami caratterizzano l'amilosio e l'amilopectina?",
+     "o": [
+      "Amilosio lineare con legami β(1→4); amilopectina ramificata con legami β(1→4) e β(1→6)",
+      "Entrambi lineari, con legami α(1→4) e β(1→4) alternati lungo l'intera catena di glucosio",
+      "Amilosio ramificato con legami α(1→6); amilopectina lineare con soli legami α(1→4)",
+      "Amilosio lineare con legami α(1→4); amilopectina ramificata con legami α(1→4) e α(1→6)"
+     ],
+     "c": 3,
+     "s": "L'amilosio è lineare (α1→4); l'amilopectina, come il glicogeno, è ramificata: α(1→4) lungo la catena e α(1→6) nei punti di ramificazione, dove il C1 della nuova unità si lega all'–OH in C6."
+    },
+    {
+     "d": "Come vengono utilizzati, rispettivamente, il glicogeno del fegato e quello del muscolo?",
+     "o": [
+      "Quello epatico serve solo al fegato durante l'esercizio; quello muscolare cede glucosio al sangue nel digiuno",
+      "Quello epatico viene trasformato in trigliceridi dopo il pasto; quello muscolare in corpi chetonici",
+      "Entrambi cedono glucosio al sangue in ipoglicemia, ma quello muscolare solo in assenza di ossigeno",
+      "Quello epatico cede glucosio a tutto l'organismo in ipoglicemia; quello muscolare serve solo al muscolo sotto sforzo"
+     ],
+     "c": 3,
+     "s": "Il glicogeno epatico viene smantellato in ipoglicemia (ad esempio nel digiuno) per ristabilire la glicemia; quello muscolare è «egoista», perché lo usa solo il muscolo stesso durante l'esercizio."
+    },
+    {
+     "d": "[Da esame] Perché l'organismo conserva il glucosio sotto forma di glicogeno e non come glucosio libero?",
+     "o": [
+      "Perché il glucosio libero uscirebbe subito dalla cellula, mentre il glicogeno resta legato alle teste dei fosfolipidi",
+      "Perché l'effetto osmotico dipende dal numero di particelle: un'unica molecola di glicogeno non richiama acqua né causa la lisi",
+      "Perché l'effetto osmotico dipende dalla grandezza delle particelle: il glicogeno, molto grande, attira l'acqua fuori dalla cellula",
+      "Perché il glucosio libero non può essere fosforilato dalle chinasi, mentre il glicogeno è già pronto per produrre energia"
+     ],
+     "c": 1,
+     "s": "Mille glucosi liberi sono mille particelle, nel glicogeno diventano una sola: il glicogeno è insolubile e osmoticamente poco attivo, mentre il glucosio libero renderebbe l'interno iperosmotico, l'acqua entrerebbe e la cellula andrebbe incontro a lisi."
+    },
+    {
+     "d": "Quale funzione ha la cellulosa e quali animali riescono a digerirla?",
+     "o": [
+      "È una struttura di sostegno degli artropodi; la digeriscono i funghi grazie al loro gruppo acetile",
+      "È la riserva energetica delle piante; la digerisce anche l'uomo, dopo la cottura in acqua",
+      "È la riserva energetica dei semi; la digeriscono bovini e termiti grazie alle sole amilasi salivari",
+      "È una struttura di sostegno delle piante; la digeriscono bovini e termiti grazie a microrganismi"
+     ],
+     "c": 3,
+     "s": "La cellulosa è un omopolisaccaride di glucosio con legami β(1→4), che l'uomo non digerisce; è un sostegno delle piante e la digeriscono bovini e termiti, che ospitano microrganismi che ne favoriscono la digestione."
+    },
+    {
+     "d": "Da quale unità è formata la chitina e dove si trova?",
+     "o": [
+      "Da N-acetilglucosammina; si trova nell'esoscheletro degli artropodi, nei funghi e nelle alghe",
+      "Da galattosio; si trova nella guaina mielinica, nei cerebrosidi e nei gangliosidi del sistema nervoso",
+      "Da acido glucuronico; si trova nel liquido sinoviale, nell'umor vitreo e nella cartilagine",
+      "Da α-D-glucopiranosio; si trova nei semi delle piante, nei granuli di riserva e nelle foglie"
+     ],
+     "c": 0,
+     "s": "La chitina è un omopolisaccaride di N-acetilglucosammina, non digeribile, che dà resistenza meccanica grazie all'acetile: si trova negli artropodi (insetti, crostacei, ragni), nei funghi e nelle alghe."
+    },
+    {
+     "d": "Che cosa sono i glicoconiugati e quali tipi comprendono?",
+     "o": [
+      "Lipidi formati da glicerolo e acidi grassi: monoacilglicerolo, diacilglicerolo e triacilglicerolo",
+      "Molecole con materiale glucidico legato a proteine o lipidi: glicoproteine, proteoglicani e glicolipidi",
+      "Particelle che trasportano i lipidi nel sangue: chilomicroni, VLDL, LDL e HDL circolanti",
+      "Polisaccaridi formati da monosaccaridi diversi: amilosio, amilopectina, glicogeno e cellulosa"
+     ],
+     "c": 1,
+     "s": "I glicoconiugati uniscono materiale glucidico a materiale proteico o lipidico: glicoproteine (proteine + oligosaccaridi), proteoglicani (GAG legati a una proteina) e glicolipidi (lipidi di membrana + oligosaccaridi)."
+    },
+    {
+     "d": "Quale funzione svolgono le catene oligosaccaridiche delle glicoproteine di membrana?",
+     "o": [
+      "Fanno da isolante elettrico attorno all'assone, permettendo la conduzione saltatoria dell'impulso",
+      "Fanno da canali rivolti verso l'esterno, attraverso cui passano gli ioni carichi come il sodio",
+      "Fanno da riserva di glucosio rivolta verso il citosol, da utilizzare durante l'esercizio fisico",
+      "Fanno da «bandierine» di riconoscimento rivolte all'esterno, per interagire con virus o altre cellule"
+     ],
+     "c": 3,
+     "s": "Gli oligosaccaridi delle glicoproteine sono rivolti verso l'esterno e funzionano da cartellini di riconoscimento: la loro variazione può contribuire alla diversa suscettibilità a virus e tossine."
+    },
+    {
+     "d": "Nelle glicoproteine, quale legame forma lo zucchero con l'asparagina e quale con serina e treonina?",
+     "o": [
+      "Con l'asparagina un legame N-glicosidico, con serina e treonina un legame O-glicosidico",
+      "Con tutti e tre gli amminoacidi un legame N-glicosidico, tramite il gruppo carbossilico",
+      "Con l'asparagina un legame O-glicosidico, con serina e treonina un legame N-glicosidico",
+      "Con l'asparagina un legame estere, con serina e treonina un legame di tipo ammidico"
+     ],
+     "c": 0,
+     "s": "Il gruppo R dell'asparagina ha un gruppo amminico, quindi si forma un legame N-glicosidico; serina e treonina hanno un –OH nel gruppo R, che con l'–OH dello zucchero forma un legame O-glicosidico."
+    },
+    {
+     "d": "Quali sono le funzioni principali dei glicosamminoglicani (GAG) nel liquido extracitoplasmatico?",
+     "o": [
+      "Isolare elettricamente gli assoni",
+      "Fornire energia rapida negli scatti",
+      "Lubrificare e trattenere acqua",
+      "Trasportare colesterolo al fegato"
+     ],
+     "c": 2,
+     "s": "I GAG sono ripetizioni di zuccheri derivati dal glucosio e modificati (gruppo amminico, acetile, spesso solfato): si trovano nel liquido extracitoplasmatico e servono soprattutto a lubrificare e trattenere acqua."
+    },
+    {
+     "d": "Da che cosa è formato l'acido ialuronico e dove si trova nell'organismo?",
+     "o": [
+      "Da glucosio e galattosio ripetuti; costituisce il latte, la guaina mielinica e la cartilagine",
+      "Da glucosio e fruttosio ripetuti; costituisce la riserva dei semi e le foglie delle piante",
+      "Dalla sola N-acetilglucosammina; costituisce l'esoscheletro degli artropodi e la parete dei funghi",
+      "Da acido glucuronico e N-acetilglucosammina; costituisce liquido sinoviale, umor vitreo e cartilagine"
+     ],
+     "c": 3,
+     "s": "L'acido ialuronico ripete acido glucuronico e N-acetilglucosammina, trattiene acqua e costituisce liquido sinoviale, umor vitreo e cartilagine; per questo si usa in iniezioni e creme, che però non vengono realmente assorbite."
+    },
+    {
+     "d": "Perché il tessuto adiposo bianco si chiama così e che cosa contengono i suoi adipociti?",
+     "o": [
+      "Perché ha pochissimi mitocondri; i suoi adipociti contengono un'enorme goccia di trigliceridi",
+      "Perché ha moltissimi mitocondri; i suoi adipociti contengono numerosi granuli di glicogeno di riserva",
+      "Perché è privo di vasi sanguigni; i suoi adipociti contengono soprattutto colesterolo",
+      "Perché produce calore; i suoi adipociti contengono goccioline di fosfolipidi e sfingomielina"
+     ],
+     "c": 0,
+     "s": "Le riserve lipidiche stanno nel tessuto adiposo bianco, chiamato così perché ha pochissimi mitocondri; ogni adipocita contiene un'enorme goccia di trigliceridi."
+    },
+    {
+     "d": "Che cosa diventa il glucosio introdotto in eccesso e che differenza c'è tra le riserve di glicogeno e di trigliceridi?",
+     "o": [
+      "Diventa trigliceridi e, se l'eccesso è grande, glicogeno; il tessuto adiposo ha riserve limitate, il glicogeno no",
+      "Diventa glicogeno e, se l'eccesso è grande, trigliceridi; il glicogeno ha riserve limitate, il tessuto adiposo no",
+      "Diventa direttamente colesterolo; le riserve di trigliceridi si accumulano soltanto durante l'infanzia",
+      "Diventa solo glicogeno epatico; sia le riserve di glicogeno sia quelle di trigliceridi sono illimitate"
+     ],
+     "c": 1,
+     "s": "Il glucosio in eccesso diventa glicogeno e, se l'eccesso è molto grande (pranzo abbondante e poca attività), trigliceridi: le riserve di glicogeno sono limitate, mentre il tessuto adiposo accumula trigliceridi senza limiti."
+    },
+    {
+     "d": "Quale combustibile si usa in uno scatto e quale in una corsetta o passeggiata prolungata, e perché?",
+     "o": [
+      "Nello scatto il glucosio, che dà energia immediata; nelle attività prolungate i trigliceridi, che danno molto più ATP",
+      "In entrambi i casi i trigliceridi, ma nello scatto vengono demoliti più rapidamente dalla beta-ossidazione",
+      "Nello scatto i corpi chetonici, che sono molto corti; nelle attività prolungate il glicogeno del fegato",
+      "Nello scatto i trigliceridi, che danno energia immediata; nelle attività prolungate il glucosio, che dà più ATP"
+     ],
+     "c": 0,
+     "s": "I lipidi forniscono molto più ATP, il glucosio dà energia immediata: per questo nello scatto si usa il glucosio e nelle attività tranquille e prolungate si consumano i trigliceridi, come nel maratoneta, che è asciutto."
+    },
+    {
+     "d": "Dove si trova il tessuto adiposo bruno nell'uomo e quale funzione svolge?",
+     "o": [
+      "In sede ascellare, sovrascapolare e nella schiena; produce calore",
+      "Negli astrociti del sistema nervoso; conserva glicogeno di riserva",
+      "Attorno agli organi vitali; li protegge dagli urti durante i traumi",
+      "Nei «cuscinetti» dell'addome e dei fianchi; accumula trigliceridi"
+     ],
+     "c": 0,
+     "s": "Il calore è prodotto dal tessuto adiposo bruno, che nell'uomo non è nei «cuscinetti» ma in sede ascellare, sovrascapolare e nella schiena; i bambini ne hanno di più perché non hanno ancora una buona termoregolazione."
+    },
+    {
+     "d": "Come è fatto un acido grasso?",
+     "o": [
+      "Ha un gruppo fosfato, la parte acida, e due catene di CH2 che terminano con un gruppo amminico",
+      "Ha un gruppo carbossilico, la parte acida, e una catena di CH2 che termina con un metile",
+      "Ha uno scheletro di tre carboni, ciascuno dei quali porta un gruppo ossidrilico libero",
+      "Ha quattro anelli condensati, una catena laterale e un solo gruppo ossidrilico polare"
+     ],
+     "c": 1,
+     "s": "L'acido grasso ha un gruppo carbossilico (–COOH), la parte acida, e una catena idrocarburica di CH2 ripetuti che termina con un CH3 (metile). I quattro anelli descrivono il colesterolo, i tre carboni con –OH il glicerolo."
+    },
+    {
+     "d": "In un acido grasso insaturo, quando si parla di configurazione cis e quale preferiscono gli enzimi?",
+     "o": [
+      "Quando i due idrogeni del doppio legame sono da parti opposte; gli enzimi preferiscono i cis",
+      "Quando la catena non ha doppi legami ed è diritta; gli enzimi preferiscono i trans",
+      "Quando il doppio legame è sul carbonio carbossilico; gli enzimi preferiscono i saturi",
+      "Quando i due idrogeni del doppio legame sono dalla stessa parte; gli enzimi preferiscono i cis"
+     ],
+     "c": 3,
+     "s": "Il doppio legame piega la coda: se i due idrogeni sono dalla stessa parte l'acido grasso è cis, se sono da parti opposte è trans. Gli enzimi sono «schizzinosi» e preferiscono i cis."
+    },
+    {
+     "d": "Perché l'olio, ricco di acidi grassi insaturi cis, è liquido, mentre burro e strutto sono solidi?",
+     "o": [
+      "Nei cis le code diritte si avvicinano e aumentano le interazioni idrofobiche; i saturi animali hanno code piegate e distanti",
+      "Nei cis il glicerolo è sostituito dalla sfingosina, più fluida; nei saturi animali lo scheletro è il colesterolo",
+      "Nei cis i doppi legami attraggono acqua e rendono il grasso solubile; i saturi animali sono privi di gruppi –OH",
+      "Nei cis la piegatura allontana le code e riduce le interazioni idrofobiche; i saturi animali hanno code diritte che si avvicinano"
+     ],
+     "c": 3,
+     "s": "Come in una scatola di matite: quelle diritte (saturi, tipici degli animali) si impacchettano strette e il grasso è solido; quelle piegate (insaturi cis, tipici delle piante) lasciano spazi e il grasso è liquido."
+    },
+    {
+     "d": "[Da esame] Che cos'è l'idrogenazione degli acidi grassi?",
+     "o": [
+      "Un processo industriale che aggiunge idrogeni ai doppi legami, rendendo saturo un acido grasso insaturo",
+      "Un processo chimico che lega gli acidi grassi agli –OH del glicerolo, con perdita di una molecola d'acqua",
+      "Un processo cellulare che spezza la catena al carbonio β, liberando frammenti di due atomi di carbonio",
+      "Un processo naturale che sottrae idrogeni alla catena, introducendo doppi legami nell'acido grasso"
+     ],
+     "c": 0,
+     "s": "L'idrogenazione aggiunge idrogeni ai doppi legami e rende saturo un acido grasso insaturo: si fa perché i saturi danno cremosità (margarina) e sono più stabili in presenza di ossigeno."
+    },
+    {
+     "d": "[Da esame] Quale rischio comporta l'idrogenazione industriale dei grassi?",
+     "o": [
+      "La formazione di acido butirrico, che rende il grasso rancido e maleodorante già dopo pochi giorni",
+      "La formazione di acidi grassi omega-3, che rendono le membrane troppo fluide e quindi instabili",
+      "La formazione di acidi grassi cis, che gli enzimi non riconoscono e che si accumulano nel tessuto adiposo",
+      "La formazione di acidi grassi trans, che gli enzimi metabolizzano male e che causano problemi cardiovascolari"
+     ],
+     "c": 3,
+     "s": "L'idrogenazione può trasformare i cis in trans, che gli enzimi metabolizzano male: restano più a lungo in circolo e causano problemi cardiovascolari. Potendo scegliere, è preferibile il grasso saturo naturale."
+    },
+    {
+     "d": "Perché l'olio d'oliva lasciato aperto diventa rancido?",
+     "o": [
+      "Perché i suoi acidi grassi cis si trasformano spontaneamente in trans al contatto con l'aria",
+      "Perché i batteri lo utilizzano e producono anidride carbonica, che ne altera l'odore e il sapore",
+      "Perché l'umidità dell'aria idrolizza i trigliceridi e libera glicerolo dall'odore sgradevole",
+      "Perché le insaturazioni reagiscono con l'ossigeno e la catena si spezza in acidi grassi corti maleodoranti"
+     ],
+     "c": 3,
+     "s": "I doppi legami reagiscono con l'ossigeno: l'acido grasso si spezza in acidi a corta catena maleodoranti, come l'acido butirrico (4 C). Per questo l'olio va conservato ben chiuso, mentre i saturi sono più stabili."
+    },
+    {
+     "d": "Come si classificano gli acidi grassi in base al numero di doppi legami?",
+     "o": [
+      "Saturi senza doppi legami, monoinsaturi (MUFA) con uno, sempre trans, e polinsaturi (PUFA) con almeno due",
+      "Saturi con un solo doppio legame, monoinsaturi (MUFA) con due e polinsaturi (PUFA) con almeno tre",
+      "Saturi senza doppi legami, monoinsaturi (PUFA) con uno e polinsaturi (MUFA) con più di due doppi legami",
+      "Saturi senza doppi legami, monoinsaturi (MUFA) con uno, sempre cis, e polinsaturi (PUFA) con almeno due"
+     ],
+     "c": 3,
+     "s": "Gli acidi grassi si dividono in saturi (nessun doppio legame), monoinsaturi o MUFA (un doppio legame, sempre cis, come l'oleico) e polinsaturi o PUFA (almeno due, come linoleico e arachidonico)."
+    },
+    {
+     "d": "[Da esame] Nella nomenclatura omega, oggi la più moderna, da quale carbonio si contano le posizioni dei doppi legami?",
+     "o": [
+      "Dal carbonio 9, oltre il quale non si introducono doppi legami",
+      "Dal carbonio β, cioè il punto di rottura nella beta-ossidazione",
+      "Dal carbonio 1, cioè il carbonio del gruppo carbossilico",
+      "Dal carbonio ω, cioè l'ultimo carbonio, quello metilico (CH3)"
+     ],
+     "c": 3,
+     "s": "Nella nomenclatura omega si conta dal carbonio ω, il carbonio terminale metilico (CH3); nella più antica nomenclatura Δ si conta invece dal carbonio 1 carbossilico."
+    },
+    {
+     "d": "[Da esame] Nella nomenclatura Δ, perché l'acido linoleico (18 atomi di carbonio) è indicato come Δ9,12?",
+     "o": [
+      "Perché, contando dal carbonio 1 carbossilico, ha i doppi legami in posizione 9 e 12",
+      "Perché, contando dal carbonio ω metilico, ha i doppi legami in posizione 9 e 12",
+      "Perché ha 9 doppi legami cis distribuiti lungo una catena di soli 12 atomi di carbonio",
+      "Perché ha 9 carboni saturi e 12 carboni insaturi lungo la catena idrocarburica"
+     ],
+     "c": 0,
+     "s": "La nomenclatura Δ conta dal carbonio 1 carbossilico: il linoleico ha i doppi legami in 9 e 12. Contando dal carbonio ω la sua prima insaturazione è in posizione 6, per cui è un omega-6."
+    },
+    {
+     "d": "[Da esame] Perché gli omega-3 e gli omega-6 sono acidi grassi essenziali?",
+     "o": [
+      "Perché l'organismo non introduce doppi legami prima del carbonio 9, verso il carbossile: si formano solo nel fegato",
+      "Perché l'organismo non introduce doppi legami oltre il carbonio 9, verso il ω: vanno assunti con la dieta",
+      "Perché l'organismo non sintetizza acidi grassi dall'acetil-CoA: vanno assunti con i carboidrati della dieta",
+      "Perché l'organismo li demolisce subito con la beta-ossidazione: vanno assunti in grandi quantità ogni giorno"
+     ],
+     "c": 1,
+     "s": "L'organismo può introdurre insaturazioni, ma non oltre il carbonio 9 contando dal carbossilico, verso il carbonio ω: per questo omega-3 e omega-6, come gli amminoacidi essenziali, devono essere assunti con la dieta."
+    },
+    {
+     "d": "Da quale molecola l'organismo sintetizza acidi grassi e colesterolo, e perché mangiando molta pasta si ingrassa?",
+     "o": [
+      "Dal glicerolo, di origine soprattutto lipidica: i trigliceridi della pasta si accumulano tali e quali",
+      "Dalla sfingosina, di origine soprattutto proteica: la serina della pasta diventa acido palmitico",
+      "Dall'acetil-CoA, di origine soprattutto glucidica: il glucosio in eccesso diventa acidi grassi",
+      "Dal galattosio, di origine soprattutto lattea: il glucosio in eccesso viene trasformato in lattosio"
+     ],
+     "c": 2,
+     "s": "Acidi grassi e colesterolo si sintetizzano dall'acetil-CoA, che deriva soprattutto dal glucosio: per questo un eccesso di pasta fa ingrassare, perché il glucosio in eccesso diventa acidi grassi."
+    },
+    {
+     "d": "Quali effetti vengono attribuiti agli omega-3, come DHA ed EPA?",
+     "o": [
+      "Nutrono il sistema nervoso centrale attraversando la barriera ematoencefalica al posto del glucosio",
+      "Migliorano processi neuronali e guaina mielinica, rendono le membrane più fluide e sono antitrombotici",
+      "Riducono la fluidità delle membrane inserendosi tra le code, come il colesterolo, e alzano la pressione",
+      "Producono trombossani e prostaglandine, che fanno percepire di più il dolore e favoriscono i trombi"
+     ],
+     "c": 1,
+     "s": "Gli omega-3 (pesce, olio di soia e di lino, noci) migliorano i processi neuronali e la guaina mielinica, per cui il DHA si consiglia in gravidanza e agli studenti; rendono le membrane più fluide, sono antitrombotici, antinfiammatori e migliorano la pressione."
+    },
+    {
+     "d": "Quali effetti hanno gli omega-6, come l'acido linoleico, e perché oggi se ne assumono troppi?",
+     "o": [
+      "Riducono il dolore e la coagulazione; se ne assumono troppi per il consumo di burro, strutto e uova",
+      "Migliorano la guaina mielinica ma irrigidiscono le membrane; se ne assumono troppi per il consumo di pesce",
+      "Migliorano la barriera cellulare ma producono molecole pro-infiammatorie; se ne assumono troppi per il consumo di mais",
+      "Sono antitrombotici e antinfiammatori; se ne assumono troppi per l'uso di margarina e grassi idrogenati"
+     ],
+     "c": 2,
+     "s": "Gli omega-6 migliorano la barriera delle cellule, ma producono trombossani e prostaglandine che fanno percepire di più il dolore; il rapporto raccomandato con gli omega-3 è 5 a 1, superato per il consumo di mais, olio di mais e carne di animali nutriti con mais."
+    },
+    {
+     "d": "Perché la degradazione degli acidi grassi si chiama beta-ossidazione e che cosa produce?",
+     "o": [
+      "Perché la catena si rompe al carbonio β; si libera un acetile di due carboni, che forma l'acetil-CoA",
+      "Perché la catena si rompe al carbonio α; si libera un acetile di tre carboni, che forma il glicerolo",
+      "Perché la catena si rompe al doppio legame β; si libera acido butirrico, di quattro atomi di carbonio",
+      "Perché la catena si rompe al carbonio ω; si libera un metile di un carbonio, che forma l'acetil-CoA"
+     ],
+     "c": 0,
+     "s": "Dopo il carbonio carbossilico vengono il carbonio α e il β: la catena si rompe al β, si riforma un carbossile e si libera un acetile di due carboni, che si unisce al coenzima A formando l'acetil-CoA."
+    },
+    {
+     "d": "Perché il sistema nervoso centrale non usa gli acidi grassi a catena lunga e che cosa usa al loro posto?",
+     "o": [
+      "Perché non contengono doppi legami cis; usa l'acido butirrico, prodotto dall'irrancidimento",
+      "Perché viaggiano legati all'albumina; usa i trigliceridi trasportati dai chilomicroni",
+      "Perché sono troppo polari per le membrane; usa il colesterolo trasportato dalle LDL",
+      "Perché non attraversano la barriera ematoencefalica; usa i corpi chetonici, molto corti"
+     ],
+     "c": 3,
+     "s": "Gli acidi grassi a catena lunga non attraversano la barriera ematoencefalica, per cui il SNC usa i corpi chetonici: è anche una protezione, perché il metabolismo degli acidi grassi può affaticare il mitocondrio."
+    },
+    {
+     "d": "[Da esame] Che cos'è un trigliceride e da che cosa è costituito?",
+     "o": [
+      "È un lipide neutro formato da una molecola di glicerolo esterificata con tre acidi grassi",
+      "È un lipide anfipatico formato da quattro anelli condensati e da un solo gruppo ossidrilico",
+      "È un lipide polare formato da glicerolo, due acidi grassi e un fosfato sul terzo –OH",
+      "È un lipide neutro formato da sfingosina legata a un acido grasso con legame ammidico"
+     ],
+     "c": 0,
+     "s": "Il trigliceride è un lipide neutro, senza cariche: gli –OH del glicerolo sono occupati dai carbossili di tre acidi grassi, per cui la molecola risulta apolare. Glicerolo + due acidi grassi + fosfato descrive invece un glicerofosfolipide."
+    },
+    {
+     "d": "[Da esame] All'esame è stato scritto: «il trigliceride ha una testa polare e una coda apolare». Perché l'affermazione è sbagliata?",
+     "o": [
+      "Perché il trigliceride è un lipide neutro senza cariche: testa polare e code apolari sono tipiche dei fosfolipidi",
+      "Perché testa polare e coda apolare descrivono la sfingosina, che è lo scheletro portante dei trigliceridi",
+      "Perché il trigliceride ha tre teste polari e una sola coda apolare, costituita dallo scheletro di glicerolo",
+      "Perché il trigliceride è interamente polare e per questo rappresenta il lipide principale delle membrane"
+     ],
+     "c": 0,
+     "s": "È un errore dato in passato all'esame: il trigliceride è un lipide neutro, apolare, con funzione di riserva; la testa polare e le code apolari caratterizzano invece i fosfolipidi di membrana."
+    },
+    {
+     "d": "[Da esame] Mediante quale reazione gli acidi grassi si legano al glicerolo nel trigliceride?",
+     "o": [
+      "Mediante esterificazione, una condensazione tra –COOH e –OH con perdita d'acqua",
+      "Mediante idrogenazione, un'aggiunta di idrogeni ai doppi legami degli acidi grassi",
+      "Mediante legame ammidico, un'unione tra il carbossile e un gruppo amminico libero",
+      "Mediante idrolisi, una rottura del legame tra –COOH e –OH con consumo d'acqua"
+     ],
+     "c": 0,
+     "s": "I gruppi carbossilici degli acidi grassi si legano agli –OH del glicerolo con una condensazione che forma un estere: il glicerolo viene esterificato. L'idrolisi del legame estere è invece la lipolisi."
+    },
+    {
+     "d": "Che cos'è la lipolisi e come viaggiano nel sangue gli acidi grassi così liberati?",
+     "o": [
+      "È l'idrogenazione dei trigliceridi del tessuto adiposo; gli acidi grassi viaggiano con l'eparina",
+      "È l'idrolisi del legame estere dei trigliceridi; gli acidi grassi viaggiano legati all'albumina",
+      "È la rottura degli acidi grassi al carbonio β; gli acidi grassi viaggiano liberi nel plasma",
+      "È la sintesi dei trigliceridi a partire dal glicerolo; gli acidi grassi viaggiano dentro le HDL"
+     ],
+     "c": 1,
+     "s": "Quando serve energia, enzimi specifici idrolizzano il legame estere, liberano uno, due o tre acidi grassi e riformano il glicerolo; gli acidi grassi, idrofobici, viaggiano nel sangue legati all'albumina e sono usati dai tessuti, ad esempio dal muscolo."
+    },
+    {
+     "d": "Quale glicerofosfolipide si ottiene aggiungendo la colina al fosfato dell'acido fosfatidico?",
+     "o": [
+      "La fosfatidiletanolammina, con etanolammina",
+      "La fosfatidilcolina, detta anche lecitina",
+      "Il cerebroside, ricco di galattosio",
+      "La sfingomielina, presente nella mielina"
+     ],
+     "c": 1,
+     "s": "L'acido fosfatidico, con il solo fosfato in posizione 3, è il modello di base; aggiungendo al fosfato la colina si ottiene la fosfatidilcolina (lecitina), con l'etanolammina la fosfatidiletanolammina."
+    },
+    {
+     "d": "[Da esame] Quali sono i due gruppi di fosfolipidi delle membrane biologiche?",
+     "o": [
+      "I chilomicroni e le lipoproteine a bassa densità",
+      "I trigliceridi e gli steroli come il colesterolo",
+      "I glicerofosfolipidi e gli sfingolipidi",
+      "I glicosamminoglicani e i proteoglicani"
+     ],
+     "c": 2,
+     "s": "I fosfolipidi di membrana sono i glicerofosfolipidi e gli sfingolipidi (o sfingofosfolipidi); trigliceridi e steroli sono lipidi neutri."
+    },
+    {
+     "d": "[Da esame] Quale scheletro portante distingue i glicerofosfolipidi dagli sfingolipidi?",
+     "o": [
+      "La sfingosina nei glicerofosfolipidi, il glicerolo negli sfingolipidi",
+      "Il glicerolo in entrambi, ma con un fosfato solo negli sfingolipidi",
+      "La ceramide nei glicerofosfolipidi, il colesterolo negli sfingolipidi",
+      "Il glicerolo nei glicerofosfolipidi, la sfingosina negli sfingolipidi"
+     ],
+     "c": 3,
+     "s": "Lo scheletro dei glicerofosfolipidi è il glicerolo; quello degli sfingolipidi è la sfingosina, che possiede già una coda idrocarburica, un –OH e un gruppo amminico."
+    },
+    {
+     "d": "[Da esame] Quanti acidi grassi si legano, e con quale legame, nei glicerofosfolipidi e negli sfingolipidi?",
+     "o": [
+      "Tre con legame estere sugli –OH del glicerolo; uno con legame estere sull'–OH libero della sfingosina",
+      "Uno solo con legame estere sull'–OH del glicerolo; due con legame ammidico sui gruppi amminici della sfingosina",
+      "Due con legame ammidico su gruppi amminici del glicerolo; uno con legame estere sull'–OH della sfingosina",
+      "Due con legame estere sugli –OH del glicerolo; uno con legame ammidico sul gruppo amminico della sfingosina"
+     ],
+     "c": 3,
+     "s": "Nei glicerofosfolipidi due acidi grassi si legano agli –OH in posizione 1 e 2 (legame estere); negli sfingolipidi un solo acido grasso si lega al gruppo amminico della sfingosina (legame ammidico)."
+    },
+    {
+     "d": "[Da esame] Che cosa costituisce la testa polare nei glicerofosfolipidi e negli sfingolipidi?",
+     "o": [
+      "Nei glicerofosfolipidi un fosfato modificato sul terzo –OH; negli sfingolipidi fosfocolina oppure zuccheri sull'–OH",
+      "Nei glicerofosfolipidi uno zucchero sul primo –OH; negli sfingolipidi un acido grasso sul gruppo amminico libero",
+      "Nei glicerofosfolipidi il colesterolo esterificato; negli sfingolipidi un gruppo solfato carico negativamente",
+      "Nei glicerofosfolipidi l'acido grasso insaturo in posizione 2; negli sfingolipidi la coda idrocarburica della serina"
+     ],
+     "c": 0,
+     "s": "Nei glicerofosfolipidi la testa è il fosfato sul terzo –OH, modificato con colina, serina o etanolammina; negli sfingolipidi l'–OH lega fosfato e colina (sfingomielina) oppure zuccheri (cerebrosidi, gangliosidi)."
+    },
+    {
+     "d": "[Da esame] Quale funzione hanno i fosfolipidi rispetto ai trigliceridi?",
+     "o": [
+      "Entrambi hanno funzione strutturale, ma solo i trigliceridi formano la guaina mielinica",
+      "I fosfolipidi hanno funzione strutturale, i trigliceridi funzione energetica di riserva",
+      "Entrambi sono riserve di energia, ma i fosfolipidi si trovano soltanto nel fegato",
+      "I fosfolipidi hanno funzione di regolazione, i trigliceridi di isolamento elettrico"
+     ],
+     "c": 1,
+     "s": "I lipidi polari (fosfolipidi, che contengono fosfato) hanno un ruolo strutturale nelle membrane; i lipidi neutri (trigliceridi) sono solo riserva energetica nel tessuto adiposo."
+    },
+    {
+     "d": "[Da esame] Da che cosa è data la fluidità della membrana costituita da glicerofosfolipidi?",
+     "o": [
+      "Dal colesterolo, che si inserisce tra le code e le avvicina, aumentandone il movimento",
+      "Dal fosfato in posizione 3, le cui cariche negative respingono le teste polari vicine",
+      "Dagli acidi grassi insaturi, di solito in posizione 2, la cui piegatura allontana le code",
+      "Dagli acidi grassi saturi, di solito in posizione 1, le cui code diritte si avvicinano tra loro"
+     ],
+     "c": 2,
+     "s": "L'acido grasso in posizione 2 è di solito insaturo: la sua piegatura allontana le code e, come tra olio e burro, la fluidità di membrana è data dagli insaturi. Il colesterolo, al contrario, la diminuisce."
+    },
+    {
+     "d": "[Da esame] Come si ottengono, a partire dalla sfingosina, la ceramide e la sfingomielina?",
+     "o": [
+      "Sfingosina + monosaccaride = ceramide; ceramide + catena oligosaccaridica = sfingomielina",
+      "Sfingosina + glicerolo = ceramide; ceramide + due acidi grassi e serina = sfingomielina",
+      "Sfingosina + acido grasso = ceramide; ceramide + gruppo fosforico con colina = sfingomielina",
+      "Sfingosina + gruppo fosforico = ceramide; ceramide + acido grasso con colina = sfingomielina"
+     ],
+     "c": 2,
+     "s": "Il gruppo amminico della sfingosina lega un acido grasso (legame ammidico) formando la ceramide; legando all'–OH della ceramide un fosfato e poi la colina si ottiene la sfingomielina."
+    },
+    {
+     "d": "[Da esame] Che cosa si forma legando alla ceramide un monosaccaride al posto del fosfato, e quale zucchero prevale nel SNC?",
+     "o": [
+      "Una sfingomielina; nel sistema nervoso centrale lo zucchero principale è il glucosio",
+      "Un proteoglicano; nel sistema nervoso centrale lo zucchero principale è il ribosio",
+      "Un cerebroside; nel sistema nervoso centrale lo zucchero principale è il galattosio",
+      "Un ganglioside; nel sistema nervoso centrale lo zucchero principale è il fruttosio"
+     ],
+     "c": 2,
+     "s": "Ceramide + un monosaccaride (al posto del fosfato) forma il cerebroside, importantissimo nel sistema nervoso, dove lo zucchero principale è il galattosio."
+    },
+    {
+     "d": "[Da esame] Che cosa si forma legando alla ceramide una catena oligosaccaridica?",
+     "o": [
+      "Un glicosamminoglicano, importante soprattutto nel liquido sinoviale",
+      "Un cerebroside, importante soprattutto nella matrice extracellulare",
+      "Una sfingomielina, importante soprattutto nel tessuto adiposo bianco",
+      "Un ganglioside, importante soprattutto nel sistema nervoso centrale"
+     ],
+     "c": 3,
+     "s": "Ceramide + una catena oligosaccaridica (poche unità, quindi oligo- e non polisaccaride) forma il ganglioside; cerebrosidi e gangliosidi, contenendo zuccheri, sono glicolipidi rivolti verso l'esterno."
+    },
+    {
+     "d": "Quale ruolo hanno le sfingomieline nella guaina mielinica?",
+     "o": [
+      "La rivestono e fanno da recettori, legando virus e tossine sulla superficie esterna dell'assone",
+      "La attraversano e fanno da canali, permettendo l'ingresso del sodio da un nodo di Ranvier all'altro",
+      "La costituiscono e fanno da riserva energetica, cedendo acidi grassi ai neuroni durante il digiuno",
+      "La costituiscono e fanno da isolante elettrico, permettendo la conduzione saltatoria tra i nodi di Ranvier"
+     ],
+     "c": 3,
+     "s": "Le sfingomieline costituiscono la guaina mielinica, avvolta più volte attorno all'assone: è un isolante elettrico e il potenziale «salta» da un nodo di Ranvier all'altro, velocizzando l'impulso."
+    },
+    {
+     "d": "[Da esame] Secondo le indicazioni date per l'esame, come si deve parlare del colesterolo «buono» e «cattivo»?",
+     "o": [
+      "Si dice buono quello di origine vegetale e cattivo quello assunto con carne, salsiccia e uova",
+      "Si dice buono quello esterificato con un acido grasso e cattivo quello libero, con l'–OH esposto",
+      "Non si dice buono o cattivo: il colesterolo è sempre lo stesso, cambia la lipoproteina che lo trasporta",
+      "Si dice buono quello prodotto dal fegato e cattivo quello introdotto ogni giorno con la dieta"
+     ],
+     "c": 2,
+     "s": "All'esame serve un linguaggio tecnico-scientifico: il colesterolo ha sempre la stessa struttura, ciò che cambia è la lipoproteina (HDL o LDL) che lo trasporta e quindi il suo destino."
+    },
+    {
+     "d": "[Da esame] Quale espressione va usata all'esame al posto di «concentrazione di zucchero nel sangue»?",
+     "o": [
+      "Glicemia, specificando che lo zucchero in questione è il glucosio",
+      "Glicogenemia, specificando che lo zucchero circola come glicogeno",
+      "Lipidemia, specificando che lo zucchero viaggia con le lipoproteine",
+      "Osmolarità, specificando che lo zucchero richiama acqua nel plasma"
+     ],
+     "c": 0,
+     "s": "Nella professione si lavorerà con i medici ed è necessario un linguaggio tecnico: non si parla di zucchero nel sangue ma di glicemia, precisando che lo zucchero è il glucosio."
+    },
+    {
+     "d": "Come è fatta la molecola del colesterolo?",
+     "o": [
+      "È uno sfingolipide con sfingosina, un acido grasso di 27 atomi di carbonio e una testa di fosfocolina",
+      "È un acido grasso con una catena di 27 atomi di carbonio, un carbossile e un metile terminale",
+      "È uno steroide con quattro anelli condensati, una catena laterale, 27 atomi di carbonio e un –OH",
+      "È un glicerofosfolipide con glicerolo, due catene di 27 atomi di carbonio e un gruppo fosfato"
+     ],
+     "c": 2,
+     "s": "Il colesterolo è uno steroide: quattro anelli condensati (ciclopentanoperidrofenantrene) con una catena laterale, 27 atomi di carbonio e un gruppo ossidrilico."
+    },
+    {
+     "d": "[Da esame] Perché il colesterolo è anfipatico e che effetto ha sulla fluidità della membrana?",
+     "o": [
+      "Grazie alla catena laterale ha una porzione carica; legandosi alle proteine non modifica la fluidità",
+      "Grazie ai quattro anelli è del tutto apolare; inserendosi tra le code le piega e aumenta la fluidità",
+      "Grazie al fosfato ha una grande porzione polare; inserendosi tra le teste le allontana e aumenta la fluidità",
+      "Grazie all'–OH ha una piccola porzione polare; inserendosi tra le code le avvicina e diminuisce la fluidità"
+     ],
+     "c": 3,
+     "s": "Con il suo –OH il colesterolo ha una piccola porzione polare e una grande apolare: con l'–OH verso le teste si inserisce tra le catene degli acidi grassi, le avvicina e diminuisce la fluidità, all'opposto degli insaturi."
+    },
+    {
+     "d": "[Da esame] Quale organo è l'unico in grado di eliminare il colesterolo dall'organismo, e in che modo?",
+     "o": [
+      "Il muscolo, demolendolo con la beta-ossidazione durante l'esercizio fisico prolungato",
+      "L'intestino, impacchettandolo nei chilomicroni e rilasciandolo nel sangue dopo il pasto",
+      "Il tessuto adiposo bianco, accumulandolo nella goccia lipidica insieme ai trigliceridi",
+      "Il fegato, trasformandolo in sali biliari, l'unica forma di catabolismo del colesterolo"
+     ],
+     "c": 3,
+     "s": "Le cellule non degradano il colesterolo che entra, che quindi vi rimane: solo il fegato lo catabolizza, trasformandolo in sali biliari, ed è l'unico organo che riduce il colesterolo dell'organismo."
+    },
+    {
+     "d": "Dove vengono conservati i sali biliari e quale funzione svolgono?",
+     "o": [
+      "Nella cistifellea; dopo il pasto vengono rilasciati nell'intestino per emulsionare i grassi",
+      "Nell'intestino; dopo il pasto vengono rilasciati nella cistifellea per formare i chilomicroni",
+      "Nel fegato; durante il digiuno vengono rilasciati nel sangue per legare il colesterolo",
+      "Negli adipociti; durante l'esercizio vengono rilasciati nel muscolo per produrre energia"
+     ],
+     "c": 0,
+     "s": "Il colesterolo diventa sali biliari nel fegato; questi sono conservati nella cistifellea e rilasciati nell'intestino dopo il pasto per emulsionare i grassi. Un eccesso può dare calcoli biliari."
+    },
+    {
+     "d": "[Da esame] Quali ormoni derivano dal colesterolo?",
+     "o": [
+      "Sfingolipidi: ceramide, cerebrosidi e gangliosidi del sistema nervoso",
+      "Ormoni steroidei: testosterone, estradiolo, cortisolo e aldosterone",
+      "Eicosanoidi: prostaglandine e trombossani prodotti dall'arachidonico",
+      "Glicosamminoglicani: eparina, eparan solfato e cheratan solfato"
+     ],
+     "c": 1,
+     "s": "Il colesterolo è precursore degli ormoni steroidei (ormoni sessuali come testosterone ed estradiolo, cortisolo e aldosterone): non è quindi una molecola «brutta», ma ha funzioni essenziali. Prostaglandine e trombossani derivano invece dall'acido arachidonico."
+    },
+    {
+     "d": "Quali conseguenze può avere un eccesso di colesterolo?",
+     "o": [
+      "Nel sistema nervoso distrugge la guaina mielinica; nel muscolo blocca il glicogeno",
+      "Nelle membrane le rende troppo fluide; nel fegato provoca la lisi degli epatociti",
+      "Nei vasi si accumula e li ostruisce (aterosclerosi); nel fegato può dare calcoli biliari",
+      "Nel tessuto adiposo causa iperplasia; nel sangue rende il plasma sempre torbido e lattescente"
+     ],
+     "c": 2,
+     "s": "In eccesso il colesterolo si accumula nei vasi e li ostruisce (aterosclerosi, placca ateromatosa); nel fegato, e solo lì, diventa sali biliari, ma un eccesso può dare calcoli biliari."
+    },
+    {
+     "d": "Perché trigliceridi e colesterolo della dieta hanno bisogno delle lipoproteine per circolare?",
+     "o": [
+      "Perché sono polari e reagirebbero con l'ossigeno trasportato dai globuli rossi",
+      "Perché sono idrofobici e devono viaggiare nel sangue, che è un ambiente acquoso",
+      "Perché sono carichi e non possono attraversare da soli le pareti dei vasi sanguigni",
+      "Perché sono troppo piccoli e verrebbero eliminati rapidamente dal fegato con la bile"
+     ],
+     "c": 1,
+     "s": "Trigliceridi e colesterolo devono viaggiare nel sangue, che è acquoso: servono dei «veicoli», le lipoproteine, con un guscio di fosfolipidi con le teste verso il sangue e un ripieno di trigliceridi e colesterolo."
+    },
+    {
+     "d": "Che cosa sono i chilomicroni?",
+     "o": [
+      "Lipoproteine che portano il colesterolo ai tessuti, entrando tramite il recettore per l'apo B-100",
+      "Lipoproteine prodotte dal fegato, che immettono in circolo i trigliceridi sintetizzati dal fegato",
+      "Lipoproteine prodotte dall'intestino dopo il pasto, che trasportano i trigliceridi della dieta",
+      "Lipoproteine che prelevano il colesterolo dai tessuti e lo riportano al fegato per eliminarlo"
+     ],
+     "c": 2,
+     "s": "I chilomicroni sono prodotti dall'intestino dopo il pasto e portano i trigliceridi della dieta; sono grandi e, subito dopo mangiare, rendono il plasma lattescente. Le altre opzioni descrivono VLDL, HDL e LDL."
+    },
+    {
+     "d": "Quali lipoproteine trasportano soprattutto trigliceridi e quali soprattutto colesterolo?",
+     "o": [
+      "Chilomicroni e VLDL soprattutto trigliceridi; LDL e HDL soprattutto colesterolo",
+      "LDL e HDL soprattutto trigliceridi; chilomicroni e VLDL soprattutto colesterolo",
+      "Chilomicroni e HDL soprattutto trigliceridi; VLDL e LDL soprattutto colesterolo",
+      "VLDL e LDL soprattutto trigliceridi; chilomicroni e HDL soprattutto colesterolo"
+     ],
+     "c": 0,
+     "s": "I chilomicroni (dall'intestino) e le VLDL (dal fegato) portano soprattutto trigliceridi; LDL e HDL trasportano soprattutto colesterolo, rispettivamente verso i tessuti e verso il fegato."
+    },
+    {
+     "d": "[Da esame] Dove trasportano il colesterolo le HDL?",
+     "o": [
+      "Dall'intestino al tessuto adiposo, dove viene accumulato insieme ai trigliceridi",
+      "Dai tessuti al fegato, dove viene elaborato ed eliminato, ad esempio come sali biliari",
+      "Dal sangue alla parete dei vasi, dove viene fagocitato dai macrofagi dell'endotelio",
+      "Dal fegato ai tessuti, dove entra nelle cellule tramite il recettore per l'apoproteina B-100"
+     ],
+     "c": 1,
+     "s": "Le HDL prelevano il colesterolo dai tessuti e lo portano al fegato, che lo elabora ed elimina: è il colesterolo detto impropriamente «buono»."
+    },
+    {
+     "d": "[Da esame] In che modo il colesterolo trasportato dalle LDL entra nelle cellule?",
+     "o": [
+      "Le cellule producono sali biliari che sciolgono le LDL sulla superficie della membrana",
+      "Le cellule possiedono un recettore per l'albumina e assorbono il colesterolo legato",
+      "Le cellule possiedono un recettore per l'apoproteina B-100 ed endocitano le LDL",
+      "Le cellule possiedono un canale per il colesterolo, che passa libero nel doppio strato"
+     ],
+     "c": 2,
+     "s": "Le LDL portano il colesterolo dal sangue ai tessuti: le cellule hanno un recettore per l'apoproteina B-100 e le endocitano. Se ciò non avviene, le LDL restano nel sangue."
+    },
+    {
+     "d": "Per quali motivi le LDL possono restare nel sangue invece di entrare nelle cellule?",
+     "o": [
+      "LDL troppo ricche di trigliceridi, cellula andata incontro a lisi o macrofagi che hanno già degradato le LDL",
+      "LDL troppo piccole per il recettore, recettore occupato dalle HDL o fegato che produce troppi sali biliari",
+      "Cellula già piena di colesterolo, LDL danneggiate (fumo, sedentarietà) o recettore assente per un difetto genetico",
+      "LDL legate all'eparina circolante, cellula in condizione di ipossia o colesterolo esterificato con un fosfato"
+     ],
+     "c": 2,
+     "s": "Le LDL restano nel sangue se la cellula è già piena di colesterolo, se sono danneggiate (ad esempio in chi fuma o è sedentario) e il recettore non le riconosce, oppure se il recettore manca per un difetto genetico."
+    },
+    {
+     "d": "Qual è il primo passaggio della formazione della placca ateromatosa, quando le LDL non vengono endocitate?",
+     "o": [
+      "I monociti si differenziano in macrofagi e fagocitano le LDL rimaste nel sangue",
+      "Le piastrine si aggregano sulle LDL e liberano trombossani formando un coagulo di sangue",
+      "Il fegato trasforma le LDL in sali biliari e le elimina attraverso l'intestino",
+      "Le HDL legano le LDL rimaste e le riportano all'intestino nei chilomicroni"
+     ],
+     "c": 0,
+     "s": "L'organismo cerca di risolvere il problema: i monociti si differenziano in macrofagi che fagocitano le LDL e diventano cellule schiumose, piene di lipidi, nell'endotelio. Le piastrine riguardano invece la trombosi."
+    },
+    {
+     "d": "Che cosa fanno le cellule schiumose nella parete del vaso durante la formazione della placca?",
+     "o": [
+      "Fanno proliferare la muscolatura liscia e inibiscono la vasodilatazione, restringendo il vaso",
+      "Producono colesterolo e lo cedono alle HDL, liberando la parete dai lipidi in eccesso",
+      "Producono eparina e sciolgono i coaguli, mantenendo libero il passaggio del sangue",
+      "Fanno contrarre l'endotelio e favoriscono la vasodilatazione, allargando il lume del vaso"
+     ],
+     "c": 0,
+     "s": "Le cellule schiumose fanno proliferare la muscolatura liscia del vaso e inibiscono la vasodilatazione: il vaso si restringe e inizia la placca; in un iperteso la placca può rompersi e causare ictus o infarto."
+    },
+    {
+     "d": "[Da esame] Che differenza c'è tra ateromatosi e trombosi?",
+     "o": [
+      "L'ateromatosi colpisce solo il cuore (infarto); la trombosi solo il cervello (ictus)",
+      "L'ateromatosi forma la placca da LDL e macrofagi; la trombosi forma un coagulo di piastrine",
+      "Sono la stessa cosa: entrambe indicano un coagulo di piastrine che si forma sopra la placca ateromatosa",
+      "L'ateromatosi forma un coagulo di piastrine; la trombosi accumula LDL nei macrofagi"
+     ],
+     "c": 1,
+     "s": "L'ateromatosi è la formazione della placca (LDL, macrofagi, cellule schiumose, proliferazione della muscolatura liscia); la trombosi è la formazione di un coagulo (piastrine, trombossani), per cui si usano anticoagulanti come l'eparina."
+    },
+    {
+     "d": "Come agiscono statine e resine nel ridurre il colesterolo?",
+     "o": [
+      "Le statine trasformano il colesterolo in sali biliari; le resine bloccano il recettore per le LDL",
+      "Le statine legano il colesterolo rendendolo più fluido; le resine idrolizzano i trigliceridi",
+      "Le statine aumentano la produzione di HDL; le resine impediscono l'endocitosi delle LDL",
+      "Le statine inibiscono l'enzima che produce colesterolo; le resine fanno eliminare i sali biliari con le feci"
+     ],
+     "c": 3,
+     "s": "Le statine inibiscono l'enzima che produce il colesterolo; le resine fanno eliminare con le feci i sali biliari, che di norma in parte tornano al fegato: il fegato deve produrne di nuovi consumando colesterolo, che si abbassa nel sangue."
+    },
+    {
+     "d": "Secondo il capitolo, quale tra le seguenti è una funzione delle membrane biologiche?",
+     "o": [
+      "Localizzare proteine, come i complessi della fosforilazione ossidativa nella membrana mitocondriale interna",
+      "Trasportare trigliceridi e colesterolo nel sangue sotto forma di monostrato fosfolipidico",
+      "Conservare il glucosio sotto forma di glicogeno, così da evitare la lisi osmotica della cellula",
+      "Produrre i sali biliari che, dopo il pasto, emulsionano i grassi nel lume dell'intestino"
+     ],
+     "c": 0,
+     "s": "Le membrane isolano la cellula, permettono la compartimentazione in organelli, localizzano proteine recettoriali o enzimatiche (come nella membrana mitocondriale interna), sono barriere semipermeabili, gestiscono il trasporto e permettono la risposta ai segnali."
+    },
+    {
+     "d": "[Da esame] Quanto vale circa il potenziale di membrana e come sono distribuite le cariche?",
+     "o": [
+      "Circa +70/+90 mV, con l'interno positivo e l'esterno negativo",
+      "Circa −7/−9 mV, con l'interno negativo e l'esterno positivo",
+      "Circa −70/−90 mV, con l'interno negativo e l'esterno positivo",
+      "Circa −70/−90 mV, con l'interno positivo e l'esterno negativo"
+     ],
+     "c": 2,
+     "s": "La membrana è polarizzata: ai suoi lati c'è una differenza di potenziale di circa −70/−90 mV, con interno negativo (per fosfolipidi e proteine del versante citoplasmatico) ed esterno positivo."
+    },
+    {
+     "d": "[Da esame] Come sono distribuiti gli ioni sodio, potassio e cloruro ai due lati della membrana?",
+     "o": [
+      "Na⁺ è più concentrato dentro, mentre K⁺ e Cl⁻ si equivalgono",
+      "Na⁺ e Cl⁻ sono più concentrati fuori, K⁺ è più concentrato dentro",
+      "Na⁺ e K⁺ sono più concentrati fuori, Cl⁻ è più concentrato dentro",
+      "K⁺ e Cl⁻ sono più concentrati fuori, Na⁺ è più concentrato dentro"
+     ],
+     "c": 1,
+     "s": "Il sodio è più concentrato fuori e tende a entrare; il potassio è più concentrato dentro e, se esce, iperpolarizza la cellula; il cloruro, pur negativo, è soprattutto fuori."
+    },
+    {
+     "d": "[Da esame] Che cosa accade al potenziale di membrana quando entra il sodio?",
+     "o": [
+      "Si annulla, perché il sodio neutralizza le cariche dei fosfolipidi del versante esterno",
+      "Diventa più negativo: la cellula si iperpolarizza, come quando esce il potassio",
+      "Resta invariato, perché il sodio esce subito attraverso il doppio strato lipidico",
+      "Si inverte, diventando più positivo: è il meccanismo alla base dell'impulso nervoso"
+     ],
+     "c": 3,
+     "s": "L'ingresso del sodio rende l'interno più positivo e inverte il potenziale: questo meccanismo è fondamentale per l'impulso nervoso. L'iperpolarizzazione si ha invece con l'uscita del potassio."
+    },
+    {
+     "d": "[Da esame] Perché sodio e cloruro, pur essendo piccoli, non attraversano il doppio strato lipidico, mentre l'acqua sì?",
+     "o": [
+      "Perché sono legati all'albumina e non possono staccarsene: viaggiano solo insieme alle lipoproteine",
+      "Perché sono troppo grandi per passare tra le teste polari dei fosfolipidi: entrano solo per endocitosi",
+      "Perché sono carichi e l'interno idrofobico della membrana non accetta nulla di carico: passano tramite canali",
+      "Perché vengono respinti dal colesterolo, che porta una carica: passano solo dove il colesterolo manca"
+     ],
+     "c": 2,
+     "s": "Le code idrofobiche al centro del doppio strato non accettano nulla di carico e determinano la semipermeabilità: ciò che è carico o grande non attraversa il doppio strato e passa tramite proteine chiamate canali."
+    },
+    {
+     "d": "Che cosa sono i liposomi e a che cosa servono?",
+     "o": [
+      "Doppi strati chiusi con una cavità acquosa, sintetizzati per far entrare nelle cellule sostanze polari",
+      "Doppi strati aperti senza cavità interna, che si avvolgono attorno all'assone formando la mielina",
+      "Monostrati chiusi con un interno idrofobico, prodotti dall'intestino per trasportare i trigliceridi",
+      "Goccioline di trigliceridi prive di fosfolipidi, accumulate negli adipociti del tessuto bianco"
+     ],
+     "c": 0,
+     "s": "Nei liposomi le teste delimitano una cavità acquosa e le code sono a contatto tra loro: sono doppi strati chiusi sintetizzati per veicolare nelle cellule sostanze polari."
+    },
+    {
+     "d": "Perché le micelle, come le lipoproteine, sono formate da un solo strato di fosfolipidi?",
+     "o": [
+      "Perché sono prive di colesterolo, che normalmente è indispensabile per formare e stabilizzare il doppio strato",
+      "Perché contengono solo materiale idrofobico, quindi basta un monostrato con le teste verso l'acqua",
+      "Perché i loro fosfolipidi hanno una sola coda, quindi non riescono a formare un doppio strato",
+      "Perché contengono acqua al loro interno, quindi le teste devono essere rivolte verso il centro"
+     ],
+     "c": 1,
+     "s": "Le micelle contengono solo materiale idrofobico (trigliceridi e colesterolo, il cui –OH nelle lipoproteine è esterificato con un acido grasso): basta quindi un solo strato con le teste rivolte verso l'acqua."
+    },
+    {
+     "d": "[Da esame] All'esame può essere chiesto di disegnare la membrana biologica. Quale descrizione corrisponde al disegno da riprodurre?",
+     "o": [
+      "Due file di teste polari rivolte entrambe verso il citoplasma, code verso l'esterno e proteine solo in superficie",
+      "Due file di code idrofobiche rivolte verso l'acqua, teste polari al centro e colesterolo legato alle teste esterne",
+      "Due file di teste polari verso l'esterno e l'interno, code idrofobiche al centro, colesterolo tra le code e proteine immerse",
+      "Una sola fila di teste polari rivolte verso il sangue, con trigliceridi e colesterolo esterificato raccolti al centro"
+     ],
+     "c": 2,
+     "s": "Il disegno va fatto come a lezione: due file di teste polari, una verso il liquido extracitoplasmatico e una verso il citoplasma (entrambi acqua); tra le due le code idrofobiche, dove non c'è acqua, con il colesterolo inserito tra le code e le proteine immerse nel doppio strato. Il monostrato descrive invece le lipoproteine."
+    }
+   ]
+  },
+  {
    "n": 7,
    "titolo": "Le membrane biologiche e il trasporto di membrana",
    "domande": [
