@@ -1685,6 +1685,1002 @@
      "s": "La forma a piramide con base larga indica una popolazione in crescita: molti giovani e ricambio generazionale veloce, ma anche un'eliminazione per età veloce, per cui difficilmente si arriva a età avanzate."
     }
    ]
+  },
+  {
+   "n": 3,
+   "titolo": "Terza parte – Misure di tendenza centrale, di posizione e di variabilità (capitoli 7 e 8)",
+   "domande": [
+    {
+     "d": "[Da esame] Che cos'è un indice di variabilità assoluto?",
+     "o": [
+      "Un numero che misura la variabilità di un singolo campione, come l'IQR o la deviazione standard",
+      "Un numero che confronta la variabilità di due campioni diversi, come l'IQR percentuale o il CV",
+      "Un numero che misura il centro di un singolo campione, come la mediana o la media aritmetica",
+      "Un numero che misura la forma di un singolo campione, come la simmetria della curva a campana"
+     ],
+     "c": 0,
+     "s": "L'indice assoluto misura la variabilità di un solo campione (es. IQR, deviazione standard). Per confrontare due campioni serve invece un indice relativo, come IQR% o CV."
+    },
+    {
+     "d": "[Da esame] Come si ottiene un indice di variabilità relativo?",
+     "o": [
+      "Dividendo l'indice di variabilità assoluto per un indice di tendenza centrale",
+      "Moltiplicando l'indice di variabilità assoluto per il numero delle osservazioni",
+      "Sottraendo dall'indice di variabilità assoluto il valore minimo del campione",
+      "Dividendo l'indice di tendenza centrale per il numero totale delle osservazioni"
+     ],
+     "c": 0,
+     "s": "L'indice relativo si ottiene dividendo l'indice assoluto per un indice di tendenza centrale: l'IQR per la mediana (IQR%), la deviazione standard per la media (CV)."
+    },
+    {
+     "d": "[Da esame] A che cosa serve un indice di variabilità relativo e che cosa si perde calcolandolo?",
+     "o": [
+      "Serve a misurare la variabilità di un solo campione; si perde l'informazione sui valori outlier",
+      "Serve a individuare il centro di due campioni diversi; si perde l'informazione sulla forma",
+      "Serve a confrontare due campioni e capire quale è più variabile; si perde l'unità di misura",
+      "Serve a confrontare due campioni e capire quale ha la media più alta; si perde la mediana"
+     ],
+     "c": 2,
+     "s": "L'indice relativo serve quando bisogna confrontare due campioni: depurato dall'effetto della tendenza centrale, perde l'unità di misura, ma rende possibile il confronto."
+    },
+    {
+     "d": "[Da esame] Confrontando due campioni con un indice di variabilità relativo, quale dei due è più variabile?",
+     "o": [
+      "Quello che ha la mediana più alta",
+      "Quello che ha l'indice relativo più basso",
+      "Quello che ha il numero di osservazioni più alto",
+      "Quello che ha l'indice relativo più alto"
+     ],
+     "c": 3,
+     "s": "Una volta depurato l'indice dall'effetto della tendenza centrale, è più variabile il campione con l'indice relativo più alto."
+    },
+    {
+     "d": "[Da esame] Quale tra queste coppie è formata da due indici di variabilità relativi?",
+     "o": [
+      "L'intervallo interquartile percentuale e il coefficiente di variazione",
+      "L'intervallo interquartile e la deviazione standard del campione",
+      "Il range e lo scostamento semplice medio calcolato dalla media",
+      "La varianza della popolazione e la varianza campionaria con n − 1"
+     ],
+     "c": 0,
+     "s": "IQR% (IQR diviso la mediana) e CV (deviazione standard divisa la media) sono indici relativi; IQR e deviazione standard sono i corrispondenti indici assoluti."
+    },
+    {
+     "d": "[Da esame] Che differenza c'è tra intervallo interquartile e intervallo interquartile percentuale?",
+     "o": [
+      "Il primo serve a stabilire quale di due campioni è più variabile; il secondo misura la variabilità di un solo campione",
+      "Il primo misura la variabilità del 50% centrale; il secondo misura la variabilità del 100% dei valori osservati",
+      "Il primo è una misura di variabilità; il secondo è una misura di tendenza centrale espressa in percentuale",
+      "Il primo misura la variabilità di un solo campione; il secondo serve a stabilire quale di due campioni è più variabile"
+     ],
+     "c": 3,
+     "s": "Sono entrambi misure di variabilità: l'IQR è l'indice assoluto, per un solo campione; l'IQR% è l'indice relativo, che permette di stabilire in quale campione la variabilità è più alta."
+    },
+    {
+     "d": "[Da esame] Qual è la formula dell'intervallo interquartile percentuale (IQR%)?",
+     "o": [
+      "IQR% = IQR / x̄ × 100",
+      "IQR% = Me / IQR × 100",
+      "IQR% = IQR / Me × 100",
+      "IQR% = (Q3 + Q1) / 2 × 100"
+     ],
+     "c": 2,
+     "s": "L'IQR% si ottiene dividendo l'IQR per la mediana e moltiplicando per 100: così il confronto è depurato dall'effetto della posizione dei dati."
+    },
+    {
+     "d": "[Da esame] Perché non è corretto confrontare direttamente l'IQR dell'altezza dei maschi con quello dell'altezza delle femmine?",
+     "o": [
+      "Perché l'IQR è influenzato dagli outlier e i maschi presentano più valori estremi",
+      "Perché l'IQR si può calcolare solo su variabili ordinali e non sulle altezze",
+      "Perché l'IQR è influenzato dall'unità di misura e le altezze sono espresse in unità diverse",
+      "Perché l'IQR è influenzato dall'indice di tendenza centrale e le due mediane sono diverse"
+     ],
+     "c": 3,
+     "s": "Gli indici di variabilità sono influenzati dall'unità di misura (qui la stessa, i centimetri) e dall'indice di tendenza centrale: i maschi sono più alti, le mediane sono diverse e questo influenza l'IQR."
+    },
+    {
+     "d": "In statistica, che cosa indica in generale il termine «media» quando si parla di tendenza centrale?",
+     "o": [
+      "Soltanto la media aritmetica, cioè la somma di tutti i valori divisa per il loro numero totale",
+      "Soltanto il valore che compare più spesso tra tutte le osservazioni del campione",
+      "La differenza tra il valore massimo e il valore minimo della distribuzione",
+      "Qualsiasi misura che sintetizza il centro dei dati, cioè il valore più rappresentativo"
+     ],
+     "c": 3,
+     "s": "«Media» non significa sempre media aritmetica: indica qualsiasi misura del centro della distribuzione, quindi anche la moda e la mediana sono «medie» in questo senso."
+    },
+    {
+     "d": "Che cos'è una media oggettiva?",
+     "o": [
+      "Una media calcolata su più unità statistiche diverse, misurate tutte in un'unica occasione",
+      "Una media calcolata con uno strumento ben tarato, quindi priva di qualsiasi errore sistematico",
+      "Una media calcolata su tutta la popolazione, invece che su un campione estratto",
+      "Una media calcolata su misure ripetute della stessa grandezza, riferite alla stessa persona"
+     ],
+     "c": 3,
+     "s": "La media oggettiva riguarda misure ripetute della stessa grandezza sulla stessa persona (es. il peso misurato una volta al mese per sei mesi) e fornisce una stima di quella grandezza."
+    },
+    {
+     "d": "Che cos'è una media soggettiva?",
+     "o": [
+      "Una media calcolata su misure ripetute della stessa persona, come le kilocalorie consumate ogni giorno per un mese intero",
+      "Una media calcolata su più unità statistiche misurate in un'unica occasione, come il peso medio degli studenti di una classe",
+      "Una media calcolata sulla base delle valutazioni personali del ricercatore, come i giudizi di due logopedisti",
+      "Una media calcolata solo sulle osservazioni che il ricercatore ritiene più rappresentative dell'intero campione"
+     ],
+     "c": 1,
+     "s": "La media soggettiva si calcola su più unità statistiche misurate una sola volta (es. la glicemia di 80 donne): è il valore che differisce il meno possibile dalle singole osservazioni."
+    },
+    {
+     "d": "Come si distinguono le medie di posizione dalle medie analitiche?",
+     "o": [
+      "Le medie di posizione (moda, mediana, quantili) si basano sulla posizione o sulle frequenze; le analitiche su un calcolo con i valori",
+      "Le medie di posizione (media aritmetica, geometrica) si basano sui valori stessi; le analitiche (moda, mediana) sulla posizione dei valori",
+      "Le medie di posizione (moda, mediana, quantili) si calcolano solo sulla popolazione; le analitiche si calcolano solo su un campione",
+      "Le medie di posizione (moda, mediana, quantili) richiedono dati quantitativi; le analitiche si calcolano anche su dati nominali"
+     ],
+     "c": 0,
+     "s": "Moda, mediana e quantili sono medie di posizione; media aritmetica, geometrica, armonica e quadratica sono medie analitiche, perché si ottengono con un calcolo sui valori."
+    },
+    {
+     "d": "Che cos'è la moda (Mo) di un collettivo?",
+     "o": [
+      "La modalità del carattere che si presenta con la massima frequenza",
+      "Il valore che occupa la posizione centrale nella distribuzione ordinata",
+      "La somma di tutti i valori divisa per il numero delle osservazioni",
+      "La modalità del carattere che si trova a metà tra il minimo e il massimo"
+     ],
+     "c": 0,
+     "s": "La moda è la modalità più frequente: dipende solo dalle frequenze, non dal valore della modalità."
+    },
+    {
+     "d": "Perché in una distribuzione con più barre alte e simili tra loro la moda perde significato?",
+     "o": [
+      "Perché la moda si può calcolare solo su variabili misurate su scala nominale",
+      "Perché la moda in quel caso coincide sempre con la media aritmetica dei dati",
+      "Perché la moda in quel caso diventa uguale al range della distribuzione",
+      "Perché, essendoci più mode, la moda non rappresenta più il centro dei dati"
+     ],
+     "c": 3,
+     "s": "Se una sola barra spicca la distribuzione è unimodale e la moda è significativa; con più barre alte (distribuzione bimodale o con più mode) la moda non rappresenta più il centro."
+    },
+    {
+     "d": "Quale tra queste è una caratteristica della moda?",
+     "o": [
+      "Si può calcolare su tutti i caratteri, qualunque sia la scala di misura, ma ignora le altre modalità",
+      "Si può calcolare solo su caratteri almeno ordinali, perché richiede di ordinare prima i valori",
+      "Si può calcolare solo su caratteri quantitativi, perché usa il valore effettivo di ogni osservazione",
+      "Sfrutta tutta l'informazione disponibile, perché tiene conto della frequenza di ogni modalità"
+     ],
+     "c": 0,
+     "s": "La moda è sempre calcolabile (scala nominale, ordinale, a intervalli, di rapporti), ma dà informazioni solo sulla modalità più frequente e ha validità solo se questa prevale nettamente."
+    },
+    {
+     "d": "Se un carattere quantitativo è distribuito in classi di ampiezza diversa, come si individua la classe modale?",
+     "o": [
+      "È la classe con la maggiore frequenza assoluta, qualunque sia la sua ampiezza",
+      "È la classe con la maggiore ampiezza, perché contiene il maggior numero di valori",
+      "È la classe con la maggiore densità di frequenza, cioè frequenza divisa per ampiezza",
+      "È la classe che contiene la mediana, individuata con le frequenze cumulate"
+     ],
+     "c": 2,
+     "s": "Con classi di ampiezza diversa si divide la frequenza per l'ampiezza e si sceglie il quoziente più alto (densità di frequenza): è la stessa regola dell'istogramma a basi diverse."
+    },
+    {
+     "d": "Esempio: le classi di età sono <3 anni (frequenza 3138, ampiezza 3), 3–6 (4084, ampiezza 3), 6–10 (5740, ampiezza 4), 10–20 (10 269, ampiezza 10), 20–30 (6302, ampiezza 10), 30 e oltre (3237, ampiezza 10). Qual è la classe modale?",
+     "o": [
+      "La classe 10–20 anni, con frequenza 10 269",
+      "La classe 3–6 anni, con densità 4084/3 = 1361",
+      "La classe 6–10 anni, con densità 5740/4 = 1435",
+      "La classe 20–30 anni, con frequenza 6302"
+     ],
+     "c": 2,
+     "s": "Le classi hanno ampiezza diversa, quindi conta la densità: la più alta è quella della classe 6–10 (1435). La 10–20 ha la frequenza maggiore, ma è larga 10 anni (densità 1027)."
+    },
+    {
+     "d": "Che cos'è la mediana (Me)?",
+     "o": [
+      "Il valore che, nella distribuzione ordinata, si presenta con la frequenza più alta tra tutte le modalità",
+      "Il valore che si ottiene facendo la media tra il valore minimo e il valore massimo della distribuzione",
+      "Il valore che, nella distribuzione ordinata, lascia prima di sé il 25% dei valori e dopo di sé il restante 75%",
+      "Il valore che, nella distribuzione ordinata, lascia prima di sé il 50% dei valori e dopo di sé l'altro 50%"
+     ],
+     "c": 3,
+     "s": "La mediana occupa la posizione centrale dei dati ordinati e divide la distribuzione in due parti con lo stesso numero di osservazioni."
+    },
+    {
+     "d": "Quali condizioni servono per calcolare la mediana?",
+     "o": [
+      "Il carattere deve essere quantitativo e i valori vanno prima raggruppati in classi della stessa ampiezza",
+      "Il carattere può essere anche nominale, purché si conosca la frequenza di ogni sua modalità",
+      "Il carattere deve essere almeno ordinale e i valori vanno prima ordinati dal più piccolo al più grande",
+      "Il carattere deve avere una distribuzione simmetrica e una sola moda chiaramente prevalente"
+     ],
+     "c": 2,
+     "s": "Per la mediana il carattere deve essere almeno ordinale: per esempio non si può calcolare sul colore dei capelli. I valori vanno ordinati prima di cercare la posizione centrale."
+    },
+    {
+     "d": "Come si calcola la mediana quando il numero di osservazioni n è dispari?",
+     "o": [
+      "È il valore che occupa la posizione (n + 1)/2 nella serie ordinata",
+      "È il valore che occupa la posizione n/2 nella serie ordinata",
+      "È la media dei valori nelle posizioni n/2 e n/2 + 1",
+      "È il valore (n + 1)/2, calcolato direttamente con i dati"
+     ],
+     "c": 0,
+     "s": "Con n dispari c'è un solo valore centrale, in posizione (n + 1)/2: con n = 7 è il quarto valore. La formula dà la posizione, non il valore."
+    },
+    {
+     "d": "Come si calcola la mediana quando il numero di osservazioni n è pari?",
+     "o": [
+      "È il valore che occupa la posizione (n + 1)/2 nella serie ordinata",
+      "È la semisomma dei due valori che occupano le posizioni n/2 e n/2 + 1",
+      "È la semisomma del primo e dell'ultimo valore della serie già ordinata",
+      "È la semisomma dei due numeri n/2 e n/2 + 1, cioè delle posizioni"
+     ],
+     "c": 1,
+     "s": "Con n pari ci sono due valori centrali, in posizione n/2 e n/2 + 1: la mediana è la loro media. Le formule danno le posizioni: si fa la media dei valori, non delle posizioni."
+    },
+    {
+     "d": "Con n = 8 osservazioni, perché è sbagliato dire che la mediana è (4 + 5)/2 = 4,5?",
+     "o": [
+      "Perché con n = 8 la mediana è il valore in posizione (8 + 1)/2, cioè un solo valore che sta al centro della serie",
+      "Perché con n = 8 la mediana si ottiene dalla media tra il valore minimo e il valore massimo",
+      "Perché 4 e 5 sono i valori: si deve fare la media delle posizioni che quei valori occupano",
+      "Perché 4 e 5 sono le posizioni: si deve fare la media dei valori che occupano la quarta e la quinta posizione"
+     ],
+     "c": 3,
+     "s": "Le formule della mediana danno le posizioni, non i valori: con n = 8 si prendono i valori in quarta e quinta posizione e se ne fa la media."
+    },
+    {
+     "d": "Esempio: le stature di 7 soggetti sono 156, 167, 189, 158, 163, 191, 171 cm. Quanto vale la mediana?",
+     "o": [
+      "167 cm",
+      "158 cm",
+      "163 cm",
+      "171 cm"
+     ],
+     "c": 0,
+     "s": "Ordinando i valori (156 – 158 – 163 – 167 – 171 – 189 – 191) e con n = 7 dispari, la mediana è il valore in posizione (7 + 1)/2 = 4, cioè 167 cm."
+    },
+    {
+     "d": "Esempio: le stature di 8 soggetti sono 156, 167, 189, 158, 163, 191, 171, 175 cm. Quanto vale la mediana?",
+     "o": [
+      "169 cm, media di 167 e 171",
+      "167 cm, valore in quarta posizione",
+      "171 cm, valore in quinta posizione",
+      "173 cm, media di 171 e 175"
+     ],
+     "c": 0,
+     "s": "Ordinati i valori (156 – 158 – 163 – 167 – 171 – 175 – 189 – 191), con n = 8 pari le posizioni centrali sono la 4ª e la 5ª: (167 + 171)/2 = 169 cm."
+    },
+    {
+     "d": "Quando si dispone solo di una tabella di frequenza, come si trovano le posizioni necessarie per calcolare la mediana?",
+     "o": [
+      "Si usano le frequenze cumulate, che contengono già le posizioni delle osservazioni",
+      "Si ricostruisce la lista completa dei singoli dati e la si ordina dal primo all'ultimo",
+      "Si sceglie la modalità con la frequenza assoluta più alta, che contiene il centro dei dati",
+      "Si usano le frequenze relative, che indicano la metà delle osservazioni di ogni modalità"
+     ],
+     "c": 0,
+     "s": "Non serve ricostruire la lista dei singoli dati: nella colonna delle frequenze cumulate sono già contenute le posizioni, e lì si cercano quelle centrali."
+    },
+    {
+     "d": "Esempio: voto d'esame di 30 studenti. Voto 19: 2 studenti; 20: 2; 21: 3; 22: 3; 23: 4; 24: 4; 25: 1; 26: 2; 27: 3; 28: 2; 29: 1; 30: 3. Quanto vale la mediana?",
+     "o": [
+      "23, perché la 15ª e la 16ª osservazione valgono entrambe 23",
+      "23,5, perché è la media tra il voto 23 e il voto 24 della tabella",
+      "24, perché la 15ª e la 16ª osservazione valgono entrambe 24",
+      "15,5, perché è la media tra la 15ª e la 16ª posizione centrale"
+     ],
+     "c": 2,
+     "s": "Le frequenze cumulate sono 2, 4, 7, 10, 14, 18…: il voto 23 arriva alla posizione 14, il 24 copre le posizioni 15–18. Con n = 30 le posizioni centrali sono la 15ª e la 16ª: (24 + 24)/2 = 24."
+    },
+    {
+     "d": "Esempio: nell'ogiva delle frequenze cumulate relative della velocità di lettura di 200 bambini, partendo da 0,25 si legge 77, da 0,50 si legge 90 e da 0,75 si legge 102 parole al minuto. Che cosa rappresentano 77 e 102?",
+     "o": [
+      "Il primo quartile (Q1) e il terzo quartile (Q3)",
+      "Il valore minimo e il valore massimo osservati",
+      "Il primo decile (Q0,1) e il nono decile (Q0,9)",
+      "La moda e la media aritmetica dei dati"
+     ],
+     "c": 0,
+     "s": "Sull'ogiva la mediana si legge a 0,5; allo stesso modo, partendo da 0,25 e da 0,75 si ottengono il primo e il terzo quartile: Q1 = 77, Me = 90, Q3 = 102."
+    },
+    {
+     "d": "Quanti sono i quartili e in quante parti dividono la distribuzione ordinata?",
+     "o": [
+      "Sono 4 valori (Q1, Q2, Q3 e Q4) e la dividono in 4 parti uguali",
+      "Sono 3 valori (Q1, Q2 e Q3) e la dividono in 4 parti uguali",
+      "Sono 3 valori (Q1, Q2 e Q3) e la dividono in 3 parti uguali",
+      "Sono 4 valori (Q1, Q2, Q3 e Q4) e la dividono in 5 parti uguali"
+     ],
+     "c": 1,
+     "s": "I quartili sono 3 valori che dividono la distribuzione in 4 parti uguali; il secondo quartile Q2 coincide con la mediana."
+    },
+    {
+     "d": "Quanti sono i decili e i percentili?",
+     "o": [
+      "9 decili (10 parti del 10%) e 99 percentili (100 parti dell'1%)",
+      "10 decili (10 parti del 10%) e 100 percentili (100 parti dell'1%)",
+      "9 decili (9 parti dell'11%) e 99 percentili (99 parti dell'1%)",
+      "10 decili (9 parti del 10%) e 100 percentili (99 parti dell'1%)"
+     ],
+     "c": 0,
+     "s": "Per dividere i dati in n parti servono n − 1 valori: 9 decili dividono in 10 parti del 10%, 99 percentili in 100 parti dell'1%."
+    },
+    {
+     "d": "Che cos'è il p-esimo percentile?",
+     "o": [
+      "Il valore che lascia alla sua sinistra il (100 − p)% dei casi e alla sua destra il restante p%",
+      "Il valore che si presenta con una frequenza pari al p% del numero totale delle osservazioni",
+      "Il valore che lascia alla sua sinistra il p% dei casi e alla sua destra il restante (100 − p)%",
+      "Il valore che si ottiene moltiplicando la media aritmetica per p e dividendo il risultato per 100"
+     ],
+     "c": 2,
+     "s": "Il p-esimo percentile divide i dati ordinati lasciando prima di sé il p% dei casi: per esempio il 25° percentile lascia prima di sé il 25% e dopo di sé il 75%."
+    },
+    {
+     "d": "Il terzo quartile Q3 corrisponde a quale percentile e che cosa lascia prima e dopo di sé?",
+     "o": [
+      "Al 25° percentile: lascia prima di sé il 25% dei valori e dopo di sé il 75%",
+      "Al 30° percentile: lascia prima di sé il 30% dei valori e dopo di sé il 70%",
+      "Al 75° percentile: lascia prima di sé il 75% dei valori e dopo di sé il 25%",
+      "Al 75° percentile: lascia prima di sé il 25% dei valori e dopo di sé il 75%"
+     ],
+     "c": 2,
+     "s": "Q1 = 25° percentile (25% prima, 75% dopo), Q2 = mediana = 50° percentile, Q3 = 75° percentile (75% prima, 25% dopo)."
+    },
+    {
+     "d": "Che cos'è un quantile Qp?",
+     "o": [
+      "Il valore che lascia prima di sé la frazione 1 − p dei valori ordinati e dopo di sé la frazione p, con p tra 0 e 100",
+      "Il valore che lascia prima di sé la frazione p dei valori ordinati e dopo di sé la frazione 1 − p, con p tra 0 e 1",
+      "Il valore che si presenta con frequenza relativa pari a p nella distribuzione, con p compreso tra 0 e 1",
+      "Il valore che si ottiene moltiplicando la mediana per la frazione p dei valori, con p compreso tra 0 e 1"
+     ],
+     "c": 1,
+     "s": "Quantile è il nome generale di quartili, decili e percentili: il numero p, compreso tra 0 e 1, è scritto a pedice e indica la frazione di valori lasciata prima."
+    },
+    {
+     "d": "Quale tra queste uguaglianze tra quantili è corretta?",
+     "o": [
+      "Q0,5 = mediana = secondo quartile = quinto decile = 50° percentile",
+      "Q0,5 = moda = secondo quartile = quinto decile = 50° percentile dei dati",
+      "Q0,3 = terzo quartile = terzo decile = 30° percentile",
+      "Q0,25 = primo quartile = secondo decile = 25° percentile"
+     ],
+     "c": 0,
+     "s": "La stessa quantità si può chiamare in più modi: Q0,5 è la mediana, il secondo quartile, il quinto decile e il 50° percentile. Q0,3 è il terzo decile (non quartile), Q0,25 è il primo quartile."
+    },
+    {
+     "d": "Esempio: nel test di velocità di lettura un bambino si colloca al 10° percentile della popolazione di riferimento dei coetanei. Che cosa significa?",
+     "o": [
+      "Che legge più lentamente del 90% dei coetanei",
+      "Che legge più velocemente del 90% dei coetanei",
+      "Che legge più lentamente del 10% dei coetanei",
+      "Che legge il 10% più lentamente della media"
+     ],
+     "c": 0,
+     "s": "Il 10° percentile lascia prima di sé il 10% dei casi e dopo di sé il 90%: il bambino legge più lentamente del 90% dei coetanei. Così si usano i percentili nei test standardizzati e nelle curve di crescita."
+    },
+    {
+     "d": "Come si calcolano il primo e il terzo quartile a partire dalla mediana?",
+     "o": [
+      "Q1 è la media della metà inferiore dei dati ordinati, Q3 è la media della metà superiore",
+      "Q1 è la mediana della metà inferiore dei dati ordinati, Q3 è la mediana della metà superiore",
+      "Q1 è la mediana divisa per 2, Q3 è la mediana moltiplicata per 1,5 sui dati ordinati",
+      "Q1 è il valore minimo della metà superiore dei dati, Q3 è il valore massimo della metà inferiore"
+     ],
+     "c": 1,
+     "s": "Si ordinano i dati e si calcola la mediana (Q2); poi Q1 è la mediana della metà inferiore e Q3 la mediana della metà superiore."
+    },
+    {
+     "d": "Nel calcolo dei quartili, come si dividono i dati in due metà quando n è dispari (per esempio n = 11)?",
+     "o": [
+      "Per Q1 si prendono i valori dal primo fino alla mediana esclusa, per Q3 dalla mediana esclusa fino all'ultimo valore",
+      "Per Q1 si prendono i primi 6 valori senza la mediana, per Q3 gli ultimi 6 valori senza la mediana",
+      "Per Q1 si prendono i valori dal primo fino alla mediana compresa, per Q3 dalla mediana compresa fino all'ultimo",
+      "Per Q1 e per Q3 si usano le stesse formule della mediana applicate però a tutti gli 11 valori"
+     ],
+     "c": 2,
+     "s": "Con n dispari la mediana è un solo valore: lo si include in entrambe le metà, cioè dal primo alla mediana compresa per Q1 e dalla mediana compresa all'ultimo per Q3."
+    },
+    {
+     "d": "Esempio: la velocità di lettura di 12 bambini è stata ordinata. In quali posizioni si trovano i valori da cui si calcola il primo quartile Q1?",
+     "o": [
+      "Q1 è la media tra il 6° e il 7° valore, perché la metà inferiore va dal 1° al 12°",
+      "Q1 è la media tra il 3° e il 4° valore, perché la metà inferiore va dal 1° al 6°",
+      "Q1 è il valore in 3ª posizione, perché la metà inferiore contiene 5 valori",
+      "Q1 è la media tra il 9° e il 10° valore, perché la metà inferiore va dal 7° al 12°"
+     ],
+     "c": 1,
+     "s": "Con n = 12 la mediana è la media tra il 6° e il 7° valore. La metà inferiore (1°–6°) ha sei valori, quindi Q1 è la media tra il 3° e il 4°; Q3 è la media tra il 9° e il 10°."
+    },
+    {
+     "d": "In che cosa la media aritmetica differisce da moda e mediana?",
+     "o": [
+      "Usa solo la posizione di ogni osservazione e si può calcolare anche per le variabili ordinali",
+      "Usa solo la frequenza della modalità più comune e si può calcolare per tutte le variabili",
+      "Usa il valore effettivo di ogni osservazione e si può calcolare solo per variabili quantitative",
+      "Usa solo i due valori estremi della serie e si può calcolare solo per variabili quantitative"
+     ],
+     "c": 2,
+     "s": "La media aritmetica è la somma dei valori divisa per il numero di osservazioni: usa i valori stessi, non la posizione, quindi richiede variabili quantitative."
+    },
+    {
+     "d": "Quando i dati sono raggruppati in classi, quale valore si usa per rappresentare ciascuna classe nel calcolo della media?",
+     "o": [
+      "Il valore centrale della classe, cioè la media dei suoi due estremi",
+      "Il limite inferiore della classe, cioè il primo valore che contiene",
+      "La frequenza della classe, cioè il numero di soggetti che contiene",
+      "Il limite superiore della classe, cioè l'ultimo valore che contiene"
+     ],
+     "c": 0,
+     "s": "Con i dati in classi non si conoscono i singoli valori: ogni classe si rappresenta con il valore centrale (per la classe 40–50 è 45)."
+    },
+    {
+     "d": "Nel calcolo della media per dati in classi, che cosa significa «ponderare»?",
+     "o": [
+      "Ordinare: ogni valore centrale si dispone dal più piccolo al più grande e si prende quello in posizione centrale",
+      "Sommare: tutti i valori centrali si sommano tra loro e si dividono per il numero delle classi considerate",
+      "Pesare: ogni valore centrale si moltiplica per la frequenza della sua classe e si divide per la somma delle frequenze",
+      "Correggere: ogni frequenza si divide per l'ampiezza della sua classe e si sceglie il quoziente più alto"
+     ],
+     "c": 2,
+     "s": "La media per classi è una media ponderata: x̄ = Σ xᵢ·nᵢ / Σ nᵢ, dove ogni valore centrale xᵢ è pesato per il numero di soggetti nᵢ della classe."
+    },
+    {
+     "d": "Esempio: un ospedale ha tre reparti. Reparto A: 30 pazienti, in media 9 sedute; reparto B: 20 pazienti, 12 sedute; reparto C: 5 pazienti, 20 sedute. Quante sedute si fanno in media nell'ospedale?",
+     "o": [
+      "Circa 13,7 sedute, con la media semplice delle tre medie di reparto",
+      "Circa 12,0 sedute, cioè la mediana delle tre medie di reparto",
+      "Circa 11,1 sedute, con la media ponderata per il numero di pazienti",
+      "Circa 18,3 sedute, cioè il totale dei pazienti diviso per tre"
+     ],
+     "c": 2,
+     "s": "Ogni media va pesata per i pazienti del reparto: (9×30 + 12×20 + 20×5)/55 = 610/55 ≈ 11,1. La media semplice (13,7) darebbe lo stesso peso a reparti con 30 e con 5 pazienti."
+    },
+    {
+     "d": "Che cos'è lo scarto di un'osservazione e quanto vale la somma di tutti gli scarti dalla media?",
+     "o": [
+      "È la differenza tra l'osservazione e la mediana; la somma degli scarti è sempre uno",
+      "È la differenza tra l'osservazione e la media; la somma degli scarti è sempre zero",
+      "È la differenza tra l'osservazione e la media; la somma degli scarti è uguale alla varianza",
+      "È la differenza tra il massimo e il minimo; la somma degli scarti è uguale al range"
+     ],
+     "c": 1,
+     "s": "Lo scarto è xᵢ − x̄. Poiché la media sta al centro, gli scarti negativi delle osservazioni più piccole si bilanciano esattamente con quelli positivi: Σ(xᵢ − x̄) = 0."
+    },
+    {
+     "d": "Quale misura di tendenza centrale è la più informativa e perché?",
+     "o": [
+      "La mediana, perché sfrutta tutta l'informazione disponibile usando la posizione di ogni osservazione",
+      "La moda, perché sfrutta tutta l'informazione disponibile e si calcola su ogni tipo di variabile",
+      "La mediana, perché è l'unica misura che non viene influenzata dai valori estremi della serie",
+      "La media, perché sfrutta tutta l'informazione disponibile usando il valore di ogni osservazione"
+     ],
+     "c": 3,
+     "s": "La moda usa poca informazione (solo la modalità più frequente), la mediana solo la posizione; la media usa il valore effettivo di ogni osservazione ed è la più informativa."
+    },
+    {
+     "d": "Qual è il principale difetto della media aritmetica?",
+     "o": [
+      "È poco informativa: usa soltanto la posizione dei valori e non i valori stessi",
+      "È poco robusta: è sensibile ai valori estremi, che la trascinano verso di loro",
+      "È poco calcolabile: non si può ottenere su variabili quantitative continue",
+      "È poco precisa: ignora tutte le modalità tranne quella più frequente"
+     ],
+     "c": 1,
+     "s": "Nell'esempio del milionario in aula, un solo patrimonio enorme fa esplodere la media, che non rappresenta più nessuno studente. In presenza di outlier, valori estremi o asimmetrie la media non è adatta."
+    },
+    {
+     "d": "Rispetto a che cosa la mediana è statisticamente robusta?",
+     "o": [
+      "Solo agli outlier, ma non alle asimmetrie della distribuzione",
+      "Sia agli outlier sia alle asimmetrie della distribuzione",
+      "Solo alle asimmetrie, ma non agli outlier della distribuzione",
+      "Ai cambiamenti di valore che avvengono al centro dei dati"
+     ],
+     "c": 1,
+     "s": "La mediana usa solo la posizione dei valori, quindi non viene trascinata dai valori lontani dal centro: è robusta sia agli outlier sia alle asimmetrie."
+    },
+    {
+     "d": "In una distribuzione con asimmetria positiva (coda a destra), in che ordine si trovano moda, mediana e media?",
+     "o": [
+      "M < Me < Mo",
+      "Me < Mo < M",
+      "Mo < Me < M",
+      "M = Me = Mo"
+     ],
+     "c": 2,
+     "s": "La moda sta sul picco, la media è la più spostata verso la coda (qui a destra) e la mediana sta in mezzo: Mo < Me < M."
+    },
+    {
+     "d": "In una distribuzione con asimmetria negativa (coda a sinistra), in che ordine si trovano moda, mediana e media?",
+     "o": [
+      "M < Me < Mo",
+      "Mo < Me < M",
+      "Me < M < Mo",
+      "M = Me = Mo"
+     ],
+     "c": 0,
+     "s": "La media è la misura più influenzata dalla coda, che qui è a sinistra: M < Me < Mo, con la moda sul picco e la mediana in mezzo."
+    },
+    {
+     "d": "In una distribuzione simmetrica moda, mediana e media coincidono. Perché allora si preferisce la media?",
+     "o": [
+      "Perché è la misura più facile da trovare, guardando solo il picco del grafico",
+      "Perché è l'unica misura che si può calcolare anche su variabili nominali",
+      "Perché è robusta agli outlier e alle asimmetrie più di qualsiasi altra misura",
+      "Perché su di essa si calcola l'errore standard, base degli strumenti dell'inferenza"
+     ],
+     "c": 3,
+     "s": "La media del campione stima la media della popolazione con un errore; questo errore (errore standard) si calcola solo sulla media, attraverso la deviazione standard. Con la mediana gli strumenti sono meno potenti."
+    },
+    {
+     "d": "Che cos'è l'errore standard?",
+     "o": [
+      "L'errore che si commette misurando tutti i soggetti con una bilancia non tarata",
+      "L'errore che si commette usando N al posto di n − 1 nella formula della varianza",
+      "L'errore che si commette calcolando la mediana invece della media su dati con distribuzione simmetrica",
+      "L'errore che si commette stimando la media della popolazione con la media del campione"
+     ],
+     "c": 3,
+     "s": "La media campionaria è una stima della media della popolazione e, come ogni stima, ha un errore: l'errore standard, calcolabile attraverso la deviazione standard."
+    },
+    {
+     "d": "Esempio: due gruppi di 20 studenti. Gruppo X: 11 studenti con voto 18 e 9 con voto 30 (media 23,4). Gruppo Y: 10 con voto 18 e 10 con voto 30 (media 24). Quanto valgono le mediane e che cosa dimostra l'esempio?",
+     "o": [
+      "18 per X e 24 per Y: la mediana fallisce quando il cambiamento di valore avviene al centro",
+      "24 per X e 24 per Y: la mediana è robusta e riconosce che i due gruppi sono quasi del tutto uguali",
+      "18 per X e 30 per Y: la mediana fallisce quando la distribuzione ha asimmetria positiva",
+      "23,4 per X e 24 per Y: la mediana coincide con la media quando i gruppi sono piccoli"
+     ],
+     "c": 0,
+     "s": "Con n = 20 la mediana è la media del 10° e dell'11° valore: in X valgono entrambi 18 (Me = 18), in Y valgono 18 e 30 (Me = 24). Un solo studente di differenza, ma cade proprio al centro."
+    },
+    {
+     "d": "Che cos'è la variabilità e su che cosa si basa la sua misura?",
+     "o": [
+      "È la tendenza di un fenomeno ad assumere valori diversi; si misura dalla distanza di ogni valore dalla media",
+      "È la tendenza di un fenomeno ad assumere sempre lo stesso valore; si misura dalla frequenza della sua moda",
+      "È la tendenza di un fenomeno a concentrarsi al centro; si misura dalla posizione della mediana",
+      "È la tendenza di un fenomeno ad avere una coda; si misura dalla differenza tra media e moda"
+     ],
+     "c": 0,
+     "s": "La variabilità è la tendenza ad assumere valori diversi, e la sua misura si basa sulla distanza tra ciascun valore x e la media."
+    },
+    {
+     "d": "A quali due domande servono a rispondere gli indici di variabilità?",
+     "o": [
+      "Quale è il centro di un campione e, dati due campioni, quale ha la media più alta",
+      "Quanto è grande un campione e, dati due campioni, quale rappresenta meglio la popolazione",
+      "Quanto è variabile un campione e, dati due campioni, quale dei due è più variabile",
+      "Quale forma ha un campione e, dati due campioni, quale dei due è più simmetrico"
+     ],
+     "c": 2,
+     "s": "Gli indici di variabilità rispondono a due domande: quanto è variabile un campione e quale di due campioni è più variabile (per esempio l'altezza di maschi e femmine)."
+    },
+    {
+     "d": "Esempio: nel gruppo A tutti i 4 bambini leggono 70 parole al minuto, nel gruppo B tutti 110. Se invece i valori variassero, con medie 87,5 per A e 102,5 per B, che cosa si potrebbe concludere?",
+     "o": [
+      "Che B è sicuramente migliore, perché la sua media supera quella di A di ben 15 parole al minuto",
+      "Che B sembra migliore, ma la differenza potrebbe non essere significativa e dipendere solo dal caso",
+      "Che A è sicuramente migliore, perché la variabilità rende più affidabile la media più bassa",
+      "Che i due gruppi sono sicuramente uguali, perché la variabilità annulla la differenza tra le medie"
+     ],
+     "c": 1,
+     "s": "Senza variabilità è evidente che B legge più velocemente. Con valori variabili, la differenza tra 87,5 e 102,5 potrebbe essere dovuta al caso: i due gruppi potrebbero provenire dalla stessa popolazione."
+    },
+    {
+     "d": "Quale fonte di variabilità si osserva quando la glicemia della stessa persona, misurata a mezzogiorno ogni giorno per un mese, non è sempre uguale?",
+     "o": [
+      "La variabilità entro i soggetti",
+      "La variabilità tra soggetti",
+      "L'errore sistematico di misura",
+      "L'errore di valutazione"
+     ],
+     "c": 0,
+     "s": "La variabilità entro i soggetti indica che lo stesso individuo cambia nel tempo (come il bambino che legge meglio al mattino che dopo la mensa). Quella tra soggetti riguarda le differenze tra individui diversi."
+    },
+    {
+     "d": "Esempio: una bilancia pesa 1 kg in più e tutte le 100 persone pesate risultano più pesanti di 1 kg. Di quale fonte di variabilità si tratta?",
+     "o": [
+      "Di variabilità tra soggetti, dovuta alle differenze biologiche tra individui",
+      "Di variabilità entro i soggetti, dovuta ai cambiamenti della persona nel tempo",
+      "Di un errore di valutazione, dovuto al giudizio diverso di due operatori",
+      "Di un errore sistematico dello strumento, che si ripete in tutti i soggetti"
+     ],
+     "c": 3,
+     "s": "L'errore nelle misure può dipendere dallo strumento: una bilancia starata produce un errore sistematico, uguale in tutti i soggetti. Anche l'errore di misura va tenuto sotto controllo."
+    },
+    {
+     "d": "Quali indici di variabilità si basano sulla distanza di ogni osservazione dalla media?",
+     "o": [
+      "Il range, l'intervallo interquartile e l'intervallo interquartile percentuale",
+      "Lo scostamento semplice medio, la varianza e la deviazione standard",
+      "La moda, la mediana e i quantili della distribuzione ordinata",
+      "Gli indici basati sulle differenze tra tutte le coppie di valori"
+     ],
+     "c": 1,
+     "s": "Ci sono due famiglie: indici basati sulla distanza dalla media (scostamento semplice medio, varianza, deviazione standard), trattati nel corso, e indici basati sulle differenze tra coppie di valori, non trattati. Range e IQR si basano sulle posizioni."
+    },
+    {
+     "d": "Quali sono i primi due requisiti di un buon indice di variabilità?",
+     "o": [
+      "Deve valere uno se tutte le osservazioni sono uguali ed essere maggiore di uno se i valori sono diversi",
+      "Deve valere zero se la distribuzione è simmetrica ed essere maggiore di zero se invece la distribuzione è asimmetrica",
+      "Deve valere zero se tutte le osservazioni sono uguali ed essere maggiore di zero se i valori sono diversi",
+      "Deve essere uguale alla media se i valori sono uguali e minore della media se i valori sono diversi"
+     ],
+     "c": 2,
+     "s": "Un indice S deve valere zero in assenza di variabilità e deve essere maggiore di zero quando i valori sono diversi."
+    },
+    {
+     "d": "Secondo il terzo requisito di un indice di variabilità, che cosa deve succedere se ogni valore compare k volte (per esempio il doppio delle volte)?",
+     "o": [
+      "L'indice deve raddoppiare, perché aumentando le osservazioni aumenta anche la variabilità",
+      "L'indice deve dimezzarsi, perché con più osservazioni la stima della variabilità migliora",
+      "L'indice non deve cambiare, perché conta come sono sparsi i valori e non quanti sono",
+      "L'indice deve diventare zero, perché i valori ripetuti indicano assenza di variabilità"
+     ],
+     "c": 2,
+     "s": "L'indice dipende dalla distanza delle osservazioni dalla media, non dalla loro numerosità: replicando ogni valore k volte la variabilità resta la stessa."
+    },
+    {
+     "d": "Che cos'è il range (campo di variazione)?",
+     "o": [
+      "La differenza tra il valore massimo e il valore minimo",
+      "La differenza tra il terzo e il primo quartile",
+      "La differenza tra la media e la mediana",
+      "La somma dei valori assoluti degli scarti"
+     ],
+     "c": 0,
+     "s": "Il range è R = xmax − xmin: nell'esempio dei 12 bambini, 123 − 56 = 67 parole al minuto. È molto semplice, ma ha tre difetti."
+    },
+    {
+     "d": "Esempio: nella sequenza 1, 10, 10, 10, …, 10, 12 quasi tutti i valori sono uguali a 10. Quale difetto del range mette in evidenza?",
+     "o": [
+      "Che si basa solo sugli estremi: vale 11, un valore alto, anche se la variabilità è bassa",
+      "Che vale zero, come se non ci fosse variabilità, anche se un po' di variabilità c'è",
+      "Che dipende dalla mediana: vale 10, cioè proprio il valore centrale della sequenza",
+      "Che si basa solo sui valori intermedi della sequenza: vale 2, ignorando del tutto i due estremi"
+     ],
+     "c": 0,
+     "s": "Il range usa solo il massimo e il minimo: qui vale 12 − 1 = 11, alto rispetto ai numeri in gioco, perché i due estremi sono lontani dal resto. È l'IQR, invece, a valere zero in questa sequenza."
+    },
+    {
+     "d": "Perché il range è considerato una misura di variabilità poco robusta?",
+     "o": [
+      "Perché usa solo il 50% centrale dei dati: ignora completamente i valori più lontani dal centro",
+      "Perché usa proprio i valori più critici, gli estremi: basta un solo valore anomalo per farlo esplodere",
+      "Perché eleva tutti gli scarti al quadrato: la sua unità di misura diventa molto difficile da interpretare",
+      "Perché si divide per la mediana: il risultato perde l'unità di misura e diventa un numero puro"
+     ],
+     "c": 1,
+     "s": "Il range ignora i valori intermedi e si basa sugli estremi: se quasi tutti i valori sono 10 e uno solo è molto alto, il range diventa 89, una variabilità implausibile per quei dati."
+    },
+    {
+     "d": "Che cos'è l'intervallo interquartile (IQR) e che cosa misura?",
+     "o": [
+      "È la differenza Q3 − Q1 e misura la variabilità del 50% centrale dei dati",
+      "È la differenza Q3 − Q1 e misura la variabilità del 25% centrale dei dati",
+      "È la differenza xmax − xmin e misura la variabilità di tutti i dati osservati",
+      "È la semisomma (Q3 + Q1)/2 e misura la posizione centrale dei dati ordinati"
+     ],
+     "c": 0,
+     "s": "L'IQR (scarto interquartile) è Q3 − Q1: misura la variabilità del 50% centrale dei dati e corrisponde alla scatola del box plot."
+    },
+    {
+     "d": "Esempio: nella sequenza 1, 10, 10, …, 10, 12 il 50% centrale è formato solo da 10. Quale difetto dell'intervallo interquartile emerge?",
+     "o": [
+      "Vale 11 perché usa gli estremi, anche se la variabilità è bassa: è poco robusto",
+      "Vale zero perché Q1 = Q3, anche se un po' di variabilità c'è: viola il primo requisito",
+      "Vale 89 perché c'è un valore anomalo, anche se i dati sono quasi tutti uguali",
+      "Vale 10 perché coincide con la mediana della sequenza, anche se dovrebbe misurare la variabilità"
+     ],
+     "c": 1,
+     "s": "Se il 50% centrale è fatto solo di 10, Q1 = Q3 e IQR = 0; ma zero dovrebbe valere solo in assenza di variabilità, mentre qui un po' di variabilità c'è."
+    },
+    {
+     "d": "Qual è il principale pregio dell'intervallo interquartile rispetto al range?",
+     "o": [
+      "Vale zero solo in assenza di variabilità, e quindi rispetta sempre tutti i requisiti",
+      "È insensibile agli outlier: se un valore estremo cambia, il 50% centrale non cambia",
+      "Usa tutti i valori della serie, compresi gli estremi e tutti i valori intermedi",
+      "È espresso in percentuale, e quindi permette di confrontare campioni diversi"
+     ],
+     "c": 1,
+     "s": "Se un valore estremo diventa per esempio 90, il 50% centrale dei dati non cambia e l'IQR resta uguale: per questo è insensibile agli outlier."
+    },
+    {
+     "d": "Perché la semplice somma degli scarti dalla media non può essere usata come indice di variabilità?",
+     "o": [
+      "Perché vale sempre uno, e un indice che vale sempre uno viola il primo requisito",
+      "Perché cambia se ogni valore viene replicato k volte, e così viola il terzo requisito dell'indice",
+      "Perché vale sempre zero, e un indice che vale sempre zero viola il secondo requisito",
+      "Perché è espressa in unità al quadrato, e quindi è difficile da interpretare"
+     ],
+     "c": 2,
+     "s": "Per la proprietà della media la somma degli scarti è sempre zero: un indice che vale zero anche quando i valori sono diversi non rispetta il requisito «maggiore di zero se i valori sono diversi»."
+    },
+    {
+     "d": "Qual è il vero problema degli scarti dalla media e in quali due modi si risolve?",
+     "o": [
+      "Sono tutti negativi e quindi la loro somma è sempre minore di zero: si cambia il segno moltiplicandoli per −1",
+      "Sono troppo grandi rispetto ai dati osservati: si riducono dividendoli per la media oppure per la mediana",
+      "Si annullano perché in parte negativi e in parte positivi: si sommano solo gli scarti positivi e si scartano gli altri",
+      "Si annullano perché in parte negativi e in parte positivi: si toglie il segno con il valore assoluto o con il quadrato"
+     ],
+     "c": 3,
+     "s": "Gli scarti rappresentano distanze, che per definizione sono positive. Togliendo il segno con il valore assoluto si ottiene lo scostamento semplice medio; elevando al quadrato si ottengono devianza e varianza."
+    },
+    {
+     "d": "Che cos'è lo scostamento semplice medio (SSM)?",
+     "o": [
+      "La somma dei valori assoluti degli scarti divisa per il numero di osservazioni",
+      "La somma dei quadrati degli scarti divisa per il numero di osservazioni",
+      "La somma dei valori assoluti degli scarti divisa per la media aritmetica",
+      "La somma dei quadrati degli scarti divisa per il numero di osservazioni meno uno"
+     ],
+     "c": 0,
+     "s": "SSM = Σ|xᵢ − x̄|/n: è una misura di variabilità corretta, ma poco usata; la più usata è quella basata sugli scarti al quadrato."
+    },
+    {
+     "d": "Esempio: il tempo massimo fonatorio di 7 adulti è 14, 18, 25, 16, 21, 27, 19 secondi (media 20 s). Quanto vale lo scostamento semplice medio?",
+     "o": [
+      "0/7 = 0 s",
+      "26/7 ≈ 3,7 s",
+      "132/7 ≈ 18,9 s",
+      "132/6 = 22 s"
+     ],
+     "c": 1,
+     "s": "I valori assoluti degli scarti sono 6, 2, 5, 4, 1, 7, 1, con somma 26: SSM = 26/7 ≈ 3,7 s. La somma degli scarti con il segno sarebbe 0; 132 è invece la somma dei quadrati (devianza)."
+    },
+    {
+     "d": "Che cos'è la devianza?",
+     "o": [
+      "La somma dei valori assoluti degli scarti di ciascuna osservazione dalla media",
+      "La radice quadrata della somma degli scarti di ciascuna osservazione dalla media",
+      "La somma dei quadrati degli scarti di ciascuna osservazione dalla media",
+      "La somma dei quadrati degli scarti divisa per il numero delle osservazioni"
+     ],
+     "c": 2,
+     "s": "Devianza = Σ(xᵢ − μ)². Dividendola per il numero di osservazioni si ottiene la varianza."
+    },
+    {
+     "d": "Esempio: il tempo massimo fonatorio di 7 adulti è 14, 18, 25, 16, 21, 27, 19 secondi (media 20 s); la devianza è 132. Considerando i 7 dati come l'intera popolazione, quanto vale la varianza?",
+     "o": [
+      "132/6 = 22 s²",
+      "132/7 ≈ 18,9 s²",
+      "26/7 ≈ 3,7 s²",
+      "√132 ≈ 11,5 s"
+     ],
+     "c": 1,
+     "s": "La varianza della popolazione è la devianza divisa per N: 132/7 ≈ 18,9 s². L'unità è al quadrato perché gli scarti sono stati elevati al quadrato."
+    },
+    {
+     "d": "Come si calcola la varianza della popolazione (σ²)?",
+     "o": [
+      "Dividendo la devianza per n − 1, il numero di osservazioni del campione meno uno",
+      "Dividendo la devianza per N, il numero di osservazioni della popolazione",
+      "Calcolando la radice quadrata della devianza e dividendola per N",
+      "Dividendo la somma dei valori assoluti degli scarti per N"
+     ],
+     "c": 1,
+     "s": "Se si conoscono i dati di tutta la popolazione, di numerosità N (maiuscola), σ² = Σ(xᵢ − μ)²/N."
+    },
+    {
+     "d": "Che cosa significa che la formula della varianza con N, applicata a un campione, dà una stima «distorta»?",
+     "o": [
+      "Che, facendo la media delle varianze di infiniti campioni, si ottiene un valore sistematicamente più basso della varianza vera",
+      "Che, facendo la media delle varianze di infiniti campioni, si ottiene un valore sistematicamente più alto della varianza vera",
+      "Che, calcolando la varianza su un solo campione, si ottiene sempre un valore negativo e quindi del tutto privo di significato",
+      "Che, calcolando la varianza su un solo campione, si ottiene un valore espresso nell'unità di misura sbagliata"
+     ],
+     "c": 0,
+     "s": "Nel campione la media è solo una stima della media vera: per questo la formula «divido per n», mediata su infiniti campioni, sottostima sistematicamente la varianza della popolazione."
+    },
+    {
+     "d": "Perché la varianza campionaria s² si calcola dividendo la devianza per n − 1?",
+     "o": [
+      "Perché così la varianza campionaria risulta sempre più piccola di quella della popolazione: è uno stimatore prudente",
+      "Perché così la media di tutte le varianze campionarie coincide con la varianza della popolazione: è uno stimatore corretto",
+      "Perché così si elimina l'osservazione più lontana dalla media, che è sempre un outlier del campione: è uno stimatore robusto",
+      "Perché così la varianza campionaria ha la stessa unità di misura dei dati originali: è uno stimatore interpretabile"
+     ],
+     "c": 1,
+     "s": "Dividendo per n − 1 la media delle varianze campionarie coincide esattamente con la varianza della popolazione: la formula è uno stimatore corretto, e n − 1 corrisponde ai gradi di libertà."
+    },
+    {
+     "d": "Quale regola si segue nell'uso delle formule della varianza?",
+     "o": [
+      "n minuscola indica la popolazione e N maiuscola il campione; con un campione si usa sempre la formula con N",
+      "N maiuscola indica la popolazione e n minuscola il campione; con un campione si usa sempre la formula che divide per n",
+      "N e n indicano la stessa cosa; si sceglie tra le due formule in base alla forma della distribuzione",
+      "N maiuscola indica la popolazione e n minuscola il campione; con un campione si usa sempre la formula con n − 1"
+     ],
+     "c": 3,
+     "s": "Con N si indica la numerosità della popolazione, con n quella del campione. Su un campione la formula con N è uno stimatore distorto, quella con n − 1 uno stimatore corretto."
+    },
+    {
+     "d": "Come varia l'errore che si commette usando n al posto di n − 1 nella varianza di un campione?",
+     "o": [
+      "Si riduce al crescere di n: è trascurabile con campioni molto grandi e può essere enorme con 10 o 20 unità",
+      "Aumenta al crescere di n: è trascurabile con 10 o 20 unità e diventa enorme con campioni molto grandi",
+      "Resta sempre uguale: non dipende dalla numerosità del campione, ma soltanto dalla forma della distribuzione",
+      "Si riduce al crescere di n: è enorme con campioni molto grandi e diventa trascurabile con 10 o 20 unità"
+     ],
+     "c": 0,
+     "s": "Più il campione è grande (più n si avvicina a N), più l'errore è piccolo: con 900 000 unità su un milione è trascurabile, con 100 cominciano i problemi, con 10–20 la differenza può essere enorme."
+    },
+    {
+     "d": "Quali sono i due difetti della varianza?",
+     "o": [
+      "Si basa solo sui valori estremi, ed esplode quando nella serie compare un solo valore anomalo",
+      "Vale zero quando il 50% centrale è uguale, ed è insensibile agli outlier della distribuzione",
+      "Bisogna distinguere tra popolazione e campione, ed è espressa in unità al quadrato, difficili da interpretare",
+      "Si può calcolare solo su variabili ordinali, ed è espressa in percentuale invece che nell'unità dei dati"
+     ],
+     "c": 2,
+     "s": "La varianza richiede di distinguere tra N e n − 1 e, poiché gli scarti sono al quadrato, è in unità al quadrato (es. cm²). Il secondo difetto si risolve con la deviazione standard."
+    },
+    {
+     "d": "Che cos'è la deviazione standard e qual è il suo vantaggio rispetto alla varianza?",
+     "o": [
+      "È il quadrato della varianza e riporta la variabilità in unità al quadrato più facili da leggere",
+      "È la varianza divisa per la media e riporta la variabilità come percentuale della media",
+      "È la radice quadrata della varianza e riporta la variabilità nella stessa unità di misura dei dati",
+      "È la radice quadrata della devianza e riporta la variabilità del solo 50% centrale dei dati"
+     ],
+     "c": 2,
+     "s": "σ = √σ², s = √s²: la deviazione standard riporta la variabilità in centimetri invece che in cm², ed è l'indice da affiancare alla media."
+    },
+    {
+     "d": "Esempio: per 12 valori di velocità di lettura la varianza vale 402 dividendo per 11 e 369 dividendo per 12. Trattandosi di un campione, quale deviazione standard è corretta?",
+     "o": [
+      "Circa 20,1, ottenuta dalla varianza che divide per 11",
+      "Circa 19,2, ottenuta dalla varianza che divide per 12",
+      "Circa 402, cioè la varianza che divide per 11",
+      "Circa 33,5, cioè la varianza che divide per 12"
+     ],
+     "c": 0,
+     "s": "Con un campione si divide per n − 1 = 11: varianza 402 e deviazione standard √402 ≈ 20,1. La formula che divide per 12 (369, DS ≈ 19,2) è quella della popolazione, errata qui."
+    },
+    {
+     "d": "In una distribuzione simmetrica, quale percentuale di valori è compresa approssimativamente nell'intervallo media ± 1 deviazione standard?",
+     "o": [
+      "Circa il 68%",
+      "Circa il 50%",
+      "Circa il 95%",
+      "Circa il 99,7%"
+     ],
+     "c": 0,
+     "s": "Se la distribuzione è simmetrica, media ± 1 DS contiene circa il 68% dei valori, ± 2 DS circa il 95%, ± 3 DS circa il 99,7%."
+    },
+    {
+     "d": "In una distribuzione simmetrica, quale intervallo contiene circa il 95% dei valori?",
+     "o": [
+      "Media ± 1 deviazione standard",
+      "Media ± 2 deviazioni standard",
+      "Media ± 3 deviazioni standard",
+      "Dal primo al terzo quartile"
+     ],
+     "c": 1,
+     "s": "In una distribuzione simmetrica a campana media ± 2 DS contiene circa il 95% dei valori; ± 1 DS circa il 68% e ± 3 DS circa il 99,7%."
+    },
+    {
+     "d": "Perché le riviste scientifiche riportano media e deviazione standard (media ± DS)?",
+     "o": [
+      "Perché sommando la media e la DS si ottiene il valore massimo osservato nell'intero campione studiato",
+      "Perché togliendo e aggiungendo alla media tre volte la DS si ottiene l'intervallo con quasi tutta la distribuzione",
+      "Perché dividendo la DS per la media si ottiene la percentuale dei valori anomali del campione",
+      "Perché togliendo e aggiungendo alla media una sola volta la DS si ottiene l'intervallo che contiene tutti i valori"
+     ],
+     "c": 1,
+     "s": "Se la distribuzione è simmetrica, media ± 3 DS contiene circa il 99,7% dei valori: il lettore può ricostruire l'intervallo in cui cade praticamente tutta la distribuzione."
+    },
+    {
+     "d": "Esempio: l'altezza ha media 170 cm e deviazione standard 10 cm, con distribuzione simmetrica. Tra quali valori è compresa approssimativamente tutta la distribuzione?",
+     "o": [
+      "Tra 160 e 180 cm",
+      "Tra 150 e 190 cm",
+      "Tra 130 e 210 cm",
+      "Tra 140 e 200 cm"
+     ],
+     "c": 3,
+     "s": "Quasi tutta la distribuzione (circa il 99,7%) sta entro media ± 3 DS: 170 − 30 = 140 e 170 + 30 = 200 cm."
+    },
+    {
+     "d": "Esempio: una velocità di lettura ha media 46,7 parole al minuto e deviazione standard 20,1. Sottraendo alla media tre deviazioni standard si ottiene circa −13,6. Che cosa indica questo risultato?",
+     "o": [
+      "Che la distribuzione è perfettamente simmetrica, quindi media e DS sono le misure adatte",
+      "Che nel campione alcuni bambini leggono davvero un numero negativo di parole al minuto",
+      "Che la deviazione standard è stata calcolata con n − 1 invece che con N, e quindi va corretta",
+      "Che la distribuzione è chiaramente asimmetrica, quindi media e DS non sono le misure adatte"
+     ],
+     "c": 3,
+     "s": "Un numero negativo di parole al minuto è impossibile: questo controllo di plausibilità rivela che media e DS sono state calcolate su una distribuzione asimmetrica, dove servono mediana e IQR."
+    },
+    {
+     "d": "Quali misure di tendenza centrale e di variabilità si usano per una distribuzione simmetrica e quali per una asimmetrica?",
+     "o": [
+      "Simmetrica: mediana e intervallo interquartile; asimmetrica: media e deviazione standard",
+      "Simmetrica: moda e range; asimmetrica: media e coefficiente di variazione",
+      "Simmetrica: media e deviazione standard; asimmetrica: mediana e intervallo interquartile",
+      "Simmetrica: media e range; asimmetrica: moda e scostamento semplice medio"
+     ],
+     "c": 2,
+     "s": "La scelta della misura di tendenza centrale decide anche quella di variabilità: la media va con la deviazione standard (distribuzione simmetrica), la mediana con l'IQR (distribuzione asimmetrica)."
+    },
+    {
+     "d": "Come si chiamano e come si indicano i valori calcolati sulla popolazione e quelli calcolati sul campione?",
+     "o": [
+      "Popolazione: parametri, con lettere greche; campione: statistiche o stime, con lettere latine",
+      "Popolazione: statistiche, con lettere greche; campione: parametri, con lettere latine",
+      "Popolazione: parametri, con lettere latine; campione: statistiche o stime, con lettere greche",
+      "Popolazione: stime, con lettere maiuscole; campione: parametri, con lettere minuscole"
+     ],
+     "c": 0,
+     "s": "I valori della popolazione sono parametri (lettere greche: μ, σ², σ); quelli del campione sono statistiche o stime (lettere latine: x̄, s², s)."
+    },
+    {
+     "d": "Quali simboli indicano rispettivamente la varianza della popolazione e la deviazione standard del campione?",
+     "o": [
+      "s² e σ",
+      "σ² e s",
+      "μ e x̄",
+      "σ e s²"
+     ],
+     "c": 1,
+     "s": "La varianza della popolazione è σ² («sigma quadro»), quella del campione s²; la deviazione standard della popolazione è σ, quella del campione s (oppure SD, DS)."
+    },
+    {
+     "d": "Che rapporto c'è tra i parametri della popolazione e le statistiche del campione?",
+     "o": [
+      "I parametri di solito non si conoscono e si stimano con le statistiche: x̄ è uno stimatore di μ",
+      "Le statistiche di solito non si conoscono e si stimano con i parametri: μ è uno stimatore di x̄",
+      "I parametri e le statistiche coincidono sempre, perché il campione è una copia della popolazione",
+      "I parametri si calcolano dividendo per n − 1, le statistiche dividendo sempre per N maiuscola"
+     ],
+     "c": 0,
+     "s": "I parametri della popolazione sono in genere sconosciuti: si stimano con le statistiche del campione (x̄ stima μ, s² stima σ², s stima σ)."
+    },
+    {
+     "d": "Che cos'è il coefficiente di variazione (CV)?",
+     "o": [
+      "La media divisa per la deviazione standard e moltiplicata per 100: un indice assoluto nell'unità dei dati",
+      "L'intervallo interquartile diviso per la mediana e moltiplicato per 100: un indice relativo senza unità di misura",
+      "La deviazione standard divisa per la media e moltiplicata per 100: un indice relativo senza unità di misura",
+      "La varianza divisa per la media e moltiplicata per 100: un indice assoluto espresso in unità al quadrato"
+     ],
+     "c": 2,
+     "s": "CV = s/x̄ × 100 (o σ/μ × 100): è la deviazione standard espressa come percentuale della media, un numero puro che serve a confrontare la variabilità."
+    },
+    {
+     "d": "Esempio: la velocità di lettura ha media 86,7 parole/min e deviazione standard 20,1; il vocabolario a 24 mesi ha media 300 parole e deviazione standard 150. Quale variabile è relativamente più variabile?",
+     "o": [
+      "Il vocabolario, con CV del 50% contro il 23% della velocità di lettura",
+      "La velocità di lettura, con CV del 50% contro il 23% del vocabolario",
+      "Il vocabolario, perché ha una deviazione standard di 150 contro 20,1",
+      "Nessuna delle due, perché le unità di misura sono diverse e non si confrontano"
+     ],
+     "c": 0,
+     "s": "CV lettura = 20,1/86,7 × 100 ≈ 23%; CV vocabolario = 150/300 × 100 = 50%. Il vocabolario è relativamente più variabile, ma molto meno di quanto facessero pensare le deviazioni standard."
+    },
+    {
+     "d": "Per stabilire quale di due variabili con medie o unità di misura diverse è più variabile, quale indice si deve confrontare?",
+     "o": [
+      "La deviazione standard",
+      "Il coefficiente di variazione",
+      "La varianza campionaria",
+      "La devianza dei due campioni"
+     ],
+     "c": 1,
+     "s": "La deviazione standard è un indice assoluto, influenzato da media e unità di misura; il CV è relativo e permette il confronto. Guardando solo le DS la relazione si può persino invertire."
+    }
+   ]
   }
  ]
 }
