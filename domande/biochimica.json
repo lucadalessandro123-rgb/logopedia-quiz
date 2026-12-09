@@ -5744,6 +5744,171 @@
      ],
      "c": 2,
      "s": "Il disegno va fatto come a lezione: due file di teste polari, una verso il liquido extracitoplasmatico e una verso il citoplasma (entrambi acqua); tra le due le code idrofobiche, dove non c'è acqua, con il colesterolo inserito tra le code e le proteine immerse nel doppio strato. Il monostrato descrive invece le lipoproteine."
+    },
+    {
+     "d": "Che cos'è un carbonio chirale, presente in più copie nei carboidrati?",
+     "o": [
+      "Un atomo di carbonio terminale legato a tre atomi di idrogeno",
+      "Un atomo di carbonio legato a quattro gruppi diversi tra loro",
+      "Un atomo di carbonio legato a due gruppi ossidrilici identici",
+      "Un atomo di carbonio legato con un doppio legame a un ossigeno"
+     ],
+     "c": 1,
+     "s": "Il carbonio chirale è legato a quattro gruppi diversi: per questo una stessa formula può dare molecole che differiscono solo per la disposizione dei gruppi nello spazio. Il carbonio con doppio legame all'ossigeno è invece il carbonio carbonilico."
+    },
+    {
+     "d": "Che cosa dimostra l'esempio dei due enantiomeri dell'acido lattico, con rotazioni di +3,8 e −3,8?",
+     "o": [
+      "Che due enantiomeri ruotano la luce polarizzata nello stesso senso ma in misura diversa",
+      "Che due enantiomeri ruotano la luce polarizzata in misura uguale ma in senso opposto",
+      "Che il senso di rotazione della luce coincide sempre con la notazione D oppure L",
+      "Che uno solo dei due enantiomeri ruota la luce, mentre l'altro la lascia passare invariata"
+     ],
+     "c": 1,
+     "s": "I due enantiomeri dell'acido lattico ruotano il piano della luce polarizzata della stessa quantità ma in senso opposto (+3,8 destrogiro, −3,8 levogiro); il segno descrive il comportamento verso la luce, non la struttura D/L."
+    },
+    {
+     "d": "Che cosa accade al galattosio, tipico del latte, una volta assunto con la dieta?",
+     "o": [
+      "Viene convertito in glucosio; alcuni bambini nascono con alterazioni degli enzimi di questa conversione",
+      "Viene convertito in fruttosio; alcuni bambini nascono del tutto privi dei recettori intestinali che lo assorbono",
+      "Viene eliminato con le feci; alcuni bambini nascono con un eccesso degli enzimi che lo idrolizzano",
+      "Viene accumulato come glicogeno; alcuni bambini nascono incapaci di ramificarlo con legami α(1→6)"
+     ],
+     "c": 0,
+     "s": "Il galattosio, che compone il lattosio insieme al glucosio, viene convertito in glucosio: alcuni bambini nascono con alterazioni degli enzimi di questa conversione e hanno problemi di salute."
+    },
+    {
+     "d": "Nell'intolleranza al lattosio, da che cosa dipendono rispettivamente la diarrea e il gonfiore?",
+     "o": [
+      "La diarrea dall'acido butirrico che si forma dal lattosio; il gonfiore dai trigliceridi rimasti nell'intestino",
+      "La diarrea dalle amilasi prodotte in eccesso; il gonfiore dai chilomicroni che si accumulano nella mucosa",
+      "La diarrea dal galattosio convertito in glucosio; il gonfiore dall'acqua che entra nelle cellule intestinali",
+      "La diarrea dai molti –OH del lattosio non digerito che richiamano acqua; il gonfiore dalla CO2 prodotta dai batteri"
+     ],
+     "c": 3,
+     "s": "Il lattosio non digerito resta nell'intestino e, avendo molti –OH che attraggono acqua, provoca diarrea; alcuni batteri intestinali lo utilizzano e producono CO2, che causa gonfiore."
+    },
+    {
+     "d": "Oltre a fegato e muscolo, in quale sede si trova il glicogeno e in che quantità?",
+     "o": [
+      "Nella matrice extracellulare, legato ai proteoglicani in abbondanza",
+      "Nel plasma, trasportato dai chilomicroni in quantità variabile",
+      "Negli adipociti del tessuto adiposo bianco, in grande quantità",
+      "Negli astrociti del sistema nervoso centrale, in quantità minima"
+     ],
+     "c": 3,
+     "s": "Il glicogeno si trova soprattutto nel fegato e nel muscolo (scheletrico e cardiaco); in quantità minima è presente anche negli astrociti del sistema nervoso centrale."
+    },
+    {
+     "d": "In quali condizioni interviene il glicogeno del cuore?",
+     "o": [
+      "Durante il riposo notturno, quando la frequenza cardiaca si riduce in modo del tutto fisiologico",
+      "In iperglicemia, come dopo un pranzo molto abbondante seguito da poca attività fisica",
+      "Durante la digestione, quando l'intestino immette nel sangue i chilomicroni del pasto",
+      "In ipossia o anossia, come durante un infarto o un evento ischemico che ostruisce i vasi"
+     ],
+     "c": 3,
+     "s": "Il glicogeno serve a produrre energia anche in assenza di ossigeno: nel cuore interviene in ipossia o anossia, condizioni patologiche come un infarto o un evento ischemico."
+    },
+    {
+     "d": "Che cosa precisa il capitolo sulle creme a base di acido ialuronico e sull'invecchiamento della pelle?",
+     "o": [
+      "Che le creme non vengono realmente assorbite; con il tempo la produzione cala e lo stress ossidativo modifica queste molecole",
+      "Che le creme sono dannose perché provocano la lisi; con il tempo l'acido ialuronico viene sostituito dalla cellulosa",
+      "Che le creme funzionano solo nei giovani; con il tempo l'acido ialuronico si trasforma in cheratan solfato e irrigidisce la pelle",
+      "Che le creme entrano nelle cellule e ne aumentano la produzione; l'invecchiamento dipende solo dalla quantità di colesterolo"
+     ],
+     "c": 0,
+     "s": "L'acido ialuronico non va assunto dall'esterno, perché le creme non vengono realmente assorbite; con il tempo la sua produzione cala e lo stress ossidativo modifica queste molecole: l'aspetto della pelle dipende da tempo, sole e stile di vita."
+    },
+    {
+     "d": "Secondo il capitolo, da che cosa dipende la differenza tra i gruppi sanguigni A, B e 0?",
+     "o": [
+      "Dal tipo di acido grasso legato in posizione 2 dei glicerofosfolipidi della membrana",
+      "Dal numero di gruppi solfato presenti sui glicosamminoglicani della matrice extracellulare dei tessuti",
+      "Dalla quantità di colesterolo che le LDL trasportano verso la membrana delle cellule",
+      "Dallo zucchero che la glicosiltransferasi trasferisce sulle proteine della superficie cellulare"
+     ],
+     "c": 3,
+     "s": "I gruppi A, B e 0 differiscono per i monosaccaridi legati sulla superficie delle cellule: a seconda dello zucchero che la glicosiltransferasi trasferisce sulle proteine si forma il gruppo A, B o 0, il più semplice."
+    },
+    {
+     "d": "Perché un accumulo di grasso durante l'infanzia è considerato più grave che nell'età adulta?",
+     "o": [
+      "Perché provoca iperplasia, cioè un aumento del numero degli adipociti, che resta nell'età adulta",
+      "Perché provoca la trasformazione dei trigliceridi in acidi grassi trans nel tessuto adiposo",
+      "Perché provoca la scomparsa del tessuto adiposo bruno, necessario alla termoregolazione del bambino",
+      "Perché provoca l'accumulo di glicogeno negli astrociti del sistema nervoso centrale"
+     ],
+     "c": 0,
+     "s": "Nell'infanzia l'accumulo provoca iperplasia, cioè più adipociti (ad esempio dieci invece di cinque): per questo un bambino in sovrappeso sarà probabilmente un adulto in forte sovrappeso."
+    },
+    {
+     "d": "Perché l'olio di palma, pur essendo vegetale, è più denso degli altri oli e non è considerato salutare?",
+     "o": [
+      "Perché è ricco di acido butirrico, un acido grasso saturo a 4 atomi di carbonio",
+      "Perché è ricco di acido oleico, un acido grasso monoinsaturo a 18 atomi di carbonio",
+      "Perché è ricco di acido palmitico, un acido grasso saturo a 16 atomi di carbonio",
+      "Perché è ricco di acido arachidonico, un acido grasso polinsaturo a 20 atomi di carbonio"
+     ],
+     "c": 2,
+     "s": "L'olio di palma è ricco di acido palmitico, saturo (16 C): le code diritte dei saturi interagiscono di più, per cui l'olio è più denso degli altri oli vegetali."
+    },
+    {
+     "d": "Quale rapporto tra omega-6 e omega-3 è raccomandato e che cosa comporta un eccesso di omega-6?",
+     "o": [
+      "Un rapporto di 5 a 1; l'eccesso di omega-6 aumenta le molecole pro-infiammatorie e quindi il dolore",
+      "Un rapporto di 5 a 1; l'eccesso di omega-6 trasforma gli omega-3 in acidi grassi trans nel fegato",
+      "Un rapporto di 1 a 1; l'eccesso di omega-6 abbassa troppo il colesterolo e danneggia le membrane",
+      "Un rapporto di 1 a 5; l'eccesso di omega-6 rende le membrane rigide e riduce la trasmissione nervosa"
+     ],
+     "c": 0,
+     "s": "Il rapporto raccomandato è 5 a 1: l'eccesso di omega-6 aumenta le molecole pro-infiammatorie (più dolore), che però in quantità moderata aiutano la difesa e modulano il metabolismo di omega-6 e omega-3."
+    },
+    {
+     "d": "Perché l'olio di girasole contribuisce ad abbassare il colesterolo?",
+     "o": [
+      "Perché il suo acido palmitico inibisce l'enzima che produce il colesterolo, proprio come fanno le statine",
+      "Perché il suo acido butirrico trasforma il colesterolo in sali biliari al posto del fegato",
+      "Perché il suo acido oleico fa eliminare con le feci i sali biliari, proprio come fanno le resine",
+      "Perché il suo acido linoleico lega il colesterolo, lo rende più fluido e ne favorisce l'entrata nelle cellule"
+     ],
+     "c": 3,
+     "s": "L'olio di girasole è ricco di acido linoleico (omega-6), che lega il colesterolo, lo rende più fluido e ne favorisce l'ingresso nelle cellule, abbassandone il livello nel sangue."
+    },
+    {
+     "d": "Secondo il capitolo, quale olio è il migliore per la frittura, quando gli acidi grassi si danneggiano?",
+     "o": [
+      "L'olio di palma, perché il suo acido palmitico lo rende più leggero",
+      "L'olio di girasole, perché è ricco di omega-6 resistenti al calore",
+      "L'olio di mais, perché i suoi omega-6 non producono prostaglandine",
+      "L'olio d'oliva, che però è pesante; si usa anche l'olio di arachidi"
+     ],
+     "c": 3,
+     "s": "Per la frittura, quando gli acidi grassi si danneggiano, l'olio migliore è l'olio d'oliva, che però è pesante; si usa anche l'olio di arachidi."
+    },
+    {
+     "d": "Nella similitudine con un cioccolatino ripieno, come è fatta una lipoproteina?",
+     "o": [
+      "Un doppio strato di fosfolipidi con una cavità acquosa interna, che contiene proteine e glucosio libero da trasportare",
+      "Un monostrato di fosfolipidi con le teste verso il sangue, apolipoproteine in superficie e un ripieno di trigliceridi e colesterolo",
+      "Un monostrato di trigliceridi con le teste verso il sangue, colesterolo in superficie e un ripieno di fosfolipidi",
+      "Un granulo di glicogeno ramificato, rivestito di albumina, con un ripieno di acidi grassi liberi e di sali biliari"
+     ],
+     "c": 1,
+     "s": "Il guscio è un monostrato di fosfolipidi con le teste verso il sangue, la «granella» sono le apolipoproteine e il ripieno sono trigliceridi e colesterolo. Il doppio strato con cavità acquosa descrive invece il liposoma."
+    },
+    {
+     "d": "Quanto è spessa la membrana al microscopio elettronico e che cosa rappresentano i due strati scuri?",
+     "o": [
+      "Circa 50-60 ångström (5-6 nm); i due strati scuri sono le teste polari dei due foglietti",
+      "Circa 5-6 ångström; i due strati scuri sono le proteine di membrana immerse nel doppio strato",
+      "Circa 50-60 nanometri; i due strati scuri sono le code idrofobiche dei due foglietti",
+      "Circa 50-60 micrometri; i due strati scuri sono le molecole di colesterolo tra le code"
+     ],
+     "c": 0,
+     "s": "La membrana è sottilissima, circa 50-60 ångström (5-6 nm): i due strati scuri sono le teste polari dei due foglietti, la porzione chiara intermedia le code idrofobiche."
     }
    ]
   },
