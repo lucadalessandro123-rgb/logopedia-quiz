@@ -2681,6 +2681,991 @@
      "s": "La deviazione standard è un indice assoluto, influenzato da media e unità di misura; il CV è relativo e permette il confronto. Guardando solo le DS la relazione si può persino invertire."
     }
    ]
+  },
+  {
+   "n": 4,
+   "titolo": "Quarta parte – La forma della distribuzione, il box plot e la relazione tra una variabile qualitativa e una quantitativa (capitoli 9 e 10)",
+   "domande": [
+    {
+     "d": "[Da esame] Che cosa dice un indice di asimmetria assoluto calcolato su una distribuzione?",
+     "o": [
+      "Se la distribuzione è asimmetrica e in quale direzione, cioè positiva o negativa",
+      "Quale di due campioni diversi è più asimmetrico, anche con unità di misura diverse",
+      "Quanto sono dispersi i dati attorno alla media, espresso nell'unità di misura dei dati",
+      "Quanti valori anomali cadono al di fuori dei limiti dei baffi del box plot"
+     ],
+     "c": 0,
+     "s": "L'indice assoluto indica se una distribuzione è asimmetrica e in che direzione; per stabilire quale di due campioni è più asimmetrico serve invece l'indice relativo."
+    },
+    {
+     "d": "[Da esame] A che cosa serve un indice di asimmetria relativo?",
+     "o": [
+      "A individuare i valori anomali che cadono fuori dai limiti del box plot",
+      "A misurare la tendenza centrale di due campioni con unità di misura diverse",
+      "A stabilire se una sola distribuzione è simmetrica oppure asimmetrica",
+      "A confrontare due campioni e vedere quale dei due è più asimmetrico"
+     ],
+     "c": 3,
+     "s": "Come per la variabilità, l'indice relativo serve al confronto tra due campioni: dice quale dei due è più asimmetrico, cosa che gli indici assoluti con unità diverse non permettono."
+    },
+    {
+     "d": "[Da esame] Come si ottiene, in generale, un indice di asimmetria relativo a partire dall'indice assoluto?",
+     "o": [
+      "Sottraendo dall'indice assoluto il valore della mediana della distribuzione",
+      "Dividendo l'indice assoluto per una misura di tendenza centrale, come la media",
+      "Dividendo l'indice assoluto per una misura di variabilità della distribuzione",
+      "Moltiplicando l'indice assoluto per il numero delle osservazioni del campione"
+     ],
+     "c": 2,
+     "s": "È lo stesso concetto degli indici di variabilità: l'indice assoluto viene diviso per una misura di variabilità (scarto interquartile o deviazione standard), così perde l'unità di misura e diventa confrontabile."
+    },
+    {
+     "d": "[Da esame] Per ottenere l'indice di asimmetria relativo del box plot, per quale misura si divide l'indice assoluto (Q3 − Me) − (Me − Q1)?",
+     "o": [
+      "Per lo scarto interquartile Q3 − Q1",
+      "Per il range, cioè massimo − minimo",
+      "Per la mediana della distribuzione",
+      "Per la deviazione standard s"
+     ],
+     "c": 0,
+     "s": "L'indice del box plot usa solo i quartili, quindi si relativizza dividendo per lo scarto (intervallo) interquartile Q3 − Q1; la deviazione standard si usa invece per l'indice di Pearson."
+    },
+    {
+     "d": "[Da esame] Per ottenere l'indice di Pearson relativo, per quale misura si divide la differenza tra media e moda (M − Mo)?",
+     "o": [
+      "Per la mediana del campione",
+      "Per lo scarto interquartile",
+      "Per la deviazione standard s",
+      "Per il valore della moda Mo"
+     ],
+     "c": 2,
+     "s": "L'indice di Pearson relativo è (M − Mo)/s: dice di quante deviazioni standard la media si è allontanata dalla moda. Lo scarto interquartile si usa invece per l'indice del box plot."
+    },
+    {
+     "d": "[Da esame] Quando si confrontano media, mediana e moda per scegliere quale usare, quale caratteristica si guarda?",
+     "o": [
+      "La resistenza (robustezza) di ciascun indice ai valori estremi e alle asimmetrie",
+      "Il numero di soggetti del campione, perché con molti soggetti si usa sempre la moda",
+      "La facilità di calcolo, cioè quale indice richiede meno operazioni sui dati",
+      "Il tipo di grafico disponibile, perché con il box plot si usa sempre la media"
+     ],
+     "c": 0,
+     "s": "Secondo il professore si guarda la resistenza agli estremi e alle asimmetrie: la media è sensibile, la mediana è più resistente, la moda si basa solo sulle frequenze."
+    },
+    {
+     "d": "[Da esame] Su che cosa si basa la moda, a differenza di media e mediana?",
+     "o": [
+      "Sulla distanza dei valori dalla media",
+      "Soltanto sulle frequenze dei valori",
+      "Sulla posizione dei valori ordinati",
+      "Sulla somma di tutti i valori osservati"
+     ],
+     "c": 1,
+     "s": "La moda è il valore più frequente e si basa solo sulle frequenze; la media usa la somma di tutti i valori, la mediana la loro posizione."
+    },
+    {
+     "d": "[Da esame] Qual è il principale pregio della media e qual è il suo principale difetto?",
+     "o": [
+      "Pregio: è sempre uguale alla mediana; difetto: non si può accompagnare a un indice di variabilità",
+      "Pregio: è robusta agli outlier; difetto: usa soltanto la posizione dei valori ordinati",
+      "Pregio: sfrutta tutta l'informazione dei dati; difetto: è sensibile agli outlier e alle asimmetrie",
+      "Pregio: si basa sulle frequenze; difetto: non si può calcolare sulle variabili quantitative"
+     ],
+     "c": 2,
+     "s": "La media usa tutti i valori, quindi tutta l'informazione, ma proprio per questo i valori estremi e le asimmetrie la spostano: non è robusta."
+    },
+    {
+     "d": "[Da esame] Come si comporta la mediana rispetto alla media nei confronti dei valori estremi e delle asimmetrie?",
+     "o": [
+      "Ha una resistenza minore della media agli estremi e alle asimmetrie",
+      "Ha una resistenza maggiore della media agli estremi e alle asimmetrie",
+      "Ha la stessa resistenza della media, perché usano gli stessi valori",
+      "Non dipende dai dati, perché si basa soltanto sulle frequenze dei valori"
+     ],
+     "c": 1,
+     "s": "La mediana dipende solo dalla posizione centrale dei dati ordinati, quindi un valore estremo non la sposta: è più robusta della media."
+    },
+    {
+     "d": "[Da esame] Con una distribuzione simmetrica, quale coppia di indici si usa per descrivere la variabile?",
+     "o": [
+      "Moda e campo di variazione (range)",
+      "Mediana e deviazione standard",
+      "Mediana e intervallo interquartile",
+      "Media e deviazione standard"
+     ],
+     "c": 3,
+     "s": "Con la simmetria la media è il centro corretto e usa tutta l'informazione; va sempre accompagnata dalla deviazione standard."
+    },
+    {
+     "d": "[Da esame] Con una distribuzione asimmetrica o con outlier, quale coppia di indici si usa per descrivere la variabile?",
+     "o": [
+      "Media e intervallo interquartile",
+      "Mediana e intervallo interquartile",
+      "Media e deviazione standard",
+      "Moda e coefficiente di variazione"
+     ],
+     "c": 1,
+     "s": "Asimmetrie e outlier spostano la media; la mediana è robusta e si accompagna all'intervallo (scarto) interquartile, anch'esso basato sui quartili."
+    },
+    {
+     "d": "[Da esame] Qual è la regola per interpretare correttamente il rapporto tra due numeri?",
+     "o": [
+      "Chi sta al denominatore è [rapporto] volte chi sta al numeratore",
+      "Chi sta al numeratore supera di [rapporto] unità chi sta al denominatore",
+      "Chi sta al numeratore è il [rapporto] per cento di chi sta al denominatore",
+      "Chi sta al numeratore è [rapporto] volte chi sta al denominatore"
+     ],
+     "c": 3,
+     "s": "La regola, che il professore chiede sempre, è: chi sta al numeratore è [rapporto] volte chi sta al denominatore. Invertire numeratore e denominatore è l'errore tipico."
+    },
+    {
+     "d": "[Da esame] I bambini con dislessia leggono in media 66,30 parole al minuto, i normolettori 104,03. Il rapporto 66,30 ÷ 104,03 vale 0,64. Qual è la frase corretta che lo interpreta?",
+     "o": [
+      "I bambini con dislessia leggono 0,64 parole al minuto in meno dei normolettori",
+      "I bambini con dislessia leggono lo 0,64% in meno rispetto ai normolettori",
+      "I normolettori leggono 0,64 volte la velocità dei bambini con dislessia",
+      "I bambini con dislessia leggono 0,64 volte la velocità dei normolettori"
+     ],
+     "c": 3,
+     "s": "Al numeratore ci sono i bambini con dislessia (66,30), al denominatore i normolettori (104,03): quindi i bambini con dislessia leggono 0,64 volte la velocità dei normolettori."
+    },
+    {
+     "d": "[Da esame] Il rapporto tra la velocità media di lettura dei bambini con dislessia e quella dei normolettori vale 0,64. Come si esprime questo risultato in percentuale?",
+     "o": [
+      "(1 + 0,64) × 100 = 164%: i bambini con dislessia leggono il 64% in più",
+      "(1 − 0,64) × 100 = 36%: i bambini con dislessia leggono il 36% in più",
+      "0,64 × 100 = 64%: i bambini con dislessia leggono il 64% in meno",
+      "(0,64 − 1) × 100 = −36%: i bambini con dislessia leggono il 36% in meno"
+     ],
+     "c": 3,
+     "s": "Dal rapporto si toglie 1 e si moltiplica per 100: (0,64 − 1) × 100 = −36%. Il segno negativo indica che il gruppo al numeratore legge il 36% in meno."
+    },
+    {
+     "d": "Quali sono i cinque numeri con cui il box plot riassume l'intera distribuzione?",
+     "o": [
+      "Minimo, media, mediana, massimo e intervallo interquartile",
+      "Media, mediana, moda, deviazione standard e varianza",
+      "Minimo, primo quartile, mediana, terzo quartile e massimo",
+      "Primo decile, primo quartile, media, terzo quartile e nono decile"
+     ],
+     "c": 2,
+     "s": "Il box plot (diagramma a scatola e baffi) usa minimo, Q1, mediana (Q2), Q3 e massimo: bastano questi cinque numeri anche con un campione di mille soggetti."
+    },
+    {
+     "d": "Nel box plot, da dove a dove va la scatola e quale parte dei dati contiene?",
+     "o": [
+      "Va da Q1 a Q3 e contiene il 50% centrale dei dati",
+      "Va dalla media alla mediana e contiene il 25% dei dati",
+      "Va da Q1 alla mediana e contiene il 75% dei dati",
+      "Va dal minimo al massimo e contiene il 100% dei dati"
+     ],
+     "c": 0,
+     "s": "La scatola si estende dal primo al terzo quartile: tra Q1 e Q3 cade il 50% centrale dei dati, cioè l'intervallo interquartile."
+    },
+    {
+     "d": "Che cosa rappresenta la linea tracciata all'interno della scatola del box plot?",
+     "o": [
+      "La mediana dei dati",
+      "Il primo quartile",
+      "La moda dei dati",
+      "La media aritmetica"
+     ],
+     "c": 0,
+     "s": "La linea dentro la scatola è la mediana (Q2), che nel box plot rappresenta la tendenza centrale."
+    },
+    {
+     "d": "Nel box plot, fino a dove arrivano i baffi?",
+     "o": [
+      "Fino alla media più o meno una deviazione standard",
+      "Sempre fino al minimo e al massimo, outlier compresi",
+      "Fino al primo e al terzo quartile della distribuzione",
+      "Fino ai valori più lontani che non sono anomali"
+     ],
+     "c": 3,
+     "s": "I baffi arrivano ai valori più lontani che non sono anomali; gli outlier restano fuori e sono segnati a parte."
+    },
+    {
+     "d": "Come vengono rappresentati gli outlier in un box plot?",
+     "o": [
+      "Eliminati dal grafico e non rappresentati in alcun modo",
+      "Inclusi nella scatola, che si allunga fino a contenerli",
+      "Indicati prolungando i baffi fino al valore anomalo",
+      "Segnati a parte, con un punto o con un asterisco"
+     ],
+     "c": 3,
+     "s": "Gli outlier (valori anomali) sono segnati a parte con un punto o un asterisco, mentre il baffo si ferma all'ultimo valore compreso entro il limite."
+    },
+    {
+     "d": "Il box plot della velocità di lettura di 12 bambini ha: minimo 56, Q1 = 73,5, mediana 84, Q3 = 102,5, massimo 123 parole al minuto. Quanto vale il range, che comprende tutta la variabilità dei dati?",
+     "o": [
+      "67 parole al minuto",
+      "84 parole al minuto",
+      "46,5 parole al minuto",
+      "29 parole al minuto"
+     ],
+     "c": 0,
+     "s": "Il range va dal minimo al massimo: 123 − 56 = 67 parole al minuto. Il valore 29 è invece l'intervallo interquartile (102,5 − 73,5)."
+    },
+    {
+     "d": "Se nel box plot interessa la variabilità del solo 50% centrale dei dati, quale elemento si guarda?",
+     "o": [
+      "Il numero di outlier segnati con un asterisco",
+      "La posizione della mediana rispetto alla media",
+      "La scatola, cioè l'intervallo interquartile",
+      "La distanza tra i due baffi, cioè il range"
+     ],
+     "c": 2,
+     "s": "Il range comprende tutta la variabilità; per il 50% centrale si guarda la scatola, che corrisponde all'intervallo interquartile Q3 − Q1."
+    },
+    {
+     "d": "Quali elementi del box plot si osservano per valutare la forma della distribuzione?",
+     "o": [
+      "Dove cade la media rispetto al minimo e quanto vale il massimo",
+      "Dove cade la mediana dentro la scatola e quanto sono lunghi i baffi",
+      "Quanti outlier ci sono e quanto vale la deviazione standard",
+      "Quanto è alta la scatola e quanti soggetti compongono il campione"
+     ],
+     "c": 1,
+     "s": "La forma si legge dalla posizione della mediana nella scatola e dalla lunghezza dei due baffi."
+    },
+    {
+     "d": "Come appare nel box plot una distribuzione simmetrica?",
+     "o": [
+      "Con la mediana al centro della scatola e i baffi uguali",
+      "Con la mediana vicina a Q3 e il baffo sinistro più lungo",
+      "Con la mediana vicina a Q1 e il baffo destro più lungo",
+      "Con la mediana fuori dalla scatola e un baffo solo"
+     ],
+     "c": 0,
+     "s": "Nella simmetria le due metà della scatola sono uguali (mediana al centro) e i due baffi hanno la stessa lunghezza."
+    },
+    {
+     "d": "Come appare nel box plot un'asimmetria positiva (coda a destra)?",
+     "o": [
+      "Con la mediana vicina a Q1 e il baffo sinistro più lungo",
+      "Con la mediana vicina a Q1 e il baffo destro più lungo",
+      "Con la mediana vicina a Q3 e il baffo sinistro più lungo",
+      "Con la mediana al centro della scatola e i baffi uguali"
+     ],
+     "c": 1,
+     "s": "Nell'asimmetria positiva la mediana è spostata verso Q1 e il baffo destro è più lungo: i valori alti sono più dispersi."
+    },
+    {
+     "d": "Come appare nel box plot un'asimmetria negativa (coda a sinistra)?",
+     "o": [
+      "Con la mediana vicina a Q3 e il baffo destro più lungo",
+      "Con la mediana al centro della scatola e i baffi uguali",
+      "Con la mediana vicina a Q1 e il baffo destro più lungo",
+      "Con la mediana vicina a Q3 e il baffo sinistro più lungo"
+     ],
+     "c": 3,
+     "s": "Nell'asimmetria negativa la mediana è vicina a Q3 e il baffo sinistro è più lungo: la coda va verso i valori bassi."
+    },
+    {
+     "d": "In un box plot Q1 = 73,5, mediana = 84 e Q3 = 102,5. Quindi Me − Q1 = 10,5 e Q3 − Me = 18,5. Che cosa si conclude sulla forma?",
+     "o": [
+      "La distribuzione è perfettamente simmetrica, perché la mediana sta dentro la scatola",
+      "C'è una lieve asimmetria negativa, perché la metà bassa della scatola è più lunga",
+      "Non si può dire nulla sulla forma, perché servono la media e la deviazione standard",
+      "C'è una lieve asimmetria positiva, perché la metà alta della scatola è più lunga"
+     ],
+     "c": 3,
+     "s": "La metà alta della scatola (18,5) è più lunga di quella bassa (10,5): c'è una lieve asimmetria positiva. L'evidenza sarebbe più forte con il baffo destro più lungo e il sinistro più corto."
+    },
+    {
+     "d": "Perché lo studio della forma (simmetria) della distribuzione è così importante?",
+     "o": [
+      "Perché indica se la differenza tra due gruppi è dovuta al caso",
+      "Perché guida la scelta della misura di tendenza centrale: media o mediana",
+      "Perché stabilisce se la variabile è qualitativa oppure quantitativa",
+      "Perché permette di calcolare il numero di soggetti necessario per lo studio"
+     ],
+     "c": 1,
+     "s": "La forma guida la scelta della tendenza centrale: con una distribuzione simmetrica si sceglie la media, con una asimmetrica la mediana."
+    },
+    {
+     "d": "Nel caso più semplice di box plot, dove terminano i baffi?",
+     "o": [
+      "Al decimo e al novantesimo percentile",
+      "A una deviazione standard dalla media",
+      "Al primo e al terzo quartile",
+      "Al minimo e al massimo dei dati"
+     ],
+     "c": 3,
+     "s": "L'estensione dei baffi è in parte una convenzione: nel caso più semplice terminano al minimo e al massimo."
+    },
+    {
+     "d": "Secondo il criterio spesso usato per disegnare il box plot, quanto possono essere lunghi al massimo i baffi?",
+     "o": [
+      "Tre deviazioni standard, misurate dalla media verso il basso e dalla media verso l'alto",
+      "Una volta e mezzo l'intervallo interquartile, da Q1 verso il basso e da Q3 verso l'alto",
+      "Due volte il range dei dati, misurato dal minimo verso il basso e dal massimo verso l'alto",
+      "Una volta l'intervallo interquartile, misurato dalla mediana verso il basso e verso l'alto"
+     ],
+     "c": 1,
+     "s": "Spesso i baffi possono essere lunghi al massimo 1,5 volte l'intervallo interquartile, misurato da Q1 verso il basso e da Q3 verso l'alto."
+    },
+    {
+     "d": "Con quale formula si calcola il limite inferiore oltre il quale un valore è considerato outlier?",
+     "o": [
+      "Minimo − 1,5 × IQR",
+      "Q1 − 1,5 × IQR",
+      "Mediana − 1,5 × IQR",
+      "Q3 − 1,5 × IQR"
+     ],
+     "c": 1,
+     "s": "Il limite inferiore è Q1 − 1,5 × IQR; quello superiore, simmetricamente, è Q3 + 1,5 × IQR."
+    },
+    {
+     "d": "Come si definisce un outlier nel box plot?",
+     "o": [
+      "Un valore uguale al minimo o al massimo dell'intera distribuzione",
+      "Un valore sotto il limite inferiore o sopra il limite superiore",
+      "Un valore che cade fuori dalla scatola, cioè sotto Q1 o sopra Q3",
+      "Un valore lontano più di una deviazione standard dalla media"
+     ],
+     "c": 1,
+     "s": "Un outlier è un valore anomalo al di fuori del resto dei dati: sotto Q1 − 1,5 × IQR o sopra Q3 + 1,5 × IQR. I valori fuori dalla scatola ma entro i limiti stanno nei baffi."
+    },
+    {
+     "d": "Quando nel box plot è presente un outlier, dove si ferma il baffo?",
+     "o": [
+      "Sul primo o sul terzo quartile, cioè sul bordo della scatola",
+      "Esattamente sul limite calcolato, anche se lì non c'è alcun dato",
+      "All'ultimo valore compreso entro il limite, con l'outlier a parte",
+      "Sul valore dell'outlier, che viene poi evidenziato con un colore"
+     ],
+     "c": 2,
+     "s": "Il baffo si ferma all'ultimo valore che rientra nel limite; l'outlier viene segnato a parte con un punto o un asterisco."
+    },
+    {
+     "d": "In un campione Q1 = 73,5 e Q3 = 102,5, quindi IQR = 29 e 1,5 × IQR = 43,5. Quali sono i limiti oltre i quali un valore è outlier?",
+     "o": [
+      "Limite inferiore 44,5 e limite superiore 131,5",
+      "Limite inferiore 30 e limite superiore 146",
+      "Limite inferiore 40,5 e limite superiore 127,5",
+      "Limite inferiore 56 e limite superiore 123"
+     ],
+     "c": 1,
+     "s": "Limite inferiore: 73,5 − 43,5 = 30; limite superiore: 102,5 + 43,5 = 146. I valori 56 e 123 sono il minimo e il massimo osservati."
+    },
+    {
+     "d": "Nella velocità di lettura di 12 bambini i limiti per gli outlier sono 30 e 146 e il valore più alto osservato è 123. Se si aggiungesse un bambino che legge 200 parole al minuto, che cosa succederebbe nel box plot?",
+     "o": [
+      "Il baffo resterebbe a 123 e 200 sarebbe segnato come outlier",
+      "La scatola si allargherebbe fino a contenere il valore 200",
+      "Il baffo superiore si fermerebbe a 146, il limite calcolato",
+      "Il baffo superiore si allungherebbe fino a 200 per includerlo"
+     ],
+     "c": 0,
+     "s": "200 supera il limite superiore (146), quindi è un outlier segnato a parte; il baffo si ferma all'ultimo valore compreso entro il limite, cioè 123."
+    },
+    {
+     "d": "In un campione di bambini i limiti per gli outlier della velocità di lettura sono 30 e 146 parole al minuto. Quale dei seguenti valori sarebbe un outlier?",
+     "o": [
+      "120 parole al minuto",
+      "140 parole al minuto",
+      "10 parole al minuto",
+      "40 parole al minuto"
+     ],
+     "c": 2,
+     "s": "Solo 10 cade fuori dall'intervallo 30–146 (è sotto il limite inferiore); gli altri valori sono compresi entro i limiti."
+    },
+    {
+     "d": "Perché è importante individuare un outlier?",
+     "o": [
+      "Perché obbliga a usare la media e la deviazione standard come indici",
+      "Perché indica sempre un errore e il valore va eliminato dai dati",
+      "Perché dimostra che la distribuzione è perfettamente simmetrica",
+      "Perché può segnalare un errore di misura o un valore reale eccezionale"
+     ],
+     "c": 3,
+     "s": "Un outlier può segnalare un problema nella misurazione, ma anche un valore reale ed eccezionale: non è detto che sia un errore."
+    },
+    {
+     "d": "In quale situazione sono necessari gli indici di asimmetria?",
+     "o": [
+      "Quando l'asimmetria è evidente, perché il grafico non basta mai",
+      "Quando l'asimmetria è leggera e non si riconosce subito dal grafico",
+      "Solo quando nel box plot non c'è nessun outlier da segnalare",
+      "Solo quando la variabile è qualitativa e non si può fare un grafico"
+     ],
+     "c": 1,
+     "s": "Un'asimmetria evidente si riconosce subito dal grafico; le asimmetrie più leggere hanno invece bisogno di indici."
+    },
+    {
+     "d": "Su quale idea si basa l'indice di asimmetria calcolato dal box plot?",
+     "o": [
+      "Confrontare le due metà della scatola, Q3 − Me e Me − Q1",
+      "Confrontare il numero di outlier sopra e sotto la scatola",
+      "Confrontare la lunghezza della scatola con il range totale",
+      "Confrontare la media con la moda della distribuzione"
+     ],
+     "c": 0,
+     "s": "L'indice del box plot confronta la metà destra della scatola (Q3 − Me) con la metà sinistra (Me − Q1)."
+    },
+    {
+     "d": "Qual è la formula dell'indice di asimmetria assoluto calcolato dal box plot?",
+     "o": [
+      "(Q3 − Q1) − (Me − Q1)",
+      "(Me − Q1) − (Q3 − Me)",
+      "(Q3 − Me) − (Me − Q1)",
+      "(Q3 − Me) + (Me − Q1)"
+     ],
+     "c": 2,
+     "s": "L'indice assoluto è (Q3 − Me) − (Me − Q1): metà destra meno metà sinistra della scatola, positivo nell'asimmetria positiva."
+    },
+    {
+     "d": "Qual è la formula dell'indice di asimmetria relativo calcolato dal box plot?",
+     "o": [
+      "[(Q3 − Me) − (Me − Q1)] / s",
+      "[(Q3 − Me) − (Me − Q1)] / (Q3 − Q1)",
+      "[(Q3 − Me) − (Me − Q1)] / Me",
+      "[(Q3 − Me) + (Me − Q1)] / (Q3 − Q1)"
+     ],
+     "c": 1,
+     "s": "L'indice relativo è l'indice assoluto diviso per l'intervallo interquartile Q3 − Q1."
+    },
+    {
+     "d": "Che cosa significa un indice di asimmetria (del box plot o di Pearson) uguale a 0?",
+     "o": [
+      "Simmetria",
+      "Presenza di outlier",
+      "Asimmetria negativa",
+      "Asimmetria positiva"
+     ],
+     "c": 0,
+     "s": "Indice maggiore di 0: asimmetria positiva; uguale a 0: simmetria; minore di 0: asimmetria negativa."
+    },
+    {
+     "d": "Entro quali valori è compreso l'indice di asimmetria relativo del box plot e che unità di misura ha?",
+     "o": [
+      "Può assumere qualsiasi valore e ha l'unità dei dati",
+      "È compreso tra 0 e 1 e ha l'unità di misura dei dati",
+      "È compreso tra −1 e +1 e non ha unità di misura",
+      "È compreso tra 0 e 100 e si esprime in percentuale"
+     ],
+     "c": 2,
+     "s": "Dividendo per l'intervallo interquartile l'indice relativo resta sempre tra −1 e +1 e perde l'unità di misura."
+    },
+    {
+     "d": "Perché l'indice di asimmetria relativo del box plot è robusto agli outlier?",
+     "o": [
+      "Perché usa il minimo e il massimo",
+      "Perché usa la deviazione standard",
+      "Perché usa soltanto i quartili",
+      "Perché usa la media e la moda"
+     ],
+     "c": 2,
+     "s": "L'indice usa solo Q1, mediana e Q3, che non vengono spostati dai valori estremi: per questo è robusto agli outlier."
+    },
+    {
+     "d": "Per gli errori in un dettato si ha Q1 = 2, mediana = 3 e Q3 = 5. Quanto valgono l'indice di asimmetria assoluto e quello relativo del box plot?",
+     "o": [
+      "Assoluto 1, relativo 1/3 = 0,33",
+      "Assoluto 2, relativo 2/3 = 0,67",
+      "Assoluto 1, relativo 1/5 = 0,20",
+      "Assoluto 3, relativo 3/5 = 0,60"
+     ],
+     "c": 0,
+     "s": "Assoluto: (5 − 3) − (3 − 2) = 2 − 1 = 1. Relativo: 1 diviso per Q3 − Q1 = 3, cioè 0,33: asimmetria positiva."
+    },
+    {
+     "d": "La velocità di lettura ha indice di asimmetria assoluto 8 e relativo 0,28; gli errori nel dettato hanno indice assoluto 1 e relativo 0,33. Quale distribuzione è più asimmetrica?",
+     "o": [
+      "Gli errori nel dettato, perché il suo indice relativo (0,33) è maggiore",
+      "Sono ugualmente asimmetriche, perché entrambi gli indici sono positivi",
+      "Non si può dire, perché le due variabili hanno unità di misura diverse",
+      "La velocità di lettura, perché il suo indice assoluto (8) è maggiore"
+     ],
+     "c": 0,
+     "s": "Gli indici assoluti (8 e 1) non sono confrontabili perché le unità sono diverse; gli indici relativi sì: il dettato (0,33) è un po' più asimmetrico della velocità di lettura (0,28)."
+    },
+    {
+     "d": "Di una distribuzione si conoscono soltanto la media (30) e la moda (28). Che cosa si può dire sulla sua forma?",
+     "o": [
+      "Ha un'asimmetria negativa, perché la media supera la moda",
+      "Non si può dire nulla, perché serve conoscere anche la mediana",
+      "È simmetrica, perché media e moda sono molto vicine",
+      "Ha un'asimmetria positiva, perché la moda è minore della media"
+     ],
+     "c": 3,
+     "s": "Nell'asimmetria positiva Mo < M, in quella negativa M < Mo. Con moda 28 e media 30, Mo < M: asimmetria positiva."
+    },
+    {
+     "d": "Su quale differenza si basa l'indice di asimmetria di Pearson?",
+     "o": [
+      "Tra massimo e minimo",
+      "Tra mediana e moda",
+      "Tra terzo e primo quartile",
+      "Tra media e moda"
+     ],
+     "c": 3,
+     "s": "L'indice di Pearson si basa sulla differenza M − Mo; la differenza tra i quartili è invece usata dall'indice del box plot."
+    },
+    {
+     "d": "Nell'indice di Pearson, a che cosa basta la sola differenza M − Mo (indice assoluto)?",
+     "o": [
+      "A misurare la variabilità attorno alla media",
+      "A individuare gli outlier della distribuzione",
+      "A vedere se la distribuzione è asimmetrica",
+      "A stabilire quale di due campioni è più simmetrico"
+     ],
+     "c": 2,
+     "s": "Per vedere se la distribuzione è asimmetrica basta il numeratore M − Mo; per confrontare due campioni bisogna relativizzarlo dividendo per s."
+    },
+    {
+     "d": "Che cosa indica il valore dell'indice di Pearson relativo, (M − Mo)/s?",
+     "o": [
+      "Di quante unità di misura la media supera la mediana del campione",
+      "Di quanti quartili la mediana si è allontanata dalla moda",
+      "Di quante deviazioni standard la media si è allontanata dalla moda",
+      "Di quanti soggetti la classe modale supera le altre classi"
+     ],
+     "c": 2,
+     "s": "Dividendo M − Mo per la deviazione standard si ottiene di quante deviazioni standard la media si è allontanata dalla moda."
+    },
+    {
+     "d": "Negli errori al dettato di 45 bambini si ha media M = 3,56, moda Mo = 3 e deviazione standard s = 2,02. Quanto vale l'indice di Pearson e che cosa indica?",
+     "o": [
+      "1,13: asimmetria positiva marcata",
+      "0,28: asimmetria positiva moderata",
+      "−0,28: asimmetria negativa moderata",
+      "0,56: asimmetria positiva marcata"
+     ],
+     "c": 1,
+     "s": "(3,56 − 3)/2,02 = 0,56/2,02 = 0,28: valore positivo, quindi asimmetria positiva moderata."
+    },
+    {
+     "d": "Se l'indice di Pearson di una distribuzione è minore di 0, quale relazione c'è tra media e moda?",
+     "o": [
+      "M > Mo, quindi asimmetria positiva",
+      "M = Mo, quindi la distribuzione è simmetrica",
+      "M < Mo, quindi asimmetria negativa",
+      "M < Mo, quindi asimmetria positiva"
+     ],
+     "c": 2,
+     "s": "Un indice negativo significa M − Mo < 0, cioè M < Mo: asimmetria negativa."
+    },
+    {
+     "d": "Quale regola del Capitolo 8 vale solo per le distribuzioni simmetriche e contribuisce alla scelta della coppia di indici?",
+     "o": [
+      "La regola del rapporto (numeratore e denominatore)",
+      "La regola dei cinque numeri del box plot",
+      "La regola della deviazione standard (±3 DS)",
+      "La regola dell'outlier (1,5 volte l'IQR)"
+     ],
+     "c": 2,
+     "s": "La regola della deviazione standard (±3 DS) vale solo per distribuzioni simmetriche: insieme alla scarsa robustezza della media porta alla regola finale sulla coppia di indici."
+    },
+    {
+     "d": "Quali sono i pregi della coppia media e deviazione standard?",
+     "o": [
+      "Si basa solo sulle frequenze e si può usare con variabili qualitative",
+      "Usa tutta l'informazione ed è la base dell'inferenza (errore standard)",
+      "Usa solo la posizione dei valori e non risente dei valori estremi",
+      "È robusta agli outlier e alle asimmetrie perché usa solo i quartili"
+     ],
+     "c": 1,
+     "s": "Media e deviazione standard usano tutti i valori e sono la base dell'inferenza (errore standard); il loro difetto è la sensibilità a valori estremi e asimmetrie."
+    },
+    {
+     "d": "Qual è il difetto della coppia mediana e intervallo interquartile?",
+     "o": [
+      "Si può usare solo con distribuzioni simmetriche",
+      "Usa soltanto la posizione dei valori ordinati",
+      "È sensibile ai valori estremi e alle asimmetrie",
+      "Si basa soltanto sulle frequenze delle modalità"
+     ],
+     "c": 1,
+     "s": "Mediana e IQR sono robusti a outlier e asimmetrie, ma usano solo la posizione dei valori, non tutta l'informazione dei dati."
+    },
+    {
+     "d": "Per confrontare la variabilità di due campioni, quale indice relativo accompagna ciascuna coppia di indici?",
+     "o": [
+      "Media e DS: IQR percentuale; mediana e IQR: coefficiente di variazione",
+      "Media e DS: varianza; mediana e IQR: range del campione",
+      "Media e DS: indice di Pearson; mediana e IQR: indice del box plot",
+      "Media e DS: coefficiente di variazione; mediana e IQR: IQR percentuale"
+     ],
+     "c": 3,
+     "s": "Con media e deviazione standard il confronto si fa con il coefficiente di variazione; con mediana e intervallo interquartile con l'IQR percentuale."
+    },
+    {
+     "d": "Quando si dice che due variabili sono in relazione?",
+     "o": [
+      "Quando le due variabili hanno la stessa media e la stessa deviazione standard",
+      "Quando entrambe sono misurate sulla stessa scala e con la stessa unità",
+      "Quando conoscere X su un individuo dà informazioni sul valore probabile di Y",
+      "Quando una delle due è qualitativa e l'altra è sempre quantitativa"
+     ],
+     "c": 2,
+     "s": "Due variabili sono in relazione quando conoscere il valore di X su un individuo fornisce informazioni sul valore probabile di Y sullo stesso individuo."
+    },
+    {
+     "d": "Se, al variare dei valori di una variabile, i valori dell'altra restano costanti, che cosa si conclude?",
+     "o": [
+      "Le due variabili non sono in relazione tra loro",
+      "Le due variabili hanno una relazione significativa",
+      "Le due variabili sono in relazione di interdipendenza",
+      "Le due variabili sono in relazione di dipendenza"
+     ],
+     "c": 0,
+     "s": "C'è relazione quando al variare di una variabile i valori dell'altra cambiano; se restano costanti, le variabili non sono in relazione."
+    },
+    {
+     "d": "Il confondente ha una relazione con la variabile risposta, anche se non causale. Come si chiama, dal punto di vista statistico, questa relazione?",
+     "o": [
+      "Significatività",
+      "Associazione",
+      "Dipendenza",
+      "Regressione"
+     ],
+     "c": 1,
+     "s": "Anche il confondente è legato alla risposta: dal punto di vista statistico questa relazione si chiama associazione, pur non essendo causale."
+    },
+    {
+     "d": "Che cosa si intende per relazione di interdipendenza tra due variabili X e Y?",
+     "o": [
+      "X e Y sono entrambe qualitative e si studiano con una tabella",
+      "X e Y non si influenzano e i valori dell'una restano costanti",
+      "X influenza Y ma Y non influenza X, perché una variabile spiega l'altra",
+      "X e Y si influenzano a vicenda e nessuna delle due dipende dall'altra"
+     ],
+     "c": 3,
+     "s": "Nell'interdipendenza X influenza Y e Y influenza X: le due variabili vanno insieme e nessuna «dipende» dall'altra."
+    },
+    {
+     "d": "Che cosa si intende per relazione di dipendenza tra due variabili X e Y?",
+     "o": [
+      "X e Y si influenzano in modo reciproco, senza causalità",
+      "X e Y hanno la stessa distribuzione nei diversi gruppi",
+      "X e Y si influenzano a vicenda e vanno sempre insieme",
+      "X influenza Y ma non viceversa, in una relazione causale"
+     ],
+     "c": 3,
+     "s": "Nella dipendenza X influenza Y ma non viceversa: una variabile spiega l'altra ed è una relazione di tipo causale."
+    },
+    {
+     "d": "Con quale strumento si studia ciascuno dei due tipi di relazione?",
+     "o": [
+      "Interdipendenza con la regressione; dipendenza con la correlazione",
+      "Interdipendenza con la correlazione; dipendenza con la regressione",
+      "Interdipendenza con il box plot; dipendenza con la tabella di contingenza",
+      "Interdipendenza con l'odds ratio; dipendenza con il test statistico"
+     ],
+     "c": 1,
+     "s": "La relazione di interdipendenza si studia con la correlazione, quella di dipendenza (causale) con la regressione."
+    },
+    {
+     "d": "Il numero di parole che un bambino capisce e il numero di parole che dice: se aumenta l'uno aumenta anche l'altro, e viceversa. Di che tipo di relazione si tratta?",
+     "o": [
+      "Assenza di relazione",
+      "Relazione di interdipendenza",
+      "Relazione dovuta al caso",
+      "Relazione di dipendenza"
+     ],
+     "c": 1,
+     "s": "Le due variabili si influenzano a vicenda e nessuna dipende dall'altra: è una relazione di interdipendenza, studiata con la correlazione."
+    },
+    {
+     "d": "Statura e peso: il peso aumenta con la statura, ma non il contrario. Di che tipo di relazione si tratta?",
+     "o": [
+      "Relazione di dipendenza",
+      "Relazione di interdipendenza",
+      "Relazione dovuta al caso",
+      "Assenza di relazione"
+     ],
+     "c": 0,
+     "s": "La statura influenza il peso ma non viceversa: è una relazione di dipendenza, studiata con la regressione."
+    },
+    {
+     "d": "Come si chiama la relazione tra due variabili qualitative?",
+     "o": [
+      "Covarianza",
+      "Associazione",
+      "Regressione",
+      "Correlazione"
+     ],
+     "c": 1,
+     "s": "La relazione tra due variabili qualitative si chiama associazione; quella tra due quantitative si chiama correlazione."
+    },
+    {
+     "d": "Come si chiama la relazione tra due variabili quantitative?",
+     "o": [
+      "Correlazione",
+      "Associazione",
+      "Dipendenza",
+      "Odds ratio"
+     ],
+     "c": 0,
+     "s": "La relazione tra due variabili quantitative si chiama correlazione; tra due qualitative si chiama associazione."
+    },
+    {
+     "d": "Per studiare la relazione tra una variabile qualitativa e una quantitativa, quale grafico e quali misure si usano?",
+     "o": [
+      "Box plot affiancati; indici per gruppo, differenza, rapporto, differenza %",
+      "Istogramma; media, deviazione standard e coefficiente di variazione per gruppo",
+      "Barre appaiate; tabella di contingenza, percentuali condizionate e odds ratio",
+      "Scatterplot; covarianza e coefficienti di correlazione di Pearson e Spearman"
+     ],
+     "c": 0,
+     "s": "Per una qualitativa e una quantitativa si usano i box plot affiancati e gli indici gruppo per gruppo, con differenza, rapporto e differenza percentuale."
+    },
+    {
+     "d": "Per studiare la relazione tra due variabili qualitative, quale grafico e quali misure si usano?",
+     "o": [
+      "Scatterplot; coefficiente di Spearman e retta di regressione tra le variabili",
+      "Barre appaiate; tabella di contingenza, percentuali condizionate, odds ratio",
+      "Box plot affiancati; indici di posizione e di dispersione gruppo per gruppo",
+      "Scatterplot; covarianza e coefficiente di correlazione lineare di Pearson"
+     ],
+     "c": 1,
+     "s": "Per due qualitative (Capitolo 11) si usano il diagramma a barre appaiate, la tabella di contingenza, le percentuali condizionate e l'odds ratio."
+    },
+    {
+     "d": "Per studiare la relazione tra due variabili quantitative, quale grafico e quali misure si usano?",
+     "o": [
+      "Scatterplot; covarianza, coefficienti di Pearson e Spearman",
+      "Barre appaiate; tabella di contingenza e odds ratio",
+      "Box plot affiancati; differenza e rapporto tra medie",
+      "Diagramma a torta; percentuali condizionate per riga"
+     ],
+     "c": 0,
+     "s": "Per due quantitative (Capitolo 12) si usano lo scatterplot, la covarianza e i coefficienti di correlazione di Pearson e di Spearman."
+    },
+    {
+     "d": "Nello studio di una variabile qualitativa e una quantitativa, quale ruolo ha la variabile qualitativa?",
+     "o": [
+      "Viene trasformata in numeri per calcolare la correlazione con la quantitativa",
+      "Divide i soggetti in gruppi, in ciascuno dei quali si studia la quantitativa",
+      "Serve solo a scegliere l'unità di misura della variabile quantitativa",
+      "Viene ignorata, perché si descrive soltanto la variabile quantitativa"
+     ],
+     "c": 1,
+     "s": "La variabile qualitativa divide i soggetti in gruppi; per ogni gruppo si guarda come si distribuisce la variabile quantitativa."
+    },
+    {
+     "d": "Nel confronto di una variabile quantitativa tra i gruppi formati da una qualitativa, quando si conclude che le due variabili sono associate?",
+     "o": [
+      "Quando le distribuzioni nei gruppi sono uguali",
+      "Quando entrambe le distribuzioni sono simmetriche",
+      "Quando le distribuzioni nei gruppi sono diverse",
+      "Quando i gruppi hanno lo stesso numero di soggetti"
+     ],
+     "c": 2,
+     "s": "Se le distribuzioni della variabile quantitativa nei gruppi sono diverse, le due variabili sono associate."
+    },
+    {
+     "d": "Si vuole confrontare l'altezza tra maschi e femmine. Quale variabile è qualitativa e quale quantitativa?",
+     "o": [
+      "Sono entrambe variabili qualitative",
+      "Il sesso è qualitativo, l'altezza è quantitativa",
+      "Il sesso è quantitativo, l'altezza è qualitativa",
+      "Sono entrambe variabili quantitative"
+     ],
+     "c": 1,
+     "s": "Il sesso divide i soggetti in gruppi (qualitativa), l'altezza è una misura (quantitativa): è lo stesso schema del confronto tra dislessici e normolettori."
+    },
+    {
+     "d": "Come si costruiscono i box plot affiancati per confrontare due gruppi?",
+     "o": [
+      "Un box plot per gruppo, disegnati sullo stesso asse",
+      "Un box plot per gruppo, ciascuno con un asse e una scala diversi",
+      "Un unico box plot con i dati di entrambi i gruppi messi insieme",
+      "Un box plot per la media e uno per la mediana dei due gruppi"
+     ],
+     "c": 0,
+     "s": "Si disegna un box plot per ciascun gruppo, sullo stesso asse, così le due distribuzioni si vedono insieme e la relazione è subito visibile."
+    },
+    {
+     "d": "In quale ordine si leggono due box plot affiancati?",
+     "o": [
+      "Prima si legge ogni box plot da solo, poi si confrontano i cinque numeri",
+      "Prima si confrontano i baffi, poi si calcola l'indice di Pearson",
+      "Prima si cercano gli outlier, poi si calcola la differenza tra i massimi",
+      "Si confrontano solo le medie, senza leggere i singoli box plot"
+     ],
+     "c": 0,
+     "s": "Prima si legge ciascun box plot da solo (tendenza centrale, variabilità, forma), poi si confrontano i cinque numeri di un box plot con quelli dell'altro."
+    },
+    {
+     "d": "Nei box plot affiancati della velocità di lettura, i bambini con dislessia hanno mediana circa 68 e i normolettori circa 103; le due scatole sono quasi separate. Che cosa si conclude?",
+     "o": [
+      "C'è una differenza solo di variabilità, perché le mediane sono simili",
+      "Le distribuzioni sono uguali, quindi non c'è relazione tra dislessia e velocità",
+      "C'è una differenza di posizione: i normolettori hanno velocità mediane più alte",
+      "La relazione è sicuramente causale, perché le scatole sono separate"
+     ],
+     "c": 2,
+     "s": "Le scatole quasi separate indicano che la distribuzione dei normolettori è spostata verso valori più alti: c'è una differenza di posizione, quindi una relazione."
+    },
+    {
+     "d": "Nel confronto tra due gruppi, che cosa si conclude se i gruppi hanno la stessa tendenza centrale?",
+     "o": [
+      "Che non c'è relazione tra la variabile qualitativa e la quantitativa",
+      "Che la relazione è significativa e non è dovuta all'effetto del caso",
+      "Che la relazione tra le due variabili è sicuramente di tipo causale",
+      "Che c'è una relazione di dipendenza tra le due variabili studiate"
+     ],
+     "c": 0,
+     "s": "Se i due gruppi avessero la stessa velocità (stessa tendenza centrale), non ci sarebbe relazione; poiché la differenza c'è, c'è anche una relazione."
+    },
+    {
+     "d": "Quali indici si calcolano per ogni gruppo quando si confronta una variabile quantitativa tra i gruppi?",
+     "o": [
+      "Odds ratio, percentuali condizionate e tabella di contingenza",
+      "Covarianza, coefficiente di Pearson e coefficiente di Spearman",
+      "Media, mediana, primo e terzo quartile e differenza interquartile",
+      "Moda, frequenze assolute, frequenze relative e percentuali"
+     ],
+     "c": 2,
+     "s": "La stessa informazione dei box plot si ottiene con i numeri: per ogni gruppo media, mediana, Q1, Q3 e differenza interquartile."
+    },
+    {
+     "d": "Nei bambini con dislessia la velocità di lettura ha media 66,30 e mediana 68,50 parole al minuto. Che cosa indica il fatto che la media sia sotto la mediana?",
+     "o": [
+      "Il campione è troppo piccolo per calcolare la mediana",
+      "La distribuzione è simmetrica, perché la differenza è piccola",
+      "Pochi bambini molto lenti abbassano la media: asimmetria negativa",
+      "Pochi bambini molto veloci alzano la media: asimmetria positiva"
+     ],
+     "c": 2,
+     "s": "Pochi bambini molto lenti «tirano giù» la media: la distribuzione è asimmetrica negativa, come conferma la regola M < Me nell'asimmetria negativa."
+    },
+    {
+     "d": "Velocità di lettura: nei bambini con dislessia Q1 = 59 e Q3 = 73; nei normolettori Q1 = 96,75 e Q3 = 112. Quanto vale la differenza interquartile nei due gruppi?",
+     "o": [
+      "Dislessia 15,25; normolettori 14,00",
+      "Dislessia 37,75; normolettori 39,00",
+      "Dislessia 14,00; normolettori 15,25",
+      "Dislessia 7,00; normolettori 7,63"
+     ],
+     "c": 2,
+     "s": "Dislessia: 73 − 59 = 14,00; normolettori: 112 − 96,75 = 15,25. La variabilità del 50% centrale è simile nei due gruppi."
+    },
+    {
+     "d": "Due gruppi hanno distribuzioni quasi sovrapposte, con mediana 104 in un gruppo e 100 nell'altro. Che cosa si può concludere?",
+     "o": [
+      "Non c'è mai relazione quando le mediane differiscono di poche unità",
+      "Non è detto che ci sia una relazione: la differenza può essere dovuta al caso",
+      "C'è sicuramente una relazione significativa, perché le mediane sono diverse",
+      "C'è sicuramente una relazione causale tra le due variabili studiate"
+     ],
+     "c": 1,
+     "s": "Due campioni possono avere quasi la stessa distribuzione e una leggera differenza tra le mediane dovuta solo al caso: serve verificare se la differenza è significativa."
+    },
+    {
+     "d": "Quando una relazione tra due variabili si dice significativa?",
+     "o": [
+      "Quando le due scatole sono separate",
+      "Quando una variabile causa l'altra",
+      "Quando è depurata dall'effetto del caso",
+      "Quando la differenza tra i gruppi è molto grande"
+     ],
+     "c": 2,
+     "s": "Una relazione è significativa quando è depurata dall'effetto del caso, cioè la differenza non è dovuta solo alla variabilità del campionamento."
+    },
+    {
+     "d": "Quale strumento permette di stabilire se la differenza tra le mediane (o tra le medie) di due gruppi è significativa?",
+     "o": [
+      "Il box plot affiancato",
+      "L'indice di Pearson",
+      "La differenza percentuale",
+      "Il test statistico"
+     ],
+     "c": 3,
+     "s": "Per essere sicuri che una differenza sia significativa bisogna usare il test statistico (Capitolo 20); grafici e indici danno solo la lettura descrittiva."
+    },
+    {
+     "d": "Quali sono, in ordine, i tre gradi di lettura di una relazione tra due variabili?",
+     "o": [
+      "Inferenziale, descrittiva, causale",
+      "Descrittiva, causale, inferenziale",
+      "Causale, descrittiva, inferenziale",
+      "Descrittiva, inferenziale, causale"
+     ],
+     "c": 3,
+     "s": "Prima si descrivono e confrontano le distribuzioni, poi si verifica se le differenze sono significative, infine si stabilisce se la relazione è causale."
+    },
+    {
+     "d": "In che cosa consiste la lettura inferenziale di una relazione?",
+     "o": [
+      "Nello stabilire se la differenza è causale o una semplice associazione",
+      "Nel descrivere le distribuzioni con grafici e indici per gruppo",
+      "Nel calcolare differenza, rapporto e differenza percentuale tra le medie",
+      "Nel verificare se le differenze sono significative, cioè non dovute al caso"
+     ],
+     "c": 3,
+     "s": "La lettura inferenziale verifica se le differenze osservate sono significative, cioè non dovute al caso."
+    },
+    {
+     "d": "In che cosa consiste la lettura causale di una relazione?",
+     "o": [
+      "Nel calcolare il rapporto tra le medie dei due gruppi",
+      "Nello stabilire se la differenza è causale o una semplice associazione",
+      "Nel verificare se la differenza tra i gruppi è dovuta al caso",
+      "Nel confrontare le distribuzioni con box plot affiancati"
+     ],
+     "c": 1,
+     "s": "Il terzo grado di lettura stabilisce se la differenza è di tipo causale oppure una semplice associazione."
+    },
+    {
+     "d": "Quando si commentano i risultati del confronto tra due gruppi, perché non basta dire che un valore è maggiore dell'altro?",
+     "o": [
+      "Perché bisogna sempre verificare prima la presenza di outlier",
+      "Perché bisogna sempre usare la moda al posto della media",
+      "Perché bisogna sempre calcolare l'indice di asimmetria",
+      "Perché bisogna quantificare la differenza con il linguaggio matematico"
+     ],
+     "c": 3,
+     "s": "Non basta dire che un valore è maggiore: la differenza va quantificata con differenza, rapporto o differenza percentuale."
+    },
+    {
+     "d": "I bambini con dislessia leggono in media 66,30 parole al minuto, i normolettori 104,03. Come si legge la differenza 66,30 − 104,03 = −37,7?",
+     "o": [
+      "I bambini con dislessia leggono in media 37,7 parole al minuto in meno",
+      "I normolettori leggono in media 37,7 parole al minuto in meno",
+      "I bambini con dislessia leggono il 37,7% in meno dei normolettori",
+      "I bambini con dislessia leggono 37,7 volte meno dei normolettori"
+     ],
+     "c": 0,
+     "s": "La differenza si esprime nell'unità di misura dei dati: i bambini con dislessia leggono in media 37,7 parole al minuto in meno."
+    },
+    {
+     "d": "Con medie di 66,30 (dislessia) e 104,03 (normolettori) parole al minuto e differenza −37,73, come si calcola la differenza percentuale nel modo standard?",
+     "o": [
+      "−37,73 ÷ 66,30 × 100 ≈ −57%",
+      "104,03 ÷ 66,30 × 100 ≈ 157%",
+      "−37,73 ÷ 104,03 × 100 ≈ −36%",
+      "66,30 ÷ 104,03 × 100 ≈ 64%"
+     ],
+     "c": 2,
+     "s": "La differenza si divide per il valore di riferimento (i normolettori, 104,03) e si moltiplica per 100: circa −36%, cioè il 36% in meno."
+    },
+    {
+     "d": "Il rapporto tra la velocità di lettura di un gruppo e quella di un altro vale 2. Quanto vale la differenza percentuale e che cosa significa?",
+     "o": [
+      "+100%: il primo gruppo legge il doppio del secondo",
+      "+200%: il primo gruppo legge il triplo del secondo",
+      "+50%: il primo gruppo legge la metà in più del secondo",
+      "+2%: il primo gruppo legge poco più del secondo"
+     ],
+     "c": 0,
+     "s": "(2 − 1) × 100 = +100%: la velocità del primo gruppo è il 100% più alta, cioè il doppio. Rapporto e differenza percentuale dicono la stessa cosa."
+    },
+    {
+     "d": "Il confronto mostra che diagnosi di dislessia e velocità di lettura vanno insieme. Che cosa misurano, da soli, questi numeri?",
+     "o": [
+      "Un'associazione: le variabili vanno insieme, ma i numeri non dicono perché",
+      "Una relazione sicuramente causale tra dislessia e lentezza nella lettura",
+      "Una differenza dovuta solo al caso, perché i gruppi hanno numerosità diverse",
+      "Una relazione di interdipendenza, studiata con la correlazione di Pearson"
+     ],
+     "c": 0,
+     "s": "Anche qui si misura un'associazione: diagnosi e velocità di lettura vanno insieme, ma i numeri da soli non dicono perché."
+    }
+   ]
   }
  ]
 }
