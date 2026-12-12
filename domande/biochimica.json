@@ -7894,6 +7894,1002 @@
    ]
   },
   {
+   "n": 9,
+   "titolo": "Il ciclo di Krebs e la fosforilazione ossidativa",
+   "domande": [
+    {
+     "d": "Perché la forma ridotta del NAD si scrive «NADH + H+» e non semplicemente «NADH2»?",
+     "o": [
+      "Perché il NAD+ cede un protone alla gliceraldeide-3-fosfato nel momento in cui si riduce a NADH",
+      "Perché il NAD+ riceve un solo elettrone, mentre il secondo passa direttamente al FAD",
+      "Perché il NAD+ riceve entrambi gli idrogeni, ma uno dei due resta legato al fosfato",
+      "Perché il NAD+ riceve uno ione idruro, mentre l'altro protone sottratto resta in soluzione"
+     ],
+     "c": 3,
+     "s": "Dei due idrogeni sottratti al substrato, uno entra nel NAD+ come ione idruro (H–, idrogeno più elettrone) e l'altro resta in soluzione come protone; il FAD invece riceve entrambi gli idrogeni e diventa FADH2."
+    },
+    {
+     "d": "Nella glicolisi, perché il fruttosio-1,6-bisfosfato porta due gruppi fosfato?",
+     "o": [
+      "Perché in questa forma può cedere direttamente due fosfati all'ADP, producendo due ATP",
+      "Perché in questa forma attraversa la membrana interna del mitocondrio e raggiunge la matrice",
+      "Perché in questa forma viene riconosciuto dall'esochinasi del fegato e del pancreas, che lo trasforma in glucosio-6-fosfato",
+      "Perché in questa forma si scinde più facilmente in due triosi, gliceraldeide-3-fosfato e diidrossiacetone fosfato"
+     ],
+     "c": 3,
+     "s": "I due fosfati facilitano la scissione del fruttosio-1,6-bisfosfato nei due triosi; il diidrossiacetone fosfato è anche un punto di incrocio del metabolismo, perché serve ad altre vie."
+    },
+    {
+     "d": "Perché nel cuore l'enzima tandem, che produce fruttosio-2,6-bisfosfato, è attivato dall'adrenalina?",
+     "o": [
+      "Perché in condizioni di iperglicemia il cuore deve immagazzinare il glucosio in eccesso",
+      "Perché in condizioni di stress il cuore si contrae di più e ha bisogno di più energia",
+      "Perché in condizioni di anossia il cuore deve produrre lattato per riossidare il NADH",
+      "Perché in condizioni di digiuno il cuore deve risparmiare glucosio per il sistema nervoso"
+     ],
+     "c": 1,
+     "s": "Sotto stress l'adrenalina attiva l'enzima tandem nel cuore, che si contrae di più e richiede più energia; nel fegato invece l'enzima tandem è attivato dall'insulina, in iperglicemia."
+    },
+    {
+     "d": "Quale caratteristica distingue la membrana interna del mitocondrio da quella esterna?",
+     "o": [
+      "La membrana interna è priva di pieghe: le creste, infatti, sono formate soltanto dalla membrana esterna del mitocondrio",
+      "La membrana interna è molto permeabile: l'ossalacetato, ad esempio, la attraversa liberamente insieme a molte altre molecole",
+      "La membrana interna è molto selettiva: l'ossalacetato, ad esempio, attraversa la membrana esterna ma non quella interna",
+      "La membrana interna racchiude lo spazio intermembrana, mentre la matrice è racchiusa direttamente dalla membrana esterna"
+     ],
+     "c": 2,
+     "s": "La membrana esterna è molto permeabile, mentre quella interna, ripiegata nelle creste, è molto selettiva; la matrice è lo spazio racchiuso dalla membrana interna."
+    },
+    {
+     "d": "Perché una cellula che usa molto ossigeno ha un mitocondrio con molte creste?",
+     "o": [
+      "Perché nelle creste si forma l'acido lattico: più membrana interna significa più NADH riossidato in assenza di ossigeno",
+      "Perché nelle creste si trovano i complessi della fosforilazione ossidativa: più membrana interna significa più energia",
+      "Perché nelle creste si accumulano i trigliceridi: più membrana interna significa più acidi grassi disponibili per la cellula",
+      "Perché nelle creste avviene il ciclo di Krebs: più membrana esterna significa più acetil-CoA ossidato nella matrice"
+     ],
+     "c": 1,
+     "s": "La fosforilazione ossidativa avviene nelle creste della membrana interna, dove si trovano i complessi della catena respiratoria; più creste vuol dire più complessi e quindi più energia."
+    },
+    {
+     "d": "[Da esame] Da quante reazioni è composto il ciclo di Krebs?",
+     "o": [
+      "Otto",
+      "Sei",
+      "Quattro",
+      "Dieci"
+     ],
+     "c": 0,
+     "s": "Secondo la definizione da sapere, il ciclo di Krebs è composto da otto reazioni, avviene nella matrice mitocondriale ed è una via anfibolica."
+    },
+    {
+     "d": "[Da esame] In quale compartimento della cellula avviene il ciclo di Krebs?",
+     "o": [
+      "Nel citoplasma, dove avviene anche la glicolisi",
+      "Nello spazio intermembrana del mitocondrio",
+      "Nella matrice mitocondriale",
+      "Nella membrana esterna del mitocondrio"
+     ],
+     "c": 2,
+     "s": "Il ciclo di Krebs avviene nella matrice mitocondriale, lo stesso compartimento in cui si forma l'acetil-CoA dalla piruvato deidrogenasi e dalla beta-ossidazione."
+    },
+    {
+     "d": "[Da esame] Perché il ciclo di Krebs è definito una via anfibolica?",
+     "o": [
+      "Perché funziona sia in presenza sia in assenza di ossigeno, producendo acetil-CoA nel primo caso e acido lattico nel secondo, esattamente come accade alla glicolisi",
+      "Perché utilizza sia NAD sia FAD come cofattori, riducendoli entrambi nella stessa reazione catalizzata dall'isocitrato deidrogenasi",
+      "Perché avviene sia nel citoplasma sia nella matrice mitocondriale, a seconda della disponibilità di ossalacetato nella cellula",
+      "Perché è contemporaneamente catabolico, in quanto prosegue l'ossidazione, e anabolico, perché i suoi intermedi servono per sintetizzare altre molecole"
+     ],
+     "c": 3,
+     "s": "Una via anfibolica è insieme catabolica, perché prosegue l'ossidazione delle molecole, e anabolica, perché i suoi intermedi possono essere prelevati per le biosintesi."
+    },
+    {
+     "d": "[Da esame] Con quale molecola, per convenzione, il ciclo di Krebs (o ciclo dell'acido citrico) inizia e finisce?",
+     "o": [
+      "Con il succinato",
+      "Con il citrato",
+      "Con l'acetil-CoA",
+      "Con l'ossalacetato"
+     ],
+     "c": 3,
+     "s": "Il ciclo inizia e finisce sempre nello stesso punto, per convenzione l'ossalacetato; l'acetil-CoA invece non è un intermedio, ma entra dall'esterno."
+    },
+    {
+     "d": "Dopo un pasto molto abbondante, come il pranzo di Natale, quale aspetto del ciclo di Krebs prevale e che fine fanno le calorie in eccesso?",
+     "o": [
+      "Prevale l'aspetto catabolico: gli intermedi vengono ossidati fino a CO2, e le calorie in eccesso vengono disperse come calore",
+      "Prevale l'aspetto anabolico: gli intermedi servono a fare glucosio, e le calorie in eccesso vengono immagazzinate come corpi chetonici",
+      "Prevale l'aspetto catabolico: gli intermedi escono dal ciclo, e le calorie in eccesso vengono eliminate sotto forma di acetone",
+      "Prevale l'aspetto anabolico: gli intermedi servono a fare amminoacidi o acidi grassi, e le calorie in eccesso diventano acidi grassi"
+     ],
+     "c": 3,
+     "s": "Il pranzo di Natale è una condizione anabolica: gli intermedi del ciclo servono alle sintesi, e le calorie assunte in eccesso diventano tutte acidi grassi."
+    },
+    {
+     "d": "Perché il ciclo di Krebs è considerato il punto di confluenza delle vie ossidative?",
+     "o": [
+      "Perché glucosio, acidi grassi e amminoacidi vengono trasformati tutti in ossalacetato direttamente nel citoplasma",
+      "Perché glucosio, acidi grassi e amminoacidi vengono demoliti tutti fino ad acetil-CoA, che entra nel ciclo",
+      "Perché glucosio, acidi grassi e amminoacidi vengono ossidati tutti dalla catena respiratoria prima di entrare nel ciclo",
+      "Perché glucosio, acidi grassi e amminoacidi vengono convertiti tutti in acido lattico prima di raggiungere il mitocondrio"
+     ],
+     "c": 1,
+     "s": "Le vie di degradazione di glucosio, acidi grassi e amminoacidi convergono sull'acetil-CoA, che entra nel ciclo; per questo il ciclo è il punto di confluenza delle vie ossidative."
+    },
+    {
+     "d": "[Da esame] Che cos'è l'acetil-CoA dal punto di vista della struttura?",
+     "o": [
+      "Un acetile legato al gruppo sulfidrilico (–SH) della β-mercaptoetilammina del coenzima A",
+      "Un acetile legato al gruppo fosfato dell'adenina, all'interno della molecola di NAD+",
+      "Un succinile legato al gruppo amminico dell'acido pantotenico del coenzima A",
+      "Un acile a 16 carboni legato alla carnitina per l'ingresso nella matrice mitocondriale"
+     ],
+     "c": 0,
+     "s": "L'acetil-CoA è un acetile (CH3–CO–) legato al coenzima A tramite il gruppo –SH della β-mercaptoetilammina."
+    },
+    {
+     "d": "[Da esame] Quale derivato vitaminico, da ricordare, è contenuto nel coenzima A?",
+     "o": [
+      "La carnitina, un trasportatore",
+      "La biotina, una vitamina",
+      "L'acido pantotenico",
+      "La vitamina B12"
+     ],
+     "c": 2,
+     "s": "La struttura del coenzima A non va ricordata, ma va ricordato che contiene l'acido pantotenico, un derivato vitaminico."
+    },
+    {
+     "d": "[Da esame] Da quali fonti può provenire l'acetil-CoA che entra nel ciclo di Krebs?",
+     "o": [
+      "Dalla vitamina B12, dagli acidi grassi e dal glucosio, attraverso il lattato",
+      "Dal glucosio, dalla beta-ossidazione degli acidi grassi e dagli amminoacidi",
+      "Solo dagli acidi grassi, attraverso la beta-ossidazione che avviene nella matrice",
+      "Solo dal glucosio, attraverso l'acido piruvico prodotto con la glicolisi"
+     ],
+     "c": 1,
+     "s": "L'acetil-CoA può provenire dal glucosio (tramite l'acido piruvico), dalla beta-ossidazione degli acidi grassi e dagli amminoacidi; la vitamina B12 è il distrattore tipico della domanda d'esame."
+    },
+    {
+     "d": "[Da esame] Quante molecole di acetil-CoA si possono ottenere dalla beta-ossidazione di un acido grasso con n atomi di carbonio?",
+     "o": [
+      "n – 2 molecole, perché l'ultimo frammento si perde",
+      "n molecole, una per ogni carbonio",
+      "n/2 molecole, perché ogni acetile ha due carboni",
+      "2n molecole, perché ogni carbonio forma due acetili"
+     ],
+     "c": 2,
+     "s": "Ogni acetile contiene due carboni, quindi un acido grasso con n carboni può diventare interamente n/2 acetil-CoA."
+    },
+    {
+     "d": "[Da esame] Quando l'acetil-CoA deriva dagli amminoacidi, che cosa deve accadere prima all'amminoacido?",
+     "o": [
+      "Deve essere idrolizzato da un ormone, di solito a digiuno, prima che lo scheletro carbonioso raggiunga il fegato",
+      "Deve legarsi alla carnitina, di solito nel citoplasma, prima che lo scheletro carbonioso entri nella matrice mitocondriale",
+      "Deve perdere il gruppo amminico, di solito con una transaminazione, prima che lo scheletro carbonioso venga trasformato",
+      "Deve acquistare un gruppo carbossilico, di solito grazie alla biotina, prima che lo scheletro carbonioso diventi ossalacetato"
+     ],
+     "c": 2,
+     "s": "L'amminoacido perde prima il gruppo amminico, di solito per transaminazione; lo scheletro carbonioso può poi diventare piruvato, acetil-CoA, acetoacetil-CoA o un intermedio del ciclo."
+    },
+    {
+     "d": "Come si classificano gli amminoacidi in base al destino del loro scheletro carbonioso?",
+     "o": [
+      "Glucogenici se danno acetil-CoA o acetoacetil-CoA, come leucina e lisina; chetogenici se danno piruvato o intermedi del ciclo",
+      "Glucogenici se perdono il gruppo amminico per transaminazione; chetogenici se lo conservano e diventano corpi chetonici",
+      "Chetogenici se danno acetil-CoA o acetoacetil-CoA, come leucina e lisina; glucogenici se danno piruvato o intermedi del ciclo",
+      "Chetogenici se danno piruvato o ossalacetato, come aspartato e glutammato; glucogenici se danno direttamente corpi chetonici"
+     ],
+     "c": 2,
+     "s": "Gli amminoacidi che danno acetil-CoA o acetoacetil-CoA sono chetogenici (ad esempio leucina e lisina); quelli che danno piruvato o intermedi del ciclo sono glucogenici, perché possono produrre glucosio."
+    },
+    {
+     "d": "In condizione di benessere energetico, quando non serve altro potere riducente, a che cosa serve l'acetil-CoA?",
+     "o": [
+      "Alla sintesi di acidi grassi e colesterolo",
+      "Alla sintesi di lattato con la lattico deidrogenasi",
+      "Alla sintesi di corpi chetonici per il SNC",
+      "Alla sintesi di glucosio con la gluconeogenesi"
+     ],
+     "c": 0,
+     "s": "In benessere energetico l'acetil-CoA è il punto di partenza della sintesi di acidi grassi e colesterolo: se si mangiano 160 g di pasta invece di 80, il glucosio in eccesso finisce nel tessuto adiposo."
+    },
+    {
+     "d": "Perché a un bambino che ha febbre o vomita e non mangia si danno acqua e zucchero?",
+     "o": [
+      "Perché senza glucosio si accumula ossalacetato e si teme la chetosi: acqua e zucchero lo trasformano in aspartato",
+      "Perché senza glucosio si forma acido lattico e si teme l'acidosi: acqua e zucchero diluiscono il lattato nel sangue",
+      "Perché senza glucosio si blocca la beta-ossidazione e si teme l'ipoglicemia: acqua e zucchero riattivano la carnitina",
+      "Perché senza glucosio si formano corpi chetonici e si teme la chetosi: acqua e zucchero idratano e forniscono glucosio"
+     ],
+     "c": 3,
+     "s": "Quando non si assume glucosio l'acetil-CoA forma corpi chetonici; si teme la chetosi, riconoscibile dall'alito di acetone, e acqua e zucchero servono a idratare e a fornire glucosio."
+    },
+    {
+     "d": "Quali sono i tre corpi chetonici e quale organo li produce?",
+     "o": [
+      "Acetoacetato, β-idrossibutirrato e glicerolo, prodotti dal tessuto adiposo a partire dai trigliceridi",
+      "Acetoacetato, lattato e acetone, prodotti dal muscolo a partire da più molecole di acido piruvico",
+      "Acetoacetil-CoA, β-idrossibutirrato e citrato, prodotti dal cervello a partire da più molecole di ossalacetato",
+      "Acetoacetato, β-idrossibutirrato e acetone, prodotti dal fegato a partire da più molecole di acetil-CoA"
+     ],
+     "c": 3,
+     "s": "Il fegato unisce più acetil-CoA e forma acetoacetato, β-idrossibutirrato e acetone; i primi due sono usati come combustibile, l'acetone è volatile e si elimina col respiro."
+    },
+    {
+     "d": "Perché, in assenza di glucosio, i corpi chetonici sono utili al sistema nervoso centrale?",
+     "o": [
+      "Perché gli acidi grassi non attraversano la barriera ematoencefalica, mentre i corpi chetonici sì e diventano un combustibile alternativo",
+      "Perché gli acidi grassi attraversano la barriera ematoencefalica ma sono tossici, mentre i corpi chetonici sono privi di qualsiasi tossicità",
+      "Perché i corpi chetonici attraversano la barriera ematoencefalica solo in presenza di insulina, come accade al glucosio dopo i pasti",
+      "Perché il glucosio non attraversa la barriera ematoencefalica, mentre i corpi chetonici sì e vengono trasformati in glucosio nel cervello"
+     ],
+     "c": 0,
+     "s": "Senza glucosio il SNC è in difficoltà; gli acidi grassi disponibili non attraversano la barriera ematoencefalica, mentre i corpi chetonici sì. I corpi chetonici sono comunque tossici."
+    },
+    {
+     "d": "Su quale principio si basa la dieta chetogenica e perché viene usata nell'epilessia?",
+     "o": [
+      "Aumenta il glucosio per far produrre acidi grassi; nell'epilessia l'acido grasso è più attivante del glucosio e stabilizza le scariche",
+      "Riduce il glucosio per far produrre corpi chetonici; nell'epilessia il corpo chetonico è meno attivante del glucosio e riduce le scariche",
+      "Aumenta le proteine per far produrre aspartato; nell'epilessia l'aspartato è meno attivante del glucosio e riduce le scariche",
+      "Riduce i lipidi per far produrre glucosio; nell'epilessia il glucosio è meno attivante dei corpi chetonici e blocca le scariche"
+     ],
+     "c": 1,
+     "s": "La dieta chetogenica riduce il glucosio per spingere l'organismo a produrre corpi chetonici; si usa negli insulino-resistenti, nelle patologie del SNC e nell'epilessia."
+    },
+    {
+     "d": "[Da esame] Come si produce l'acetil-CoA a partire dall'acido piruvico?",
+     "o": [
+      "Con una riduzione catalizzata dalla lattico deidrogenasi, che riossida il NADH prodotto nella glicolisi",
+      "Con una transaminazione catalizzata da un enzima del citoplasma, che toglie il gruppo amminico al piruvato",
+      "Con una carbossilazione catalizzata dalla piruvato carbossilasi, che usa biotina, bicarbonato e ATP",
+      "Con una decarbossilazione ossidativa catalizzata dalla piruvato deidrogenasi, nella matrice mitocondriale"
+     ],
+     "c": 3,
+     "s": "L'acetil-CoA si forma dal piruvato con la decarbossilazione ossidativa catalizzata dalla piruvato deidrogenasi; la carbossilazione, invece, trasforma il piruvato in ossalacetato."
+    },
+    {
+     "d": "[Da esame] Quali prodotti si ottengono dalla reazione della piruvato deidrogenasi?",
+     "o": [
+      "Citrato, CO2 e FADH2",
+      "Ossalacetato, ADP e fosfato",
+      "Acetil-CoA, CO2 e NADH",
+      "Acido lattico e NAD+"
+     ],
+     "c": 2,
+     "s": "La piruvato deidrogenasi trasforma il piruvato (3 C) in acetile (2 C): ossida il piruvato riducendo il NAD+ a NADH, libera un carbonio come CO2 e lega l'acetile al coenzima A."
+    },
+    {
+     "d": "Perché il legame tra l'acetile e il coenzima A, formato dalla piruvato deidrogenasi, è importante per il ciclo di Krebs?",
+     "o": [
+      "Perché è un legame ad alta energia, che permette all'acetile di unirsi all'ossalacetato senza consumare ATP",
+      "Perché è un legame ad alta energia, che viene usato direttamente dall'ATP sintasi per produrre ATP dall'ADP",
+      "Perché è un legame a bassa energia, che permette all'acetile di uscire dal mitocondrio senza la carnitina",
+      "Perché è un legame a bassa energia, che permette al coenzima A di cedere elettroni al complesso I della catena"
+     ],
+     "c": 0,
+     "s": "Il legame acetile–CoA è ad alta energia: grazie a questa energia, nella prima reazione del ciclo l'acetil-CoA si condensa con l'ossalacetato senza consumare ATP."
+    },
+    {
+     "d": "Come viene regolata la piruvato deidrogenasi?",
+     "o": [
+      "È inattivata dalla fosforilazione e attivata dalla defosforilazione; rallenta quando aumentano NADH e ATP",
+      "È inattivata dalla fosforilazione e attivata dalla defosforilazione; accelera quando aumentano NADH e ATP",
+      "È attivata dalla fosforilazione e inattivata dalla defosforilazione; accelera quando aumentano NADH e ATP",
+      "È attivata dalla fosforilazione e inattivata dalla defosforilazione; rallenta quando aumentano AMP e ADP"
+     ],
+     "c": 0,
+     "s": "La fosforilazione inattiva la piruvato deidrogenasi e la defosforilazione la attiva; l'enzima rallenta quando aumentano NADH e ATP, cioè quando la cellula ha già potere riducente ed energia."
+    },
+    {
+     "d": "In una situazione di necessità energetica, come il digiuno o l'ipoglicemia, come vengono liberati gli acidi grassi dal tessuto adiposo?",
+     "o": [
+      "Il coenzima A si lega ai trigliceridi interi e li trasporta nella matrice del mitocondrio",
+      "Un ormone fa idrolizzare i trigliceridi delle goccioline lipidiche, liberando gli acidi grassi",
+      "Un ormone fa esterificare il glicerolo con gli acidi grassi, formando nuove goccioline lipidiche",
+      "La carnitina stacca gli acidi grassi dai trigliceridi e li trasporta direttamente nel sangue"
+     ],
+     "c": 1,
+     "s": "A digiuno e in ipoglicemia un ormone fa idrolizzare i trigliceridi (glicerolo esterificato con acidi grassi) contenuti nelle goccioline lipidiche del tessuto adiposo."
+    },
+    {
+     "d": "Una volta arrivati nella cellula, come entrano gli acidi grassi nella matrice mitocondriale?",
+     "o": [
+      "Vengono ridotti dal NADH ed entrano attraverso i semicanali della subunità a di Fo",
+      "Vengono trasformati in acetil-CoA nel citoplasma ed entrano per diffusione semplice",
+      "Vengono attivati ad acil-CoA ed entrano grazie a un sistema che usa la carnitina",
+      "Vengono legati alla biotina ed entrano grazie alla piruvato carbossilasi della membrana"
+     ],
+     "c": 2,
+     "s": "Gli acidi grassi vengono attivati legandosi al coenzima A come acil-CoA ed entrano nella matrice con un sistema che usa la carnitina; nella matrice vanno incontro alla beta-ossidazione."
+    },
+    {
+     "d": "Da che cosa deriva il nome «beta-ossidazione»?",
+     "o": [
+      "Viene ossidato il carbonio alfa, cioè quello vicino al gruppo carbossilico, grazie a un enzima beta",
+      "Viene ossidato il carbonio beta, cioè l'ultimo carbonio della catena, lontano dal gruppo carbossilico",
+      "Viene ossidato il carbonio omega, cioè quello successivo al carbonio beta nella catena dell'acido grasso",
+      "Viene ossidato il carbonio beta, cioè quello successivo al carbonio alfa vicino al gruppo carbossilico"
+     ],
+     "c": 3,
+     "s": "Il carbonio alfa è vicino al gruppo carbossilico, il beta è il successivo e l'omega è l'ultimo; nella beta-ossidazione al carbonio beta vengono sottratti elettroni e protoni come idrogeno."
+    },
+    {
+     "d": "Che cosa accade nella prima tappa di ogni giro di beta-ossidazione?",
+     "o": [
+      "Si aggiunge acqua al carbonio beta, che acquista un gruppo –OH grazie all'ossigeno dell'acqua",
+      "Si ossida il gruppo –OH del carbonio beta, che diventa C=O, e si produce NADH",
+      "Si lega un nuovo coenzima A, che stacca un acetil-CoA e accorcia la catena di due carboni",
+      "Si tolgono idrogeni ai carboni alfa e beta, si forma un doppio legame e si produce FADH2"
+     ],
+     "c": 3,
+     "s": "La prima tappa è un'ossidazione FAD-dipendente: si toglie un idrogeno al carbonio beta e uno all'alfa, si forma un doppio legame e si produce FADH2."
+    },
+    {
+     "d": "Nella beta-ossidazione, perché è necessaria la tappa di idratazione?",
+     "o": [
+      "Perché per ridurre il FAD il carbonio omega deve perdere un idrogeno, e l'acqua lo trasporta al complesso II",
+      "Perché per staccare un acetile il carbonio beta deve diventare carbonilico, e l'acqua fornisce l'ossigeno necessario",
+      "Perché per entrare nella matrice l'acido grasso deve diventare idrosolubile, e l'acqua lo lega alla carnitina",
+      "Perché per attivare l'acido grasso il carbonio alfa deve legarsi al coenzima A, e l'acqua fornisce l'energia necessaria"
+     ],
+     "c": 1,
+     "s": "Per staccare un acetile il carbonio beta deve diventare un gruppo carbonilico: l'acqua fornisce l'ossigeno e sul carbonio beta compare un –OH, poi ossidato a C=O."
+    },
+    {
+     "d": "Nella terza tappa della beta-ossidazione, quale cofattore viene ridotto e che cosa diventa il gruppo –OH del carbonio beta?",
+     "o": [
+      "Viene ridotto il FAD a FADH2 e il gruppo –OH diventa un doppio legame tra alfa e beta",
+      "Viene ridotto il NAD+ a NADH e il gruppo –OH diventa un gruppo carbossilico legato alla carnitina",
+      "Viene ridotto il NAD+ a NADH e il gruppo –OH diventa un gruppo carbonilico (C=O)",
+      "Viene ridotto il FAD a FADH2 e il gruppo –OH viene staccato insieme a un acetil-CoA"
+     ],
+     "c": 2,
+     "s": "La terza tappa è un'ossidazione NAD-dipendente: togliendo altri idrogeni, il gruppo ossidrilico del carbonio beta diventa carbonilico e si produce NADH."
+    },
+    {
+     "d": "Nell'ultima tappa di un giro di beta-ossidazione dell'acido palmitico (16 C), che cosa si ottiene?",
+     "o": [
+      "Un nuovo coenzima A stacca un acetil-CoA e resta un acil-CoA di 14 carboni, che ricomincia il processo",
+      "Un nuovo coenzima A stacca un succinil-CoA e resta un acil-CoA di 12 carboni, che entra nel ciclo di Krebs",
+      "L'acqua stacca due acetil-CoA e resta un acil-CoA di 12 carboni, che viene ossidato dal complesso I",
+      "La carnitina stacca un acetil-CoA e resta un acido grasso libero di 14 carboni, che esce dal mitocondrio"
+     ],
+     "c": 0,
+     "s": "Nella scissione un nuovo coenzima A separa un acetil-CoA e lascia un acil-CoA con due carboni in meno (14 C); il processo procede a spirale (14, 12, 10, 8, 6, 4 C)."
+    },
+    {
+     "d": "Quanti giri di beta-ossidazione servono per degradare completamente l'acido palmitico (16 C)?",
+     "o": [
+      "14 giri",
+      "16 giri",
+      "8 giri",
+      "7 giri"
+     ],
+     "c": 3,
+     "s": "Servono 7 giri: l'ultimo frammento a 4 C si divide in due acetil-CoA, per cui i giri sono 7 ma gli acetil-CoA prodotti sono 8."
+    },
+    {
+     "d": "Quali prodotti complessivi si ottengono dalla beta-ossidazione dell'acido palmitico (16 C)?",
+     "o": [
+      "8 FADH2, 8 NADH e 8 acetil-CoA",
+      "7 FADH2, 7 NADH e 8 acetil-CoA",
+      "7 FADH2, 7 NADH e 7 acetil-CoA",
+      "8 FADH2, 7 NADH e 16 acetil-CoA"
+     ],
+     "c": 1,
+     "s": "Ogni giro dà 1 FADH2, 1 NADH e 1 acetil-CoA; con 7 giri si hanno 7 FADH2 e 7 NADH, ma 8 acetil-CoA, perché nell'ultimo giro il frammento a 4 C dà due acetil-CoA (16/2 = 8)."
+    },
+    {
+     "d": "Perché gli acidi grassi sono la strategia più redditizia per produrre energia?",
+     "o": [
+      "Perché dalla loro degradazione si ottengono moltissimi acetil-CoA e moltissimi cofattori ridotti: il palmitico dà 8 giri del ciclo",
+      "Perché dalla loro degradazione si ottengono moltissimi corpi chetonici, che producono più ATP del glucosio nel muscolo",
+      "Perché dalla loro degradazione si ottiene moltissimo ossalacetato, che fa girare il ciclo anche in assenza di acetil-CoA",
+      "Perché dalla loro degradazione si ottiene direttamente moltissimo ATP per fosforilazione a livello del substrato, senza ossigeno"
+     ],
+     "c": 0,
+     "s": "Gli 8 acetil-CoA dell'acido palmitico danno otto giri del ciclo di Krebs, oltre a 7 FADH2 e 7 NADH: per questo gli acidi grassi sono così energetici."
+    },
+    {
+     "d": "In che senso l'acetil-CoA entra nel ciclo di Krebs «dall'esterno»?",
+     "o": [
+      "Non è prodotto nel mitocondrio, ma nel citoplasma: deve attraversare entrambe le membrane per entrare nel ciclo",
+      "Non è prodotto dalla cellula, ma deriva direttamente dagli alimenti: entra nel mitocondrio senza essere modificato",
+      "Non è un intermedio del ciclo, ma è prodotto comunque nella matrice: è esterno al ciclo, non al mitocondrio",
+      "Non è un intermedio del ciclo, perché viene prodotto nello spazio intermembrana e portato nella matrice dal citocromo c"
+     ],
+     "c": 2,
+     "s": "L'acetil-CoA non è un intermedio: entra dall'esterno del ciclo, ma è prodotto nella matrice dalla piruvato deidrogenasi e dalla beta-ossidazione, quindi sta nello stesso compartimento del ciclo."
+    },
+    {
+     "d": "Che cosa accade nella prima reazione del ciclo di Krebs, la condensazione?",
+     "o": [
+      "Il malato (4 C) viene ossidato e forma l'ossalacetato (4 C) con un NADH",
+      "L'acetil-CoA (2 C) si unisce all'ossalacetato (4 C) e forma il citrato (6 C)",
+      "Il citrato (6 C) si riarrangia e forma l'isocitrato (6 C), senza perdere carboni",
+      "L'isocitrato (6 C) perde una CO2 e forma l'α-chetoglutarato (5 C) con NADH"
+     ],
+     "c": 1,
+     "s": "Nella condensazione l'acetil-CoA si unisce all'ossalacetato e forma il citrato, senza consumare ATP grazie al legame ad alta energia acetile–CoA."
+    },
+    {
+     "d": "Nel ciclo di Krebs, che cosa accade quando l'isocitrato diventa α-chetoglutarato?",
+     "o": [
+      "Una condensazione con l'acetil-CoA: si consuma ATP e si passa da 4 a 6 carboni senza produrre NADH",
+      "Un'ossidazione NAD-dipendente e una decarbossilazione: si producono NADH e CO2 e si passa da 6 a 5 carboni",
+      "Un'ossidazione FAD-dipendente e un'idratazione: si producono FADH2 e acqua e si passa da 5 a 4 carboni",
+      "Una fosforilazione a livello del substrato: si produce GTP e si passa da 6 a 4 carboni senza liberare CO2"
+     ],
+     "c": 1,
+     "s": "L'isocitrato (6 C) viene ossidato, producendo NADH, e perde un carbossile come CO2, diventando α-chetoglutarato (5 C)."
+    },
+    {
+     "d": "Quale enzima trasforma l'α-chetoglutarato in succinil-CoA e a quale altro enzima somiglia?",
+     "o": [
+      "La lattico deidrogenasi, simile al complesso I perché pompa protoni",
+      "La citrato sintasi, simile alla piruvato carbossilasi perché usa la biotina",
+      "Il complesso dell'α-chetoglutarato deidrogenasi, simile alla piruvato deidrogenasi",
+      "L'isocitrato deidrogenasi, simile alla lattico deidrogenasi perché riossida il NADH"
+     ],
+     "c": 2,
+     "s": "L'α-chetoglutarato deidrogenasi fa una decarbossilazione ossidativa simile a quella della piruvato deidrogenasi e produce CO2, NADH e succinil-CoA, un intermedio ad alta energia."
+    },
+    {
+     "d": "Qual è l'unica fosforilazione a livello del substrato del ciclo di Krebs e che cosa produce?",
+     "o": [
+      "La trasformazione del citrato in isocitrato, che produce ATP",
+      "La trasformazione del succinil-CoA in succinato, che produce GTP",
+      "La trasformazione del malato in ossalacetato, che produce NADH",
+      "La trasformazione del succinato in fumarato, che produce FADH2"
+     ],
+     "c": 1,
+     "s": "Nel ciclo c'è una sola fosforilazione a livello del substrato: il succinil-CoA diventa succinato e l'energia del legame succinile–CoA serve a produrre GTP."
+    },
+    {
+     "d": "Nel ciclo di Krebs, in quale reazione si forma il FADH2?",
+     "o": [
+      "Quando il fumarato acquista acqua e diventa malato",
+      "Quando il succinato viene ossidato a fumarato",
+      "Quando l'isocitrato diventa α-chetoglutarato",
+      "Quando il malato viene ossidato a ossalacetato"
+     ],
+     "c": 1,
+     "s": "L'ossidazione FAD-dipendente del ciclo è quella del succinato a fumarato; il fumarato poi viene idratato a malato, che viene ossidato a ossalacetato producendo NADH."
+    },
+    {
+     "d": "Che cosa accade nell'ultima reazione del ciclo di Krebs?",
+     "o": [
+      "Il fumarato viene idratato a malato, si consuma acqua e il malato può accogliere un nuovo acetil-CoA",
+      "Il succinato viene ossidato a fumarato, si produce FADH2 e il fumarato può accogliere un nuovo acetil-CoA",
+      "Il citrato viene scisso in ossalacetato e acetil-CoA, si produce ATP e il ciclo ricomincia dall'inizio",
+      "Il malato viene ossidato a ossalacetato, si produce NADH e l'ossalacetato può accogliere un nuovo acetil-CoA"
+     ],
+     "c": 3,
+     "s": "L'ottava reazione è un'ossidazione NAD-dipendente: il malato torna ossalacetato producendo NADH, e l'ossalacetato è pronto per un nuovo acetil-CoA."
+    },
+    {
+     "d": "[Da esame] Qual è la resa netta del ciclo di Krebs per ogni acetil-CoA?",
+     "o": [
+      "2 NADH, 2 FADH2, 1 GTP e 2 CO2",
+      "3 NADH, 1 FADH2, 2 GTP e 3 CO2",
+      "3 NADH, 1 FADH2, 1 GTP e 2 CO2",
+      "1 NADH, 3 FADH2, 1 ATP e 2 CO2"
+     ],
+     "c": 2,
+     "s": "Per ogni acetil-CoA il ciclo produce 3 NADH, 1 FADH2, 1 GTP e 2 CO2."
+    },
+    {
+     "d": "[Da esame] In quali processi si produce la CO2 nel percorso che va dal piruvato alla fine del ciclo di Krebs?",
+     "o": [
+      "Nella decarbossilazione ossidativa del piruvato e nel ciclo di Krebs, con 2 molecole per giro",
+      "Nella beta-ossidazione degli acidi grassi e nel complesso IV, con 2 molecole per acetil-CoA",
+      "Nella catena respiratoria e nell'ATP sintasi, con 2 molecole per ogni coppia di elettroni",
+      "Nella glicolisi e nella carbossilazione del piruvato, con 1 molecola per ogni piruvato"
+     ],
+     "c": 0,
+     "s": "La CO2 si produce nella decarbossilazione ossidativa del piruvato e nel ciclo di Krebs (2 molecole per giro)."
+    },
+    {
+     "d": "[Da esame] Con quale argomento già studiato va collegata la produzione di CO2 nel ciclo di Krebs?",
+     "o": [
+      "Con la mioglobina, che immagazzina la CO2 nel muscolo",
+      "Con la carnitina, che trasporta la CO2 dentro la matrice mitocondriale",
+      "Con l'emoglobina, che trasporta la CO2 prodotta dai tessuti",
+      "Con l'insulina, che fa captare la CO2 dalle cellule"
+     ],
+     "c": 2,
+     "s": "La CO2 prodotta nel ciclo è la forma più ossidata del carbonio e va collegata con l'emoglobina, che trasporta la CO2 prodotta dai tessuti."
+    },
+    {
+     "d": "Quali enzimi regolano il ciclo di Krebs nelle sue prime reazioni?",
+     "o": [
+      "Citrato sintasi, isocitrato deidrogenasi e α-chetoglutarato deidrogenasi",
+      "Piruvato deidrogenasi, piruvato carbossilasi e citrato sintasi",
+      "Esochinasi, fosfofruttochinasi-1 e piruvato chinasi",
+      "Piruvato carbossilasi, lattico deidrogenasi e α-chetoglutarato deidrogenasi"
+     ],
+     "c": 0,
+     "s": "Il ciclo è regolato nelle prime reazioni da citrato sintasi, isocitrato deidrogenasi e α-chetoglutarato deidrogenasi; esochinasi, PFK-1 e piruvato chinasi sono invece gli enzimi chiave della glicolisi."
+    },
+    {
+     "d": "Quali segnali stimolano il ciclo di Krebs e perché?",
+     "o": [
+      "ATP, GTP e aumento del citrato, perché segnalano che gli intermedi del ciclo sono abbondanti e possono uscire",
+      "AMP, ADP e aumento del calcio, perché segnalano carenza energetica; il calcio aumenta durante la contrazione muscolare",
+      "ATP, NADH e aumento del calcio, perché segnalano benessere energetico; il calcio aumenta durante il digiuno prolungato",
+      "AMP, ADP e aumento del NADH, perché segnalano un eccesso di potere riducente da smaltire nella catena respiratoria"
+     ],
+     "c": 1,
+     "s": "Il ciclo produce potere riducente destinato a diventare ATP, quindi accelera quando l'energia scarseggia: AMP, ADP e calcio, che sale durante la contrazione muscolare, lo stimolano."
+    },
+    {
+     "d": "Quali molecole rallentano il ciclo di Krebs?",
+     "o": [
+      "Ossalacetato e acetil-CoA, che si accumulano quando il ciclo funziona troppo",
+      "Calcio e AMP, che aumentano durante la contrazione del muscolo scheletrico",
+      "AMP e ADP, forme «scariche» di energia che indicano carenza energetica",
+      "ATP e NADH, forme «cariche» di energia che indicano benessere energetico"
+     ],
+     "c": 3,
+     "s": "ATP e NADH sono forme «cariche» di energia: segnalano benessere energetico e rallentano il ciclo."
+    },
+    {
+     "d": "[Da esame] Che cosa si intende dicendo che il ciclo di Krebs ha un significato catabolico?",
+     "o": [
+      "Vi si sintetizzano acidi grassi, amminoacidi e gruppo eme: il citrato, l'α-chetoglutarato e il succinil-CoA escono dal ciclo e vengono usati",
+      "Vi confluiscono le vie ossidative di glucosio, acidi grassi e amminoacidi: ossida l'acetil-CoA a CO2 e produce NADH e FADH2, usati per fare ATP",
+      "Vi si produce direttamente la maggior parte dell'ATP della cellula: ogni reazione del ciclo è una fosforilazione a livello del substrato",
+      "Vi si rigenera l'ossalacetato a partire dal piruvato: la piruvato carbossilasi, con biotina e ATP, reintegra gli intermedi che escono"
+     ],
+     "c": 1,
+     "s": "Il significato catabolico è che il ciclo raccoglie le vie ossidative, ossida l'acetil-CoA fino a CO2 e produce NADH e FADH2, che nella fosforilazione ossidativa servono a sintetizzare ATP."
+    },
+    {
+     "d": "[Da esame] Nel significato anabolico del ciclo di Krebs, a che cosa serve il citrato che esce dal ciclo?",
+     "o": [
+      "Alla sintesi dei corpi chetonici",
+      "Alla sintesi delle basi azotate",
+      "Alla sintesi degli acidi grassi",
+      "Alla sintesi del gruppo eme"
+     ],
+     "c": 2,
+     "s": "Il citrato, primo intermedio prodotto, esce dal ciclo e serve a sintetizzare gli acidi grassi."
+    },
+    {
+     "d": "[Da esame] Quali intermedi del ciclo di Krebs servono alla sintesi di amminoacidi e basi azotate?",
+     "o": [
+      "L'α-chetoglutarato e l'ossalacetato",
+      "Il citrato e il suo isomero, l'isocitrato",
+      "Il succinil-CoA e il fumarato",
+      "Il succinato e il malato"
+     ],
+     "c": 0,
+     "s": "Dall'α-chetoglutarato e dall'ossalacetato si sintetizzano amminoacidi e basi azotate; dal citrato gli acidi grassi e dal succinil-CoA il gruppo eme."
+    },
+    {
+     "d": "[Da esame] Quale molecola si sintetizza a partire dal succinil-CoA che esce dal ciclo di Krebs?",
+     "o": [
+      "Il colesterolo, già visto nelle membrane biologiche",
+      "Il gruppo eme, già visto in mioglobina ed emoglobina",
+      "Il glucosio, già visto nella gluconeogenesi",
+      "L'acido aspartico, già visto tra gli amminoacidi"
+     ],
+     "c": 1,
+     "s": "Il succinil-CoA serve a sintetizzare il gruppo eme, quello di mioglobina ed emoglobina."
+    },
+    {
+     "d": "[Da esame] Gli intermedi che escono dal ciclo di Krebs per le sintesi vengono rimpiazzati: da quali reazioni, soprattutto?",
+     "o": [
+      "Dalle reazioni cataboliche, soprattutto dalla decarbossilazione del piruvato ad acetil-CoA",
+      "Dalle reazioni della glicolisi, soprattutto dalla fosforilazione del glucosio a glucosio-6-fosfato",
+      "Dalle reazioni anaplerotiche, soprattutto dalla carbossilazione del piruvato a ossalacetato",
+      "Dalle reazioni della catena respiratoria, soprattutto dalla riduzione dell'ossigeno ad acqua"
+     ],
+     "c": 2,
+     "s": "Gli intermedi che escono vengono rimpiazzati dalle reazioni anaplerotiche, soprattutto dalla carbossilazione del piruvato a ossalacetato catalizzata dalla piruvato carbossilasi."
+    },
+    {
+     "d": "Che cosa diventa l'α-chetoglutarato con una transaminazione?",
+     "o": [
+      "Acido citrico",
+      "Acido aspartico",
+      "Acido glutammico",
+      "Acido piruvico"
+     ],
+     "c": 2,
+     "s": "Con una transaminazione l'α-chetoglutarato diventa acido glutammico, che può dare glutammina e altri amminoacidi; per questo serve alla sintesi di amminoacidi e purine."
+    },
+    {
+     "d": "Che cosa diventa l'ossalacetato quando acquista un gruppo amminico?",
+     "o": [
+      "Acido aspartico, che può dare asparagina",
+      "Acido glutammico, che può dare glutammina",
+      "Acetoacetato, che può dare acetone",
+      "Acido lattico, che può dare piruvato"
+     ],
+     "c": 0,
+     "s": "L'ossalacetato, acquistando un gruppo amminico, diventa acido aspartico, che può dare asparagina."
+    },
+    {
+     "d": "Da quali amminoacidi originano le basi azotate?",
+     "o": [
+      "Da lisina, glutammina e asparagina",
+      "Da glutammato, glutammina e aspartato",
+      "Da glutammato, leucina e asparagina",
+      "Da leucina, lisina e aspartato"
+     ],
+     "c": 1,
+     "s": "Le basi azotate originano dagli amminoacidi glutammato, glutammina e aspartato, che derivano dall'α-chetoglutarato e dall'ossalacetato del ciclo."
+    },
+    {
+     "d": "Perché sono necessarie le reazioni anaplerotiche, o vie di riempimento?",
+     "o": [
+      "Perché se l'acetil-CoA non venisse rifornito il ciclo produrrebbe solo corpi chetonici e acetone",
+      "Perché se gli intermedi uscissero senza essere sostituiti il ciclo si svuoterebbe e si fermerebbe",
+      "Perché se il GTP non venisse consumato il ciclo bloccherebbe la fosforilazione a livello del substrato",
+      "Perché se il NADH non venisse riossidato il ciclo produrrebbe acido lattico al posto della CO2"
+     ],
+     "c": 1,
+     "s": "Le reazioni anaplerotiche sostengono il ciclo reintegrandone gli intermedi; un esempio è il glutammato, che perdendo il gruppo amminico ridà α-chetoglutarato."
+    },
+    {
+     "d": "Quale enzima catalizza la principale reazione anaplerotica e di quali molecole ha bisogno?",
+     "o": [
+      "La lattico deidrogenasi, che con il NADH trasforma il piruvato in acido lattico nel citoplasma",
+      "La piruvato deidrogenasi, che con coenzima A e NAD+ trasforma il piruvato in acetil-CoA",
+      "La piruvato carbossilasi, che con biotina, bicarbonato e ATP trasforma il piruvato in ossalacetato",
+      "La citrato sintasi, che con acetil-CoA e ossalacetato forma il citrato senza consumare ATP"
+     ],
+     "c": 2,
+     "s": "La reazione anaplerotica più importante è la carbossilazione del piruvato a ossalacetato, catalizzata dalla piruvato carbossilasi, che funziona con la biotina in presenza di bicarbonato e ATP."
+    },
+    {
+     "d": "Perché si dice che il piruvato si trova a un bivio per il funzionamento del ciclo di Krebs?",
+     "o": [
+      "Transaminato dà aspartato, il «combustibile» del ciclo; fosforilato dà fosfoenolpiruvato, che rigenera l'ossalacetato",
+      "Decarbossilato dà ossalacetato, il «combustibile» del ciclo; carbossilato dà acetil-CoA, che accoglie l'ossalacetato",
+      "Decarbossilato dà acetil-CoA, il «combustibile» del ciclo; carbossilato dà ossalacetato, che accoglie l'acetil-CoA",
+      "Ossidato dà acido lattico, che entra nel ciclo; ridotto dà acetil-CoA, che esce dal ciclo per sintetizzare acidi grassi"
+     ],
+     "c": 2,
+     "s": "Se viene decarbossilato dalla piruvato deidrogenasi il piruvato dà acetil-CoA; se viene carbossilato dalla piruvato carbossilasi dà ossalacetato. Il ciclo funziona bene solo se ci sono entrambi."
+    },
+    {
+     "d": "In una persona a digiuno, perché l'acetil-CoA prodotto in grande quantità dalla beta-ossidazione non riesce a entrare tutto nel ciclo di Krebs?",
+     "o": [
+      "Perché manca l'ossalacetato, che deriva dal piruvato e quindi dal glucosio",
+      "Perché manca la carnitina, che viene consumata dalla beta-ossidazione",
+      "Perché manca il coenzima A, che deriva dal glucosio tramite la glicolisi",
+      "Perché manca il glucagone, che serve ad attivare la citrato sintasi"
+     ],
+     "c": 0,
+     "s": "A digiuno il glucagone stimola la beta-ossidazione e si produce molto acetil-CoA, ma per entrare nel ciclo serve l'ossalacetato, che deriva dal piruvato e quindi dal glucosio."
+    },
+    {
+     "d": "Come si formano i corpi chetonici quando manca l'ossalacetato?",
+     "o": [
+      "L'acetil-CoA in eccesso, che non entra nel ciclo, si condensa con se stesso nel fegato",
+      "L'ossalacetato residuo si condensa con l'acetone nel fegato, formando acetoacetato",
+      "Gli acidi grassi si legano direttamente al β-idrossibutirrato nel tessuto adiposo",
+      "Il piruvato in eccesso viene ridotto ad acetone dalla lattico deidrogenasi nel muscolo"
+     ],
+     "c": 0,
+     "s": "Senza glucosio l'ossalacetato non può formarsi dal piruvato; l'acetil-CoA in eccesso non entra nel ciclo e, condensandosi con se stesso, forma i corpi chetonici nel fegato, che il SNC usa al posto del glucosio."
+    },
+    {
+     "d": "Perché in una dieta senza carboidrati, oltre a nutrire il SNC con i corpi chetonici, si dimagrisce?",
+     "o": [
+      "Perché viene stimolata la glicolisi, cioè la demolizione del glucosio immagazzinato nel fegato",
+      "Perché viene stimolata la termogenina, che dissipa come calore tutta l'energia dei corpi chetonici",
+      "Perché viene stimolata la gluconeogenesi, che consuma gli acidi grassi per produrre glucosio",
+      "Perché viene stimolata la lipolisi, cioè la demolizione dei trigliceridi del tessuto adiposo"
+     ],
+     "c": 3,
+     "s": "Da un lato i corpi chetonici nutrono il SNC; dall'altro si dimagrisce, perché viene stimolata la lipolisi. I corpi chetonici sono acidi, idrosolubili e captati senza bisogno di insulina."
+    },
+    {
+     "d": "In assenza di glucosio, il ciclo di Krebs si ferma del tutto?",
+     "o": [
+      "No, rallenta: un po' di ossalacetato arriva comunque dagli amminoacidi delle proteine, e solo l'acetil-CoA in eccesso diventa corpi chetonici",
+      "Sì, si ferma: senza glucosio manca il NAD+, perché la lattico deidrogenasi non può più riossidare il NADH nella matrice mitocondriale",
+      "No, accelera: senza glucosio aumenta l'AMP, che stimola la citrato sintasi e fa entrare nel ciclo tutto l'acetil-CoA disponibile",
+      "Sì, si ferma: senza glucosio non si forma più ossalacetato, e tutto l'acetil-CoA prodotto dalla beta-ossidazione diventa corpi chetonici"
+     ],
+     "c": 0,
+     "s": "Senza glucosio il ciclo non si ferma ma rallenta: un po' di ossalacetato arriva dagli amminoacidi, e solo l'acetil-CoA che il ciclo non riesce ad accogliere diventa corpi chetonici."
+    },
+    {
+     "d": "Che cosa accade ai corpi chetonici prodotti dal fegato quando raggiungono il cervello o il muscolo?",
+     "o": [
+      "Vengono trasformati in glucosio con la gluconeogenesi, perché quelle cellule non hanno mitocondri",
+      "Vengono accumulati come trigliceridi, perché quelle cellule li usano solo come riserva energetica",
+      "Vengono eliminati con il respiro come acetone, perché quelle cellule non possono utilizzarli",
+      "Tornano acetil-CoA ed entrano nel ciclo di Krebs di quelle cellule, dove l'ossalacetato è disponibile"
+     ],
+     "c": 3,
+     "s": "Il fegato «impacchetta» l'acetil-CoA in corpi chetonici, che a differenza dell'acetil-CoA viaggiano nel sangue; nel cervello o nel muscolo tornano acetil-CoA ed entrano nel ciclo."
+    },
+    {
+     "d": "Perché il diabetico può andare in chetoacidosi pur avendo glucosio nel sangue?",
+     "o": [
+      "Perché impiega l'ossalacetato nella gluconeogenesi e non nel ciclo, quindi l'acetil-CoA in eccesso forma corpi chetonici",
+      "Perché impiega il glucosio nella lipolisi e non nella glicolisi, quindi gli acidi grassi in eccesso formano acido lattico",
+      "Perché impiega l'ossalacetato nel ciclo di Krebs e non nella gluconeogenesi, quindi il glucosio in eccesso forma acetone",
+      "Perché impiega l'acetil-CoA nella gluconeogenesi e non nel ciclo, quindi l'ossalacetato in eccesso forma corpi chetonici"
+     ],
+     "c": 0,
+     "s": "Il meccanismo è paradossale: il diabetico non usa l'ossalacetato per il ciclo perché lo impiega nella gluconeogenesi, e l'acetil-CoA in eccesso va verso i corpi chetonici."
+    },
+    {
+     "d": "Perché in assenza di ossigeno il ciclo di Krebs si blocca?",
+     "o": [
+      "Perché deve essere continuamente rifornito di CO2, che senza ossigeno non viene più portata dall'emoglobina fino al mitocondrio",
+      "Perché deve essere continuamente rifornito di NAD+ e FAD, che senza ossigeno non vengono più riossidati dalla catena respiratoria",
+      "Perché deve essere continuamente rifornito di acetil-CoA, che senza ossigeno viene tutto trasformato in acido lattico nel citoplasma",
+      "Perché deve essere continuamente rifornito di GTP, che senza ossigeno non viene più prodotto dall'ATP sintasi della membrana interna"
+     ],
+     "c": 1,
+     "s": "NAD e FAD ridotti vanno riossidati per cedere il potere riducente alla catena e tornare disponibili; senza ossigeno questo non avviene e il ciclo, che ne ha bisogno, si blocca."
+    },
+    {
+     "d": "Perché l'ossigeno è l'ultimo accettore degli elettroni nella catena respiratoria?",
+     "o": [
+      "Perché è liposolubile e si muove nella membrana, come il coenzima Q",
+      "Perché ha il potenziale redox più positivo, cioè attira gli elettroni con più forza",
+      "Perché ha il potenziale redox più negativo, cioè cede gli elettroni con più facilità",
+      "Perché è idrosolubile e si sposta nello spazio intermembrana, come il citocromo c"
+     ],
+     "c": 1,
+     "s": "L'ossigeno fa funzionare la catena perché è il trasportatore con il potenziale redox più positivo: è la forza traente che attira gli elettroni fino al complesso IV."
+    },
+    {
+     "d": "Quali sono le due fasi della fosforilazione ossidativa?",
+     "o": [
+      "Una fase citoplasmatica, in cui la glicolisi riduce il NAD+, e una mitocondriale, in cui il ciclo di Krebs produce direttamente l'ATP",
+      "Una fase fosforilativa, in cui i complessi I–IV producono ATP, e una ossidoriduttiva, in cui l'ATP sintasi riduce l'ossigeno ad acqua",
+      "Una fase ossidoriduttiva, in cui i complessi I–IV portano gli elettroni all'ossigeno, e una fosforilativa, in cui l'ATP sintasi produce ATP",
+      "Una fase anaerobica, in cui il complesso II produce lattato, e una aerobica, in cui il complesso IV produce CO2 dall'acetil-CoA"
+     ],
+     "c": 2,
+     "s": "Nella fase ossidoriduttiva i complessi I, II, III e IV trasferiscono gli elettroni fino all'ossigeno; nella fase fosforilativa il quinto complesso, l'ATP sintasi, sintetizza l'ATP."
+    },
+    {
+     "d": "Quale caratteristica hanno in comune citocromi e proteine ferro-zolfo come trasportatori di elettroni?",
+     "o": [
+      "Trasportano solo elettroni, grazie al ferro che contengono",
+      "Trasportano solo protoni, grazie al gruppo eme che contengono",
+      "Trasportano elettroni e protoni, grazie alla loro lunga catena",
+      "Trasportano elettroni e protoni, grazie al loro gruppo –SH"
+     ],
+     "c": 0,
+     "s": "I citocromi accettano elettroni grazie al ferro del gruppo eme; nelle proteine ferro-zolfo il ferro cambia stato di ossidazione. Entrambi trasportano solo elettroni, mentre l'ubichinone trasporta anche protoni."
+    },
+    {
+     "d": "Quali caratteristiche ha il coenzima Q (ubichinone) nella catena respiratoria?",
+     "o": [
+      "Trasporta solo elettroni, è idrosolubile e si muove nello spazio intermembrana; può essere prodotto dal succinil-CoA",
+      "Trasporta solo protoni, è liposolubile e resta fisso nel complesso IV; può essere prodotto dall'ossalacetato",
+      "Trasporta elettroni e protoni, è idrosolubile e si muove nella matrice; può essere prodotto dall'acido pantotenico",
+      "Trasporta elettroni e protoni, è liposolubile e si muove dentro la membrana interna; può essere prodotto dall'acetil-CoA"
+     ],
+     "c": 3,
+     "s": "Il coenzima Q trasporta elettroni e protoni; è liposolubile grazie a una lunga catena, si muove dentro la membrana interna e, come il colesterolo, può essere prodotto dall'acetil-CoA."
+    },
+    {
+     "d": "Dove si muove il citocromo c e perché?",
+     "o": [
+      "Nel citoplasma, perché fa parte dei sistemi navetta",
+      "Dentro la membrana interna, perché è una molecola liposolubile",
+      "Nella matrice, perché è legato al coenzima A",
+      "Nello spazio intermembrana, perché è una proteina idrosolubile"
+     ],
+     "c": 3,
+     "s": "Il citocromo c è una proteina libera, mobile e idrosolubile che si sposta nello spazio intermembrana; il coenzima Q invece, liposolubile, si muove dentro la membrana."
+    },
+    {
+     "d": "Quali sono le due funzioni del complesso I (NADH-coenzima Q ossidoreduttasi)?",
+     "o": [
+      "Ossida il FADH2 cedendo gli elettroni al coenzima Q e pompa 2 protoni ogni 2 elettroni nello spazio intermembrana",
+      "Ossida il NADH cedendo gli elettroni al coenzima Q e pompa 4 protoni ogni 2 elettroni nello spazio intermembrana",
+      "Ossida il NADH cedendo gli elettroni al citocromo c e pompa 4 protoni ogni 2 elettroni verso la matrice",
+      "Ossida il coenzima Q cedendo gli elettroni all'ossigeno e pompa 2 protoni ogni 2 elettroni nella matrice"
+     ],
+     "c": 1,
+     "s": "Il complesso I riossida il NADH a NAD+, che torna disponibile, cede gli elettroni al coenzima Q e, con l'energia del loro passaggio, sposta 4 protoni ogni 2 elettroni dalla matrice allo spazio intermembrana."
+    },
+    {
+     "d": "Che cosa distingue il complesso II dal complesso I?",
+     "o": [
+      "Cede gli elettroni al citocromo c invece che al coenzima Q",
+      "Si trova nello spazio intermembrana invece che nella membrana interna",
+      "Riossida il NADH invece del FADH2 e pompa 6 protoni invece di 4",
+      "Riossida il FADH2 invece del NADH e non è una pompa protonica"
+     ],
+     "c": 3,
+     "s": "Il complesso II riossida il FADH2 (dal ciclo di Krebs, dallo shuttle del glicerolo fosfato e dalla beta-ossidazione) e cede gli elettroni al coenzima Q, ma non pompa protoni."
+    },
+    {
+     "d": "Che cosa fa il complesso III della catena respiratoria?",
+     "o": [
+      "Riossida il coenzima Q, cede solo elettroni al citocromo c e pompa 4 protoni ogni 2 elettroni",
+      "Riossida il citocromo c, cede elettroni e protoni all'ossigeno e pompa 2 protoni ogni 2 elettroni",
+      "Riossida il NADH, cede elettroni e protoni al coenzima Q e pompa 10 protoni ogni 2 elettroni",
+      "Riossida il FADH2, cede solo elettroni al coenzima Q e non pompa alcun protone"
+     ],
+     "c": 0,
+     "s": "Il complesso III riossida il coenzima Q ridotto con il ciclo del coenzima Q e cede solo elettroni al citocromo c, mentre i protoni vanno nello spazio intermembrana; pompa 4 protoni ogni 2 elettroni."
+    },
+    {
+     "d": "Che cosa fa il complesso IV (citocromo ossidasi)?",
+     "o": [
+      "Riossida il citocromo c, riduce l'ossigeno ad acqua metabolica ed espelle 2 protoni",
+      "Riossida il NADH, riduce l'ossigeno a CO2 ed espelle 4 protoni nello spazio intermembrana",
+      "Riossida il FADH2, riduce il citocromo c e non espelle protoni perché non è una pompa",
+      "Riossida il coenzima Q, riduce il citocromo c ad acqua metabolica ed espelle 4 protoni"
+     ],
+     "c": 0,
+     "s": "Il complesso IV riossida il citocromo c e riduce l'ossigeno, la vera forza traente del trasporto, ad acqua metabolica; contribuisce al gradiente con 2 protoni."
+    },
+    {
+     "d": "Quanti protoni vengono pompati per ogni coppia di elettroni ceduta dal NADH e quanti per quella ceduta dal FADH2?",
+     "o": [
+      "10 dal NADH e 10 dal FADH2",
+      "8 dal NADH e 4 dal FADH2",
+      "10 dal NADH e 6 dal FADH2",
+      "6 dal NADH e 10 dal FADH2"
+     ],
+     "c": 2,
+     "s": "Il NADH entra dal complesso I e passa per I, III e IV (4 + 4 + 2 = 10 protoni); il FADH2 entra dal complesso II, che non pompa, e passa solo per III e IV (4 + 2 = 6), quindi dà un gradiente minore."
+    },
+    {
+     "d": "Perché il gradiente creato dalla catena respiratoria è detto elettrochimico?",
+     "o": [
+      "Perché lo spazio intermembrana diventa più positivo e più acido, mentre nella matrice prevalgono le cariche negative",
+      "Perché lo spazio intermembrana diventa più negativo e più basico, mentre nella matrice prevalgono le cariche positive",
+      "Perché il citoplasma diventa più positivo e più acido, mentre nel mitocondrio prevalgono le cariche negative",
+      "Perché la matrice diventa più positiva e più acida, mentre nello spazio intermembrana prevalgono gli elettroni"
+     ],
+     "c": 0,
+     "s": "Il gradiente ha due componenti: nello spazio intermembrana aumentano la carica positiva e l'acidità (pH più basso), mentre nella matrice prevalgono le cariche negative."
+    },
+    {
+     "d": "Perché i protoni accumulati nello spazio intermembrana possono rientrare nella matrice solo attraverso l'ATP sintasi?",
+     "o": [
+      "Perché la matrice è già carica positivamente, quindi i protoni devono essere trasportati dal coenzima Q ridotto",
+      "Perché la membrana interna è impermeabile alle cariche positive, quindi i protoni devono passare per l'ATP sintasi",
+      "Perché la membrana interna è impermeabile all'acqua, quindi i protoni devono legarsi al citocromo c per rientrare",
+      "Perché la membrana esterna è impermeabile alle cariche positive, quindi i protoni devono passare per il complesso II"
+     ],
+     "c": 1,
+     "s": "I protoni tendono a rientrare nella matrice, ma la membrana interna è impermeabile alle cariche positive: rientrano attraverso l'ATP sintasi, ed è la fase fosforilativa. Il gradiente fu identificato da Mitchell."
+    },
+    {
+     "d": "Da che cosa deriva la lettera «o» della componente Fo dell'ATP sintasi?",
+     "o": [
+      "Dall'ossalacetato, che vi entra dalla matrice",
+      "Dall'ossidazione, che vi avviene per prima",
+      "Dall'oligomicina, un antibiotico che la inibisce",
+      "Dall'ossigeno, che vi si lega per essere ridotto"
+     ],
+     "c": 2,
+     "s": "La componente Fo, inserita nella membrana interna e da cui entrano i protoni, deve la «o» all'oligomicina, un antibiotico che la inibisce."
+    },
+    {
+     "d": "Quale funzione hanno le subunità c della componente Fo dell'ATP sintasi?",
+     "o": [
+      "Formano i semicanali che fanno entrare i protoni; nell'essere umano sono 3",
+      "Formano un cilindro che costituisce il canale per i protoni; nell'essere umano sono 8",
+      "Formano la struttura portante che unisce la componente Fo alla F1; nell'essere umano sono 2",
+      "Formano un esamero che costituisce il sito catalitico; nell'essere umano sono 6"
+     ],
+     "c": 1,
+     "s": "Le subunità c formano il cilindro-canale (8 nell'uomo); la subunità a forma i semicanali per l'ingresso dei protoni, la b la struttura portante."
+    },
+    {
+     "d": "Nella componente F1 dell'ATP sintasi, che cosa formano le subunità alfa e beta e qual è il ruolo della subunità gamma?",
+     "o": [
+      "Due alfa e due beta formano la struttura portante; gamma lega l'oligomicina e blocca l'ingresso dei protoni",
+      "Tre alfa e tre beta formano i semicanali; gamma lega l'ossigeno e lo riduce ad acqua metabolica",
+      "Tre alfa e tre beta alternate formano il sito catalitico; gamma le unisce alle subunità c ed è l'ancoraggio tra F1 e Fo",
+      "Tre alfa e tre beta alternate formano il canale per i protoni; gamma le unisce alla membrana ed è il sito catalitico"
+     ],
+     "c": 2,
+     "s": "In F1, che sporge nella matrice, 3 alfa e 3 beta alternate formano un esamero che è il sito catalitico; la subunità gamma unisce le subunità c all'esamero e fa da ancoraggio tra F1 e Fo."
+    },
+    {
+     "d": "Nel meccanismo di rotazione dell'ATP sintasi, che cosa accade quando un protone entra nel canale delle subunità c?",
+     "o": [
+      "Neutralizza un acido glutammico carico positivamente, che si stacca dalla membrana: la subunità a ruota e trascina il citocromo c",
+      "Neutralizza un acido aspartico carico negativamente, che può così interagire con la membrana: la subunità c ruota e trascina gamma",
+      "Carica positivamente un acido aspartico neutro, che si lega all'ADP: la subunità alfa ruota e trascina la subunità b",
+      "Riduce un gruppo eme carico negativamente, che cede un elettrone all'ossigeno: la subunità beta ruota e libera l'ATP"
+     ],
+     "c": 1,
+     "s": "Il protone si lega al carbossilato dell'aspartato, che diventa neutro e può interagire con la membrana; cambiano le interazioni tra a e c, la subunità c ruota e trascina gamma."
+    },
+    {
+     "d": "A ogni rotazione della subunità gamma, che cosa accade alle tre coppie alfa-beta dell'ATP sintasi?",
+     "o": [
+      "Quella con ATP lo rilascia, quella con ADP e fosfato sintetizza ATP, quella vuota lega ADP e fosfato",
+      "Tutte e tre sintetizzano contemporaneamente ATP, poi lo rilasciano insieme alla rotazione successiva",
+      "Quella con ADP lo rilascia, quella con ATP lega fosfato, quella vuota lega i protoni entrati da Fo",
+      "Quella vuota rilascia ATP, quella con ATP lo idrolizza ad ADP, quella con ADP e fosfato resta invariata"
+     ],
+     "c": 0,
+     "s": "In ogni momento le tre coppie alfa-beta sono in tre stati (vuota, con ADP + fosfato, con ATP); a ogni rotazione di gamma una rilascia ATP, una lo sintetizza e una lega ADP e fosfato."
+    },
+    {
+     "d": "Nell'ATP sintasi, a che cosa serve principalmente l'energia portata dai protoni?",
+     "o": [
+      "A riossidare il coenzima Q ridotto prima che raggiunga il complesso III",
+      "A ridurre l'ossigeno ad acqua metabolica all'interno del complesso IV, la citocromo ossidasi",
+      "A trasportare l'ADP e il fosfato dalla matrice allo spazio intermembrana",
+      "A far perdere alle subunità alfa-beta l'affinità per l'ATP, che così viene liberato"
+     ],
+     "c": 3,
+     "s": "Le subunità alfa e beta sono il motore catalitico: quando gamma tocca un dimero alfa-beta gli fa perdere l'affinità per l'ATP, che viene liberato. L'energia dei protoni serve quindi a liberare l'ATP."
+    },
+    {
+     "d": "Che cosa accade nel tessuto adiposo bruno grazie alla termogenina?",
+     "o": [
+      "Gli elettroni passano direttamente dal NADH all'ossigeno senza i complessi, e l'energia diventa acqua metabolica",
+      "Gli acidi grassi vengono immagazzinati come trigliceridi invece di essere ossidati, e l'energia resta come riserva",
+      "I protoni rientrano attraverso la termogenina invece che dall'ATP sintasi, e l'energia del gradiente diventa calore",
+      "I protoni rientrano attraverso l'ATP sintasi più velocemente del normale, e l'energia del gradiente diventa più ATP"
+     ],
+     "c": 2,
+     "s": "Nel tessuto adiposo bruno le due fasi della fosforilazione ossidativa si disaccoppiano: i protoni rientrano dalla proteina disaccoppiante, o termogenina, e si produce calore invece di ATP."
+    },
+    {
+     "d": "Quale sequenza di eventi attiva la termogenesi nel tessuto adiposo bruno?",
+     "o": [
+      "Il digiuno agisce sul fegato, che tramite il sangue fa rilasciare glucagone sul tessuto adiposo",
+      "Il freddo agisce sul muscolo, che tramite la contrazione fa rilasciare calcio sul tessuto adiposo",
+      "Il caldo agisce sull'ipotalamo, che tramite il sistema nervoso simpatico fa rilasciare insulina",
+      "Il freddo agisce sull'ipotalamo, che tramite il sistema nervoso simpatico fa rilasciare noradrenalina"
+     ],
+     "c": 3,
+     "s": "Il meccanismo parte dal freddo: l'ipotalamo, tramite il sistema nervoso simpatico, fa rilasciare noradrenalina, che agisce sul tessuto adiposo bruno."
+    },
+    {
+     "d": "Dove si trova il tessuto adiposo bruno nell'adulto e nel bambino?",
+     "o": [
+      "Nell'adulto solo a livello ascellare e sopraclaveare; nel bambino è molto abbondante, soprattutto sulla schiena",
+      "Nell'adulto soprattutto sulla schiena; nel bambino solo a livello ascellare e sopraclaveare, in piccola quantità",
+      "Nell'adulto è molto abbondante sulla schiena e a livello ascellare; nel bambino è quasi del tutto assente",
+      "Nell'adulto e nel bambino solo a livello ascellare e sopraclaveare, in quantità simile in entrambe le età"
+     ],
+     "c": 0,
+     "s": "Nell'adulto il tessuto adiposo bruno si trova solo a livello ascellare e sopraclaveare; nel bambino è molto abbondante, soprattutto sulla schiena."
+    },
+    {
+     "d": "Perché la noradrenalina, agendo sul tessuto adiposo bruno, porta alla produzione di calore?",
+     "o": [
+      "Inibisce la catena respiratoria: gli elettroni si accumulano nei complessi e la loro energia diventa calore",
+      "Stimola la lipolisi: si formano molti NADH e FADH2 e il gradiente, ma i protoni rientrano dalla termogenina",
+      "Stimola la glicolisi: si forma molto lattato, che viene ossidato direttamente a CO2 liberando calore",
+      "Inibisce l'ATP sintasi tramite l'oligomicina: i protoni restano nello spazio intermembrana e producono calore"
+     ],
+     "c": 1,
+     "s": "La noradrenalina stimola la lipolisi: dagli acidi grassi si generano moltissimi NADH e FADH2 che alimentano la catena e creano il gradiente, ma i protoni rientrano dalla termogenina."
+    },
+    {
+     "d": "Come si presenta una persona che esprime molta termogenina e da che cosa dipende questa espressione?",
+     "o": [
+      "Sente sempre freddo ed è sovrappeso, per la termogenesi e la lipolisi ridotte; l'espressione cala per induzione ormonale",
+      "Sente sempre caldo ed è sovrappeso, perché accumula trigliceridi; l'espressione dipende solo dalla dieta chetogenica",
+      "Sente sempre freddo ed è magra, perché consuma tutto l'ATP; l'espressione dipende solo dall'età del soggetto",
+      "Sente sempre caldo ed è magra, per la termogenesi e la lipolisi elevate; l'espressione aumenta per induzione ormonale"
+     ],
+     "c": 3,
+     "s": "L'espressione della termogenina aumenta per induzione ormonale; chi ne esprime molta sente sempre caldo, per la termogenesi elevata, ed è magro, perché fa moltissima lipolisi."
+    }
+   ]
+  },
+  {
    "n": 11,
    "titolo": "Formulario",
    "domande": [
