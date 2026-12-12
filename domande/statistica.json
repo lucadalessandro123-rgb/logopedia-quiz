@@ -3664,6 +3664,17 @@
      ],
      "c": 0,
      "s": "Anche qui si misura un'associazione: diagnosi e velocità di lettura vanno insieme, ma i numeri da soli non dicono perché."
+    },
+    {
+     "d": "Box plot della velocità di lettura dei bambini con dislessia: minimo circa 42, Q1 = 59, mediana 68,5, Q3 = 73, massimo circa 82 parole al minuto. Letto da solo, come si descrive questo box plot?",
+     "o": [
+      "Range circa 14 e asimmetria negativa: mediana vicina a Q3 e baffo destro più lungo",
+      "Range circa 40 e asimmetria positiva: mediana vicina a Q1 e baffo destro più lungo",
+      "Range circa 40 e asimmetria negativa: mediana vicina a Q3 e baffo sinistro più lungo",
+      "Range circa 14 e asimmetria positiva: mediana vicina a Q1 e baffo sinistro più lungo"
+     ],
+     "c": 2,
+     "s": "Range: 82 − 42 = 40. Me − Q1 = 9,5 e Q3 − Me = 4,5, quindi la mediana è vicina a Q3; il baffo sinistro (59 − 42 = 17) è più lungo del destro (82 − 73 = 9): asimmetria negativa. 14 è la differenza interquartile."
     }
    ]
   }
