@@ -8886,6 +8886,39 @@
      ],
      "c": 3,
      "s": "L'espressione della termogenina aumenta per induzione ormonale; chi ne esprime molta sente sempre caldo, per la termogenesi elevata, ed è magro, perché fa moltissima lipolisi."
+    },
+    {
+     "d": "Quali processi metabolici, tra quelli trattati nel capitolo, avvengono nel mitocondrio?",
+     "o": [
+      "La glicolisi, il ciclo di Krebs e la beta-ossidazione degli acidi grassi",
+      "Il ciclo di Krebs, la fosforilazione ossidativa e la riduzione del piruvato a lattato",
+      "Il ciclo di Krebs, la fosforilazione ossidativa e la beta-ossidazione degli acidi grassi",
+      "La fosforilazione ossidativa, la beta-ossidazione e l'idrolisi dei trigliceridi di riserva"
+     ],
+     "c": 2,
+     "s": "Nel mitocondrio avvengono il ciclo di Krebs, la fosforilazione ossidativa e la beta-ossidazione degli acidi grassi; la glicolisi avviene invece nel citoplasma, il piruvato in assenza di ossigeno viene ridotto a lattato senza entrare nel mitocondrio e i trigliceridi vengono idrolizzati nel tessuto adiposo."
+    },
+    {
+     "d": "Nel ciclo di Krebs, come cambia il numero di atomi di carbonio degli intermedi e che fine fanno, come bilancio, i due carboni dell'acetile?",
+     "o": [
+      "Citrato e isocitrato hanno 6 C, l'α-chetoglutarato 5 e i successivi 4: i due carboni escono come due CO2",
+      "Citrato e isocitrato hanno 6 C, l'α-chetoglutarato 5 e i successivi 4: i due carboni restano nell'ossalacetato",
+      "Citrato e isocitrato hanno 4 C, l'α-chetoglutarato 5 e i successivi 6: i due carboni escono come acetil-CoA",
+      "Citrato e isocitrato hanno 5 C, l'α-chetoglutarato 6 e i successivi 4: i due carboni escono come due CO2"
+     ],
+     "c": 0,
+     "s": "Citrato e isocitrato hanno 6 carboni, l'α-chetoglutarato 5 e gli intermedi successivi 4: come bilancio, i due carboni entrati con l'acetile escono come due CO2 e l'ossalacetato a 4 C torna disponibile per un nuovo giro."
+    },
+    {
+     "d": "In che ordine sono disposti i complessi della catena respiratoria e che cosa spinge gli elettroni a percorrerli?",
+     "o": [
+      "Dal potenziale redox più positivo al più negativo; gli elettroni sono attirati dalla forza traente dell'ossigeno",
+      "Dal potenziale redox più negativo al più positivo; gli elettroni sono spinti dal flusso di protoni dell'ATP sintasi",
+      "Dal potenziale redox più positivo al più negativo; gli elettroni sono spinti dal gradiente di protoni della matrice",
+      "Dal potenziale redox più negativo al più positivo; gli elettroni sono attirati dalla forza traente dell'ossigeno"
+     ],
+     "c": 3,
+     "s": "I complessi sono ordinati dal potenziale redox più negativo al più positivo, e gli elettroni li percorrono attirati dalla forza traente dell'ossigeno, fino al complesso IV; è il movimento degli elettroni a far pompare i protoni, non il contrario."
     }
    ]
   },
