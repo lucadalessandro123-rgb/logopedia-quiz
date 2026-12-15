@@ -171,6 +171,15 @@ button.item:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--shado
 .mode .md { font-size: 0.85rem; color: var(--muted); }
 .mode .mc { margin-top: 6px; align-self: flex-start; padding: 3px 10px; border-radius: 999px; background: var(--accent-soft); font-size: 0.78rem; font-weight: 800; color: var(--accent); }
 .mode:disabled .mc { background: var(--todo); color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { font-family: var(--f-display); font-weight: 600; font-size: 0.95rem; min-height: 40px; padding: 8px 14px; border: 0; border-radius: 999px; background: var(--soft); color: var(--ink); box-shadow: inset 0 0 0 2px var(--line); cursor: pointer; font-variant-numeric: tabular-nums; }
+.chip:hover { box-shadow: inset 0 0 0 2px var(--line-strong); }
+.chip[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); box-shadow: inset 0 0 0 2px var(--accent); }
+.chip[aria-pressed="true"]::before { content: "✓ "; }
+.selbar { display: flex; justify-content: space-between; align-items: baseline; gap: 6px 16px; flex-wrap: wrap; }
+.selbar .links { display: flex; gap: 16px; }
+.selcard .mode { background: var(--soft); box-shadow: inset 0 0 0 2px var(--line); }
+.selcard .mode:hover:not(:disabled) { background: var(--accent-soft); box-shadow: inset 0 0 0 2px var(--accent); }
 .card .mode.pick { background: var(--soft); box-shadow: inset 0 0 0 2px var(--line); }
 .card .mode.pick[aria-pressed="true"] { background: var(--accent-soft); box-shadow: inset 0 0 0 3px var(--accent), 0 3px 0 var(--accent-dark); }
 .card .mode.pick[aria-pressed="true"] .mt::before { content: "✓ "; color: var(--accent); }
@@ -433,7 +442,7 @@ gProvider.setCustomParameters({ prompt: "select_account" });
   const LS_EXCL = "bancaquiz.escluse.v2";
 
   // excl: domande "da non riproporre" per materia ({ chiave: data }); salvate a parte, l'azzeramento dei progressi non le tocca
-  const S = { auth: "loading", authMode: "login", authErr: "", authMsg: "", authEmail: "", data: {}, prog: {}, excl: {}, store: "cloud", view: { name: "home" }, quiz: null, count: 25, confirmReset: false, confirmRestore: null, toast: null };
+  const S = { auth: "loading", authMode: "login", authErr: "", authMsg: "", authEmail: "", data: {}, prog: {}, excl: {}, store: "cloud", view: { name: "home" }, quiz: null, count: 25, confirmReset: false, confirmRestore: null, toast: null, sel: {} };
   SUBJECTS.forEach(s => { S.data[s.id] = { materia: s.id, nome: s.nome, lezioni: [] }; S.prog[s.id] = {}; S.excl[s.id] = {}; });
 
   const app = document.getElementById("app");
@@ -458,7 +467,8 @@ gProvider.setCustomParameters({ prompt: "select_account" });
   const excluded = (m, lessonN) => allQuestions(m).filter(x => isOut(m, x.key) && (lessonN == null || x.n === lessonN));
   function stats(m, lessonN) {
     let list = active(m);
-    if (lessonN != null) list = list.filter(x => x.n === lessonN);
+    if (Array.isArray(lessonN)) list = list.filter(x => lessonN.includes(x.n));
+    else if (lessonN != null) list = list.filter(x => x.n === lessonN);
     const p = S.prog[m] || {};
     let fatte = 0, errori = 0;
     list.forEach(x => { const e = p[x.key]; if (e && e.s > 0) fatte++; if (e && e.w) errori++; });
@@ -468,11 +478,21 @@ gProvider.setCustomParameters({ prompt: "select_account" });
   function pool(v) {
     const p = S.prog[v.materia] || {};
     let list = active(v.materia);
-    if (isChapterMode(v.mode)) list = list.filter(x => x.n === v.lesson);
+    if (isChapterMode(v.mode)) list = v.lessons ? list.filter(x => v.lessons.includes(x.n)) : list.filter(x => x.n === v.lesson);
     if (v.mode === "nuove" || v.mode === "lez-nuove") list = list.filter(x => !(p[x.key] && p[x.key].s > 0));
     if (v.mode === "errori" || v.mode === "lez-errori") list = list.filter(x => p[x.key] && p[x.key].w);
     return list;
   }
+  // nome della modalità: con più capitoli scelti insieme non è più "del capitolo"
+  const MULTI = { lezione: "Quiz su più capitoli", "lez-nuove": "Più capitoli · solo domande nuove", "lez-errori": "Più capitoli · ripasso errori" };
+  const modeName = (mode, ns) => ns && ns.length > 1 && MULTI[mode] ? MULTI[mode] : MODES[mode];
+  // "Capitolo 3" oppure "Capitoli 1, 2 e 3"
+  function chLabel(ns) {
+    if (ns.length === 1) return "Capitolo " + ns[0];
+    return "Capitoli " + ns.slice(0, -1).join(", ") + " e " + ns[ns.length - 1];
+  }
+  // capitoli scelti per il quiz su più capitoli (solo quelli ancora presenti, in ordine)
+  const selOf = m => (S.data[m].lezioni || []).map(l => l.n).filter(n => (S.sel[m] || []).includes(n));
   async function loadQuestions() {
     await Promise.all(SUBJECTS.map(async s => {
       try {
@@ -698,7 +718,7 @@ gProvider.setCustomParameters({ prompt: "select_account" });
   function startQuiz(v, items) {
     const list = shuffle(items).slice(0, v.count === "all" ? items.length : v.count).map(x => ({ ...x, order: shuffle(x.q.o.map((_, i) => i)), pick: null }));
     if (!list.length) return;
-    S.quiz = { materia: v.materia, mode: v.mode, lesson: v.lesson, items: list, i: 0 };
+    S.quiz = { materia: v.materia, mode: v.mode, lesson: v.lesson, lessons: v.lessons || null, items: list, i: 0 };
     S.view = { name: "quiz" };
     render(); window.scrollTo(0, 0);
   }
@@ -727,6 +747,7 @@ gProvider.setCustomParameters({ prompt: "select_account" });
   });
   function finish() { flush(); S.view = { name: "results" }; render(); window.scrollTo(0, 0); }
   const backFromQuiz = () => go(S.quiz.materia === "demo" ? { name: "home" }
+    : S.quiz.lessons ? { name: "lessons", materia: S.quiz.materia }
     : S.quiz.lesson != null ? { name: "chapter", materia: S.quiz.materia, lesson: S.quiz.lesson }
     : { name: "subject", materia: S.quiz.materia });
 
@@ -746,6 +767,14 @@ gProvider.setCustomParameters({ prompt: "select_account" });
     else if (a === "lessons") go({ name: "lessons", materia: m });
     else if (a === "chapter") go({ name: "chapter", materia: m, lesson: Number(b.dataset.l) });
     else if (a === "setup") go({ name: "setup", materia: m, mode: b.dataset.mode, lesson: b.dataset.l != null ? Number(b.dataset.l) : null });
+    else if (a === "sel-ch") {
+      const n = Number(b.dataset.l), cur = selOf(m);
+      S.sel[m] = cur.includes(n) ? cur.filter(x => x !== n) : cur.concat(n);
+      render();
+    }
+    else if (a === "sel-all") { S.sel[m] = S.data[m].lezioni.map(l => l.n); render(); }
+    else if (a === "sel-none") { S.sel[m] = []; render(); }
+    else if (a === "setup-multi") { const ns = selOf(m); if (ns.length) go({ name: "setup", materia: m, mode: b.dataset.mode, lesson: null, lessons: ns }); }
     else if (a === "gmode") { S.view = { ...S.view, mode: b.dataset.mode }; render(); }
     else if (a === "count-step") { const r = app.querySelector(".cnt-range"); if (r) { r.value = Math.max(0, Math.min(Number(r.max), Number(r.value) + Number(b.dataset.d))); setCount(r); } }
     else if (a === "start") { const avail = pool(S.view).length, n = curCount(avail); if (n > 0) startQuiz({ ...S.view, count: n }, pool(S.view)); }
@@ -754,7 +783,7 @@ gProvider.setCustomParameters({ prompt: "select_account" });
     else if (a === "next") next();
     else if (a === "prev") prev();
     else if (a === "quit") { if (S.quiz.items.some(x => x.pick !== null)) finish(); else backFromQuiz(); }
-    else if (a === "retry") { const wrong = S.quiz.items.filter(x => x.pick !== null && x.pick !== x.q.c); startQuiz({ materia: S.quiz.materia, mode: "rifai", lesson: S.quiz.lesson, count: "all" }, wrong); }
+    else if (a === "retry") { const wrong = S.quiz.items.filter(x => x.pick !== null && x.pick !== x.q.c); startQuiz({ materia: S.quiz.materia, mode: "rifai", lesson: S.quiz.lesson, lessons: S.quiz.lessons, count: "all" }, wrong); }
     else if (a === "back-subject") backFromQuiz();
     else if (a === "exclude") excludeCurrent();
     else if (a === "undo-excl") undoExclude();
@@ -874,9 +903,27 @@ gProvider.setCustomParameters({ prompt: "select_account" });
         ${sbar(tl)}
       </button>`;
     }).join("");
+    const lez = S.data[m].lezioni, sel = selOf(m), ts = stats(m, sel), none = !sel.length;
+    const chips = lez.map(l => `<button class="chip" type="button" data-a="sel-ch" data-m="${m}" data-l="${l.n}" aria-pressed="${sel.includes(l.n)}" title="${esc(l.titolo || "")}">Cap. ${l.n}</button>`).join("");
+    const mb = (mode, title, c, dis) =>
+      `<button class="mode" data-a="setup-multi" data-m="${m}" data-mode="${mode}"${dis ? " disabled" : ""}>
+        <span class="mt">${title}</span><span class="mc">${c}</span></button>`;
+    const multi = lez.length > 1 ? `<section><div class="sec-title"><h2>Scegli i capitoli</h2></div>
+      <div class="card selcard">
+        <div class="selbar"><span class="muted small">${none ? "Tocca i capitoli da mettere nel quiz: uno solo o più insieme." : chLabel(sel) + " · " + plural(ts.tot, "domanda", "domande")}</span>
+          <span class="links">${sel.length < lez.length ? `<button class="link" data-a="sel-all" data-m="${m}">Tutti</button>` : ""}${none ? "" : `<button class="link" data-a="sel-none" data-m="${m}">Nessuno</button>`}</span></div>
+        <div class="chips">${chips}</div>
+        <div class="modes three">
+          ${mb("lezione", "Tutte le domande", none ? "—" : plural(ts.tot, "domanda", "domande"), none || !ts.tot)}
+          ${mb("lez-nuove", "Solo domande nuove", none ? "—" : plural(ts.nuove, "nuova", "nuove"), none || !ts.nuove)}
+          ${mb("lez-errori", "Ripasso errori", none ? "—" : plural(ts.errori, "errore", "errori"), none || !ts.errori)}
+        </div>
+      </div></section>
+      <section><div class="sec-title"><h2>Oppure apri un capitolo</h2><span class="muted small">Avanzamento e quiz del singolo capitolo</span></div>
+      <div class="list">${rows}</div></section>` : `<div class="list">${rows}</div>`;
     return `<button class="back" data-a="subject" data-m="${m}">‹ ${s.nome}</button>
-      <div class="head"><span class="eyebrow">${s.nome}</span><h1>Quiz per capitolo</h1><p class="muted">Scegli il capitolo su cui esercitarti.</p></div>
-      <div class="list">${rows}</div>`;
+      <div class="head"><span class="eyebrow">${s.nome}</span><h1>Quiz per capitolo</h1><p class="muted">Scegli uno o più capitoli su cui esercitarti.</p></div>
+      ${multi}`;
   }
 
   function vChapter(m, n) {
@@ -934,10 +981,13 @@ gProvider.setCustomParameters({ prompt: "select_account" });
 
   function vSetup(v) {
     const s = subj(v.materia), avail = pool(v).length;
-    const lez = isChapterMode(v.mode) ? S.data[v.materia].lezioni.find(l => l.n === v.lesson) : null;
-    const sub = lez ? `${s.nome} · Capitolo ${v.lesson}${lez.titolo ? " · " + lez.titolo : ""}` : s.nome;
+    const lez = isChapterMode(v.mode) && !v.lessons ? S.data[v.materia].lezioni.find(l => l.n === v.lesson) : null;
+    const sub = v.lessons ? `${s.nome} · ${v.lessons.length === 1 ? chLabel(v.lessons) + (((S.data[v.materia].lezioni.find(l => l.n === v.lessons[0]) || {}).titolo) ? " · " + S.data[v.materia].lezioni.find(l => l.n === v.lessons[0]).titolo : "") : chLabel(v.lessons)}`
+      : lez ? `${s.nome} · Capitolo ${v.lesson}${lez.titolo ? " · " + lez.titolo : ""}` : s.nome;
     const n = curCount(avail), pct = avail ? (n / avail) * 100 : 0;
-    const back = isChapterMode(v.mode)
+    const back = v.lessons
+      ? `<button class="back" data-a="lessons" data-m="${v.materia}">‹ Capitoli</button>`
+      : isChapterMode(v.mode)
       ? `<button class="back" data-a="chapter" data-m="${v.materia}" data-l="${v.lesson}">‹ Capitolo ${v.lesson}</button>`
       : `<button class="back" data-a="subject" data-m="${v.materia}">‹ ${s.nome}</button>`;
     const isGen = v.mode === "generale" || v.mode === "nuove";
@@ -952,7 +1002,7 @@ gProvider.setCustomParameters({ prompt: "select_account" });
           ${g("nuove", "Solo domande nuove", "Tutto il programma, solo domande mai fatte.", plural(t.nuove, "domanda nuova", "domande nuove"), !t.nuove)}
         </div></div>`;
     }
-    return back + `<div class="head"><span class="eyebrow">${esc(sub)}</span><h1>${isGen ? "Quiz generale" : MODES[v.mode]}</h1></div>
+    return back + `<div class="head"><span class="eyebrow">${esc(sub)}</span><h1>${isGen ? "Quiz generale" : modeName(v.mode, v.lessons)}</h1></div>
       ${pick}
       <div class="card">
         <h3>Numero di domande</h3>
@@ -983,7 +1033,7 @@ gProvider.setCustomParameters({ prompt: "select_account" });
     }).join("");
     const pct = Math.round((Q.i + (answered ? 1 : 0)) / Q.items.length * 100);
     const where = Q.materia === "demo" ? "Esempio" : `Capitolo ${it.n}${it.titolo ? " · " + esc(it.titolo) : ""}`;
-    return `<div class="qhead"><span class="eyebrow">${s.nome}<span class="qm-mode"> · ${MODES[Q.mode]}</span>${Q.materia === "demo" ? "" : `<span class="qm-cap"> · Cap. ${it.n}</span>`}</span><span class="qhead-r"><span class="qm-count num">${Q.i + 1}/${Q.items.length}</span>${Q.materia === "demo" ? "" : `<button class="skipq" data-a="exclude" type="button" title="Togli questa domanda da tutti i quiz">${eyeOff}<span>Non riproporre</span></button>`}<button class="link" data-a="quit">Termina quiz</button></span></div>
+    return `<div class="qhead"><span class="eyebrow">${s.nome}<span class="qm-mode"> · ${modeName(Q.mode, Q.lessons)}</span>${Q.materia === "demo" ? "" : `<span class="qm-cap"> · Cap. ${it.n}</span>`}</span><span class="qhead-r"><span class="qm-count num">${Q.i + 1}/${Q.items.length}</span>${Q.materia === "demo" ? "" : `<button class="skipq" data-a="exclude" type="button" title="Togli questa domanda da tutti i quiz">${eyeOff}<span>Non riproporre</span></button>`}<button class="link" data-a="quit">Termina quiz</button></span></div>
       <div class="qprog" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><span style="width:${pct}%"></span></div>
       <div class="qmeta"><span>${where}</span><span class="num">Domanda ${Q.i + 1} di ${Q.items.length}</span></div>
       ${Q.materia === "demo" ? `<p class="note">Domande di esempio: le risposte non vengono salvate.</p>` : ""}
@@ -1012,7 +1062,7 @@ gProvider.setCustomParameters({ prompt: "select_account" });
       </div>`).join("");
     const t = { tot: done.length, corrette: right, errori: wrong.length, fatte: done.length };
     const note = Q.materia === "demo" ? "" : (wrong.length ? "Le domande sbagliate sono state aggiunte al Ripasso errori." : "Nessun errore in questo quiz.");
-    return `<div class="head"><span class="eyebrow">${s.nome} · ${MODES[Q.mode]}</span><h1>Risultato</h1></div>
+    return `<div class="head"><span class="eyebrow">${s.nome} · ${modeName(Q.mode, Q.lessons)}</span><h1>Risultato</h1></div>
       <div class="summary">
         <div class="result">
           <div class="result-hero">${mascot(76, done.length && pct < 60 ? "ko" : "ok")}<div><span class="eyebrow">Risposte corrette</span><div class="big">${right}/${done.length}</div></div></div>
@@ -1023,7 +1073,7 @@ gProvider.setCustomParameters({ prompt: "select_account" });
       </div>
       <div class="row">
         ${wrong.length ? `<button class="primary" data-a="retry">Ripeti le ${wrong.length} sbagliate</button>` : ""}
-        <button class="secondary" data-a="back-subject">${Q.materia === "demo" ? "Torna alle materie" : Q.lesson != null ? "Torna al capitolo " + Q.lesson : "Torna a " + s.nome}</button>
+        <button class="secondary" data-a="back-subject">${Q.materia === "demo" ? "Torna alle materie" : Q.lessons ? "Torna ai capitoli" : Q.lesson != null ? "Torna al capitolo " + Q.lesson : "Torna a " + s.nome}</button>
       </div>
       ${wrong.length ? `<section><div class="sec-title"><h2>Domande da rivedere</h2></div><div class="review">${list}</div></section>` : ""}`;
   }
