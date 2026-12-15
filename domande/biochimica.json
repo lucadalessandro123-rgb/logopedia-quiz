@@ -8923,6 +8923,980 @@
    ]
   },
   {
+   "n": 10,
+   "titolo": "La trasduzione del segnale",
+   "domande": [
+    {
+     "d": "[Da esame] Che cos'è il gradiente chemiosmotico (o elettrochimico) che si forma ai due lati della membrana mitocondriale interna?",
+     "o": [
+      "Una differenza di concentrazione di elettroni tra il complesso I e il complesso IV della catena di trasporto",
+      "Una differenza di concentrazione di protoni, quindi di carica e di pH, tra lo spazio intermembrana e la matrice",
+      "Una differenza di concentrazione di ATP e ADP tra la matrice e lo spazio intermembrana, mantenuta dall'antiporto",
+      "Una differenza di concentrazione di ossigeno tra lo spazio intermembrana e la matrice, dove si forma l'acqua"
+     ],
+     "c": 1,
+     "s": "Il gradiente chemiosmotico è costituito dai protoni: lo spazio intermembrana è più ricco di protoni, più positivo e più acido, la matrice più basica. Elettroni, ATP e ossigeno non ne sono la base."
+    },
+    {
+     "d": "[Da esame] Nel gradiente chemiosmotico, quale dei due ambienti separati dalla membrana mitocondriale interna è più acido e più positivo, e perché?",
+     "o": [
+      "Lo spazio intermembrana, perché i complessi I, III e IV vi pompano i protoni prelevati dalla matrice",
+      "La matrice, perché i complessi I, III e IV vi pompano i protoni prelevati dallo spazio intermembrana",
+      "Lo spazio intermembrana, perché il complesso II vi pompa i protoni liberati dalla riossidazione del FADH2",
+      "La matrice, perché vi rientrano continuamente i protoni attraverso la termogenina e il simporto"
+     ],
+     "c": 0,
+     "s": "Durante il trasporto degli elettroni i complessi I, III e IV funzionano da pompe e portano i protoni dalla matrice allo spazio intermembrana, che diventa più acido; il complesso II non pompa protoni."
+    },
+    {
+     "d": "[Da esame] A che cosa serve il gradiente chemiosmotico generato dalla catena di trasporto degli elettroni?",
+     "o": [
+      "Serve ad attirare gli elettroni verso il complesso IV, dove vengono ceduti all'ossigeno come ultimo accettore",
+      "Serve a ridurre di nuovo il NAD+ e il FAD, così che il ciclo di Krebs possa proseguire",
+      "È la forza che fa uscire l'ATP dalla matrice attraverso il simporto con il fosfato",
+      "È la forza che fa funzionare l'ATP sintasi, attraverso cui i protoni rientrano nella matrice"
+     ],
+     "c": 3,
+     "s": "Il gradiente costituisce la forza che fa funzionare l'ATP sintasi: i protoni rientrano attraverso di essa. A spingere gli elettroni verso il complesso IV è invece l'ossigeno, ultimo accettore."
+    },
+    {
+     "d": "Nella porzione F0 dell'ATP sintasi, quale funzione svolge la subunità a?",
+     "o": [
+      "Collega la porzione F0 alla porzione F1 e, ruotando, entra in contatto con le subunità catalitiche β",
+      "Si unisce ad altre sette copie uguali e forma l'anello rotante che costituisce il canale per i protoni nella membrana",
+      "Lega ADP e fosfato inorganico e, quando cambia conformazione, li condensa e libera l'ATP prodotto",
+      "Con due semicanali, verso lo spazio intermembrana e verso la matrice, accoglie i protoni e li cede alle subunità c"
+     ],
+     "c": 3,
+     "s": "La subunità a possiede due semicanali e passa i protoni alle subunità c. L'anello è formato dalle otto subunità c, il collegamento con F1 è la subunità γ e la catalisi spetta alle subunità β."
+    },
+    {
+     "d": "Perché l'acido glutammico delle subunità c dell'ATP sintasi viene descritto come un interruttore che dipende dal pH?",
+     "o": [
+      "Prende un protone nella matrice basica e lo cede nello spazio intermembrana acido, pompando così i protoni all'esterno",
+      "Cede un elettrone al citocromo c quando il pH si abbassa e lo riprende quando il pH della matrice torna basico",
+      "Lega l'ATP nell'ambiente acido e lo libera in quello basico, cambiando a ogni giro l'affinità delle subunità β",
+      "Prende un protone nell'ambiente acido e lo cede in quello basico della matrice, e i cambi ripetuti producono la rotazione"
+     ],
+     "c": 3,
+     "s": "Protonato, l'acido glutammico diventa neutro e interagisce con il doppio strato lipidico; raggiunta la matrice basica si deprotona: questi cambi di interazione, ripetuti nelle otto subunità c, fanno ruotare l'anello."
+    },
+    {
+     "d": "Nella porzione F1 dell'ATP sintasi, perché la rotazione della subunità γ viene paragonata al funzionamento degli enzimi allosterici?",
+     "o": [
+      "Perché, come in quegli enzimi, l'ATP prodotto inibisce la reazione legandosi stabilmente al sito attivo di β",
+      "Perché, come in quegli enzimi, il cambio di conformazione delle subunità β nasconde alcuni siti e ne apre altri",
+      "Perché, come in quegli enzimi, la subunità γ viene attivata dalla fosforilazione operata dalla PKA",
+      "Perché, come in quegli enzimi, il legame tra ADP e fosfato richiede direttamente l'energia del gradiente"
+     ],
+     "c": 1,
+     "s": "Il contatto con γ cambia la conformazione delle subunità β e quindi la loro affinità per i substrati, nascondendo alcuni siti e aprendone altri; il legame ADP–fosfato si forma invece spontaneamente."
+    },
+    {
+     "d": "Qual è la resa approssimativa in ATP della riossidazione di un NADH e di un FADH2, e da che cosa dipende la differenza?",
+     "o": [
+      "Circa 2 ATP per NADH e 3 per FADH2, perché il FADH2 entra a monte del complesso I",
+      "Circa 3 ATP per NADH e 2 per FADH2, perché il NADH fa pompare più protoni",
+      "Circa 10 ATP per NADH e 6 per FADH2, perché ogni protone pompato forma un ATP",
+      "Circa 3 ATP sia per NADH sia per FADH2, perché entrambi cedono elettroni al coenzima Q"
+     ],
+     "c": 1,
+     "s": "Sono i protoni che rientrano attraverso l'ATP sintasi a stabilire la resa: il NADH ne fa pompare 10, il FADH2, che entra a valle del complesso I, solo 6."
+    },
+    {
+     "d": "Quale resa energetica complessiva viene indicata per il glucosio e per l'acido palmitico?",
+     "o": [
+      "Circa 106 ATP per il glucosio e 30 ATP per l'acido palmitico",
+      "Circa 30 ATP per il glucosio e 108 ATP netti per l'acido palmitico",
+      "Circa 8 ATP per il glucosio e 30 ATP per l'acido palmitico",
+      "Circa 30 ATP per il glucosio e 106 ATP per l'acido palmitico"
+     ],
+     "c": 3,
+     "s": "Il glucosio rende circa 30 ATP; l'acido palmitico ne rende 108, da cui si sottraggono 2 ATP, per un totale netto di 106."
+    },
+    {
+     "d": "Quali traslocatori della membrana mitocondriale interna lavorano accanto all'ATP sintasi?",
+     "o": [
+      "Un simporto che fa entrare ADP e ATP e un antiporto che fa uscire fosfato e protoni",
+      "Un simporto che fa entrare fosfato e protoni e un antiporto che fa entrare ADP e uscire ATP",
+      "Un simporto che fa uscire fosfato e protoni e un antiporto che fa uscire ADP ed entrare ATP",
+      "Un canale per i protoni, la termogenina, e un antiporto che scambia NADH e FADH2"
+     ],
+     "c": 1,
+     "s": "Il simporto porta nella matrice fosfato e protoni, mentre l'antiporto scambia l'ADP che entra con l'ATP prodotto che esce."
+    },
+    {
+     "d": "Quando si dice che le ossidoriduzioni e la fosforilazione sono disaccoppiate?",
+     "o": [
+      "Quando i protoni rientrano nella matrice senza passare dall'ATP sintasi",
+      "Quando gli elettroni giungono al complesso IV senza passare dal complesso III",
+      "Quando il complesso II riossida il FADH2 senza pompare alcun protone",
+      "Quando l'ATP sintasi produce ATP senza che sia presente l'ossigeno"
+     ],
+     "c": 0,
+     "s": "Di solito ossidoriduzioni e sintesi di ATP sono accoppiate; si disaccoppiano quando i protoni rientrano senza passare dall'ATP sintasi, ad esempio attraverso la termogenina, e l'energia diventa calore."
+    },
+    {
+     "d": "Con il freddo l'ipotalamo attiva il surrene: perché questo è un esempio di segnale nervoso che si trasforma in risposta umorale?",
+     "o": [
+      "Perché lo stimolo nervoso fa rilasciare insulina e glucagone, ormoni che regolano la glicemia nel sangue",
+      "Perché lo stimolo nervoso fa rilasciare cortisolo dall'ipofisi, ormone che riscalda l'organismo",
+      "Perché lo stimolo nervoso fa rilasciare noradrenalina e adrenalina, ormoni che riscaldano l'organismo",
+      "Perché lo stimolo nervoso fa rilasciare ossitocina, ormone che riscalda il tessuto adiposo bruno"
+     ],
+     "c": 2,
+     "s": "Il segnale può restare nervoso oppure diventare umorale: con il freddo lo stimolo nervoso porta il surrene a rilasciare noradrenalina e adrenalina, che producono l'effetto di riscaldare l'organismo."
+    },
+    {
+     "d": "Nell'esempio dell'innamoramento, a quali molecole sono dovuti rispettivamente le «farfalle nello stomaco» con il cuore che batte forte e il senso di benessere?",
+     "o": [
+      "A dopamina e serotonina le farfalle e il cuore che batte, all'adrenalina il benessere",
+      "All'ossitocina le farfalle e il cuore che batte, all'adrenalina e al cortisolo il benessere",
+      "All'adrenalina le farfalle e il cuore che batte, a dopamina e serotonina il benessere",
+      "Al cortisolo le farfalle e il cuore che batte, all'ossitocina e al glucagone il benessere"
+     ],
+     "c": 2,
+     "s": "Le farfalle e il cuore che batte forte sono una risposta all'adrenalina, mentre il benessere è dato da dopamina e serotonina, rilasciate già alla vista della persona."
+    },
+    {
+     "d": "Con il passare del tempo, perché l'euforia dell'innamoramento si attenua e quale molecola interviene?",
+     "o": [
+      "Le risposte vanno a saturazione, l'adrenalina aumenta e il cortisolo consolida il legame emotivo",
+      "Le risposte vanno a saturazione, dopamina e serotonina calano e l'ossitocina consolida il legame emotivo",
+      "I recettori vengono distrutti, la serotonina aumenta e la dopamina consolida il legame emotivo",
+      "L'ipotalamo smette di rispondere, l'adrenalina cala e il glucagone consolida il legame emotivo"
+     ],
+     "c": 1,
+     "s": "Con il tempo le risposte vanno a saturazione e dopamina e serotonina calano; interviene allora l'ossitocina, che consolida il legame emotivo."
+    },
+    {
+     "d": "Secondo la lezione, quale percorso seguono come trasduzioni del segnale la sensazione termica, il dolore, il gusto, l'olfatto e l'udito?",
+     "o": [
+      "Partono dal sistema nervoso, passano per il sangue e arrivano ai recettori del nucleo",
+      "Partono dalle ghiandole endocrine, passano per i recettori e arrivano al DNA nucleare",
+      "Partono dagli ormoni in circolo, passano per le cellule vicine e arrivano ai recettori",
+      "Partono da recettori, passano per il sistema nervoso e portano al rilascio di ormoni"
+     ],
+     "c": 3,
+     "s": "Anche le sensazioni sono trasduzioni del segnale: partono da recettori, passano per il sistema nervoso e portano al rilascio di ormoni."
+    },
+    {
+     "d": "Quali sono i tre elementi necessari per trasdurre un segnale?",
+     "o": [
+      "Il neurotrasmettitore, la vescicola sinaptica e il potenziale d'azione che porta il messaggio alla risposta",
+      "L'ormone, la ghiandola endocrina e il circolo sanguigno che porta il messaggio fino al bersaglio lontano",
+      "Il recettore, la proteina G e l'adenilato ciclasi che produce il secondo messaggero dentro la cellula",
+      "Il primo messaggero, il recettore e un segnale intracellulare che traduce il messaggio fino alla risposta"
+     ],
+     "c": 3,
+     "s": "Servono un primo messaggero che porta l'impulso, un recettore che lo percepisce e un segnale intracellulare che traduce il messaggio fino alla risposta; proteina G e adenilato ciclasi sono solo una delle vie possibili."
+    },
+    {
+     "d": "Qual è lo scopo della trasduzione del segnale e perché ogni segnale ha un segnale opposto?",
+     "o": [
+      "Produrre più ATP possibile: il segnale opposto blocca la sintesi quando l'ATP è ormai sufficiente",
+      "Amplificare il segnale: il segnale opposto moltiplica la risposta lungo la cascata delle chinasi",
+      "Mantenere l'omeostasi: il segnale opposto riporta alle condizioni ottimali, come dopo un'iperglicemia",
+      "Far dividere la cellula: il segnale opposto la porta alla morte quando la divisione non serve più"
+     ],
+     "c": 2,
+     "s": "Lo scopo è l'omeostasi, cioè mantenere le condizioni fisiologiche ottimali: per questo a un segnale, come quello dell'iperglicemia dopo un pasto, segue un segnale opposto che riporta alla normoglicemia."
+    },
+    {
+     "d": "Nel cocainomane, perché servono dosi sempre maggiori della sostanza ed è difficile allontanarsene?",
+     "o": [
+      "Perché i recettori sovrastimolati vengono down-regolati, secondo un meccanismo di feedback negativo",
+      "Perché i recettori poco stimolati vengono up-regolati, secondo un meccanismo di feedback positivo",
+      "Perché la sostanza viene idrolizzata da una fosfodiesterasi che diventa via via più attiva",
+      "Perché la sostanza agisce da antagonista e blocca in modo competitivo i propri recettori"
+     ],
+     "c": 0,
+     "s": "Con il feedback negativo una stimolazione eccessiva riduce la risposta: i recettori sovrastimolati vengono down-regolati e servono dosi crescenti per ottenere lo stesso effetto."
+    },
+    {
+     "d": "Come avviene la ricezione degli stimoli luminosi descritta a lezione?",
+     "o": [
+      "I bastoncelli ricevono la luce con il sistema della rodopsina, che permette agli occhi di adattarsi alla luce",
+      "Le cellule ciliate ricevono la luce con la prestina, che permette agli occhi di adattarsi alla luce",
+      "I bastoncelli ricevono la luce e rilasciano glutammato nel sangue, che la porta fino all'ipotalamo",
+      "Le glicoproteine di superficie ricevono la luce e la trasmettono per contatto alle cellule vicine, senza messaggeri"
+     ],
+     "c": 0,
+     "s": "Gli stimoli luminosi sono ricevuti dai bastoncelli con il sistema della rodopsina, che trasmette l'informazione e permette l'adattamento degli occhi alla luce."
+    },
+    {
+     "d": "Come vengono attivate dagli stimoli alcune cellule che non possiedono veri recettori, come accade nella trasduzione del suono?",
+     "o": [
+      "Un ormone steroideo entra nella cellula e si lega direttamente al DNA nel nucleo",
+      "Una proteina G separata dal recettore attiva l'adenilato ciclasi sul lato interno",
+      "Il movimento delle loro ciglia provoca una variazione, che viene poi tradotta in segnale",
+      "Una glicoproteina di superficie della cellula vicina le attiva per semplice contatto"
+     ],
+     "c": 2,
+     "s": "Alcune cellule non hanno veri recettori ma ciglia: il movimento delle ciglia provoca una variazione che viene tradotta in segnale, come nelle cellule ciliate dell'orecchio."
+    },
+    {
+     "d": "In base alla natura chimica, a quale gruppo di molecole segnale appartengono CO e NO, e quale funzione svolge l'ossido nitrico?",
+     "o": [
+      "Sono molecole segnale lipidiche; l'ossido nitrico regola la sintesi del glicogeno nel fegato",
+      "Sono molecole segnale gassose; l'ossido nitrico regola la contrazione della muscolatura liscia",
+      "Sono molecole segnale amminoacidiche; l'ossido nitrico regola il rilascio di cortisolo",
+      "Sono molecole segnale steroidee; l'ossido nitrico regola la trascrizione legandosi al DNA"
+     ],
+     "c": 1,
+     "s": "Le molecole segnale possono essere proteiche, amminoacidiche, lipidiche o steroidee e gassose: CO e NO sono gassose, e l'ossido nitrico regola la contrazione della muscolatura liscia."
+    },
+    {
+     "d": "Che cosa distingue i neurotrasmettitori dagli ormoni?",
+     "o": [
+      "Sono prodotti dalle ghiandole endocrine, rilasciati in circolo e trasportati dal sangue fino a bersagli anche lontani",
+      "Sono prodotti dai neuroni, conservati in vescicole e rilasciati nello spazio sinaptico, senza entrare in circolo",
+      "Sono prodotti dalla stessa cellula bersaglio e agiscono solo per via autocrina sulla sua membrana",
+      "Sono gas liposolubili che attraversano la membrana e si legano a recettori che si trovano nel nucleo"
+     ],
+     "c": 1,
+     "s": "I neurotrasmettitori sono conservati in vescicole e rilasciati nello spazio sinaptico all'arrivo del potenziale d'azione, agiscono su recettori vicini e non entrano in circolo; viaggiare nel sangue è tipico degli ormoni."
+    },
+    {
+     "d": "In quali modalità di trasmissione agiscono i mediatori locali, come fattori di crescita, anticorpi e mediatori dell'infiammazione?",
+     "o": [
+      "Nella trasmissione endocrina e in quella sinaptica",
+      "Nella trasmissione autocrina e in quella paracrina",
+      "Nella trasmissione endocrina e in quella da contatto",
+      "Nella trasmissione sinaptica e in quella da contatto"
+     ],
+     "c": 1,
+     "s": "I mediatori locali agiscono a breve distanza: sulla cellula stessa che li produce (autocrina) o sulle cellule vicine (paracrina)."
+    },
+    {
+     "d": "In base a quale criterio si distinguono le modalità di trasmissione chimica del segnale?",
+     "o": [
+      "In base alla distanza tra la cellula che produce il messaggero e la cellula bersaglio",
+      "In base alla natura chimica del messaggero, che può essere proteica, lipidica o gassosa",
+      "In base al tipo di recettore, di membrana o intracellulare, a cui si lega il messaggero",
+      "In base alla velocità con cui la risposta si spegne una volta terminato lo stimolo"
+     ],
+     "c": 0,
+     "s": "Le modalità di trasmissione (da contatto, autocrina, paracrina, sinaptica, endocrina) si distinguono per la distanza tra la cellula che produce il messaggero e il bersaglio."
+    },
+    {
+     "d": "Nella segnalazione autocrina, su quale cellula agisce il messaggero e quale esempio viene citato?",
+     "o": [
+      "Sulle cellule vicine a quella che lo produce, come i mediatori locali dell'infiammazione",
+      "Sulla stessa cellula che lo produce, come i fattori di crescita delle cellule tumorali",
+      "Su bersagli lontani raggiunti con il sangue, come gli ormoni dell'asse ipotalamo-ipofisi",
+      "Sulla cellula a contatto, tramite le glicoproteine di superficie presenti sulle due cellule"
+     ],
+     "c": 1,
+     "s": "Nella segnalazione autocrina il messaggero agisce sulla cellula che lo ha prodotto, come accade per i fattori di crescita delle cellule tumorali; l'azione sulle cellule vicine è invece paracrina."
+    },
+    {
+     "d": "Perché la segnalazione sinaptica è considerata una forma particolare di segnalazione paracrina?",
+     "o": [
+      "Perché il neurone rilascia il neurotrasmettitore nel sangue, verso un neurone o una cellula muscolare lontana",
+      "Perché il neurotrasmettitore agisce sullo stesso neurone che lo ha prodotto, come accade per i fattori di crescita delle cellule tumorali",
+      "Perché il segnale passa tra molecole di superficie dei due neuroni, senza che venga rilasciato alcun messaggero",
+      "Perché l'assone rilascia il neurotrasmettitore nello spazio sinaptico, verso un neurone o una cellula muscolare vicina"
+     ],
+     "c": 3,
+     "s": "Come nella paracrina, il messaggero agisce su una cellula vicina: l'assone rilascia il neurotrasmettitore nello spazio sinaptico verso un neurone o una cellula muscolare."
+    },
+    {
+     "d": "Nell'asse ipotalamo-ipofisi-surrene, attivato ad esempio dallo stress delle prime ore del mattino a digiuno, quale sequenza di messaggeri si osserva?",
+     "o": [
+      "CRH dall'ipotalamo, ACTH dall'ipofisi e cortisolo dal surrene",
+      "ACTH dall'ipotalamo, CRH dall'ipofisi e cortisolo dal surrene",
+      "CRH dall'ipotalamo, cortisolo dall'ipofisi e ACTH dal surrene",
+      "CRH dall'ipotalamo, ACTH dall'ipofisi e adrenalina dal surrene"
+     ],
+     "c": 0,
+     "s": "Percepito lo stress, l'ipotalamo rilascia CRH, che stimola l'ipofisi a rilasciare ACTH; l'ACTH stimola il surrene, che rilascia cortisolo."
+    },
+    {
+     "d": "Quale effetto ha il cortisolo sul fegato e come si chiude il circuito dell'asse ipotalamo-ipofisi-surrene?",
+     "o": [
+      "Fa aumentare il glucosio; poi inibisce il rilascio dei fattori a monte con un feedback negativo",
+      "Fa diminuire il glucosio; poi stimola il rilascio dei fattori a monte con un feedback positivo",
+      "Fa aumentare il glicogeno; poi viene idrolizzato da una fosfodiesterasi attivata dall'insulina",
+      "Fa aumentare il glucosio; poi stimola l'ipofisi a rilasciare altro ACTH con un feedback positivo"
+     ],
+     "c": 0,
+     "s": "Il cortisolo agisce sul fegato facendo aumentare il glucosio e alla fine inibisce il rilascio di CRH e ACTH con un feedback negativo, chiudendo il circuito."
+    },
+    {
+     "d": "Nello stress di un esame, perché la risposta mediata dall'adrenalina è immediata?",
+     "o": [
+      "Perché l'ipotalamo attiva direttamente il surrene, che rilascia adrenalina con effetto su cuore, fegato e muscoli",
+      "Perché l'adrenalina viene prodotta dai neuroni dell'ipotalamo e agisce soltanto all'interno dello spazio sinaptico",
+      "Perché l'adrenalina entra nelle cellule bersaglio e si lega direttamente al DNA come fattore di trascrizione",
+      "Perché l'ipofisi rilascia adrenalina direttamente nel fegato, senza che l'ormone debba passare dal sangue"
+     ],
+     "c": 0,
+     "s": "Nella via rapida l'ipotalamo attiva direttamente il surrene, che rilascia adrenalina: la risposta su cuore, fegato e muscoli è immediata."
+    },
+    {
+     "d": "Qualunque sia lo stimolo che ne provoca il rilascio, come un esame o l'innamoramento, qual è lo scopo dell'adrenalina?",
+     "o": [
+      "Aumentare la disponibilità di glucosio",
+      "Aumentare la sintesi del glicogeno",
+      "Ridurre la frequenza del battito",
+      "Ridurre la disponibilità di acidi grassi"
+     ],
+     "c": 0,
+     "s": "Lo stimolo può cambiare, ma la molecola è sempre l'adrenalina, il cui scopo è aumentare la disponibilità di glucosio."
+    },
+    {
+     "d": "Quali sono le cinque caratteristiche che un segnale deve avere per funzionare correttamente?",
+     "o": [
+      "Specificità, amplificazione, modulazione, spegnimento e integrazione",
+      "Specificità, alta affinità, saturabilità, reversibilità e accoppiamento",
+      "Amplificazione, saturabilità, modulazione, accoppiamento e integrazione",
+      "Specificità, amplificazione, reversibilità, feedback positivo e integrazione"
+     ],
+     "c": 0,
+     "s": "Il segnale deve essere specifico, amplificato, modulato, spento e integrato; specificità, alta affinità, saturabilità, reversibilità e accoppiamento sono invece i requisiti del recettore."
+    },
+    {
+     "d": "Secondo l'esempio dell'insulina, perché lo spegnimento del segnale è indispensabile?",
+     "o": [
+      "Se l'insulina continuasse ad agire dopo il ritorno alla normoglicemia, si passerebbe all'ipoglicemia",
+      "Se l'insulina smettesse di agire prima del ritorno alla normoglicemia, si passerebbe all'ipoglicemia",
+      "Se l'insulina continuasse ad agire, i suoi recettori verrebbero up-regolati e aumenterebbero di numero",
+      "Se l'insulina continuasse ad agire, il glucagone verrebbe rilasciato in quantità sempre maggiori"
+     ],
+     "c": 0,
+     "s": "La risposta deve interrompersi tanto velocemente quanto è partita: l'insulina, rilasciata in iperglicemia, se continuasse ad agire dopo la normoglicemia porterebbe all'ipoglicemia."
+    },
+    {
+     "d": "Che cosa si intende per modulazione del segnale?",
+     "o": [
+      "La moltiplicazione del segnale lungo il percorso, per cui da un solo ormone si ottiene moltissimo prodotto finale",
+      "Il coordinamento tra segnali opposti, come quelli che fanno contrarre e rilassare di continuo il cuore",
+      "La presenza di più passaggi tra il legame del messaggero e la risposta, che permettono una regolazione fine",
+      "Il legame del primo messaggero a uno specifico recettore, che lo distingue da tutti gli altri recettori"
+     ],
+     "c": 2,
+     "s": "La modulazione è data dai passaggi intermedi tra legame e risposta, che permettono di regolare finemente il segnale; le altre opzioni descrivono amplificazione, integrazione e specificità."
+    },
+    {
+     "d": "Nel diabetico privo di insulina, perché il soggetto resta in iperglicemia costante?",
+     "o": [
+      "Perché i recettori del glucagone vengono down-regolati e non rispondono più",
+      "Perché salta l'equilibrio tra segnali opposti e prevale il segnale del glucagone",
+      "Perché l'adrenalina non viene più rilasciata dal surrene in condizioni di stress",
+      "Perché il cortisolo viene bloccato da un antagonista che ne occupa il recettore"
+     ],
+     "c": 1,
+     "s": "In una cellula, accanto al recettore che avvia una risposta, ce n'è uno che avvia la risposta opposta; senza insulina l'integrazione salta e prevale il glucagone, che mantiene l'iperglicemia."
+    },
+    {
+     "d": "Che differenza c'è tra un farmaco agonista e un farmaco antagonista, e quando si usa ciascuno?",
+     "o": [
+      "L'agonista blocca il recettore dell'ormone e serve se la risposta è troppo elevata; l'antagonista lo stimola e serve se c'è poco ormone",
+      "L'antagonista blocca il recettore dell'ormone e serve se la risposta è troppo elevata; l'agonista lo stimola e serve se c'è poco ormone",
+      "L'antagonista distrugge l'ormone in circolo e serve se c'è poco ormone; l'agonista ne aumenta la produzione nella ghiandola endocrina",
+      "L'agonista agisce solo sui recettori intracellulari e l'antagonista solo su quelli di membrana, ma entrambi servono se c'è poco ormone"
+     ],
+     "c": 1,
+     "s": "L'antagonista si lega allo stesso recettore dell'ormone con azione competitiva e lo blocca, perciò si usa quando la risposta è troppo elevata; l'agonista lo stimola come l'ormone e si usa quando l'ormone è scarso."
+    },
+    {
+     "d": "[Da esame] Come si definisce il recettore nella trasduzione del segnale?",
+     "o": [
+      "Una proteina che riconosce il primo messaggero e avvia la risposta nella cellula",
+      "Una molecola prodotta nella cellula che traduce il messaggio fino alla risposta",
+      "Una molecola rilasciata da una ghiandola che porta l'impulso a un bersaglio lontano",
+      "Un lipide della membrana che lega il primo messaggero e lo trasporta nel nucleo"
+     ],
+     "c": 0,
+     "s": "Il recettore è una proteina che riconosce il primo messaggero e avvia la risposta; la molecola prodotta dentro la cellula è il secondo messaggero, quella rilasciata da una ghiandola è un ormone."
+    },
+    {
+     "d": "[Da esame] Che cosa distingue il primo messaggero dal secondo messaggero?",
+     "o": [
+      "Il primo viene prodotto dentro la cellula; il secondo arriva da fuori e porta l'impulso",
+      "Il primo arriva da fuori e porta l'impulso; il secondo viene prodotto dentro la cellula",
+      "Il primo è un ormone proteico del sangue; il secondo è un neurotrasmettitore sinaptico",
+      "Il primo si lega ai recettori del nucleo; il secondo si lega ai recettori di membrana"
+     ],
+     "c": 1,
+     "s": "Il primo messaggero arriva dall'esterno, porta l'impulso e si lega al recettore; il secondo messaggero viene prodotto all'interno della cellula e traduce il segnale."
+    },
+    {
+     "d": "[Da esame] Quali sono i cinque requisiti di un recettore?",
+     "o": [
+      "Specificità, amplificazione, modulazione, spegnimento e integrazione",
+      "Specificità, bassa affinità, saturabilità, irreversibilità e accoppiamento",
+      "Specificità, alta affinità, saturabilità, reversibilità e accoppiamento",
+      "Alta affinità, amplificazione, saturabilità, reversibilità e integrazione"
+     ],
+     "c": 2,
+     "s": "Il recettore deve essere specifico, ad alta affinità, saturabile, reversibile (per poter spegnere il segnale) e accoppiato a una risposta precisa; amplificazione, modulazione e integrazione sono caratteristiche del segnale."
+    },
+    {
+     "d": "[Da esame] Che cosa significa che un recettore è saturabile?",
+     "o": [
+      "Che il legame con il messaggero si può interrompere per spegnere il segnale",
+      "Che il recettore lega il proprio messaggero con forza, cioè con alta affinità",
+      "Che i recettori sono pochi e quindi possono essere tutti occupati dal messaggero",
+      "Che al legame con il messaggero deve seguire una risposta precisa nella cellula"
+     ],
+     "c": 2,
+     "s": "Saturabilità significa che i recettori sono in numero limitato e possono essere tutti occupati; le altre opzioni descrivono reversibilità, alta affinità e accoppiamento."
+    },
+    {
+     "d": "[Da esame] Dove si può trovare un recettore nella cellula?",
+     "o": [
+      "Sulla membrana o nel mitocondrio",
+      "Sulla membrana, nel citosol o nel nucleo",
+      "Nello spazio sinaptico o nel sangue",
+      "Nel citosol o nello spazio intermembrana"
+     ],
+     "c": 1,
+     "s": "I recettori possono essere di membrana oppure intracellulari, cioè nel citosol o nel nucleo, come quelli degli ormoni steroidei e tiroidei."
+    },
+    {
+     "d": "Quali sono i quattro tipi di recettori di membrana?",
+     "o": [
+      "A sette eliche, steroidei, tiroidei e canali ionici per sodio e cloruro",
+      "A sette eliche, catalitici a tirosin chinasi, di adesione e canali ionici",
+      "Ionotropici, metabotropici, nucleari e citosolici per gli ormoni steroidei",
+      "Catalitici, fattori di trascrizione, di adesione e muscarinici a proteina G"
+     ],
+     "c": 1,
+     "s": "I recettori di membrana sono a sette eliche, catalitici (a tirosin chinasi), di adesione e canali ionici; i recettori per ormoni steroidei e tiroidei sono invece intracellulari."
+    },
+    {
+     "d": "Quali ormoni utilizzano recettori intracellulari e come agiscono questi recettori?",
+     "o": [
+      "L'insulina e il glucagone; i recettori sono chinasi che fosforilano gli enzimi del citosol",
+      "L'adrenalina e la noradrenalina; i recettori attivano una proteina G sul lato interno",
+      "Gli ormoni steroidei e tiroidei; i recettori sono fattori di trascrizione che si legano al DNA",
+      "Gli ormoni steroidei e tiroidei; i recettori sono canali che fanno entrare sodio nel nucleo"
+     ],
+     "c": 2,
+     "s": "I recettori intracellulari sono quelli degli ormoni steroidei e tiroidei: funzionano da fattori di trascrizione, si legano al DNA e fanno produrre più proteina."
+    },
+    {
+     "d": "Che cosa fanno gli interferenti endocrini come diossine, ftalati e benzene?",
+     "o": [
+      "Bloccano la subunità α della proteina G e ne impediscono l'attività GTPasica di spegnimento",
+      "Si legano ai recettori intracellulari degli ormoni steroidei e tiroidei al posto dell'ormone",
+      "Si legano ai recettori nicotinici dell'acetilcolina al posto del neurotrasmettitore naturale",
+      "Fanno entrare cloruro nei neuroni come GABA e glicina, iperpolarizzando la loro membrana"
+     ],
+     "c": 1,
+     "s": "Diossine, ftalati e benzene sono interferenti endocrini: si legano ai recettori intracellulari degli ormoni steroidei e tiroidei al posto dell'ormone."
+    },
+    {
+     "d": "Nei recettori ionotropici, che cosa accade se entra sodio e che cosa se entra cloruro?",
+     "o": [
+      "Con il sodio la membrana si iperpolarizza (inibente); con il cloruro si depolarizza (stimolante)",
+      "Con il sodio si attiva la PKA (stimolante); con il cloruro si attiva la fosfodiesterasi (inibente)",
+      "Con il sodio la membrana si depolarizza (stimolante); con il cloruro si iperpolarizza (inibente)",
+      "Con il sodio la membrana si depolarizza (inibente); con il cloruro si iperpolarizza (stimolante)"
+     ],
+     "c": 2,
+     "s": "I ionotropici sono canali e cambiano il potenziale di membrana: l'ingresso di sodio depolarizza (recettore stimolante), quello di cloruro iperpolarizza (recettore inibente, come per GABA e glicina)."
+    },
+    {
+     "d": "[Da esame] Che cosa sono i recettori metabotropici e come si distinguono dai ionotropici?",
+     "o": [
+      "Recettori di membrana che non sono canali e, dentro la cellula, attivano o spengono le chinasi; i ionotropici sono canali ionici",
+      "Recettori di membrana che sono canali ionici e cambiano il potenziale di membrana; i ionotropici attivano o spengono le chinasi",
+      "Recettori intracellulari che si legano al DNA e fanno produrre più proteina; i ionotropici sono invece recettori di adesione",
+      "Recettori di adesione che trasmettono il segnale per contatto alle cellule vicine; i ionotropici si legano invece al DNA"
+     ],
+     "c": 0,
+     "s": "I metabotropici non sono canali: attivano o spengono chinasi, spesso tramite proteine G e secondi messaggeri. I ionotropici sono canali ionici e cambiano il potenziale di membrana."
+    },
+    {
+     "d": "[Da esame] Quale dei seguenti recettori, tra quelli trattati a lezione, è un esempio di recettore metabotropico?",
+     "o": [
+      "Il recettore nicotinico dell'acetilcolina",
+      "Il recettore NMDA del glutammato",
+      "Il recettore del GABA per il cloruro",
+      "Il recettore muscarinico dell'acetilcolina"
+     ],
+     "c": 3,
+     "s": "Il recettore muscarinico è accoppiato a proteine G, quindi metabotropico; il nicotinico, i recettori NMDA e quelli del GABA sono invece canali ionici, cioè ionotropici."
+    },
+    {
+     "d": "Che cosa distingue i recettori a sette eliche dai recettori a tirosin chinasi nel modo in cui generano il segnale intracellulare?",
+     "o": [
+      "I tirosin chinasi passano dalla proteina G e producono un secondo messaggero; i sette eliche avviano direttamente una cascata di chinasi",
+      "I sette eliche sono canali ionici che fanno entrare sodio nella cellula; i tirosin chinasi si legano direttamente al DNA nel nucleo",
+      "I sette eliche si trovano nel citosol e legano gli ormoni steroidei; i tirosin chinasi stanno in membrana e legano i neurotrasmettitori",
+      "I sette eliche passano dalla proteina G e producono un secondo messaggero; i tirosin chinasi avviano direttamente una cascata di chinasi"
+     ],
+     "c": 3,
+     "s": "I recettori a sette eliche agiscono tramite la proteina G e la produzione di un secondo messaggero; quelli a tirosin chinasi avviano direttamente una cascata di chinasi, senza secondo messaggero."
+    },
+    {
+     "d": "Quali sono i sei secondi messaggeri elencati a lezione?",
+     "o": [
+      "Adenosina trifosfato, guanosina trifosfato, AMP ciclico, GMP ciclico, adrenalina e glutammato",
+      "Insulina, glucagone, adrenalina, cortisolo, ossido nitrico e acido glutammico",
+      "Protein chinasi A, protein chinasi B, PKC, adenilato ciclasi, fosfolipasi C e PP1",
+      "AMP ciclico, GMP ciclico, ione calcio, IP3, diacilglicerolo e acido fosfatidico"
+     ],
+     "c": 3,
+     "s": "I secondi messaggeri sono cAMP, cGMP, ione calcio, inositolo trifosfato (IP3), diacilglicerolo (DAG) e acido fosfatidico; ormoni e neurotrasmettitori sono primi messaggeri, chinasi ed enzimi sono gli effettori."
+    },
+    {
+     "d": "Quali caratteristiche ha la proteina G associata ai recettori a sette eliche transmembrana?",
+     "o": [
+      "È separata dal recettore, ha tre subunità e si trova sul lato interno della membrana",
+      "Fa parte del recettore, ha due subunità e si trova sul lato esterno della membrana",
+      "È separata dal recettore, ha quattro subunità e si trova nello spazio extracellulare",
+      "Fa parte del recettore, è monomerica e si trova nel nucleo legata al DNA della cellula"
+     ],
+     "c": 0,
+     "s": "La proteina G non fa parte del recettore: è una proteina a tre subunità (α, β e γ) posta sul lato interno della membrana."
+    },
+    {
+     "d": "Nella via dei recettori a sette eliche, qual è la sequenza corretta che segue il legame dell'ormone al recettore?",
+     "o": [
+      "Si attiva l'adenilato ciclasi, la proteina G trasforma l'ATP in AMP ciclico e l'AMP ciclico attiva la PKA",
+      "Si attiva la proteina G, la fosfodiesterasi trasforma l'ATP in AMP ciclico e l'AMP ciclico attiva la PKB",
+      "Si attiva la proteina G, l'adenilato ciclasi trasforma l'ATP in AMP ciclico e l'AMP ciclico attiva la PKA",
+      "Si attiva la PKA, l'adenilato ciclasi trasforma l'AMP ciclico in ATP e l'ATP attiva la proteina G"
+     ],
+     "c": 2,
+     "s": "La catena è: ormone legato, proteina G attivata, adenilato ciclasi che forma AMP ciclico dall'ATP, AMP ciclico che attiva la PKA. La fosfodiesterasi, al contrario, idrolizza l'AMP ciclico."
+    },
+    {
+     "d": "[Da esame] Qual è il secondo messaggero attivato dall'adrenalina e dal glucagone?",
+     "o": [
+      "L'inositolo trifosfato (IP3)",
+      "L'AMP ciclico (cAMP)",
+      "Il diacilglicerolo (DAG)",
+      "Il GMP ciclico (cGMP)"
+     ],
+     "c": 1,
+     "s": "Adrenalina e glucagone agiscono su recettori a sette eliche che, tramite proteina G e adenilato ciclasi, producono AMP ciclico, il quale attiva la PKA."
+    },
+    {
+     "d": "Quali effetti ha la PKA, attivata dall'AMP ciclico, sul metabolismo del glicogeno e del glucosio?",
+     "o": [
+      "Attiva la demolizione del glicogeno e blocca la sintesi del glicogeno e la glicolisi",
+      "Attiva la sintesi del glicogeno e blocca la demolizione del glicogeno e la glicolisi",
+      "Attiva la demolizione del glicogeno e la glicolisi e blocca la sintesi del glicogeno",
+      "Attiva la sintesi del glicogeno e la glicolisi togliendo il fosfato agli enzimi"
+     ],
+     "c": 0,
+     "s": "La PKA fosforila gli enzimi: attiva la demolizione del glicogeno e ne blocca la sintesi e la glicolisi, così il glucosio viene reso disponibile invece che consumato."
+    },
+    {
+     "d": "Perché la via dell'AMP ciclico è un esempio di amplificazione del segnale?",
+     "o": [
+      "Perché un solo ormone si lega contemporaneamente a moltissimi recettori diversi e li attiva tutti",
+      "Perché da un solo ormone, tramite la PKA che fosforila gli enzimi, si ottiene tantissimo glucosio",
+      "Perché l'AMP ciclico viene idrolizzato dalla fosfodiesterasi e il segnale si spegne rapidamente",
+      "Perché accanto al recettore attivante c'è un recettore inibitorio che ne bilancia la risposta"
+     ],
+     "c": 1,
+     "s": "Lungo la cascata il segnale si moltiplica: la PKA fosforila molti enzimi e da un solo ormone si ottiene una grande quantità di glucosio."
+    },
+    {
+     "d": "Quale meccanismo di spegnimento del segnale dipende dall'attività GTPasica della subunità α della proteina G?",
+     "o": [
+      "Dopo un certo tempo la subunità α idrolizza l'AMP ciclico e lo inattiva",
+      "Dopo un certo tempo la subunità α trasforma il GDP in GTP e si attiva",
+      "Dopo un certo tempo la subunità α ingloba il recettore in vescicole",
+      "Dopo un certo tempo la subunità α idrolizza il GTP a GDP e torna inattiva"
+     ],
+     "c": 3,
+     "s": "La subunità α ha attività GTPasica: idrolizza il GTP a GDP e torna inattiva. L'idrolisi dell'AMP ciclico spetta alla fosfodiesterasi, l'endocitosi dipende da β e γ."
+    },
+    {
+     "d": "Come avviene lo spegnimento del segnale per endocitosi del recettore?",
+     "o": [
+      "Grazie alla subunità α rimasta in membrana, il recettore viene fosforilato dalla PKA e poi degradato nel citosol",
+      "Grazie all'insulina, il recettore viene defosforilato dalle fosfatasi PP1 e trasportato nel nucleo della cellula",
+      "Grazie alle subunità β e γ rimaste in membrana, il recettore viene inglobato in vescicole e tolto dalla superficie",
+      "Grazie alle subunità β e γ, l'ormone viene inglobato in vescicole e rilasciato poi nello spazio sinaptico"
+     ],
+     "c": 2,
+     "s": "Nell'endocitosi le subunità β e γ, rimaste in membrana, fanno inglobare il recettore in vescicole: tolto dalla superficie, il recettore non può più ricevere il segnale."
+    },
+    {
+     "d": "In che modo l'insulina, come segnale opposto, spegne il segnale dell'AMP ciclico?",
+     "o": [
+      "Attiva una fosfodiesterasi, che idrolizza l'AMP ciclico",
+      "Attiva l'adenilato ciclasi, che riconverte l'AMP ciclico in ATP",
+      "Attiva la fosfolipasi C, che libera calcio e blocca la PKA",
+      "Attiva la PKA, che fosforila e inattiva la proteina G"
+     ],
+     "c": 0,
+     "s": "L'insulina, segnale opposto a glucagone e adrenalina, attiva una fosfodiesterasi che idrolizza l'AMP ciclico, spegnendo così il segnale."
+    },
+    {
+     "d": "Quale modalità di spegnimento del segnale si verifica quando, ad esempio, viene ripristinata una glicemia che era bassa?",
+     "o": [
+      "La cessazione dello stimolo, per cui il segnale non parte più",
+      "L'endocitosi del recettore, che viene tolto dalla superficie",
+      "L'attività GTPasica della subunità α della proteina G",
+      "L'attivazione di una fosfodiesterasi da parte dell'insulina"
+     ],
+     "c": 0,
+     "s": "Se lo stimolo era una glicemia bassa, una volta ripristinata la glicemia lo stimolo cessa e il segnale non parte più."
+    },
+    {
+     "d": "Come funziona il recettore inibitorio che si trova sempre accanto al recettore attivante?",
+     "o": [
+      "Funziona allo stesso modo, ma la sua subunità α inibitoria spegne l'adenilato ciclasi invece di attivarla",
+      "Funziona in modo opposto, perché è un canale che fa entrare cloruro e iperpolarizza la membrana",
+      "Funziona allo stesso modo, ma la sua subunità α inibitoria attiva la fosfodiesterasi invece della PKA",
+      "Funziona da antagonista: si lega all'ormone in circolo e gli impedisce di raggiungere il proprio recettore di membrana"
+     ],
+     "c": 0,
+     "s": "Il recettore inibitorio ha lo stesso meccanismo di quello attivante, ma la sua subunità α inibitoria spegne l'adenilato ciclasi invece di attivarla."
+    },
+    {
+     "d": "Nella via della fosfolipasi C, attivata da altri recettori a sette eliche, come si arriva all'attivazione della PKC?",
+     "o": [
+      "La fosfolipasi C produce AMP ciclico, che attiva la PKC, che defosforila proteine",
+      "La fosfolipasi C idrolizza il GTP, e il GDP attiva la PKC, che si lega al DNA",
+      "La fosfolipasi C fa entrare sodio, e la depolarizzazione attiva la PKC nel nucleo",
+      "La fosfolipasi C fa liberare calcio, e il calcio attiva la PKC, che fosforila proteine"
+     ],
+     "c": 3,
+     "s": "In questa via la fosfolipasi C fa liberare calcio, che attiva la PKC; come la PKA, anche la PKC fosforila proteine."
+    },
+    {
+     "d": "Qual è la caratteristica principale dei recettori a tirosin chinasi?",
+     "o": [
+      "Il recettore stesso è una chinasi, senza proteina G né secondi messaggeri",
+      "Il recettore attiva una proteina G, che produce AMP ciclico come secondo messaggero",
+      "Il recettore è un canale ionico che fa entrare calcio e così attiva la PKC",
+      "Il recettore si trova nel nucleo e funziona come fattore di trascrizione"
+     ],
+     "c": 0,
+     "s": "Nei recettori a tirosin chinasi è il recettore stesso ad avere attività chinasica: non intervengono né proteina G né secondi messaggeri."
+    },
+    {
+     "d": "Com'è strutturato il recettore dell'insulina?",
+     "o": [
+      "È monomerico e, quando arriva il segnale, si accoppia con un secondo recettore uguale a sé",
+      "Ha sette eliche transmembrana ed è associato a una proteina G formata da tre subunità",
+      "È tetramerico, con due subunità α all'esterno e due subunità β che attraversano la membrana",
+      "È tetramerico, con due subunità β all'esterno e due subunità α che attraversano la membrana"
+     ],
+     "c": 2,
+     "s": "Il recettore dell'insulina è un tetramero: due subunità α esterne e due subunità β che attraversano la membrana. I recettori monomerici che si accoppiano sono quelli per i fattori di crescita."
+    },
+    {
+     "d": "Attraverso quale cascata l'insulina porta alla sintesi del glicogeno?",
+     "o": [
+      "Attiva la PKA, che fosforila e attiva la glicogeno sintasi tramite la produzione di AMP ciclico",
+      "Attiva la PKB, che attiva le fosfatasi PP1; queste defosforilano e attivano la glicogeno sintasi",
+      "Attiva la PKC, che fa liberare calcio e attiva la demolizione del glicogeno nel fegato",
+      "Attiva la PKB, che fosforila le fosfatasi PP1 e le inattiva, bloccando la glicogeno sintasi"
+     ],
+     "c": 1,
+     "s": "La cascata del recettore dell'insulina attiva la PKB, che attiva le fosfatasi PP1: queste tolgono il fosfato alla glicogeno sintasi, che così si attiva e produce glicogeno."
+    },
+    {
+     "d": "In che cosa l'azione dell'insulina sugli enzimi è opposta a quella di glucagone e adrenalina?",
+     "o": [
+      "L'insulina accende gli enzimi aggiungendo il fosfato, mentre glucagone e adrenalina li defosforilano",
+      "L'insulina accende gli enzimi togliendo il fosfato, mentre glucagone e adrenalina agiscono fosforilandoli",
+      "L'insulina agisce tramite canali ionici, mentre glucagone e adrenalina tramite recettori nucleari",
+      "L'insulina usa come secondo messaggero l'AMP ciclico, glucagone e adrenalina il calcio"
+     ],
+     "c": 1,
+     "s": "L'insulina attiva enzimi come la glicogeno sintasi defosforilandoli tramite le PP1, al contrario di glucagone e adrenalina, che tramite la PKA fosforilano gli enzimi."
+    },
+    {
+     "d": "[Da esame] Quale effetto ha l'insulina sul trasportatore GLUT4?",
+     "o": [
+      "Lo porta sulla membrana della cellula",
+      "Lo toglie dalla membrana per endocitosi",
+      "Lo fosforila e lo inattiva tramite la PKA",
+      "Lo porta nel nucleo come fattore di trascrizione"
+     ],
+     "c": 0,
+     "s": "L'insulina fa portare il GLUT4 sulla membrana delle cellule di muscolo e tessuto adiposo; non lo rimuove per endocitosi né agisce su di esso tramite la PKA."
+    },
+    {
+     "d": "[Da esame] Quale caratteristica distingue il GLUT4 dagli altri trasportatori GLUT, e in quali tessuti si trova?",
+     "o": [
+      "È l'unico insulino-dipendente e si trova solo nel muscolo e nel tessuto adiposo",
+      "È l'unico glucagone-dipendente e si trova solo nel fegato e nel tessuto adiposo",
+      "È l'unico insulino-dipendente e si trova solo nel fegato e nel tessuto nervoso",
+      "È l'unico non regolato da ormoni e si trova in tutti i tessuti dell'organismo"
+     ],
+     "c": 0,
+     "s": "Il GLUT4 è l'unico GLUT insulino-dipendente e si trova soltanto nel muscolo e nel tessuto adiposo."
+    },
+    {
+     "d": "[Da esame] Come sono fatti i recettori per i fattori di crescita e che cosa accade quando arriva il segnale?",
+     "o": [
+      "Sono tetramerici; all'arrivo del segnale attivano una proteina G che produce AMP ciclico",
+      "Sono monomerici; all'arrivo del segnale si aprono come canali e fanno entrare sodio",
+      "Sono intracellulari; all'arrivo del segnale entrano nel nucleo e agiscono come fattori di trascrizione",
+      "Sono monomerici; all'arrivo del segnale due recettori si accoppiano e parte una cascata di chinasi"
+     ],
+     "c": 3,
+     "s": "I recettori per i fattori di crescita sono fatti da un pezzo solo: quando arriva il segnale due recettori si accoppiano e avviano una cascata di chinasi."
+    },
+    {
+     "d": "[Da esame] Qual è l'effetto finale della cascata attivata dai recettori per i fattori di crescita?",
+     "o": [
+      "Arriva fino al mitocondrio e fa produrre calore",
+      "Arriva fino alla membrana e vi porta il GLUT4",
+      "Arriva fino al fegato e fa aumentare il glucosio",
+      "Arriva fino al nucleo e fa dividere la cellula"
+     ],
+     "c": 3,
+     "s": "La cascata di chinasi avviata dai recettori per i fattori di crescita arriva fino al nucleo e porta la cellula a dividersi."
+    },
+    {
+     "d": "Da quali molecole si forma l'acetilcolina e in quale struttura è coinvolta, ad esempio?",
+     "o": [
+      "Da acetil-CoA e glutammato; è coinvolta nell'organo del Corti",
+      "Da colina e glicina; è coinvolta nelle sinapsi inibitorie del GABA",
+      "Da acetil-CoA e colina; è coinvolta nella placca motrice",
+      "Da colina e cortisolo; è coinvolta nell'asse ipotalamo-ipofisi"
+     ],
+     "c": 2,
+     "s": "L'acetilcolina è prodotta da acetil-CoA e colina ed è coinvolta, ad esempio, nella placca motrice, dove permette la contrazione dei muscoli volontari."
+    },
+    {
+     "d": "Quali effetti hanno i recettori colinergici muscarinici, accoppiati a proteine G?",
+     "o": [
+      "Inibiscono l'adenilato ciclasi e attivano la fosfolipasi C",
+      "Attivano l'adenilato ciclasi e inibiscono la fosfolipasi C",
+      "Fanno entrare sodio e depolarizzano la cellula postsinaptica",
+      "Fanno entrare cloruro e iperpolarizzano la cellula postsinaptica"
+     ],
+     "c": 0,
+     "s": "I muscarinici sono metabotropici: tramite proteine G inibiscono l'adenilato ciclasi e attivano la fosfolipasi C; l'ingresso di sodio è invece tipico dei nicotinici."
+    },
+    {
+     "d": "Nella contrazione dei muscoli volontari, che cosa accade dopo che l'acetilcolina si è legata al recettore nicotinico della cellula postsinaptica?",
+     "o": [
+      "Il canale fa entrare cloruro, la membrana si iperpolarizza e si chiudono i canali per il calcio",
+      "Si attiva una proteina G, che produce AMP ciclico e attiva la PKA della cellula muscolare",
+      "Il canale fa entrare sodio, la membrana si depolarizza e si aprono i canali per il calcio",
+      "Il canale fa entrare potassio dall'endolinfa e la cellula postsinaptica rilascia glutammato"
+     ],
+     "c": 2,
+     "s": "Il recettore nicotinico è ionotropico: legata l'acetilcolina, il canale fa entrare sodio, la membrana si depolarizza e si aprono i canali per il calcio, con effetto eccitatorio."
+    },
+    {
+     "d": "Che cosa accade nell'Alzheimer, secondo quanto spiegato a lezione?",
+     "o": [
+      "Muoiono i neuroni colinergici dell'ippocampo e si perdono meccanismi che favoriscono la memoria",
+      "Muoiono i neuroni dopaminergici e, senza dopamina, i movimenti diventano piccoli e lenti",
+      "Si alterano i tip link delle cellule ciliate interne e il segnale uditivo non viene trasdotto",
+      "I recettori sovrastimolati vengono down-regolati e servono dosi di sostanza sempre maggiori"
+     ],
+     "c": 0,
+     "s": "Nell'Alzheimer muoiono i neuroni colinergici dell'ippocampo e si perdono meccanismi che favoriscono la memoria; la morte dei neuroni dopaminergici riguarda invece il Parkinson."
+    },
+    {
+     "d": "Quali caratteristiche hanno i recettori NMDA e non-NMDA del glutammato?",
+     "o": [
+      "Sono ionotropici, fanno passare sodio e calcio e intervengono nel potenziamento della memoria",
+      "Sono metabotropici, attivano una proteina G e intervengono nella contrazione dei muscoli volontari",
+      "Sono ionotropici, fanno passare cloruro e iperpolarizzano la membrana della cellula postsinaptica",
+      "Sono a tirosin chinasi, attivano la PKB e intervengono nella sintesi del glicogeno nel muscolo"
+     ],
+     "c": 0,
+     "s": "Il glutammato è eccitatorio: i suoi recettori NMDA e non-NMDA sono canali (ionotropici) per sodio e calcio e intervengono nel potenziamento della memoria."
+    },
+    {
+     "d": "Per quali funzioni sensoriali il glutammato, eccitatorio, è il principale neurotrasmettitore?",
+     "o": [
+      "Per l'olfatto, il tatto e il dolore",
+      "Per la visione, il gusto e l'udito",
+      "Per la sensazione termica e l'urto",
+      "Per l'equilibrio e la propriocezione"
+     ],
+     "c": 1,
+     "s": "Il glutammato è il principale neurotrasmettitore eccitatorio per visione, gusto e udito, ed è quello rilasciato dalle cellule ciliate interne."
+    },
+    {
+     "d": "Quali sono gli unici neurotrasmettitori inibitori citati a lezione e come agiscono?",
+     "o": [
+      "GABA e glicina, che fanno entrare cloruro e bilanciano gli eccitatori",
+      "Glutammato e acetilcolina, che fanno entrare sodio e bilanciano gli inibitori",
+      "Dopamina e serotonina, che fanno entrare calcio e bilanciano gli eccitatori",
+      "GABA e glutammato, che fanno entrare potassio e bilanciano gli eccitatori"
+     ],
+     "c": 0,
+     "s": "Gli unici inibitori sono GABA e glicina: fanno entrare cloruro, iperpolarizzano la membrana e bilanciano i neurotrasmettitori eccitatori."
+    },
+    {
+     "d": "Perché nel Parkinson i movimenti diventano piccoli e lenti?",
+     "o": [
+      "Muoiono i neuroni dopaminergici: senza dopamina il GABA non è più modulato e manca il segnale inibitorio",
+      "Muoiono i neuroni colinergici: senza acetilcolina il glutammato non è più modulato e manca l'eccitazione",
+      "Muoiono i neuroni glutammatergici: senza glutammato prevale la glicina e manca il segnale eccitatorio",
+      "I recettori della dopamina vengono down-regolati per sovrastimolazione e manca il segnale eccitatorio"
+     ],
+     "c": 0,
+     "s": "Il movimento dipende dall'equilibrio tra dopamina, glutammato, acetilcolina e GABA: nel Parkinson muoiono i neuroni dopaminergici, il GABA non è più modulato e manca il segnale inibitorio."
+    },
+    {
+     "d": "Quale funzione svolge l'orecchio esterno, formato da padiglione e condotto uditivo?",
+     "o": [
+      "Amplifica le vibrazioni e le trasmette fino alla finestra ovale",
+      "Trasforma l'onda sonora in movimento dell'endolinfa e della perilinfa",
+      "Attenua e modula le vibrazioni quando il suono è troppo intenso",
+      "Raccoglie il suono e lo convoglia fino alla membrana timpanica"
+     ],
+     "c": 3,
+     "s": "L'orecchio esterno raccoglie il suono fino alla membrana timpanica; amplificazione e modulazione avvengono nell'orecchio medio."
+    },
+    {
+     "d": "Quale ruolo hanno gli ossicini (martello, incudine e staffa) e quale lo stapedio e il tensore del timpano?",
+     "o": [
+      "Gli ossicini attenuano e modulano le vibrazioni; stapedio e tensore del timpano le trasmettono e le amplificano",
+      "Gli ossicini trasmettono e amplificano le vibrazioni; stapedio e tensore del timpano le attenuano e le modulano",
+      "Gli ossicini attenuano le vibrazioni; stapedio e tensore del timpano le trasformano in impulso nervoso",
+      "Gli ossicini raccolgono il suono dal padiglione; stapedio e tensore del timpano lo portano fino alla coclea"
+     ],
+     "c": 1,
+     "s": "Martello, incudine e staffa trasmettono e amplificano le vibrazioni fino alla finestra ovale, mentre lo stapedio e il tensore del timpano non amplificano, ma attenuano e modulano."
+    },
+    {
+     "d": "Perché l'amplificazione operata dagli ossicini dell'orecchio medio è necessaria?",
+     "o": [
+      "Perché il suono passa dall'aria a un liquido con impedenza molto più alta, e senza amplificazione l'onda verrebbe quasi tutta riflessa",
+      "Perché il suono passa da un liquido all'aria con impedenza molto più bassa, e senza amplificazione l'onda verrebbe tutta assorbita",
+      "Perché la membrana timpanica è troppo rigida per vibrare da sola, e senza amplificazione non trasmetterebbe alcun tipo di suono",
+      "Perché il nervo cocleare ha una soglia di attivazione molto alta, e senza amplificazione non genererebbe potenziali d'azione"
+     ],
+     "c": 0,
+     "s": "Il suono passa dall'aria all'endolinfa e alla perilinfa, che hanno impedenza (resistenza) molto più alta: senza amplificazione l'onda verrebbe quasi tutta riflessa."
+    },
+    {
+     "d": "Come viene descritta la coclea e dove si trova?",
+     "o": [
+      "È una struttura ossea avvolta a spirale, simile a una chiocciola, nel labirinto osseo anteriore dell'orecchio interno",
+      "È una struttura ossea avvolta a spirale, simile a una chiocciola, nell'orecchio medio tra la staffa e il timpano",
+      "È una membrana sottile e flessibile che separa il condotto uditivo dell'orecchio esterno dall'orecchio medio",
+      "È una struttura ossea avvolta a spirale, simile a una chiocciola, nel labirinto osseo posteriore dell'orecchio esterno"
+     ],
+     "c": 0,
+     "s": "La coclea è una struttura ossea avvolta a spirale, che prende il nome dalla chiocciola e si trova nel labirinto osseo anteriore dell'orecchio interno."
+    },
+    {
+     "d": "Quale liquido contengono la scala vestibolare e la scala timpanica della coclea, e con quali caratteristiche?",
+     "o": [
+      "Endolinfa, ricca di potassio, diversa da tutti gli altri liquidi extracellulari",
+      "Perilinfa, ricca di sodio e povera di potassio, con un potenziale vicino a 0 mV",
+      "Perilinfa, ricca di potassio e povera di sodio, con un potenziale vicino a 0 mV",
+      "Endolinfa, ricca di sodio e povera di potassio, con un potenziale vicino a 0 mV"
+     ],
+     "c": 1,
+     "s": "Scala vestibolare e scala timpanica contengono perilinfa, ricca di sodio e povera di potassio, con potenziale vicino a 0 mV; l'endolinfa, ricca di potassio, si trova nella scala media."
+    },
+    {
+     "d": "Dove si trova l'organo del Corti e da quali cellule è formato?",
+     "o": [
+      "Nella scala timpanica; è formato dalle cellule ciliate, sensoriali, e dai neuroni colinergici di sostegno",
+      "Nella scala media; è formato dalle cellule ciliate, sensoriali, e dalle cellule di sostegno della struttura",
+      "Nella scala vestibolare; è formato dai bastoncelli, sensoriali, e dalle cellule ciliate di sostegno",
+      "Nella scala media; è formato dai neuroni del nervo cocleare e dalle cellule che producono la perilinfa"
+     ],
+     "c": 1,
+     "s": "L'organo del Corti, organo della percezione del suono, si trova nella scala media e contiene le cellule ciliate (sensoriali) e le cellule di sostegno, che organizzano e mantengono la struttura."
+    },
+    {
+     "d": "Che cosa distingue le cellule ciliate interne (IHC) dalle cellule ciliate esterne (OHC)?",
+     "o": [
+      "Le OHC percepiscono il suono e lo trasmettono al nervo cocleare; le IHC regolano e amplificano le vibrazioni senza mandare segnali al cervello",
+      "Le IHC amplificano le vibrazioni grazie ai tip link; le OHC percepiscono il suono grazie alla prestina e lo trasmettono al nervo cocleare",
+      "Le IHC percepiscono il suono e lo trasmettono al nervo cocleare; le OHC regolano e amplificano le vibrazioni senza mandare segnali al cervello",
+      "Le IHC si trovano nella scala timpanica e le OHC nella scala vestibolare, ed entrambe mandano il segnale uditivo al nervo cocleare"
+     ],
+     "c": 2,
+     "s": "Il segnale uditivo vero e proprio è quello delle IHC, la cui proteina chiave sono i tip link; le OHC, grazie alla prestina, regolano e amplificano le vibrazioni ma non mandano segnali al cervello."
+    },
+    {
+     "d": "Come sono disposte le cellule ciliate rispetto ai liquidi della coclea?",
+     "o": [
+      "Le stereociglia sporgono nella scala timpanica, nella perilinfa, mentre il corpo cellulare è immerso nell'endolinfa",
+      "Sono completamente immerse nell'endolinfa della scala media, sia le stereociglia sia il corpo cellulare",
+      "Sono completamente immerse nella perilinfa della scala vestibolare, ricca di sodio e povera di potassio",
+      "Le stereociglia sporgono nella scala media, nell'endolinfa, mentre il corpo cellulare è immerso nella perilinfa"
+     ],
+     "c": 3,
+     "s": "Le cellule ciliate hanno la «testa» nell'endolinfa e il corpo nella perilinfa: le stereociglia sporgono nella scala media, il corpo cellulare è immerso nella perilinfa."
+    },
+    {
+     "d": "Che cosa sono i tip link delle stereociglia e quali proteine vi intervengono?",
+     "o": [
+      "Filamenti proteici che ancorano ogni stereociglio a quelli via via più alti; vi interviene la prestina, che lega il cloruro",
+      "Canali ionici alla base della cellula ciliata che fanno entrare calcio; vi intervengono la caderina 23 e la prestina",
+      "Filamenti proteici che ancorano ogni stereociglio a quelli via via più alti; vi intervengono la caderina 23 e la miosina 1c",
+      "Filamenti proteici che collegano le cellule ciliate alle fibre del nervo cocleare; vi interviene la miosina 1c"
+     ],
+     "c": 2,
+     "s": "Le stereociglia hanno tre altezze e sono collegate dai tip link, filamenti che le ancorano a quelle via via più alte; vi intervengono la caderina 23 e la miosina 1c, proteina motoria. La prestina è invece delle OHC."
+    },
+    {
+     "d": "Nelle cellule ciliate interne, che cosa accade quando la vibrazione delle membrane basilare e tettoria fa flettere le stereociglia verso quelle più lunghe?",
+     "o": [
+      "I tip link si allentano e chiudono i canali: esce potassio verso la perilinfa e la cellula si iperpolarizza",
+      "I tip link si tendono e aprono i canali: entra potassio dall'endolinfa e la cellula si depolarizza",
+      "I tip link si tendono e aprono i canali: entra cloruro dall'endolinfa e la cellula si iperpolarizza",
+      "La prestina si accorcia e apre i canali: entra sodio dalla perilinfa e la cellula si depolarizza"
+     ],
+     "c": 1,
+     "s": "La flessione verso le stereociglia più lunghe tende i tip link, che aprono i canali delle stereociglia: dall'endolinfa, ricca di potassio, entra potassio e la cellula si depolarizza."
+    },
+    {
+     "d": "Perché nelle cellule ciliate interne la depolarizzazione è dovuta all'ingresso di potassio e non, come di solito, di sodio?",
+     "o": [
+      "Perché il corpo cellulare è immerso nella perilinfa, che è ricca di potassio",
+      "Perché la prestina lega il sodio e ne impedisce l'ingresso nella cellula",
+      "Perché le stereociglia sono immerse nell'endolinfa, che è ricca di potassio",
+      "Perché la scala media contiene perilinfa, povera di sodio e ricca di potassio"
+     ],
+     "c": 2,
+     "s": "Di solito la depolarizzazione dipende dal sodio; qui entra potassio perché le stereociglia sono immerse nell'endolinfa, ricca di potassio. Il risultato è comunque la depolarizzazione."
+    },
+    {
+     "d": "Dopo la depolarizzazione della cellula ciliata interna, come si arriva al potenziale d'azione nel nervo cocleare?",
+     "o": [
+      "Alla base si aprono i canali per il sodio, il sodio fa rilasciare acetilcolina e questa attiva le fibre afferenti",
+      "Alla base si aprono i canali per il calcio, il calcio fa rilasciare GABA e questo inibisce le fibre afferenti",
+      "Alla base si aprono i canali per il calcio, il calcio fa rilasciare glutammato e questo attiva le fibre afferenti",
+      "Alla base si chiudono i canali per il potassio, il potassio fa rilasciare glutammato nelle fibre efferenti"
+     ],
+     "c": 2,
+     "s": "Con la depolarizzazione si aprono alla base i canali per il calcio; il calcio provoca il rilascio di glutammato, che attiva le fibre afferenti del nervo cocleare, dove si genera il potenziale d'azione."
+    },
+    {
+     "d": "Come amplificano il segnale le cellule ciliate esterne?",
+     "o": [
+      "La prestina, che lega il potassio, apre i canali e fa rilasciare glutammato al nervo cocleare",
+      "I tip link, con caderina 23 e miosina 1c, le fanno accorciare e allungare di continuo",
+      "La miosina 1c, che lega il calcio, le fa ruotare come l'anello dell'ATP sintasi",
+      "La prestina, che lega il cloruro, le fa accorciare e allungare, aumentando la sensibilità"
+     ],
+     "c": 3,
+     "s": "Nelle OHC la prestina, che lega il cloruro, fa accorciare e allungare la cellula, aumentando la sensibilità; i tip link sono invece la proteina chiave delle IHC."
+    },
+    {
+     "d": "Quali alterazioni causano sordità secondo la lezione, e per quale motivo?",
+     "o": [
+      "Alterazioni dei tip link, per cui le OHC non amplificano il segnale, o della prestina, per cui le IHC non lo trasducono",
+      "Alterazioni dei tip link, per cui le IHC non trasducono il segnale, o della prestina, per cui le OHC non lo amplificano",
+      "Alterazioni dei recettori nicotinici, per cui la staffa non vibra, o del GABA, per cui manca l'inibizione del nervo cocleare",
+      "Alterazioni della rodopsina, per cui le cellule ciliate non si adattano, o del GLUT4, per cui la coclea resta senza glucosio"
+     ],
+     "c": 1,
+     "s": "Se si alterano i tip link le cellule ciliate interne non trasducono il segnale; se si altera la prestina le cellule ciliate esterne non lo amplificano: in entrambi i casi si ha sordità."
+    }
+   ]
+  },
+  {
    "n": 11,
    "titolo": "Formulario",
    "domande": [
