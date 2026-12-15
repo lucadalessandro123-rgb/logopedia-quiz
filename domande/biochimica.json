@@ -9893,6 +9893,28 @@
      ],
      "c": 1,
      "s": "Se si alterano i tip link le cellule ciliate interne non trasducono il segnale; se si altera la prestina le cellule ciliate esterne non lo amplificano: in entrambi i casi si ha sordità."
+    },
+    {
+     "d": "Nella segnalazione dipendente da contatto, come passa il segnale dalla cellula che lo invia alla cellula bersaglio?",
+     "o": [
+      "Attraverso le molecole di superficie delle due cellule, come le glicoproteine di superficie",
+      "Attraverso un messaggero che agisce sulla stessa cellula che lo produce, come un fattore di crescita",
+      "Attraverso un neurotrasmettitore rilasciato dall'assone nello spazio sinaptico verso la cellula vicina",
+      "Attraverso un ormone rilasciato in circolo da una ghiandola verso bersagli che si trovano lontani"
+     ],
+     "c": 0,
+     "s": "Nella segnalazione dipendente da contatto il segnale passa direttamente tra molecole di superficie delle due cellule, come le glicoproteine di superficie, senza un messaggero rilasciato; le altre opzioni descrivono la segnalazione autocrina, sinaptica ed endocrina."
+    },
+    {
+     "d": "Perché l'asse ipotalamo-ipofisi è un esempio di segnalazione endocrina, e quale ruolo vi ha l'ipotalamo?",
+     "o": [
+      "Perché i messaggeri agiscono sulla stessa cellula che li produce; l'ipotalamo rilascia direttamente il cortisolo nel fegato",
+      "Perché i messaggeri passano tra molecole di superficie di cellule a contatto; l'ipotalamo riceve il segnale dall'ipofisi",
+      "Perché i messaggeri vanno in circolo verso bersagli lontani; l'ipotalamo percepisce le variazioni e stimola l'ipofisi",
+      "Perché i messaggeri sono rilasciati nello spazio sinaptico; l'ipotalamo produce l'ACTH che agisce sulla muscolatura liscia"
+     ],
+     "c": 2,
+     "s": "Nella segnalazione endocrina una ghiandola rilascia il messaggero in circolo verso bersagli lontani: l'ipotalamo percepisce quasi tutte le variazioni (stress, paura, caldo, freddo, fame, sazietà) e stimola l'ipofisi, che a sua volta agisce su altre ghiandole."
     }
    ]
   },
