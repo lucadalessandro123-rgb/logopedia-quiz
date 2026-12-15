@@ -679,8 +679,26 @@ gProvider.setCustomParameters({ prompt: "select_account" });
     } catch (e) {}
     render(); window.scrollTo(0, 0);
   }
+  // quiz su più capitoli e quiz generale: numero di domande simile per ogni capitolo
+  const isBalanced = v => v.mode === "generale" || v.mode === "nuove" || !!(v.lessons && v.lessons.length > 1);
+  // a turno una domanda da ogni capitolo (capitoli e domande in ordine casuale) finché si arriva a n;
+  // se un capitolo finisce le sue domande, il resto arriva dagli altri
+  function balancedPick(items, n) {
+    const groups = {};
+    items.forEach(x => { (groups[x.n] = groups[x.n] || []).push(x); });
+    const gs = shuffle(Object.values(groups).map(g => shuffle(g)));
+    const out = [];
+    for (let r = 0; out.length < n; r++) {
+      let any = false;
+      for (const g of gs) { if (out.length >= n) break; if (r < g.length) { out.push(g[r]); any = true; } }
+      if (!any) break;
+    }
+    return out;
+  }
   function startQuiz(v, items) {
-    const list = shuffle(items).slice(0, v.count === "all" ? items.length : v.count).map(x => ({ ...x, order: shuffle(x.q.o.map((_, i) => i)), pick: null }));
+    const n = v.count === "all" ? items.length : v.count;
+    const picked = isBalanced(v) ? balancedPick(items, n) : shuffle(items).slice(0, n);
+    const list = shuffle(picked).map(x => ({ ...x, order: shuffle(x.q.o.map((_, i) => i)), pick: null }));
     if (!list.length) return;
     S.quiz = { materia: v.materia, mode: v.mode, lesson: v.lesson, lessons: v.lessons || null, items: list, i: 0 };
     S.view = { name: "quiz" };
@@ -979,7 +997,7 @@ gProvider.setCustomParameters({ prompt: "select_account" });
           </div>
           <div class="cnt-ends"><span>0</span><span>${avail}</span></div>
         </div>
-        <p class="muted small">Trascina la barra da 0 a ${avail}: tutta a destra le fai tutte. Ordine di domande e risposte casuale.</p>
+        <p class="muted small">Trascina la barra da 0 a ${avail}: tutta a destra le fai tutte. Ordine di domande e risposte casuale.${isBalanced(v) ? " Le domande sono divise in parti simili tra i capitoli." : ""}</p>
       </div>
       <div><button class="primary" data-a="start" ${n ? "" : "disabled"}>${n ? `Inizia il quiz · ${n} ${n === 1 ? "domanda" : "domande"}` : "Scegli almeno una domanda"}</button></div>`;
   }
