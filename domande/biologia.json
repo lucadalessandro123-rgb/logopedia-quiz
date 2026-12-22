@@ -1,5 +1,1002 @@
 {
  "materia": "biologia",
  "nome": "Biologia",
- "lezioni": []
+ "lezioni": [
+  {
+   "n": 1,
+   "titolo": "La cellula, i legami chimici e le macromolecole biologiche",
+   "domande": [
+    {
+     "d": "In medicina, che cosa significa che una patologia è «genetica»?",
+     "o": [
+      "Che è trasmessa necessariamente dai genitori ai figli attraverso il DNA",
+      "Che è causata dall'ambiente in cui il paziente vive e si sviluppa",
+      "Che può essere curata completamente correggendo i suoi sintomi",
+      "Che è causata da un'alterazione di una parte del patrimonio genetico"
+     ],
+     "c": 3,
+     "s": "«Genetica» indica dove si trova la causa, cioè nel patrimonio genetico, e non la trasmissione dai genitori: una patologia genetica non è necessariamente ereditaria."
+    },
+    {
+     "d": "Quale sequenza ordina correttamente i livelli di organizzazione dei viventi, dal più grande al più piccolo?",
+     "o": [
+      "Organismo, tessuti, organi, cellula, molecole, organuli",
+      "Organismo, organi, tessuti, cellula, organuli, molecole",
+      "Organismo, tessuti, organi, organuli, cellula, molecole",
+      "Organismo, organi, cellula, tessuti, organuli, molecole"
+     ],
+     "c": 1,
+     "s": "Ogni livello è formato dagli elementi del successivo: gli organi sono fatti di tessuti, i tessuti di cellule, le cellule di organuli e questi di molecole e macromolecole."
+    },
+    {
+     "d": "Quale contributo diede Robert Hooke nel 1665 alla nascita della biologia cellulare?",
+     "o": [
+      "Osservò nel sughero piccoli compartimenti regolari e li chiamò cellule",
+      "Dimostrò che i tessuti animali originano da un'unica cellula iniziale",
+      "Formulò il principio per cui ogni cellula deriva da una preesistente",
+      "Distinse al microscopio le cellule procariotiche da quelle eucariotiche"
+     ],
+     "c": 0,
+     "s": "Hooke vide nella corteccia compartimenti simili a celle d'alveare e usò il termine «cellule», dal latino «piccole camere». Lo studio dei tessuti animali si deve invece a Schwann."
+    },
+    {
+     "d": "Quale conclusione si ricavò, intorno al 1838, dagli studi di Schleiden e di Schwann?",
+     "o": [
+      "Che tessuti vegetali e animali sono entrambi fatti di cellule",
+      "Che i tessuti vegetali hanno cellule e quelli animali ne sono privi",
+      "Che tutte le cellule contengono il DNA racchiuso in un nucleo",
+      "Che le cellule vegetali e animali hanno la stessa morfologia"
+     ],
+     "c": 0,
+     "s": "Schleiden studiò il tessuto vegetale e Schwann quello animale: entrambi risultarono fatti di cellule e originati da un'unica cellula, elemento quindi comune a tutti i viventi."
+    },
+    {
+     "d": "Che cosa afferma la teoria cellulare riguardo all'origine delle cellule?",
+     "o": [
+      "Che ogni cellula eucariotica origina dall'unione di più cellule procariotiche",
+      "Che ogni cellula origina da cellule preesistenti, per riproduzione",
+      "Che ogni cellula origina dai tessuti, per progressiva suddivisione in organuli",
+      "Che ogni cellula origina dall'aggregazione di macromolecole biologiche"
+     ],
+     "c": 1,
+     "s": "È il terzo principio della teoria cellulare: le cellule nascono solo da altre cellule già esistenti, attraverso la riproduzione."
+    },
+    {
+     "d": "Perché, nella teoria cellulare, la cellula è definita unità di base funzionale e strutturale degli organismi?",
+     "o": [
+      "Perché è la più piccola porzione di un elemento che ne mantiene le proprietà chimiche",
+      "Perché è il loro «mattone» e la più piccola parte in cui si svolgono le attività vitali",
+      "Perché è la macromolecola che contiene le istruzioni per costruire tutti gli organismi",
+      "Perché è l'insieme di organi e apparati da cui dipendono le grandi funzioni vitali"
+     ],
+     "c": 1,
+     "s": "La cellula è l'unità strutturale perché costituisce gli organismi e quella funzionale perché al di sotto di essa non si svolgono le attività vitali. La definizione con le proprietà chimiche riguarda invece l'atomo."
+    },
+    {
+     "d": "Quali caratteristiche sono comuni a tutte le cellule, pur diverse per forma, dimensioni e funzioni?",
+     "o": [
+      "Le proteine prodotte e la presenza di un nucleo ben delimitato",
+      "La composizione chimica e la presenza dell'informazione genetica",
+      "La composizione chimica e la presenza di mitocondri e reticolo",
+      "Le dimensioni del citoplasma e la presenza di un nucleoide"
+     ],
+     "c": 1,
+     "s": "Tutte le cellule sono formate da ioni, macromolecole e acqua e racchiudono l'informazione genetica nel nucleo o, nei procarioti, nel nucleoide. Mitocondri e reticolo appartengono invece agli eucarioti."
+    },
+    {
+     "d": "Che cosa si intende per potere di risoluzione di uno strumento ottico o dell'occhio?",
+     "o": [
+      "La capacità di distinguere i dettagli",
+      "La capacità di sezionare un preparato",
+      "La capacità di osservare la superficie",
+      "La capacità di ingrandire un'immagine"
+     ],
+     "c": 0,
+     "s": "Il potere di risoluzione indica quanto finemente si distinguono i dettagli: nell'occhio umano è circa 100 µm, perciò per quasi tutte le cellule servono i microscopi."
+    },
+    {
+     "d": "Quale tipo di immagine fornisce il microscopio elettronico a scansione?",
+     "o": [
+      "Un'immagine del contenuto interno, ottenuta lavorando su sezioni della cellula",
+      "Un'immagine tridimensionale, ottenuta esplorando la superficie della cellula",
+      "Un'immagine d'insieme del tessuto, con la membrana e una zona densa, il nucleo",
+      "Un'immagine delle creste del mitocondrio, ottenuta attraversando l'organello"
+     ],
+     "c": 1,
+     "s": "Il microscopio a scansione esplora la superficie e ne restituisce la forma tridimensionale. Il contenuto interno, comprese le creste mitocondriali, si osserva invece con quello a trasmissione."
+    },
+    {
+     "d": "Quale microscopio occorre per osservare le creste del mitocondrio?",
+     "o": [
+      "Quello elettronico a trasmissione, che lavora su sezioni",
+      "Quello elettronico a scansione, che esplora la superficie",
+      "Quello ottico, che mostra la membrana cellulare e il nucleo",
+      "Quello ottico, che permette di osservare interi tessuti"
+     ],
+     "c": 0,
+     "s": "Il microscopio a trasmissione mostra in estremo dettaglio il contenuto della cellula sezionata: le creste mitocondriali sono visibili solo in questo modo."
+    },
+    {
+     "d": "Quale differenza esiste tra procarioti ed eucarioti riguardo al tipo di organismi che formano?",
+     "o": [
+      "I procarioti formano organismi pluricellulari, gli eucarioti sia unicellulari sia pluricellulari",
+      "I procarioti formano organismi unicellulari, gli eucarioti sia unicellulari sia pluricellulari",
+      "I procarioti formano organismi unicellulari, gli eucarioti esclusivamente pluricellulari",
+      "I procarioti formano alghe e lieviti, gli eucarioti esclusivamente animali e vegetali"
+     ],
+     "c": 1,
+     "s": "Le cellule eucariotiche costituiscono animali e vegetali, ma anche organismi unicellulari come lieviti e alcune alghe; le procariotiche formano organismi di una sola cellula."
+    },
+    {
+     "d": "Quale insieme di elementi è presente sia nelle cellule procariotiche sia in quelle eucariotiche?",
+     "o": [
+      "Membrana cellulare, DNA, reticolo e proteine",
+      "Membrana cellulare, DNA, mitocondri e RNA",
+      "Membrana cellulare, DNA, RNA e proteine",
+      "Membrana cellulare, nucleo, RNA e proteine"
+     ],
+     "c": 2,
+     "s": "Tutte le cellule hanno una membrana, il DNA come materiale genetico, RNA e proteine e la capacità di riprodursi. Nucleo, mitocondri e reticolo sono invece organelli della cellula eucariotica."
+    },
+    {
+     "d": "Qual è la differenza fondamentale tra cellula procariotica e cellula eucariotica?",
+     "o": [
+      "La capacità di riprodursi, cioè il processo da cui ogni cellula ha origine",
+      "La compartimentalizzazione, cioè la suddivisione in spazi con funzioni precise",
+      "La presenza della membrana, cioè la struttura che delimita la cellula all'esterno",
+      "Il materiale genetico, cioè la molecola che contiene l'informazione ereditaria"
+     ],
+     "c": 1,
+     "s": "La cellula eucariotica è suddivisa in compartimenti con funzioni specifiche. Membrana, DNA e capacità di riprodursi sono invece caratteristiche comuni ai due tipi."
+    },
+    {
+     "d": "[Da esame] Come si confronta la complessità genetica degli eucarioti con quella dei procarioti?",
+     "o": [
+      "È superiore di almeno tre ordini di grandezza",
+      "È inferiore di almeno un ordine di grandezza",
+      "È superiore di almeno un ordine di grandezza",
+      "È dello stesso ordine di grandezza nei due gruppi"
+     ],
+     "c": 2,
+     "s": "La complessità genetica degli eucarioti supera quella dei procarioti di almeno un ordine di grandezza, ed è ciò che rende possibile il differenziamento."
+    },
+    {
+     "d": "[Da esame] Quale processo è reso possibile dall'elevata complessità genetica degli eucarioti?",
+     "o": [
+      "La denaturazione delle proteine",
+      "La riproduzione cellulare",
+      "Il differenziamento cellulare",
+      "La polimerizzazione dei monomeri"
+     ],
+     "c": 2,
+     "s": "È la complessità genetica a permettere alle cellule eucariotiche di specializzarsi. La riproduzione, invece, è una capacità di tutte le cellule, anche procariotiche."
+    },
+    {
+     "d": "[Da esame] Che cosa si intende per differenziamento cellulare?",
+     "o": [
+      "Il processo per cui una cellula modifica la sequenza dei propri geni",
+      "Il processo per cui una cellula perde i geni che non le sono necessari",
+      "Il processo per cui cellule con DNA identico diventano diverse tra loro",
+      "Il processo per cui cellule con DNA diverso diventano simili tra loro"
+     ],
+     "c": 2,
+     "s": "Nel differenziamento le cellule dello stesso organismo diventano diverse pur mantenendo lo stesso DNA: i geni non vengono persi né modificati, ma utilizzati in modo differente."
+    },
+    {
+     "d": "[Da esame] Che cosa si può affermare sul DNA delle diverse cellule di uno stesso organismo?",
+     "o": [
+      "È simile nei vari tessuti, con geni aggiuntivi nelle cellule specializzate",
+      "È lo stesso alla nascita, con geni che si perdono nel differenziamento",
+      "È esattamente lo stesso, con la stessa informazione e gli stessi geni",
+      "È diverso in ogni tessuto, con i soli geni che servono a quel tessuto"
+     ],
+     "c": 2,
+     "s": "Tutte le cellule dell'organismo possiedono la stessa informazione genetica: a cambiare da una cellula all'altra non sono i geni posseduti, ma quelli effettivamente espressi."
+    },
+    {
+     "d": "Le cellule del fegato possiedono il gene dell'insulina ma non producono l'ormone, a differenza di quelle pancreatiche. Che cosa spiega questa differenza?",
+     "o": [
+      "La mutazione del gene, che lo rende silente nelle cellule epatiche",
+      "La diversa quantità di copie del gene presente nei due tipi di cellule",
+      "La perdita degli organelli necessari alla sintesi delle proteine",
+      "L'espressione del gene, cioè il suo effettivo utilizzo nella cellula"
+     ],
+     "c": 3,
+     "s": "Cellule epatiche e pancreatiche hanno gli stessi geni e gli stessi organelli: cambia soltanto quali geni vengono espressi."
+    },
+    {
+     "d": "Qual è il ruolo della regolazione genica nelle cellule di un organismo complesso?",
+     "o": [
+      "Permette a ogni cellula di selezionare le istruzioni per essa rilevanti",
+      "Permette a ogni cellula di esprimere tutti i geni nello stesso momento",
+      "Permette a ogni cellula di acquisire i geni posseduti dalle altre cellule",
+      "Permette a ogni cellula di correggere le mutazioni presenti nel proprio DNA"
+     ],
+     "c": 0,
+     "s": "Grazie alla regolazione, da un DNA identico ogni cellula utilizza solo le istruzioni che le servono: da qui derivano le differenze tra i tipi cellulari."
+    },
+    {
+     "d": "Che cosa si intende per regolazione genica locale?",
+     "o": [
+      "Un gene è acceso in un tipo di cellula e spento in un altro",
+      "Un gene è mutato in un tessuto e integro in un altro",
+      "Un gene è presente in un tipo di cellula e assente in un altro",
+      "Un gene è espresso in certi momenti e non in altri"
+     ],
+     "c": 0,
+     "s": "La regolazione locale riguarda il «dove»: il gene è presente ovunque, ma attivo solo in alcune cellule. Il «quando» è invece oggetto della regolazione temporale."
+    },
+    {
+     "d": "L'insulina non viene prodotta in modo costante, ma solo in certi momenti. Di quale fenomeno è un esempio?",
+     "o": [
+      "Della regolazione genica locale",
+      "Della modifica post-traduzionale",
+      "Del differenziamento cellulare",
+      "Della regolazione genica temporale"
+     ],
+     "c": 3,
+     "s": "Quando un gene è espresso solo in determinati momenti si parla di regolazione temporale, cioè relativa al «quando»; quella locale riguarda invece il tipo di cellula."
+    },
+    {
+     "d": "In che cosa consiste l'espressione genica?",
+     "o": [
+      "Nella trascrizione di un gene in RNA e nella sua traduzione in proteina",
+      "Nella rottura del DNA in nucleotidi e nel loro riutilizzo come fonte di energia",
+      "Nella riproduzione della cellula e nel trasferimento del DNA alle cellule figlie",
+      "Nella traduzione di un gene in RNA e nella sua trascrizione in proteina"
+     ],
+     "c": 0,
+     "s": "Il gene viene prima trascritto in RNA messaggero e poi tradotto in proteina; scambiare i due termini è l'errore più comune."
+    },
+    {
+     "d": "Una mutazione colpisce un gene che, in una data cellula, è sempre silente. Quale conseguenza ha in quella cellula?",
+     "o": [
+      "Altera la proteina, ma non la funzione cellulare",
+      "È rilevabile nel DNA, ma non si manifesta",
+      "Si manifesta, ma non è rilevabile nel DNA",
+      "Blocca la trascrizione, e la cellula perde funzionalità"
+     ],
+     "c": 1,
+     "s": "Se il gene non viene espresso, l'errore resta nel DNA senza ripercuotersi su una proteina: è il caso di molte mutazioni, che non causano malattia."
+    },
+    {
+     "d": "Quale condizione è necessaria perché una mutazione del DNA si manifesti nel paziente?",
+     "o": [
+      "Che sia stata ereditata da almeno uno dei genitori",
+      "Che sia presente in un gene silente della cellula",
+      "Che alteri la trascrizione e soprattutto la proteina",
+      "Che elimini il gene da tutte le cellule del corpo"
+     ],
+     "c": 2,
+     "s": "Il danno passa dal DNA alla proteina, alla sua funzione e quindi al paziente: se la proteina non è alterata, la mutazione non si manifesta."
+    },
+    {
+     "d": "Perché le proteine sono definite effettori molecolari delle cellule?",
+     "o": [
+      "Perché conservano l'informazione genetica",
+      "Perché svolgono le funzioni della cellula",
+      "Perché trascrivono i geni in RNA messaggero",
+      "Perché costituiscono la riserva di energia"
+     ],
+     "c": 1,
+     "s": "Le proteine, prodotte da trascrizione e traduzione, svolgono materialmente il lavoro cellulare; per questo una loro alterazione si ripercuote sulla funzione."
+    },
+    {
+     "d": "Che cosa indica il termine «wild-type» in genetica?",
+     "o": [
+      "Il soggetto sano, con cui si confronta il fenotipo alterato",
+      "Il soggetto portatore di una mutazione che non si manifesta",
+      "Il soggetto con sintomi dovuti soltanto all'ambiente",
+      "Il soggetto malato, che presenta un fenotipo alterato"
+     ],
+     "c": 0,
+     "s": "Il fenotipo alterato è l'insieme dei segni che distinguono il soggetto malato da quello sano, il quale è detto wild-type."
+    },
+    {
+     "d": "Quale definizione descrive correttamente l'atomo?",
+     "o": [
+      "L'insieme di molecole unite da legami che si formano con perdita di acqua",
+      "La particella carica che deriva dal trasferimento completo di elettroni",
+      "La più piccola porzione di un elemento che ne mantiene le proprietà chimiche",
+      "La più piccola parte di un organismo in cui si svolgono le attività vitali"
+     ],
+     "c": 2,
+     "s": "L'atomo determina e conserva tutte le proprietà chimiche dell'elemento. L'unità in cui si svolgono le attività vitali è invece la cellula, e la particella carica è lo ione."
+    },
+    {
+     "d": "Quale classificazione dei legami chimici in base alla forza è corretta?",
+     "o": [
+      "Ionico e idrogeno sono forti, covalente e Van der Waals sono deboli",
+      "Idrogeno e Van der Waals sono forti, covalente e ionico sono deboli",
+      "Covalente e idrogeno sono forti, ionico e Van der Waals sono deboli",
+      "Covalente e ionico sono forti, idrogeno e Van der Waals sono deboli"
+     ],
+     "c": 3,
+     "s": "I legami covalente e ionico sono forti; l'idrogeno e le forze di Van der Waals sono deboli e richiedono meno energia, ma restano necessari."
+    },
+    {
+     "d": "Come si forma un legame covalente tra due atomi?",
+     "o": [
+      "Con l'attrazione tra un donatore di idrogeno e un accettore elettronegativo",
+      "Con la condivisione di una coppia di elettroni, che rende stabili entrambi",
+      "Con il trasferimento completo di elettroni, che genera un catione e un anione",
+      "Con l'attrazione elettrica debole tra due molecole apolari molto vicine"
+     ],
+     "c": 1,
+     "s": "Nel legame covalente gli elettroni sono condivisi, e può essere anche doppio o triplo. Il trasferimento completo di elettroni caratterizza invece il legame ionico."
+    },
+    {
+     "d": "Come si origina un legame ionico?",
+     "o": [
+      "Una vicinanza tra molecole apolari genera un'attrazione elettrica debole e reversibile",
+      "Un trasferimento completo di elettroni genera ioni di carica opposta che si attraggono",
+      "Una perdita di una molecola d'acqua unisce due monomeri con cariche di segno uguale",
+      "Una condivisione di elettroni genera una molecola in cui i due atomi sono entrambi stabili"
+     ],
+     "c": 1,
+     "s": "Il trasferimento di elettroni produce un catione, positivo, e un anione, negativo, che si attraggono. Nel legame covalente gli elettroni sono invece condivisi."
+    },
+    {
+     "d": "Quale valore della differenza di elettronegatività tra due atomi porta, in generale, a un legame ionico?",
+     "o": [
+      "Superiore a 2",
+      "Tra 0 e 1",
+      "Pari a 0",
+      "Inferiore a 2"
+     ],
+     "c": 0,
+     "s": "Se la capacità di attrarre elettroni è molto diversa, con una differenza in generale superiore a 2, gli elettroni vengono trasferiti e non condivisi."
+    },
+    {
+     "d": "Nella cromatina, perché il DNA si associa agli istoni?",
+     "o": [
+      "Perché il DNA è positivo e gli istoni sono proteine cariche negativamente",
+      "Perché il DNA è negativo e gli istoni sono proteine cariche positivamente",
+      "Perché il DNA e gli istoni condividono elettroni con legami covalenti",
+      "Perché il DNA e gli istoni sono apolari e interagiscono con forze deboli"
+     ],
+     "c": 1,
+     "s": "È un esempio di legame ionico tra macromolecole di carica opposta: il DNA è acido, quindi negativo, mentre gli istoni sono ricchi di amminoacidi basici, positivi."
+    },
+    {
+     "d": "Tra quali componenti si stabilisce un legame idrogeno?",
+     "o": [
+      "Tra un idrogeno legato a un atomo elettronegativo e un accettore",
+      "Tra due atomi di idrogeno che condividono una coppia di elettroni",
+      "Tra un catione di idrogeno e un anione che gli ha ceduto elettroni",
+      "Tra un idrogeno privo di elettroni e una molecola apolare vicina"
+     ],
+     "c": 0,
+     "s": "Il donatore è un idrogeno legato covalentemente a un atomo elettronegativo, che interagisce con un accettore: è un'interazione intermolecolare, frequente ad esempio tra molecole d'acqua."
+    },
+    {
+     "d": "[Da esame] Quale caratteristica del legame idrogeno è essenziale ricordare?",
+     "o": [
+      "È un legame forte, che richiede molta energia per rompersi",
+      "È un legame debole, che si rompe molto rapidamente",
+      "È un legame forte, che si forma per condivisione di elettroni",
+      "È un legame debole, che però una volta formato resta stabile"
+     ],
+     "c": 1,
+     "s": "Il legame idrogeno è debole, con una forza di circa un ventesimo di quella del covalente, e per questo può essere rotto con grande rapidità."
+    },
+    {
+     "d": "[Da esame] Perché la debolezza del legame idrogeno è importante nella doppia elica del DNA?",
+     "o": [
+      "Perché i nucleotidi di un filamento devono poter essere sostituiti di continuo",
+      "Perché i filamenti devono restare uniti in modo stabile per tutta la vita",
+      "Perché i gruppi fosfato devono poter essere rimossi durante la condensazione",
+      "Perché i legami tra i filamenti devono poter essere rotti anche rapidamente"
+     ],
+     "c": 3,
+     "s": "La facilità di rottura del legame idrogeno è cruciale per la dinamica delle macromolecole: nella doppia elica è fondamentale che questi legami si possano sciogliere velocemente."
+    },
+    {
+     "d": "Tra quali molecole si instaurano le interazioni di Van der Waals?",
+     "o": [
+      "Tra molecole d'acqua, legate a un atomo elettronegativo",
+      "Tra molecole apolari molto vicine, prive di carica",
+      "Tra molecole ioniche, dopo un trasferimento di elettroni",
+      "Tra molecole polari molto vicine, di carica opposta"
+     ],
+     "c": 1,
+     "s": "Sono attrazioni deboli di natura elettrica, dette anche idrofobiche, tra molecole apolari: nelle membrane biologiche fanno interagire i lipidi."
+    },
+    {
+     "d": "Quali sono, in percentuale del peso, le proporzioni di acqua e composti organici nella materia vivente?",
+     "o": [
+      "Circa 30% acqua e 70% composti organici",
+      "Circa 90% acqua e 10% composti organici",
+      "Circa 50% acqua e 50% composti organici",
+      "Circa 70% acqua e 30% composti organici"
+     ],
+     "c": 3,
+     "s": "L'acqua costituisce circa il 70% del peso; il restante 30% è formato dai composti del carbonio, che costituiscono le macromolecole."
+    },
+    {
+     "d": "Che cosa avviene in una reazione di condensazione?",
+     "o": [
+      "Si forma un legame con perdita di una molecola d'acqua e consumo di energia",
+      "Si rompe un legame con inserimento di una molecola d'acqua e si separano i monomeri",
+      "Si rompe un legame con perdita di una molecola d'acqua e si liberano i polimeri",
+      "Si forma un legame con inserimento di una molecola d'acqua e produzione di energia"
+     ],
+     "c": 0,
+     "s": "La condensazione unisce i monomeri liberando acqua e richiede energia, fornita dall'ATP. L'inserimento di acqua con rottura del legame è invece l'idrolisi."
+    },
+    {
+     "d": "Durante la digestione, quale reazione permette di ottenere monomeri dai polimeri degli alimenti?",
+     "o": [
+      "L'idrolisi, che rompe i legami inserendo acqua",
+      "La fosforilazione, che aggiunge un fosfato ai polimeri",
+      "La condensazione, che forma legami perdendo acqua",
+      "La polimerizzazione, che unisce monomeri in sequenza"
+     ],
+     "c": 0,
+     "s": "L'idrolisi separa i monomeri inserendo una molecola d'acqua nel legame; i monomeri ottenuti servono poi a costruire le nostre macromolecole."
+    },
+    {
+     "d": "[Da esame] Che cosa accomuna e che cosa distingue la formazione delle diverse classi di macromolecole?",
+     "o": [
+      "Il legame ha sempre lo stesso nome, ma la reazione è diversa per ogni classe di molecole",
+      "La reazione è in generale la condensazione, ma il legame ha un nome diverso per ogni classe",
+      "I monomeri sono gli stessi in ogni classe, ma cambia la reazione con cui vengono uniti",
+      "La reazione è in generale l'idrolisi, ma il legame ha un nome diverso per ogni classe"
+     ],
+     "c": 1,
+     "s": "Il meccanismo è comune, cioè la condensazione; cambiano le molecole unite, e per questo il legame prende nomi diversi."
+    },
+    {
+     "d": "[Da esame] Come si chiama il legame che unisce i monosaccaridi nei carboidrati?",
+     "o": [
+      "Peptidico",
+      "O-glicosidico",
+      "Estere",
+      "Fosfodiesterico"
+     ],
+     "c": 1,
+     "s": "I monosaccaridi si uniscono con il legame O-glicosidico, che si forma per condensazione tra i gruppi ossidrilici di due zuccheri."
+    },
+    {
+     "d": "[Da esame] Come si chiama il legame che unisce gli acidi grassi al glicerolo nei trigliceridi?",
+     "o": [
+      "O-glicosidico",
+      "Fosfodiesterico",
+      "Peptidico",
+      "Estere"
+     ],
+     "c": 3,
+     "s": "Nei lipidi il monomero è l'acido grasso, che nei trigliceridi si lega al glicerolo con un legame estere."
+    },
+    {
+     "d": "[Da esame] Quale abbinamento tra macromolecola, monomero e legame è corretto per le proteine?",
+     "o": [
+      "Proteine, monosaccaridi, legame N-glicosidico",
+      "Proteine, nucleotidi, legame peptidico",
+      "Proteine, amminoacidi, legame peptidico",
+      "Proteine, amminoacidi, legame estere"
+     ],
+     "c": 2,
+     "s": "Il monomero delle proteine è l'amminoacido e il legame che ne unisce due è quello peptidico; l'estere è invece il legame dei trigliceridi."
+    },
+    {
+     "d": "[Da esame] Quale legame unisce i nucleotidi negli acidi nucleici, DNA e RNA?",
+     "o": [
+      "Fosfodiesterico",
+      "Peptidico",
+      "Disolfuro",
+      "O-glicosidico"
+     ],
+     "c": 0,
+     "s": "Due nucleotidi si uniscono per condensazione, liberando acqua, e il legame che ne deriva è detto fosfodiesterico."
+    },
+    {
+     "d": "Quali gruppi chimici caratterizzano un monosaccaride in forma lineare e lo rendono solubile in acqua?",
+     "o": [
+      "Gruppi fosfato e una base azotata",
+      "Gruppi amminici e un gruppo carbossilico",
+      "Gruppi metilici e un gruppo carbossilico",
+      "Gruppi ossidrilici e un gruppo carbonilico"
+     ],
+     "c": 3,
+     "s": "Ogni carbonio lega un ossidrile (OH), tranne uno che forma con l'ossigeno un doppio legame, cioè il gruppo carbonilico (C=O)."
+    },
+    {
+     "d": "Quale coppia di monosaccaridi è formata da pentosi, cioè zuccheri a 5 atomi di carbonio?",
+     "o": [
+      "Ribosio e glucosio",
+      "Ribosio e desossiribosio",
+      "Fruttosio e desossiribosio",
+      "Glucosio e fruttosio"
+     ],
+     "c": 1,
+     "s": "Ribosio e desossiribosio, presenti nei nucleotidi, hanno 5 atomi di carbonio; glucosio e fruttosio ne hanno 6 e sono quindi esosi."
+    },
+    {
+     "d": "Perché il glucosio è considerato un monosaccaride fondamentale per gli organismi?",
+     "o": [
+      "Perché è il precursore degli ormoni e degli acidi biliari",
+      "Perché è il costituente principale delle membrane cellulari",
+      "Perché è lo zucchero contenuto nei nucleotidi del DNA",
+      "Perché è la fonte di energia della maggior parte dei viventi"
+     ],
+     "c": 3,
+     "s": "Il glucosio, reagendo con l'ossigeno, libera acqua, anidride carbonica e gran parte dell'energia necessaria. Il precursore di ormoni steroidei e acidi biliari è invece il colesterolo."
+    },
+    {
+     "d": "Quale polisaccaride costituisce la riserva energetica degli animali e dove si trova soprattutto nei vertebrati?",
+     "o": [
+      "La chitina, in pelle e muscoli",
+      "L'amido, in fegato e pancreas",
+      "Il glicogeno, in fegato e muscoli",
+      "La cellulosa, in fegato e intestino"
+     ],
+     "c": 2,
+     "s": "Il glicogeno è un polimero del glucosio con funzione di riserva negli animali; l'amido svolge lo stesso ruolo nei vegetali, mentre cellulosa e chitina sono strutturali."
+    },
+    {
+     "d": "Quali polisaccaridi hanno una funzione strutturale e non di riserva?",
+     "o": [
+      "Chitina e glicogeno",
+      "Amido e glicogeno",
+      "Cellulosa e amido",
+      "Cellulosa e chitina"
+     ],
+     "c": 3,
+     "s": "La cellulosa è strutturale nei vegetali, la chitina nell'esoscheletro degli artropodi e nei funghi; amido e glicogeno sono invece riserve energetiche."
+    },
+    {
+     "d": "Nelle glicoproteine, che cosa distingue il legame N-glicosidico da quello O-glicosidico?",
+     "o": [
+      "Il tipo di membrana in cui viene inserita la glicoproteina",
+      "Il gruppo dello zucchero che si lega al carbonio alfa della proteina",
+      "Il numero di zuccheri che compongono la catena di oligosaccaridi",
+      "Il gruppo dell'amminoacido che si lega all'ossidrile dello zucchero"
+     ],
+     "c": 3,
+     "s": "L'ossidrile dello zucchero si lega al gruppo amminico nell'N-glicosidico e al gruppo ossidrilico nell'O-glicosidico: il nome deriva dall'atomo dell'amminoacido, N oppure O."
+    },
+    {
+     "d": "Quali funzioni svolgono le glicoproteine di membrana?",
+     "o": [
+      "Comunicazione con l'esterno e riconoscimento di virus, batteri e tossine",
+      "Riserva di energia e trasporto dello zucchero verso le altre cellule",
+      "Trascrizione dei geni e traduzione dell'RNA messaggero in proteine",
+      "Sintesi degli ormoni steroidei e produzione degli acidi biliari"
+     ],
+     "c": 0,
+     "s": "Una cellula risponde a un ormone perché questo si lega alle glicoproteine di membrana; esse riconoscono inoltre gli agenti estranei, contribuendo alla difesa."
+    },
+    {
+     "d": "Quale proprietà accomuna i lipidi, pur molto diversi per struttura e funzione?",
+     "o": [
+      "Sono insolubili in acqua e affini ai solventi apolari",
+      "Sono polimeri del glucosio con funzione di riserva",
+      "Sono formati da quattro anelli di carbonio uniti tra loro",
+      "Sono solubili in acqua e insolubili nei solventi apolari"
+     ],
+     "c": 0,
+     "s": "I lipidi non si sciolgono in acqua ma in solventi apolari come cloroformio, etere e benzene. I quattro anelli caratterizzano soltanto gli steroidi."
+    },
+    {
+     "d": "Quale classe di lipidi agisce come messaggero chimico, sotto forma di ormoni?",
+     "o": [
+      "I trigliceridi",
+      "Gli steroidi",
+      "I carotenoidi",
+      "I fosfolipidi"
+     ],
+     "c": 1,
+     "s": "Gli ormoni steroidei derivano dal colesterolo e trasmettono il segnale alla cellula; i trigliceridi sono invece la riserva di energia e i fosfolipidi il componente delle membrane."
+    },
+    {
+     "d": "Come è fatta la molecola di un acido grasso?",
+     "o": [
+      "Una testa di glicerolo idrofoba e tre code carbossiliche idrofile",
+      "Una coda idrocarburica idrofila e una testa carbossilica idrofoba",
+      "Una coda idrocarburica idrofoba e una testa carbossilica idrofila",
+      "Una testa di fosfato idrofila e due code idrocarburiche idrofobe"
+     ],
+     "c": 2,
+     "s": "La lunga catena idrocarburica è apolare ed evita l'acqua, mentre il gruppo carbossilico è polare e affine all'acqua. Testa di fosfato e due code descrivono invece il fosfolipide."
+    },
+    {
+     "d": "Che cosa distingue un acido grasso insaturo da uno saturo?",
+     "o": [
+      "La presenza di un doppio legame tra due atomi di carbonio",
+      "La presenza di un numero maggiore di atomi di carbonio",
+      "La presenza di soli legami semplici tra gli atomi di carbonio",
+      "La presenza di un gruppo fosfato al posto del carbossile"
+     ],
+     "c": 0,
+     "s": "L'acido grasso saturo ha solo legami semplici, come lo stearico; l'insaturo ha un doppio legame, come l'oleico. Entrambi questi esempi hanno 18 atomi di carbonio."
+    },
+    {
+     "d": "Quante molecole d'acqua si perdono nella formazione di un trigliceride, e perché?",
+     "o": [
+      "Due, perché il terzo ossidrile del glicerolo si lega a un fosfato",
+      "Quattro, perché anche il glicerolo si lega a un secondo glicerolo",
+      "Tre, perché ciascun ossidrile del glicerolo si lega a un acido grasso",
+      "Una, perché il glicerolo si lega a una sola catena di acidi grassi"
+     ],
+     "c": 2,
+     "s": "Ognuno dei tre ossidrili del glicerolo reagisce con il carbossile di un acido grasso, formando un legame estere e liberando una molecola d'acqua."
+    },
+    {
+     "d": "Da quali componenti è formato un fosfolipide?",
+     "o": [
+      "Un glicerolo, tre acidi grassi e un gruppo fosfato",
+      "Un pentoso, una base azotata e un gruppo fosfato",
+      "Un glicerolo, due acidi grassi e un gruppo fosfato",
+      "Un glicerolo, un acido grasso e due gruppi fosfato"
+     ],
+     "c": 2,
+     "s": "Nel fosfolipide il gruppo fosfato occupa il posto del terzo acido grasso dei trigliceridi. Pentoso, base azotata e fosfato compongono invece il nucleotide."
+    },
+    {
+     "d": "Come si dispongono i fosfolipidi nella membrana biologica?",
+     "o": [
+      "In doppio strato, con le teste verso l'acqua e le code l'una verso l'altra",
+      "In un solo strato, con le teste verso il citosol e le code verso l'esterno",
+      "In un solo strato, con le code verso il citosol e le teste verso l'esterno",
+      "In doppio strato, con le code verso l'acqua e le teste l'una verso l'altra"
+     ],
+     "c": 0,
+     "s": "L'acqua è presente sia dentro sia fuori la cellula: con due strati le teste polari la toccano su entrambi i lati e le code idrofobiche ne restano riparate."
+    },
+    {
+     "d": "Quale struttura chimica caratterizza gli steroidi?",
+     "o": [
+      "Quattro catene lineari unite, con un carbossile finale",
+      "Quattro anelli uniti, tre a sei carboni e uno a cinque",
+      "Tre anelli uniti, due a sei carboni e uno a cinque",
+      "Quattro anelli uniti, tre a cinque carboni e uno a sei"
+     ],
+     "c": 1,
+     "s": "Tutti gli steroidi condividono i quattro anelli e differiscono per lunghezza e struttura delle catene laterali, come colesterolo e testosterone."
+    },
+    {
+     "d": "Quali sostanze derivano dal colesterolo?",
+     "o": [
+      "Ormoni steroidei, insulina e acidi nucleici",
+      "Trigliceridi, vitamina D e glicogeno",
+      "Fosfolipidi, acidi biliari e anticorpi",
+      "Ormoni steroidei, vitamina D e acidi biliari"
+     ],
+     "c": 3,
+     "s": "Oltre a inserirsi tra le code dei fosfolipidi nella membrana, il colesterolo permette la sintesi degli ormoni steroidei ed è precursore di vitamina D e acidi biliari. L'insulina è invece una proteina."
+    },
+    {
+     "d": "Come sono collegati tra loro i componenti di un nucleotide?",
+     "o": [
+      "Il carbonio alfa, al centro, lega un fosfato e una base azotata",
+      "La base azotata, al centro, lega un fosfato e uno zucchero pentoso",
+      "Lo zucchero pentoso, al centro, lega un fosfato e una base azotata",
+      "Il gruppo fosfato, al centro, lega due basi azotate e uno zucchero"
+     ],
+     "c": 2,
+     "s": "Il pentoso è il componente centrale: da un lato porta il gruppo fosfato e dall'altro la base azotata, come l'adenina."
+    },
+    {
+     "d": "In che cosa differiscono il ribosio e il desossiribosio?",
+     "o": [
+      "Sul carbonio 5 il ribosio ha un OH e il desossiribosio un fosfato",
+      "Sul carbonio 2 il ribosio ha un H e il desossiribosio un OH",
+      "Sul carbonio 2 il ribosio ha un OH e il desossiribosio un H",
+      "Nel numero di carboni, sei nel ribosio e cinque nel desossiribosio"
+     ],
+     "c": 2,
+     "s": "I due zuccheri sono entrambi pentosi e differiscono solo sul carbonio 2: «desossi» indica proprio l'ossigeno mancante."
+    },
+    {
+     "d": "Quali gruppi sono legati al carbonio alfa di un amminoacido?",
+     "o": [
+      "Un gruppo carbonilico, un carbossile, un ossidrile e un gruppo R",
+      "Un gruppo amminico, un carbossile, un ossidrile e uno zucchero",
+      "Un gruppo amminico, un carbossile, un idrogeno e un gruppo R",
+      "Un gruppo amminico, un fosfato, un idrogeno e un gruppo R"
+     ],
+     "c": 2,
+     "s": "Il carbonio alfa forma quattro legami: NH₂, COOH, H e la catena laterale R, che è l'unica parte variabile da un amminoacido all'altro."
+    },
+    {
+     "d": "[Da esame] Quale ruolo ha il gruppo R degli amminoacidi?",
+     "o": [
+      "Li rende tutti idrofobici e permette alla proteina di inserirsi nel doppio strato lipidico",
+      "Li rende diversi per struttura e proprietà chimiche e dà alla proteina le sue caratteristiche",
+      "Li collega al gruppo prostetico e dà alla proteina coniugata il nome con cui è indicata",
+      "Li unisce tra loro con il legame peptidico e dà alla catena la sua lunghezza complessiva"
+     ],
+     "c": 1,
+     "s": "Gli amminoacidi differiscono solo per il gruppo R, che conferisce alla proteina caratteristiche completamente diverse. A formare il legame peptidico sono invece i gruppi amminico e carbossilico."
+    },
+    {
+     "d": "Quali sono le quattro proprietà del gruppo R che influenzano la struttura e la funzione della proteina?",
+     "o": [
+      "Dimensione, solubilità, posizione e sequenza",
+      "Reattività, idrofobicità, numero e lunghezza",
+      "Carica, massa, elettronegatività e rotazione",
+      "Dimensione, reattività, idrofobicità e carica"
+     ],
+     "c": 3,
+     "s": "Il gruppo R si caratterizza per ingombro sterico, reattività, idrofobicità e carica; da polarità e carica derivano poi le quattro classi di amminoacidi."
+    },
+    {
+     "d": "Quali amminoacidi appartengono alla classe dei basici, polari e carichi positivamente?",
+     "o": [
+      "Glicina, triptofano e valina",
+      "Acido aspartico e acido glutammico",
+      "Lisina, arginina e istidina",
+      "Serina, treonina e tirosina"
+     ],
+     "c": 2,
+     "s": "Lisina, arginina e istidina sono positive; gli istoni ne sono ricchi e per questo attraggono il DNA. Acido aspartico e glutammico sono invece negativi."
+    },
+    {
+     "d": "Quale carica ha il gruppo R degli amminoacidi acidi, come l'acido aspartico e l'acido glutammico?",
+     "o": [
+      "Negativa, ed è quindi polare",
+      "Positiva, ed è quindi polare",
+      "Neutra, ma è comunque polare",
+      "Neutra, ed è quindi apolare"
+     ],
+     "c": 0,
+     "s": "Gli amminoacidi acidi sono polari negativi, mentre quelli basici sono polari positivi; i polari privi di carica costituiscono un'altra classe."
+    },
+    {
+     "d": "Perché alcuni amminoacidi sono definiti essenziali?",
+     "o": [
+      "Perché non possono essere sostituiti nella catena e determinano la forma attiva",
+      "Perché sono presenti in tutte le proteine e ne costituiscono la parte principale",
+      "Perché sono sintetizzati dagli animali e servono a produrre gli altri amminoacidi",
+      "Perché non possono essere sintetizzati dagli animali e vanno assunti con la dieta"
+     ],
+     "c": 3,
+     "s": "Gli amminoacidi essenziali sono nove e devono essere introdotti con l'alimentazione, perché l'organismo animale non è in grado di sintetizzarli."
+    },
+    {
+     "d": "[Da esame] Per disegnare la formazione del legame peptidico, come vanno affiancati i due amminoacidi?",
+     "o": [
+      "Con il gruppo R del primo rivolto verso il gruppo R del secondo",
+      "Con il gruppo R del primo rivolto verso l'NH₂ del secondo",
+      "Con il COOH del primo rivolto verso il COOH del secondo",
+      "Con il COOH del primo rivolto verso l'NH₂ del secondo"
+     ],
+     "c": 3,
+     "s": "Il legame coinvolge il gruppo carbossilico di un amminoacido e il gruppo amminico del successivo, che devono quindi trovarsi affiancati; i gruppi R non vi partecipano."
+    },
+    {
+     "d": "[Da esame] Nella formazione del legame peptidico, da dove provengono gli atomi della molecola d'acqua liberata?",
+     "o": [
+      "L'OH dal gruppo carbossilico e l'H dal gruppo R",
+      "L'OH dal gruppo R e l'H legato al carbonio alfa",
+      "L'OH dal gruppo carbossilico e l'H dal gruppo amminico",
+      "L'OH dal gruppo amminico e l'H dal gruppo carbossilico"
+     ],
+     "c": 2,
+     "s": "Si tolgono OH dal carbossile del primo amminoacido e H dall'ammina del secondo: insieme formano H₂O, come in ogni condensazione."
+    },
+    {
+     "d": "[Da esame] Quale gruppo di atomi rappresenta il legame peptidico nel dipeptide ottenuto?",
+     "o": [
+      "–CH–NH₂–",
+      "–CO–O–",
+      "–S–S–",
+      "–CO–NH–"
+     ],
+     "c": 3,
+     "s": "Tolta l'acqua, il carbonio del primo amminoacido si unisce all'azoto del secondo e si ottiene –CO–NH–."
+    },
+    {
+     "d": "Quale conseguenza ha il fatto che il legame peptidico si comporti quasi come un doppio legame?",
+     "o": [
+      "Consente la rotazione e rende la catena flessibile in quel punto",
+      "Non consente l'idrolisi e rende la catena impossibile da rompere",
+      "Non consente la rotazione e rende la catena rigida in quel punto",
+      "Consente la formazione di ponti disolfuro tra residui vicini"
+     ],
+     "c": 2,
+     "s": "Il legame peptidico è forte, stabile e rigido: per romperlo serve energia e attorno a esso la catena non può ruotare."
+    },
+    {
+     "d": "Come si distinguono dipeptide, polipeptide e proteina?",
+     "o": [
+      "In base al numero di amminoacidi uniti nella catena",
+      "In base alla presenza di un gruppo prostetico legato",
+      "In base alla classe dei gruppi R presenti nella catena",
+      "In base al tipo di legame che unisce gli amminoacidi"
+     ],
+     "c": 0,
+     "s": "Due amminoacidi formano un dipeptide, una catena più lunga un polipeptide, oltre le centinaia una proteina; il legame è sempre quello peptidico."
+    },
+    {
+     "d": "[Da esame] Quale livello di struttura devono raggiungere tutte le proteine per essere biologicamente attive?",
+     "o": [
+      "La primaria, prodotta direttamente dalla traduzione",
+      "La terziaria, passando attraverso la secondaria",
+      "La secondaria, senza raggiungere la terziaria",
+      "La quaternaria, passando attraverso la terziaria"
+     ],
+     "c": 1,
+     "s": "L'attività richiede il ripiegamento tridimensionale, cioè la struttura terziaria. La quaternaria non è posseduta da tutte le proteine, quindi non è un requisito generale."
+    },
+    {
+     "d": "Che cosa si intende per struttura primaria di una proteina?",
+     "o": [
+      "La disposizione reciproca di più catene polipeptidiche associate",
+      "Il ripiegamento tridimensionale dell'intera catena su se stessa",
+      "L'avvolgimento di porzioni della catena con legami a idrogeno",
+      "La sequenza lineare degli amminoacidi uniti da legami peptidici"
+     ],
+     "c": 3,
+     "s": "La struttura primaria è determinata da qualità, numero e posizione degli amminoacidi, secondo l'ordine stabilito dal DNA; non è attiva, ma determina le strutture successive."
+    },
+    {
+     "d": "Quali legami stabilizzano la struttura secondaria di una proteina?",
+     "o": [
+      "Interazioni idrofobiche tra gruppi R apolari",
+      "Ponti disolfuro tra residui di cisteina",
+      "Interazioni ioniche tra gruppi R di carica opposta",
+      "Legami a idrogeno tra parti diverse della catena"
+     ],
+     "c": 3,
+     "s": "Alfa-elica e foglietto beta si formano grazie a legami a idrogeno. Ponti disolfuro, interazioni ioniche e idrofobiche tra gruppi R stabilizzano invece la struttura terziaria."
+    },
+    {
+     "d": "Quale differenza c'è tra alfa-elica e foglietto beta?",
+     "o": [
+      "Nella prima la catena si avvolge a spirale, nel secondo tratti ripiegati decorrono affiancati",
+      "Nella prima si associano più catene, nel secondo una sola catena resta priva di avvolgimento",
+      "Nella prima la catena resta lineare, nel secondo si ripiega in una forma tridimensionale",
+      "Nella prima tratti ripiegati decorrono affiancati, nel secondo la catena si avvolge a spirale"
+     ],
+     "c": 0,
+     "s": "Sono le due forme della struttura secondaria; nel foglietto beta i tratti affiancati possono essere paralleli o antiparalleli."
+    },
+    {
+     "d": "Che cosa sono i domini di una proteina?",
+     "o": [
+      "Porzioni non avvolte della catena, dette anche random coil",
+      "Gruppi non amminoacidici aggiunti dopo la traduzione",
+      "Catene polipeptidiche distinte che formano un tetramero",
+      "Unità globulari di alfa-eliche e foglietti beta compattati"
+     ],
+     "c": 3,
+     "s": "I domini sono unità globulari e modulari, spesso con funzioni specifiche. Le porzioni non avvolte sono invece i random coil."
+    },
+    {
+     "d": "Da che cosa dipende la forma tridimensionale assunta dalla catena nella struttura terziaria?",
+     "o": [
+      "Dalle interazioni tra i gruppi R, anche di residui lontani nella sequenza",
+      "Dall'associazione di più catene, ognuna già ripiegata su se stessa",
+      "Dal gruppo prostetico, che si lega alla catena prima della traduzione",
+      "Dai legami peptidici, che si formano tra residui vicini nella sequenza"
+     ],
+     "c": 0,
+     "s": "I gruppi R interagiscono con ponti disolfuro, interazioni ioniche, legami a idrogeno e interazioni idrofobiche, avvicinando residui distanti e stabilizzando la proteina."
+    },
+    {
+     "d": "[Da esame] Perché la sostituzione o l'eliminazione di un singolo amminoacido può annullare la funzione di una proteina?",
+     "o": [
+      "Perché può aggiungersi un legame, come quello peptidico, e la catena diventa troppo lunga",
+      "Perché può cambiare il DNA, come nel differenziamento, e la cellula perde i suoi organelli",
+      "Perché può mancare un gene, come quello dell'insulina, e la proteina non viene tradotta",
+      "Perché può mancare un legame, come un ponte disolfuro, e la proteina non si ripiega bene"
+     ],
+     "c": 3,
+     "s": "Senza un'interazione necessaria, ad esempio un ponte disolfuro, il ripiegamento è scorretto e la proteina perde la propria funzione."
+    },
+    {
+     "d": "Che cosa si intende per struttura quaternaria di una proteina?",
+     "o": [
+      "La sequenza di quattro amminoacidi uniti da legami peptidici successivi",
+      "Il ripiegamento di una sola catena polipeptidica nella sua forma attiva",
+      "La disposizione reciproca di più catene polipeptidiche che interagiscono",
+      "L'insieme di alfa-eliche e foglietti beta presenti nella stessa catena"
+     ],
+     "c": 2,
+     "s": "Ogni catena ha già struttura primaria, secondaria e terziaria e si associa alle altre: due catene formano un dimero, quattro un tetramero. Non tutte le proteine la possiedono."
+    },
+    {
+     "d": "Come è composta l'emoglobina dell'adulto?",
+     "o": [
+      "Quattro catene alfa identiche, ognuna con un gruppo eme",
+      "Due catene, di 21 e 30 amminoacidi, unite da ponti disolfuro",
+      "Due catene alfa e due beta, ognuna con un gruppo eme",
+      "Due catene alfa e due beta, con un solo gruppo eme in comune"
+     ],
+     "c": 2,
+     "s": "L'emoglobina è un tetramero; ogni catena globinica lega un gruppo eme, che contiene ferro e lega l'ossigeno. Le due catene di 21 e 30 amminoacidi sono quelle dell'insulina."
+    },
+    {
+     "d": "[Da esame] Che cosa determina l'attività biologica di una proteina?",
+     "o": [
+      "La sua struttura",
+      "La sua solubilità",
+      "La sua abbondanza",
+      "La sua massa"
+     ],
+     "c": 0,
+     "s": "La funzione dipende dalla struttura: se questa viene alterata, per mutazione o per effetto dell'ambiente, l'attività si modifica o si perde."
+    },
+    {
+     "d": "[Da esame] Come si ripercuotono i cambiamenti della struttura primaria sul resto della proteina?",
+     "o": [
+      "Modificano le strutture secondaria e terziaria, influenzando la funzionalità",
+      "Modificano la sequenza del DNA, da cui dipende poi la struttura terziaria",
+      "Modificano la struttura quaternaria, senza effetti su secondaria e terziaria",
+      "Modificano la sola lunghezza della catena, lasciando intatta la funzionalità"
+     ],
+     "c": 0,
+     "s": "La sequenza degli amminoacidi determina i ripiegamenti successivi: cambiandola cambiano secondaria e terziaria e, di conseguenza, la funzione. È il DNA a stabilire la sequenza, non il contrario."
+    },
+    {
+     "d": "[Da esame] In che cosa consiste la denaturazione di una proteina?",
+     "o": [
+      "Nell'aggiunta di un gruppo prostetico, con acquisizione di una nuova funzione",
+      "Nella rottura dei legami della struttura terziaria, con perdita della funzione",
+      "Nella mutazione del gene corrispondente, con produzione di un'altra proteina",
+      "Nella rottura dei legami peptidici, con liberazione dei singoli amminoacidi"
+     ],
+     "c": 1,
+     "s": "L'ambiente esterno può rompere i legami responsabili della forma tridimensionale e la proteina perde l'attività. La rottura dei legami peptidici è invece l'idrolisi."
+    },
+    {
+     "d": "Che cosa distingue una proteina coniugata da una proteina semplice?",
+     "o": [
+      "La presenza di amminoacidi essenziali assunti con la dieta",
+      "La presenza di più catene polipeptidiche associate tra loro",
+      "La presenza di un gruppo prostetico, cioè non amminoacidico",
+      "La presenza di una struttura terziaria, cioè tridimensionale"
+     ],
+     "c": 2,
+     "s": "Le proteine semplici contengono solo amminoacidi; le coniugate hanno anche una struttura non amminoacidica, da cui prendono il nome, come le glicoproteine e le lipoproteine."
+    },
+    {
+     "d": "Quando avvengono le modifiche post-traduzionali di una proteina?",
+     "o": [
+      "Durante la trascrizione, su determinati nucleotidi",
+      "Dopo la denaturazione, su tutti i legami peptidici",
+      "Prima della traduzione, su tutti gli amminoacidi liberi",
+      "Dopo la sintesi della catena, su determinati amminoacidi"
+     ],
+     "c": 3,
+     "s": "La traduzione produce in genere una proteina semplice; solo in seguito si aggiungono altri gruppi, come lo zucchero, e solo su amminoacidi specifici."
+    },
+    {
+     "d": "Su quali amminoacidi avviene la fosforilazione, cioè l'aggiunta di un gruppo fosfato?",
+     "o": [
+      "Prolina, lisina e glicina",
+      "Lisina, arginina e istidina",
+      "Serina, treonina e tirosina",
+      "Cisteina, valina e leucina"
+     ],
+     "c": 2,
+     "s": "Il fosfato si aggiunge all'ossidrile (OH) di serina, treonina e tirosina. Acetilazione e metilazione riguardano invece in genere la lisina."
+    },
+    {
+     "d": "Quale funzione svolgono gli enzimi nella cellula?",
+     "o": [
+      "Trasportano sostanze attraverso canali e pompe",
+      "Riconoscono gli agenti estranei e mediano la difesa",
+      "Mantengono la forma della cellula nel citoscheletro",
+      "Accelerano reazioni che sarebbero altrimenti troppo lente"
+     ],
+     "c": 3,
+     "s": "Gli enzimi, il cui nome termina in -asi, sono le proteine della catalisi: alla temperatura cellulare molte reazioni sarebbero troppo lente. La difesa spetta invece agli anticorpi."
+    },
+    {
+     "d": "Quale funzione svolgono actina e tubulina?",
+     "o": [
+      "Segnalazione, come recettori di membrana",
+      "Sostegno, come proteine del citoscheletro",
+      "Difesa, come proteine degli anticorpi",
+      "Trasporto, come proteine di canali e pompe"
+     ],
+     "c": 1,
+     "s": "Actina e tubulina fanno parte del citoscheletro, che con le proteine di membrana mantiene la struttura cellulare."
+    }
+   ]
+  }
+ ]
 }
