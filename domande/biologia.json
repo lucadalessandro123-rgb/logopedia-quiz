@@ -995,6 +995,545 @@
      ],
      "c": 1,
      "s": "Actina e tubulina fanno parte del citoscheletro, che con le proteine di membrana mantiene la struttura cellulare."
+    },
+    {
+     "d": "Quali possibilità di trattamento esistono, secondo il capitolo, per una patologia genetica?",
+     "o": [
+      "Si può curare completamente, purché la patologia non sia stata ereditata dai genitori",
+      "Non si possono trattare i sintomi, ma si può correggere il gene che li provoca",
+      "Si possono trattare i sintomi, ma la patologia non può essere curata completamente",
+      "Si può curare completamente, modificando l'ambiente in cui vive il paziente"
+     ],
+     "c": 2,
+     "s": "La causa risiede nel patrimonio genetico e la patologia non può essere curata del tutto; è però possibile intervenire sulle sue manifestazioni, cioè sui sintomi."
+    },
+    {
+     "d": "Dal punto di vista biologico, di che cosa è il risultato ogni paziente?",
+     "o": [
+      "Del proprio patrimonio genetico e dell'ambiente in cui vive",
+      "Delle proteine che produce e degli organuli che possiede",
+      "Del proprio patrimonio genetico e delle patologie ereditate",
+      "Dell'ambiente in cui vive e delle cure che ha ricevuto"
+     ],
+     "c": 0,
+     "s": "Il paziente va interpretato globalmente: contano sia le informazioni contenute nel suo DNA sia l'ambiente."
+    },
+    {
+     "d": "Di che cosa si occupa la biologia?",
+     "o": [
+      "Dei legami chimici: formazione, rottura, forza, energia e stabilità delle molecole",
+      "Degli organismi viventi: struttura, funzioni, riproduzione, evoluzione e ambiente",
+      "Del patrimonio genetico: mutazioni, trasmissione, sintomi e cura delle patologie",
+      "Delle cellule al microscopio: forma, dimensioni, superficie, sezioni e organuli"
+     ],
+     "c": 1,
+     "s": "La biologia è la scienza che studia la vita, cioè gli organismi viventi in tutti i loro aspetti, compresa l'interazione con l'ambiente."
+    },
+    {
+     "d": "Che cosa afferma la teoria cellulare sulla composizione degli organismi viventi?",
+     "o": [
+      "Che sono tutti costituiti da cellule identiche tra loro",
+      "Che sono tutti costituiti da più cellule diverse",
+      "Che sono tutti costituiti da cellule con un nucleo",
+      "Che sono tutti costituiti da una o più cellule"
+     ],
+     "c": 3,
+     "s": "È il primo principio della teoria: comprende sia gli organismi unicellulari, formati da una sola cellula, sia i pluricellulari come l'uomo."
+    },
+    {
+     "d": "Dove è racchiusa l'informazione genetica nella cellula procariotica?",
+     "o": [
+      "Nel nucleo",
+      "Nel mitocondrio",
+      "Nel nucleoide",
+      "Nel reticolo"
+     ],
+     "c": 2,
+     "s": "La cellula procariotica non possiede il nucleo tipico di quella eucariotica: l'informazione genetica si trova nel nucleoide."
+    },
+    {
+     "d": "Qual è, all'incirca, il potere di risoluzione dell'occhio umano?",
+     "o": [
+      "10 µm",
+      "1000 µm",
+      "1 µm",
+      "100 µm"
+     ],
+     "c": 3,
+     "s": "Il limite dell'occhio umano è di circa 100 µm: solo le cellule vegetali vi si avvicinano, mentre per le altre serve il microscopio."
+    },
+    {
+     "d": "Che cosa si distingue di una cellula osservandola con il microscopio ottico?",
+     "o": [
+      "Le creste del mitocondrio e i dettagli del contenuto",
+      "La superficie tridimensionale e alcuni degli organelli",
+      "La membrana cellulare e una zona più densa, il nucleo",
+      "Il doppio strato fosfolipidico e le proteine canale"
+     ],
+     "c": 2,
+     "s": "Il microscopio ottico permette di osservare un preparato o un tessuto, riconoscendo membrana e nucleo; tridimensionalità e dettagli interni richiedono i microscopi elettronici."
+    },
+    {
+     "d": "Perché la cellula eucariotica è definita più evoluta o complessa di quella procariotica?",
+     "o": [
+      "Perché possiede RNA e proteine come effettori delle sue attività",
+      "Perché possiede il DNA e lo utilizza come materiale genetico",
+      "Perché è molto ordinata e affida compiti diversi a spazi diversi",
+      "Perché è delimitata da una membrana che la separa dall'esterno"
+     ],
+     "c": 2,
+     "s": "La complessità di cui si parla è di organizzazione. DNA, membrana, RNA e proteine sono invece presenti anche nella cellula procariotica."
+    },
+    {
+     "d": "Quale rapporto esiste tra i compartimenti della cellula eucariotica?",
+     "o": [
+      "Scambiano continuamente informazioni e sostanze tra loro e con il citoplasma",
+      "Restano isolati l'uno dall'altro, per mantenere distinte le proprie funzioni",
+      "Contengono ciascuno geni diversi, da cui dipendono le rispettive funzioni",
+      "Svolgono tutti la stessa funzione, per compensare l'eventuale perdita di uno"
+     ],
+     "c": 0,
+     "s": "I compartimenti hanno funzioni precise ma non sono isolati: gli scambi avvengono tra organelli e citoplasma e anche tra matrice intracellulare ed extracellulare."
+    },
+    {
+     "d": "Che cosa accade se una mutazione colpisce un gene fondamentale per una determinata cellula?",
+     "o": [
+      "L'errore nel DNA viene eliminato durante la traduzione",
+      "L'errore nel DNA si trasferisce alle cellule vicine del tessuto",
+      "L'errore nel DNA resta rilevabile, ma privo di conseguenze",
+      "L'errore nel DNA si ripercuote sulla funzionalità della cellula"
+     ],
+     "c": 3,
+     "s": "Conta quale gene viene colpito in una data cellula: se è fondamentale, la funzione ne risente; se è silente, la mutazione non si manifesta."
+    },
+    {
+     "d": "Come sono disposte le particelle che compongono l'atomo?",
+     "o": [
+      "Neutroni ed elettroni nel nucleo, protoni in movimento attorno a esso",
+      "Protoni ed elettroni nel nucleo, neutroni in movimento attorno a esso",
+      "Protoni e neutroni nel nucleo, elettroni in movimento attorno a esso",
+      "Elettroni nel nucleo, protoni e neutroni in movimento attorno a esso"
+     ],
+     "c": 2,
+     "s": "Il nucleo atomico è formato da protoni e neutroni, mentre gli elettroni si muovono continuamente attorno a esso."
+    },
+    {
+     "d": "In quale unità si misura la massa delle particelle atomiche?",
+     "o": [
+      "In ATP",
+      "In Dalton",
+      "In residui",
+      "In micrometri"
+     ],
+     "c": 1,
+     "s": "Il Dalton (Da) è l'unità di massa atomica; si usa anche il kilodalton (kDa). I micrometri misurano invece le lunghezze."
+    },
+    {
+     "d": "Da che cosa dipende la tendenza di un atomo a formare legami chimici?",
+     "o": [
+      "Dallo strato elettronico esterno",
+      "Dalla quantità di acqua circostante",
+      "Dalla massa espressa in kilodalton",
+      "Dal numero di neutroni nel nucleo"
+     ],
+     "c": 0,
+     "s": "È lo strato elettronico più esterno a determinare la tendenza di un atomo a legarsi con altri atomi."
+    },
+    {
+     "d": "Quale tipo di legame unisce in genere i monomeri delle macromolecole, conferendo loro solidità?",
+     "o": [
+      "Il legame ionico",
+      "Il legame covalente",
+      "Il legame di Van der Waals",
+      "Il legame idrogeno"
+     ],
+     "c": 1,
+     "s": "I monomeri sono uniti in genere da legami covalenti, che sono forti: un esempio è il legame peptidico."
+    },
+    {
+     "d": "Quanto vale, all'incirca, la forza del legame idrogeno rispetto a quella del legame covalente?",
+     "o": [
+      "Un centesimo",
+      "Un mezzo",
+      "Un ventesimo",
+      "Un quinto"
+     ],
+     "c": 2,
+     "s": "Il legame idrogeno ha una forza pari a circa un ventesimo di quella del covalente: è quindi un legame debole."
+    },
+    {
+     "d": "Quali sono le quattro classi principali di macromolecole biologiche?",
+     "o": [
+      "Monosaccaridi, acidi grassi, proteine e ormoni",
+      "Carboidrati, lipidi, amminoacidi e nucleotidi",
+      "Carboidrati, lipidi, proteine e acidi nucleici",
+      "Polisaccaridi, steroidi, enzimi e acidi grassi"
+     ],
+     "c": 2,
+     "s": "Queste quattro classi sono decisive per forma e funzione della cellula. Monosaccaridi, acidi grassi, amminoacidi e nucleotidi ne sono invece i monomeri."
+    },
+    {
+     "d": "Quale relazione esiste tra monomeri e polimeri?",
+     "o": [
+      "I polimeri, simili o identici, si uniscono in sequenza e formano il monomero",
+      "I monomeri, legati all'acqua, si sciolgono e liberano le parti del polimero",
+      "I polimeri, privi di carica, si avvicinano e scambiano tra loro i monomeri",
+      "I monomeri, simili o identici, si uniscono in sequenza e formano il polimero"
+     ],
+     "c": 3,
+     "s": "Le macromolecole nascono dalla polimerizzazione sequenziale di piccole molecole; la catena che ne risulta è il polimero, di lunghezza variabile."
+    },
+    {
+     "d": "Quale molecola fornisce l'energia richiesta dalle reazioni di condensazione?",
+     "o": [
+      "Il gruppo prostetico eme",
+      "L'RNA messaggero (mRNA)",
+      "Il glicerolo esterificato",
+      "L'adenosina trifosfato (ATP)"
+     ],
+     "c": 3,
+     "s": "La condensazione unisce i monomeri e richiede energia, che viene fornita dall'ATP."
+    },
+    {
+     "d": "Quando una macromolecola è definita complessa?",
+     "o": [
+      "Quando è formata da monomeri tutti uguali",
+      "Quando è ripiegata in forma tridimensionale",
+      "Quando è composta da più di cento monomeri",
+      "Quando è legata a un'altra macromolecola"
+     ],
+     "c": 3,
+     "s": "Glicoproteine e glicolipidi sono macromolecole complesse, perché uniscono classi diverse; se non è legata a un'altra, la macromolecola è semplice."
+    },
+    {
+     "d": "Quanti atomi di carbonio contengono i monosaccaridi più importanti?",
+     "o": [
+      "Da 12 a 18",
+      "Da 3 a 7",
+      "Da 7 a 12",
+      "Da 1 a 3"
+     ],
+     "c": 1,
+     "s": "I monosaccaridi più importanti hanno da 3 a 7 atomi di carbonio: ne sono esempi i pentosi, con 5, e gli esosi, con 6."
+    },
+    {
+     "d": "Che cosa hanno in comune il glucosio e il fruttosio?",
+     "o": [
+      "La stessa formula e la possibilità di essere lineari o ciclici",
+      "Lo stesso numero di carboni del ribosio e la forma ciclica",
+      "La stessa funzione strutturale e l'insolubilità in acqua",
+      "La stessa formula e la presenza in ogni nucleotide del DNA"
+     ],
+     "c": 0,
+     "s": "Entrambi hanno formula C₆H₁₂O₆, sono esosi e possono avere forma lineare o ciclica. Lo zucchero dei nucleotidi è invece un pentoso."
+    },
+    {
+     "d": "Che cosa distingue disaccaridi, oligosaccaridi e polisaccaridi?",
+     "o": [
+      "Il numero di monosaccaridi uniti nella catena",
+      "La funzione di riserva o strutturale della catena",
+      "La forma lineare o ciclica dei monosaccaridi",
+      "Il tipo di reazione che unisce i monosaccaridi"
+     ],
+     "c": 0,
+     "s": "Due monosaccaridi formano un disaccaride, pochi un oligosaccaride, molti un polisaccaride; il legame è in ogni caso l'O-glicosidico."
+    },
+    {
+     "d": "Da quali monosaccaridi è formato il saccarosio, lo zucchero trasportato nelle piante?",
+     "o": [
+      "Glucosio e fruttosio",
+      "Fruttosio e mannosio",
+      "Glucosio e ribosio",
+      "Glucosio e galattosio"
+     ],
+     "c": 0,
+     "s": "Il saccarosio è il disaccaride con cui le piante trasportano lo zucchero dalle cellule fotosintetiche alle altre parti."
+    },
+    {
+     "d": "Quale polisaccaride costituisce la riserva energetica dei vegetali?",
+     "o": [
+      "Il glicogeno",
+      "La chitina",
+      "L'amido",
+      "La cellulosa"
+     ],
+     "c": 2,
+     "s": "L'amido è un polimero del glucosio con funzione di riserva nei vegetali; la cellulosa, pur vegetale, è strutturale, mentre il glicogeno è la riserva degli animali."
+    },
+    {
+     "d": "Dove si trova la chitina, con funzione strutturale?",
+     "o": [
+      "Nelle cellule fotosintetiche delle piante e nelle alghe",
+      "Nell'esoscheletro degli artropodi e nei funghi",
+      "Nelle membrane delle cellule animali e nei batteri",
+      "Nel fegato e nei muscoli degli animali vertebrati"
+     ],
+     "c": 1,
+     "s": "La chitina è un polisaccaride strutturale di artropodi e funghi; in fegato e muscoli si trova invece il glicogeno, che è una riserva."
+    },
+    {
+     "d": "Come sono costituiti glicoproteine e glicolipidi di membrana?",
+     "o": [
+      "Da catene ramificate di oligosaccaridi legate a proteine o a lipidi",
+      "Da un doppio strato di polisaccaridi legato a proteine canale",
+      "Da catene lineari di amminoacidi legate a zuccheri o a nucleotidi",
+      "Da un glicerolo legato a tre zuccheri oppure a tre amminoacidi"
+     ],
+     "c": 0,
+     "s": "La parte zuccherina è una catena ramificata di oligosaccaridi, unita a una proteina nelle glicoproteine e a un lipide nei glicolipidi."
+    },
+    {
+     "d": "A parità di peso, quanta energia accumulano oli e grassi rispetto al glicogeno?",
+     "o": [
+      "Circa la stessa quantità",
+      "Circa 2 volte tanto",
+      "Circa un sesto",
+      "Circa 6 volte tanto"
+     ],
+     "c": 3,
+     "s": "I trigliceridi sono una riserva molto efficiente: a parità di peso accumulano circa 6 volte l'energia del glicogeno."
+    },
+    {
+     "d": "Che cosa distingue i lipidi composti dai lipidi semplici?",
+     "o": [
+      "Oltre agli acidi grassi contengono soltanto acqua",
+      "Al posto dei legami semplici contengono doppi legami",
+      "Al posto degli acidi grassi contengono amminoacidi",
+      "Oltre agli acidi grassi contengono anche altri gruppi"
+     ],
+     "c": 3,
+     "s": "I lipidi semplici sono prevalentemente acidi grassi; tra i composti rientrano gliceridi, glicolipidi, fosfolipidi e lipoproteine. I doppi legami distinguono invece gli acidi grassi insaturi."
+    },
+    {
+     "d": "Come si originano fosfatidilcolina, fosfatidilserina e gli altri fosfolipidi con nome analogo?",
+     "o": [
+      "Dal legame di altre molecole alla testa polare",
+      "Dalla sostituzione del glicerolo con uno zucchero",
+      "Dalla perdita del gruppo fosfato dalla testa",
+      "Dal legame di altri acidi grassi alle due code"
+     ],
+     "c": 0,
+     "s": "La testa con il fosfato può legare colina, etanolammina, inositolo o serina, da cui i fosfolipidi prendono il nome."
+    },
+    {
+     "d": "Quali forze fanno interagire le code dei fosfolipidi al centro della membrana?",
+     "o": [
+      "I ponti disolfuro",
+      "I legami fosfodiesterici",
+      "Le forze di Van der Waals",
+      "Le interazioni ioniche"
+     ],
+     "c": 2,
+     "s": "Le code sono apolari e, trovandosi molto vicine, interagiscono grazie alle deboli forze di Van der Waals."
+    },
+    {
+     "d": "Quale posizione occupa il colesterolo nelle membrane, e in quali tessuti è presente?",
+     "o": [
+      "Nel citosol, a contatto con le teste, solo nei procarioti",
+      "Sulla superficie esterna, sia in animali sia in vegetali",
+      "Tra le teste dei fosfolipidi, solo nei tessuti vegetali",
+      "Tra le code dei fosfolipidi, solo nei tessuti animali"
+     ],
+     "c": 3,
+     "s": "Il colesterolo è uno sterolo esclusivo dei tessuti animali e costituisce le membrane inserendosi tra le code dei fosfolipidi."
+    },
+    {
+     "d": "Che cosa determina l'informazione contenuta negli acidi nucleici?",
+     "o": [
+      "Il numero di gruppi fosfato legati a ogni zucchero",
+      "L'ordine specifico dei nucleotidi nella catena",
+      "La forma lineare o ciclica del pentoso centrale",
+      "La quantità di acqua liberata nella condensazione"
+     ],
+     "c": 1,
+     "s": "Come nelle proteine conta l'ordine degli amminoacidi, negli acidi nucleici è la sequenza dei monomeri a determinare l'informazione."
+    },
+    {
+     "d": "Quanti sono gli amminoacidi che costituiscono le proteine?",
+     "o": [
+      "50",
+      "30",
+      "20",
+      "9"
+     ],
+     "c": 2,
+     "s": "Gli amminoacidi sono 20 e differiscono solo per il gruppo R; 9 è invece il numero di quelli essenziali."
+    },
+    {
+     "d": "Glicina e triptofano appartengono alla stessa classe di amminoacidi. In che cosa possono comunque differire molto?",
+     "o": [
+      "Nel gruppo carbossilico, pur essendo entrambi polari",
+      "Nell'ingombro sterico, pur essendo entrambi apolari",
+      "Nella polarità del gruppo R, pur essendo entrambi acidi",
+      "Nella carica elettrica, pur essendo entrambi basici"
+     ],
+     "c": 1,
+     "s": "Sono due amminoacidi apolari, ma la dimensione del gruppo R, cioè l'ingombro sterico, può essere molto diversa all'interno della stessa classe."
+    },
+    {
+     "d": "Quale elenco riporta i nove amminoacidi essenziali?",
+     "o": [
+      "Isoleucina, cisteina, lisina, metionina, tirosina, treonina, triptofano, valina, arginina",
+      "Isoleucina, leucina, lisina, metionina, fenilalanina, treonina, triptofano, valina, istidina",
+      "Isoleucina, leucina, glicina, metionina, fenilalanina, serina, triptofano, valina, istidina",
+      "Prolina, leucina, lisina, metionina, fenilalanina, treonina, glicina, serina, istidina"
+     ],
+     "c": 1,
+     "s": "Questi nove amminoacidi non possono essere sintetizzati dagli animali. Glicina, serina, cisteina, tirosina, prolina e arginina non fanno parte dell'elenco."
+    },
+    {
+     "d": "Quale intervallo descrive le dimensioni delle proteine, in numero di amminoacidi?",
+     "o": [
+      "Da circa 20 a circa 500",
+      "Da circa 5000 a circa 50000",
+      "Da circa 2 a circa 50",
+      "Da circa 50 a circa 5000"
+     ],
+     "c": 3,
+     "s": "Le più piccole, di circa 50 amminoacidi, sono più correttamente polipeptidi; le più grandi arrivano a circa 5000."
+    },
+    {
+     "d": "Quale quota del peso secco è costituita dalle proteine?",
+     "o": [
+      "Circa il 10%",
+      "Oltre il 50%",
+      "Oltre il 70%",
+      "Circa il 30%"
+     ],
+     "c": 1,
+     "s": "Le proteine sono tra le molecole organiche più abbondanti: oltre il 50% del peso secco, cioè metà di quel 30% che non è acqua."
+    },
+    {
+     "d": "Che cosa si intende per residuo amminoacidico?",
+     "o": [
+      "Un amminoacido privo del gruppo R",
+      "Un amminoacido eliminato dalla catena",
+      "Un amminoacido inserito in una catena",
+      "Un amminoacido assunto con la dieta"
+     ],
+     "c": 2,
+     "s": "Si parla di residuo quando l'amminoacido fa parte di una catena, unito agli altri da legami peptidici."
+    },
+    {
+     "d": "Che cosa indica l'espressione «random coil» nella struttura di una proteina?",
+     "o": [
+      "Le porzioni della catena avvolte a spirale",
+      "Le porzioni della catena che non sono avvolte",
+      "I tratti affiancati paralleli o antiparalleli",
+      "Le catene associate nella struttura quaternaria"
+     ],
+     "c": 1,
+     "s": "Nella struttura secondaria si avvolgono solo alcune porzioni: quelle che non formano alfa-eliche o foglietti beta sono dette random coil."
+    },
+    {
+     "d": "Tra quali residui amminoacidici si formano i ponti disolfuro?",
+     "o": [
+      "Tra residui di metionina",
+      "Tra residui di serina",
+      "Tra residui di cisteina",
+      "Tra residui di lisina"
+     ],
+     "c": 2,
+     "s": "I ponti disolfuro legano residui di cisteina e contribuiscono a stabilizzare la struttura terziaria."
+    },
+    {
+     "d": "Quale funzione ha il gruppo eme nell'emoglobina?",
+     "o": [
+      "Lega l'ossigeno grazie al ferro che contiene",
+      "Regola la glicemia agendo come un ormone",
+      "Riconosce gli agenti estranei nel sangue",
+      "Unisce tra loro le quattro catene globiniche"
+     ],
+     "c": 0,
+     "s": "L'eme è una molecola non proteica con ferro: lega l'ossigeno, che l'emoglobina trasporta ai tessuti."
+    },
+    {
+     "d": "Come è formata l'insulina, l'ormone pancreatico che regola la glicemia?",
+     "o": [
+      "Da quattro catene, due alfa e due beta, con un gruppo eme",
+      "Da una sola catena di 51 amminoacidi, legata a uno zucchero",
+      "Da due catene di 50 amminoacidi, unite da legami a idrogeno",
+      "Da due catene di 21 e 30 amminoacidi, unite da ponti disolfuro"
+     ],
+     "c": 3,
+     "s": "L'insulina ha due catene polipeptidiche tenute insieme da ponti disolfuro. Le quattro catene alfa e beta con eme sono quelle dell'emoglobina."
+    },
+    {
+     "d": "A quale gruppo di proteine coniugate appartiene la ferritina, e perché?",
+     "o": [
+      "Alle metalloproteine, perché contiene ferro",
+      "Alle fosfoproteine, perché contiene un fosfato",
+      "Alle emoproteine, perché contiene un gruppo eme",
+      "Alle lipoproteine, perché contiene un lipide"
+     ],
+     "c": 0,
+     "s": "La ferritina contiene ioni metallici, in particolare ferro, ed è importante per il fegato. L'emoglobina, che contiene il gruppo eme, è invece un'emoproteina."
+    },
+    {
+     "d": "Su quale amminoacido avvengono in genere l'acetilazione e la metilazione?",
+     "o": [
+      "Sulla cisteina",
+      "Sulla lisina",
+      "Sulla prolina",
+      "Sulla serina"
+     ],
+     "c": 1,
+     "s": "Queste modifiche aggiungono un gruppo acetile o metile, in genere alla lisina, che è un amminoacido basico; la serina è invece sede della fosforilazione."
+    },
+    {
+     "d": "In che cosa consiste l'idrossilazione, una delle modifiche post-traduzionali?",
+     "o": [
+      "Nell'aggiunta di un OH a prolina o lisina",
+      "Nell'aggiunta di un fosfato a serina o tirosina",
+      "Nella perdita di un OH da serina o treonina",
+      "Nell'aggiunta di un acetile a lisina o treonina"
+     ],
+     "c": 0,
+     "s": "L'idrossilazione introduce un gruppo OH su prolina o lisina; l'aggiunta di un fosfato è invece la fosforilazione."
+    },
+    {
+     "d": "Quale ruolo svolgono le proteine che agiscono come recettori?",
+     "o": [
+      "Riconoscono i segnali provenienti dall'esterno della cellula",
+      "Costituiscono una riserva di energia per la cellula",
+      "Spostano sostanze attraverso i pori degli organelli",
+      "Accelerano le reazioni chimiche alla temperatura cellulare"
+     ],
+     "c": 0,
+     "s": "Ormoni e recettori sono le proteine dei segnali chimici: i recettori riconoscono i segnali esterni, contribuendo a coordinare organi e tessuti diversi."
+    },
+    {
+     "d": "Quali proteine svolgono e mediano le reazioni immunitarie contro gli agenti estranei?",
+     "o": [
+      "Gli istoni",
+      "Gli anticorpi",
+      "Gli enzimi",
+      "Le metalloproteine"
+     ],
+     "c": 1,
+     "s": "Gli anticorpi, formati da diverse subunità associate, sono le proteine della difesa; gli enzimi sono invece quelle della catalisi."
+    },
+    {
+     "d": "Quali proteine permettono il passaggio di sostanze attraverso le membrane?",
+     "o": [
+      "Istoni e ferritina",
+      "Actina e tubulina",
+      "Enzimi e anticorpi",
+      "Canali e pompe"
+     ],
+     "c": 3,
+     "s": "Canali e pompe sono proteine di trasporto, che agiscono anche tramite i pori degli organelli; actina e tubulina appartengono invece al citoscheletro."
+    },
+    {
+     "d": "Oltre a catalisi, segnali, difesa, trasporto e sostegno, quali altre funzioni svolgono le proteine?",
+     "o": [
+      "Deposito, movimento e regolazione dell'espressione genica",
+      "Deposito, fotosintesi e trasmissione dei caratteri ereditari",
+      "Conservazione del DNA, isolamento e sintesi degli zuccheri",
+      "Movimento, digestione dell'acqua e produzione di nucleotidi"
+     ],
+     "c": 0,
+     "s": "Alcune proteine sono una riserva energetica, quelle contrattili regolano il movimento e altre contribuiscono a stabilire quali geni esprimere."
     }
    ]
   }
