@@ -139,15 +139,15 @@
      "s": "L’inferenza usa ciò che si è visto sul campione (il particolare) per dire qualcosa sull’intera popolazione (il generale)."
     },
     {
-     "d": "Che cos’è un campione?",
+     "d": "Che cos’è un campione e perché vi si ricorre?",
      "o": [
-      "Una popolazione obiettivo, alla quale si vogliono estendere i risultati",
-      "Una sottopopolazione, cioè un insieme più piccolo estratto dalla popolazione",
-      "Una singola unità, scelta perché rappresenta bene tutta la popolazione",
-      "Un insieme di caratteri, misurati su tutte le unità della popolazione"
+      "Una sottopopolazione, usata perché elimina l’errore presente nei dati di tutti",
+      "Una sottopopolazione, usata perché i dati di tutti mancano o costano troppo",
+      "Una singola unità, usata perché rappresenta da sola l’intera popolazione",
+      "L’insieme di tutte le unità, usato perché garantisce la massima completezza"
      ],
      "c": 1,
-     "s": "Il campione è la parte della popolazione su cui si lavora davvero, quando i dati di tutte le unità non sono disponibili o costa troppo raccoglierli."
+     "s": "Il campione è un insieme più piccolo estratto dalla popolazione. Vi si ricorre quando i dati di tutte le unità non sono disponibili o la raccolta è troppo costosa; non elimina l’errore, anzi ne introduce uno da quantificare."
     },
     {
      "d": "A quale condizione i risultati ottenuti su un campione si possono estendere alla popolazione?",
@@ -315,15 +315,15 @@
      "s": "Uno strato è un gruppo interno, come i maschi o le femmine: se nella popolazione le femmine sono il 60%, lo saranno anche nel campione stratificato."
     },
     {
-     "d": "Un’indagine viene condotta soltanto sulle piccole e medie imprese, escludendo le grandi. Perché non è un’indagine campionaria su tutte le imprese?",
+     "d": "In un database di studenti compare la variabile «numero di esami sostenuti». Come va classificata per tipo di carattere e per scala di misura?",
      "o": [
-      "Perché è stratificata: mantiene le proporzioni di ciascun tipo di impresa",
-      "Perché è parziale: studia una sottopopolazione non rappresentativa di tutte",
-      "Perché è censuaria: raccoglie i dati di tutte le imprese del Paese",
-      "Perché è qualitativa: le imprese non sono unità statistiche misurabili"
+      "Quantitativa discreta, su scala a intervalli",
+      "Quantitativa discreta, su scala di rapporti",
+      "Quantitativa continua, su scala di rapporti",
+      "Qualitativa ordinale, su scala a intervalli"
      ],
      "c": 1,
-     "s": "Non tutte le sottopopolazioni sono campioni: escludendo un intero tipo di unità, il risultato vale solo per il tipo studiato."
+     "s": "Il numero di esami si conta, quindi è discreto, e ha uno zero assoluto, quindi si possono calcolare i rapporti: 20 esami sono il doppio di 10."
     },
     {
      "d": "Qual è la differenza tra popolazione obiettivo (target) e popolazione campionaria?",
@@ -334,18 +334,18 @@
       "La prima è quella effettivamente campionata, la seconda quella a cui si vogliono generalizzare i risultati"
      ],
      "c": 1,
-     "s": "Il target è il gruppo su cui si vorrebbero trarre conclusioni; la popolazione campionaria è quella da cui si prendono davvero i soggetti."
+     "s": "Il target è il gruppo su cui si vorrebbero trarre conclusioni; la popolazione campionaria è quella da cui si prendono davvero i soggetti. Se le due differiscono, per esempio perché si reclutano solo i malati più gravi, i risultati non sono più generalizzabili."
     },
     {
-     "d": "Uno studio vuole descrivere tutti i malati di una patologia, ma recluta solo pazienti ospedalieri, che sono i più gravi. Quale conseguenza ne deriva?",
+     "d": "Cambiando unità di misura, che cosa resta uguale nella scala a intervalli (da Celsius a Fahrenheit) e che cosa nella scala di rapporti (da chilogrammi a libbre)?",
      "o": [
-      "I risultati valgono solo per i più gravi e non sono generalizzabili al target",
-      "I risultati valgono per tutti i malati, perché la diagnosi è la stessa",
-      "I risultati valgono per tutti i malati, purché il campione sia molto grande",
-      "I risultati non valgono per nessuno, perché i gravi non sono un campione"
+      "A intervalli il rapporto tra le distanze, di rapporti anche quello tra le misurazioni",
+      "A intervalli il rapporto tra le misurazioni, di rapporti soltanto quello tra le distanze",
+      "A intervalli il valore numerico delle distanze, di rapporti quello delle misurazioni",
+      "A intervalli la posizione dello zero, di rapporti il valore numerico delle misurazioni"
      ],
      "c": 0,
-     "s": "Popolazione target e popolazione campionaria differiscono, quindi i risultati si riferiscono solo ai soggetti da cui il campione proviene."
+     "s": "Senza zero assoluto si conserva solo il rapporto tra le distanze. Con lo zero assoluto si conserva anche il rapporto tra due misurazioni: un peso doppio in chilogrammi è doppio anche in libbre."
     },
     {
      "d": "Che cosa sono i clinical trials, o studi clinici sperimentali?",
@@ -392,15 +392,15 @@
      "s": "La fase 1 verifica se il farmaco è sicuro e come l’organismo lo assorbe e lo tratta; l’efficacia sui malati si valuta a partire dalla fase 2."
     },
     {
-     "d": "In quale fase di uno studio clinico si verifica per la prima volta l’efficacia sui malati e si cerca la dose ottimale?",
+     "d": "Negli studi clinici, che cosa distingue la fase 2 dalla fase 3?",
      "o": [
-      "Nella fase 3",
-      "Nella fase 2",
-      "Nella fase 4",
-      "Nella fase 1"
+      "La fase 2 quantifica l’efficacia su più soggetti, la fase 3 verifica l’efficacia e cerca la dose",
+      "La fase 2 verifica l’efficacia e cerca la dose, la fase 3 quantifica l’efficacia su più soggetti",
+      "La fase 2 studia la tossicità su soggetti sani, la fase 3 sorveglia il farmaco già in commercio",
+      "La fase 2 si svolge in vitro e sugli animali, la fase 3 si svolge per la prima volta sull’uomo"
      ],
      "c": 1,
-     "s": "La fase 2 si svolge su pazienti malati e riguarda efficacia e dose ottimale; la fase 3 quantifica meglio l’efficacia su un campione più ampio."
+     "s": "Nella fase 2, su pazienti malati, si verifica se il farmaco è efficace e si cerca la dose ottimale; nella fase 3 l’efficacia è quantificata meglio su un campione più ampio."
     },
     {
      "d": "Che cosa si intende per farmacovigilanza, propria della fase 4?",
@@ -766,7 +766,7 @@
      "s": "Cambiano solo i nomi delle modalità. Il calcolo però è più agevole: sommando gli 1 si ottiene quanti soggetti hanno quella caratteristica."
     },
     {
-     "d": "Come si distinguono i caratteri ordinali rettilinei da quelli ciclici?",
+     "d": "Come si distinguono i caratteri ordinali (qualitativi, detti anche semi-quantitativi) rettilinei da quelli ciclici?",
      "o": [
       "Nei rettilinei le modalità sono numeri interi, nei ciclici sono numeri con la virgola",
       "Nei rettilinei le modalità sono soltanto due, nei ciclici sono sempre più di due",
