@@ -997,6 +997,1002 @@
      "s": "L’identità vale per tutte le scale, l’ordinamento dall’ordinale, le differenze da quella a intervalli, i rapporti soltanto per l’ultima."
     }
    ]
+  },
+  {
+   "n": 2,
+   "titolo": "Il ruolo delle variabili e la statistica descrittiva",
+   "domande": [
+    {
+     "d": "Nella matrice dei dati usata in statistica medica, come sono disposte le informazioni?",
+     "o": [
+      "Le variabili sulle righe e i pazienti sulle colonne",
+      "Le modalità sulle righe e le frequenze sulle colonne",
+      "Le frequenze sulle righe e le modalità sulle colonne",
+      "I pazienti sulle righe e le variabili sulle colonne"
+     ],
+     "c": 3,
+     "s": "Ogni riga della matrice corrisponde a un paziente, cioè a un’unità statistica, e ogni colonna a una variabile. Modalità e frequenze affiancate formano invece una distribuzione di frequenza."
+    },
+    {
+     "d": "Che rapporto c’è tra la classificazione per modalità e quella per scala di misura?",
+     "o": [
+      "Sono alternative e si sceglie la più adatta allo studio in corso",
+      "Vanno usate entrambe ogni volta che si classifica una variabile",
+      "La seconda si applica quando la variabile è stata divisa in classi",
+      "La prima vale per le variabili qualitative, la seconda per le numeriche"
+     ],
+     "c": 1,
+     "s": "Le due classificazioni non sono alternative: di ogni variabile si indicano sia il tipo di modalità sia la scala di misura."
+    },
+    {
+     "d": "Quale statistica diventa ammessa passando dalla scala nominale a quella ordinale?",
+     "o": [
+      "La mediana",
+      "La moda",
+      "La media aritmetica",
+      "La deviazione standard"
+     ],
+     "c": 0,
+     "s": "La mediana richiede un ordinamento, che compare con la scala ordinale. La moda è già ammessa nella nominale, mentre media e deviazione standard richiedono almeno la scala a intervalli."
+    },
+    {
+     "d": "Una variabile numerica possiede uno zero assoluto. Che cosa se ne deduce sulla sua scala di misura?",
+     "o": [
+      "È su scala a rapporti, e si può dire che un valore è il doppio di un altro",
+      "È su scala a intervalli, e si può dire solo di quanto differiscono due valori",
+      "È su scala ordinale, e si può dire solo quale valore viene prima di un altro",
+      "È su scala nominale, e si può dire solo se due valori sono uguali o diversi"
+     ],
+     "c": 0,
+     "s": "Lo zero assoluto indica l’assenza del fenomeno e costituisce la base per calcolare rapporti. Senza di esso una variabile numerica è su scala a intervalli."
+    },
+    {
+     "d": "In uno studio clinico, che cos’è la variabile risposta?",
+     "o": [
+      "La variabile che non è stata misurata dai ricercatori",
+      "La variabile che dipende dalle altre variabili raccolte",
+      "La variabile che serve a dividere i pazienti in due gruppi uguali",
+      "La variabile che esercita un’influenza sulle altre raccolte"
+     ],
+     "c": 1,
+     "s": "La risposta è ciò che si vuole spiegare, ad esempio la presenza di una malattia. Le variabili che esercitano un’influenza su di essa sono le esplicative."
+    },
+    {
+     "d": "Che cosa caratterizza le variabili esplicative di uno studio?",
+     "o": [
+      "Dipendono dal valore assunto dalla risposta",
+      "Esercitano una qualche influenza sulla risposta",
+      "Vengono misurate al posto della risposta",
+      "Hanno la stessa frequenza della risposta"
+     ],
+     "c": 1,
+     "s": "Le esplicative sono le variabili che potrebbero spiegare la risposta, come fumo, età e obesità rispetto alla malattia cardiovascolare."
+    },
+    {
+     "d": "Quale gruppo di termini è formato da sinonimi della variabile risposta?",
+     "o": [
+      "Variabile dipendente, predittore, confondente",
+      "Variabile dipendente, outcome, endpoint",
+      "Variabile indipendente, predittore, regressore",
+      "Variabile indipendente, outcome, cut-off"
+     ],
+     "c": 1,
+     "s": "La risposta, indicata con Y, è detta anche variabile dipendente, outcome o endpoint. Predittori e regressori sono invece nomi delle variabili X."
+    },
+    {
+     "d": "In un modello statistico, come vengono chiamate le variabili X?",
+     "o": [
+      "Regressori",
+      "Percentili",
+      "Endpoint",
+      "Outcome"
+     ],
+     "c": 0,
+     "s": "Le variabili X sono dette indipendenti, esplicative, predittori e, nei modelli, regressori. Outcome ed endpoint indicano invece la risposta Y."
+    },
+    {
+     "d": "Che cosa distingue un fattore di rischio da una variabile confondente?",
+     "o": [
+      "Il fattore di rischio ha solo un’associazione, il confondente un effetto causale",
+      "Il fattore di rischio ha un effetto causale, il confondente solo un’associazione",
+      "Il fattore di rischio dipende dalla malattia, il confondente la precede nel tempo",
+      "Il fattore di rischio non viene misurato, il confondente è sempre osservato"
+     ],
+     "c": 1,
+     "s": "Entrambi sono associati alla risposta, ma solo il fattore di rischio la influenza dal punto di vista causale. Per il confondente non si può spiegare un meccanismo biologico."
+    },
+    {
+     "d": "Uno studio stima l’effetto del fumo sulla malattia cardiovascolare ignorando età e sesso. Come sarà l’effetto stimato?",
+     "o": [
+      "Distorto, perché non si è tenuto conto dei confondenti",
+      "Aggiustato, perché sono state considerate due sole variabili",
+      "Bilanciato, perché i due gruppi contengono gli stessi soggetti",
+      "Spurio, perché il fumo non ha alcun legame con la malattia"
+     ],
+     "c": 0,
+     "s": "Se i confondenti vengono ignorati l’effetto non corrisponde a quello reale ed è distorto. Diventa aggiustato quando nell’analisi si tiene conto di essi."
+    },
+    {
+     "d": "La variabile «status di fumatore» ha le modalità attuale fumatore, ex fumatore e non fumatore. Come si classifica?",
+     "o": [
+      "Dicotomica",
+      "Policotomica",
+      "Discreta",
+      "Continua"
+     ],
+     "c": 1,
+     "s": "È qualitativa con più di due modalità, quindi policotomica. Sarebbe dicotomica con due sole modalità, come ipertensione presente o assente."
+    },
+    {
+     "d": "Che cosa sono i cut-off applicati al BMI?",
+     "o": [
+      "Valori cumulati che indicano quanti pazienti hanno un certo peso",
+      "Valori centrali che rappresentano ciascuna classe di peso corporeo",
+      "Valori scelti come confine per trasformare l’indice in categorie",
+      "Valori estremi eliminati perché troppo lontani dalla media dell’indice"
+     ],
+     "c": 2,
+     "s": "I cut-off sono punti di taglio: ad esempio 25 separa il normopeso dal sovrappeso e 30 il sovrappeso dall’obesità."
+    },
+    {
+     "d": "Un paziente ha un BMI di 27. In quale categoria rientra?",
+     "o": [
+      "Sottopeso",
+      "Sovrappeso",
+      "Normopeso",
+      "Obesità"
+     ],
+     "c": 1,
+     "s": "Il sovrappeso va da 25 a 30. Il normopeso sta tra 18,5 e 25, il sottopeso è inferiore a 18,5 e l’obesità parte da 30."
+    },
+    {
+     "d": "Se in uno studio interessa l’obesità come categoria, come va inserito il BMI nell’analisi?",
+     "o": [
+      "Diviso per il totale, come frequenza relativa",
+      "Come variabile continua, senza punti di taglio",
+      "Dicotomizzato a 30, con due sole categorie",
+      "Sommato progressivamente, come frequenza cumulata"
+     ],
+     "c": 2,
+     "s": "Il BMI può entrare nell’analisi come variabile continua, ma se l’interesse è per l’obesità si usa la versione che distingue sopra e sotto 30."
+    },
+    {
+     "d": "Quali sono le tre condizioni da dimostrare perché una variabile sia un fattore di rischio?",
+     "o": [
+      "Restrizione, stratificazione dei pazienti, meccanismo biologico",
+      "Associazione statistica, bilanciamento dei gruppi, zero assoluto",
+      "Associazione statistica, precedenza cronologica, meccanismo biologico",
+      "Randomizzazione, precedenza cronologica, simmetria della forma"
+     ],
+     "c": 2,
+     "s": "Occorre che la variabile sia associata alla malattia, che la preceda nel tempo e che si sappia spiegare come la causa."
+    },
+    {
+     "d": "Che cosa richiede la condizione della precedenza cronologica per un fattore di rischio?",
+     "o": [
+      "Che il fattore venga osservato per almeno dieci anni",
+      "Che si spieghi come il fattore provoca la malattia",
+      "Che il fattore si presenti prima della malattia",
+      "Che il fattore sia più frequente nei malati che nei sani"
+     ],
+     "c": 2,
+     "s": "Il candidato fattore di rischio deve comparire prima della risposta. La maggiore frequenza nei malati riguarda l’associazione, il «come» riguarda il meccanismo biologico."
+    },
+    {
+     "d": "Come si definisce il rischio in statistica medica?",
+     "o": [
+      "Una differenza tra due medie",
+      "Una media riferita a un individuo",
+      "Una probabilità legata al tempo",
+      "Una frequenza legata al luogo"
+     ],
+     "c": 2,
+     "s": "Il rischio è il rapporto tra casi favorevoli e casi possibili in un certo periodo: senza l’indicazione del tempo l’informazione è incompleta."
+    },
+    {
+     "d": "Si osservano 200 fumatori per 10 anni e 30 di essi si ammalano. Quanto vale il rischio di malattia?",
+     "o": [
+      "30% in 10 anni",
+      "20% in 10 anni",
+      "1,5% in 10 anni",
+      "15% in 10 anni"
+     ],
+     "c": 3,
+     "s": "Il rischio è 30 / 200 = 0,15, cioè il 15%, riferito al periodo di osservazione di 10 anni."
+    },
+    {
+     "d": "In 10 anni si ammala il 12% degli esposti e il 4% dei non esposti. Come si interpreta il rapporto dei rischi?",
+     "o": [
+      "Vale 3: gli esposti hanno un rischio triplo",
+      "Vale 16: gli esposti hanno un rischio sedici volte maggiore",
+      "Vale 8: gli esposti hanno un rischio otto volte maggiore",
+      "Vale 1: gli esposti hanno lo stesso rischio degli altri"
+     ],
+     "c": 0,
+     "s": "Il rapporto dei rischi è 12 / 4 = 3. L’8% è invece la differenza tra i due rischi, non il loro rapporto."
+    },
+    {
+     "d": "Che cosa indica un rapporto tra rischi uguale a 1?",
+     "o": [
+      "Che tra esposizione e malattia non c’è associazione",
+      "Che nessuno dei non esposti sviluppa la malattia",
+      "Che l’esposizione è la causa unica della malattia",
+      "Che tutti gli esposti sviluppano la malattia"
+     ],
+     "c": 0,
+     "s": "Se il rapporto è 1 i rischi di esposti e non esposti sono uguali, quindi l’esposizione non risulta associata alla malattia."
+    },
+    {
+     "d": "Due variabili risultano statisticamente associate. Che cosa si può concludere?",
+     "o": [
+      "Che la prima variabile è la causa della seconda",
+      "Che entrambe le variabili sono fattori di rischio",
+      "Che la relazione tra le due variabili è dovuta a un errore",
+      "Che esiste una relazione, non necessariamente causale"
+     ],
+     "c": 3,
+     "s": "L’associazione indica che un legame c’è, ma non dimostra che una variabile provochi l’altra: potrebbe dipendere da un confondente."
+    },
+    {
+     "d": "A che cosa deve essere associata una variabile per agire da confondente?",
+     "o": [
+      "Sia al fattore di rischio sia alla risposta",
+      "Né al fattore di rischio né alla risposta",
+      "Solo al fattore di rischio e non alla risposta",
+      "Solo alla risposta, in modo diretto e causale"
+     ],
+     "c": 0,
+     "s": "Il confondente è legato al vero fattore di rischio e, attraverso di esso, alla risposta: con quest’ultima l’associazione è quindi indiretta."
+    },
+    {
+     "d": "Che cosa si intende per associazione spuria?",
+     "o": [
+      "Un legame reale che la statistica non è riuscita a rilevare",
+      "Un legame visibile nei dati ma prodotto da una terza variabile",
+      "Un legame causale confermato da un meccanismo biologico",
+      "Un legame presente soltanto quando il campione è molto grande"
+     ],
+     "c": 1,
+     "s": "L’associazione spuria si osserva nei dati, ma dipende da un’altra variabile. Quella fumo-malattia, invece, è reale."
+    },
+    {
+     "d": "Chi beve molto caffè mostra più malattie cardiovascolari. Come si spiega secondo lo schema del confondimento?",
+     "o": [
+      "Chi fuma tende a non bere caffè, che ha quindi un ruolo protettivo",
+      "Il caffè è il vero fattore di rischio e il fumo è il suo confondente",
+      "Chi beve caffè tende a fumare, ed è il fumo a determinare il legame",
+      "Il caffè e il fumo sono entrambi variabili risposta dello stesso studio"
+     ],
+     "c": 2,
+     "s": "Dopo il caffè si tende a fumare una sigaretta: il caffè è un confondente e la sua associazione con la malattia è indiretta."
+    },
+    {
+     "d": "Il fumo è fattore di rischio per una malattia e confondente per un’altra. Quale principio illustra?",
+     "o": [
+      "Il ruolo di una variabile dipende dalla sua scala di misura",
+      "Il ruolo di una variabile dipende dalla malattia studiata",
+      "Il ruolo di una variabile dipende dal numero di pazienti",
+      "Il ruolo di una variabile resta uguale in tutti gli studi"
+     ],
+     "c": 1,
+     "s": "Fattore di rischio e confondente non sono etichette fisse: la stessa variabile può cambiare ruolo da una malattia all’altra."
+    },
+    {
+     "d": "Che cosa significa aggiustare un’analisi per i confondenti?",
+     "o": [
+      "Depurare la stima dell’effetto dall’influenza dei confondenti",
+      "Sostituire i confondenti con altri fattori di rischio noti",
+      "Eliminare dallo studio i pazienti che hanno la malattia",
+      "Aggiungere nuovi pazienti finché i confondenti scompaiono"
+     ],
+     "c": 0,
+     "s": "Aggiustare serve a quantificare correttamente l’effetto del fattore studiato, ad esempio il rapporto tra il rischio dei fumatori e quello dei non fumatori."
+    },
+    {
+     "d": "In che cosa consiste la tecnica della restrizione?",
+     "o": [
+      "Nel rendere uguale la percentuale di maschi nei due gruppi a confronto",
+      "Nell’assegnare i maschi ai due gruppi con una procedura casuale",
+      "Nel limitare lo studio a un solo sottogruppo, ad esempio i maschi",
+      "Nel condurre due analisi distinte, una sui maschi e una sulle femmine"
+     ],
+     "c": 2,
+     "s": "Se partecipano solo maschi, il sesso non può più creare differenze. Le due analisi separate caratterizzano invece la stratificazione."
+    },
+    {
+     "d": "Quale tecnica si applica quando si vogliono risultati separati per maschi e femmine, senza escludere nessuno?",
+     "o": [
+      "Randomizzazione",
+      "Matching",
+      "Restrizione",
+      "Stratificazione"
+     ],
+     "c": 3,
+     "s": "Nella stratificazione si conducono analisi distinte per ogni gruppo. Nella restrizione, invece, uno dei gruppi resta fuori dallo studio."
+    },
+    {
+     "d": "In che cosa consiste il matching, o appaiamento?",
+     "o": [
+      "Nel ridurre lo studio a un solo gruppo di pazienti simili",
+      "Nel creare gruppi bilanciati per i confondenti osservati",
+      "Nel creare gruppi tirando a sorte l’assegnazione dei pazienti",
+      "Nell’inserire tutte le variabili in un unico modello"
+     ],
+     "c": 1,
+     "s": "Con il matching i due gruppi hanno, ad esempio, la stessa percentuale di maschi e la stessa età media, così differiscono solo per il fattore studiato."
+    },
+    {
+     "d": "Qual è il difetto del matching?",
+     "o": [
+      "Non può essere applicato a più di una variabile",
+      "Non bilancia i confondenti che non sono stati misurati",
+      "Non consente di confrontare due gruppi di pazienti",
+      "Non bilancia i confondenti che sono stati misurati"
+     ],
+     "c": 1,
+     "s": "Si possono appaiare soltanto le variabili osservate: se una variabile importante non è stata raccolta, resta un confondente nascosto."
+    },
+    {
+     "d": "Che cosa caratterizza la randomizzazione in uno studio su un nuovo farmaco?",
+     "o": [
+      "I pazienti vengono assegnati ai due gruppi in modo casuale",
+      "I pazienti vengono distribuiti in base alla gravità della malattia",
+      "I pazienti scelgono da soli il gruppo in cui essere inseriti",
+      "I pazienti vengono appaiati per età, sesso e massa corporea"
+     ],
+     "c": 0,
+     "s": "L’assegnazione al gruppo trattamento o controllo è affidata al caso, come con il lancio di una moneta. L’appaiamento per caratteristiche note è invece il matching."
+    },
+    {
+     "d": "Per quale motivo la randomizzazione bilancia anche i confondenti non misurati?",
+     "o": [
+      "Perché i ricercatori esaminano prima tutte le caratteristiche dei pazienti",
+      "Perché il caso non tiene conto di nessuna caratteristica dei pazienti",
+      "Perché il modello calcola il peso di ogni caratteristica dei pazienti",
+      "Perché i pazienti con caratteristiche rare vengono esclusi dallo studio"
+     ],
+     "c": 1,
+     "s": "Il caso assegna i pazienti senza guardare sesso, età o altre variabili, quindi tutte tendono a distribuirsi in modo simile nei due gruppi."
+    },
+    {
+     "d": "Che cosa caratterizza la regressione come tecnica multivariabile?",
+     "o": [
+      "Stima l’effetto di una variabile tenendo conto delle altre",
+      "Suddivide i pazienti in due gruppi con una procedura casuale",
+      "Limita l’analisi a un unico sottogruppo di pazienti omogenei",
+      "Stima l’effetto di una variabile ignorando tutte le altre"
+     ],
+     "c": 0,
+     "s": "Nel modello si inseriscono la risposta e tutte le esplicative: l’effetto di interesse risulta così già aggiustato per i confondenti."
+    },
+    {
+     "d": "Quali sono i tre strumenti della statistica descrittiva?",
+     "o": [
+      "Tendenza centrale, variabilità e forma della distribuzione",
+      "Distribuzioni di frequenza, grafici e statistiche descrittive",
+      "Moda, mediana e media aritmetica di una variabile",
+      "Restrizione, stratificazione e matching dei gruppi"
+     ],
+     "c": 1,
+     "s": "Con questi tre strumenti si mettono in evidenza gli aspetti di una variabile, che sono tendenza centrale, variabilità e forma."
+    },
+    {
+     "d": "Quali aspetti vanno sempre individuati quando si descrive una variabile?",
+     "o": [
+      "Frequenza assoluta, relativa e cumulata",
+      "Fattore di rischio, confondente e risposta",
+      "Valore massimo, minimo e intermedio",
+      "Tendenza centrale, variabilità e forma"
+     ],
+     "c": 3,
+     "s": "Per ogni tabella o grafico occorre chiedersi dove si trova il centro, quanto i dati sono diversi tra loro e se la distribuzione è simmetrica."
+    },
+    {
+     "d": "Il gruppo A ha età 19, 20, 21 e il gruppo B ha età 5, 10, 45: la media è 20 in entrambi. Che cosa si può dire della media?",
+     "o": [
+      "Descrive allo stesso modo i due gruppi, perché è uguale",
+      "Descrive bene il gruppo A, che ha minore variabilità",
+      "Descrive male il gruppo A, perché i valori sono vicini",
+      "Descrive bene il gruppo B, che ha maggiore variabilità"
+     ],
+     "c": 1,
+     "s": "Minore è la variabilità, maggiore è la precisione con cui la media rappresenta il gruppo. In B nessuno ha un’età vicina a 20 anni."
+    },
+    {
+     "d": "Quale indice misura il secondo aspetto della forma di una distribuzione, oltre alla simmetria?",
+     "o": [
+      "Il range",
+      "La moda",
+      "La densità",
+      "La curtosi"
+     ],
+     "c": 3,
+     "s": "La forma comprende la simmetria o asimmetria e un secondo aspetto misurato dalla curtosi. Il range riguarda la variabilità, la moda la tendenza centrale."
+    },
+    {
+     "d": "Che cos’è una distribuzione di frequenza?",
+     "o": [
+      "Una tabella che associa a ogni modalità la sua frequenza",
+      "Una tabella che associa a ogni paziente le sue variabili",
+      "Una tabella che associa a ogni regione il colore corrispondente",
+      "Una tabella che associa a ogni anno il valore del fenomeno"
+     ],
+     "c": 0,
+     "s": "La distribuzione di frequenza sintetizza l’elenco dei dati indicando quante volte si ripete ogni modalità. La tabella pazienti-variabili è invece la matrice dei dati."
+    },
+    {
+     "d": "In una tabella con le modalità 0, 1, 2 e 3, che cosa indica x₁?",
+     "o": [
+      "La modalità 0, perché l’indice è la posizione nella tabella",
+      "Il numero totale delle modalità, perché l’indice parte da 1",
+      "La modalità 1, perché l’indice è uguale al valore assunto",
+      "La frequenza della modalità 1, perché l’indice conta i casi"
+     ],
+     "c": 0,
+     "s": "L’indice i indica la riga, non il valore: con quattro modalità va da 1 a 4, e x₁ è la prima, cioè lo 0."
+    },
+    {
+     "d": "In una distribuzione il valore 2 compare 5 volte, il valore 4 compare 11 volte e il valore 7 compare 3 volte. Qual è la moda?",
+     "o": [
+      "11",
+      "4",
+      "5",
+      "7"
+     ],
+     "c": 1,
+     "s": "La moda è la modalità con la maggiore frequenza, quindi 4. Il numero 11 è la sua frequenza, non la moda."
+    },
+    {
+     "d": "Quale condizione rende la moda un indice davvero rappresentativo?",
+     "o": [
+      "Deve trovarsi esattamente a metà dei dati ordinati",
+      "Deve spiccare nettamente rispetto alle altre modalità",
+      "Deve avere una frequenza simile a quella delle altre",
+      "Deve coincidere con il valore più alto della variabile"
+     ],
+     "c": 1,
+     "s": "Se la frequenza della moda è di poco superiore alle altre, la moda non rappresenta bene il centro della distribuzione."
+    },
+    {
+     "d": "Che cos’è il range e quale aspetto della variabile stima?",
+     "o": [
+      "La semisomma di massimo e minimo; stima la variabilità",
+      "La semisomma di massimo e minimo; stima la simmetria",
+      "La differenza tra massimo e minimo; stima la tendenza centrale",
+      "La differenza tra massimo e minimo; stima la variabilità"
+     ],
+     "c": 3,
+     "s": "Il range dice quanto spazio occupano i dati e misura quindi la variabilità di una variabile numerica. La semisomma degli estremi riguarda il valore centrale di una classe."
+    },
+    {
+     "d": "In una distribuzione le frequenze più alte sono sui valori bassi e decrescono lentamente verso i valori alti. Di che forma si tratta?",
+     "o": [
+      "Asimmetria a destra, o negativa",
+      "Asimmetria a sinistra, o negativa",
+      "Asimmetria a destra, o positiva",
+      "Simmetria, con due code uguali"
+     ],
+     "c": 2,
+     "s": "Il nome dipende dalla coda: se si allunga verso i valori alti l’asimmetria è a destra, cioè positiva, anche se il picco è a sinistra."
+    },
+    {
+     "d": "Quando una distribuzione presenta un’asimmetria negativa?",
+     "o": [
+      "Quando la coda si allunga verso i valori bassi",
+      "Quando le due code hanno la stessa lunghezza",
+      "Quando i valori della variabile sono minori di zero",
+      "Quando la coda si allunga verso i valori alti"
+     ],
+     "c": 0,
+     "s": "Asimmetria negativa equivale ad asimmetria a sinistra: le frequenze decadono verso i valori più bassi. Il segno dei valori non c’entra."
+    },
+    {
+     "d": "Una tabella per età ha come prima classe 20-29 e come ultima classe «80 e oltre». Come si calcola il range?",
+     "o": [
+      "Si rinuncia al calcolo, perché l’ultima classe non ha un limite",
+      "Si sottrae il valore 29 da 80, cioè si usano i limiti già scritti",
+      "Si sottrae la frequenza della prima classe da quella dell’ultima",
+      "Si fissa un limite plausibile per l’ultima classe e si sottrae 20"
+     ],
+     "c": 3,
+     "s": "Una classe aperta non ha un limite scritto, quindi lo si assume: con 100, ad esempio, il range è 100 – 20 = 80 anni."
+    },
+    {
+     "d": "In un gruppo di 40 pazienti, 10 sono ipertesi. Quali sono la frequenza relativa e quella percentuale?",
+     "o": [
+      "0,40 e 40%",
+      "0,25 e 25%",
+      "4 e 400%",
+      "0,10 e 10%"
+     ],
+     "c": 1,
+     "s": "La relativa è 10 / 40 = 0,25; moltiplicata per 100 dà il 25%. Dividere 40 per 10 inverte il rapporto."
+    },
+    {
+     "d": "Quanto valgono la somma di tutte le frequenze relative e quella di tutte le percentuali?",
+     "o": [
+      "0 e 100",
+      "100 e 1",
+      "1 e 10",
+      "1 e 100"
+     ],
+     "c": 3,
+     "s": "Le relative sono parti del totale e insieme danno 1; le percentuali sono le stesse quantità per 100 e insieme danno 100. È un controllo utile dei calcoli."
+    },
+    {
+     "d": "Le modalità 0, 1, 2 e 3 hanno frequenze assolute 4, 6, 7 e 3. Quanto vale la frequenza cumulata della modalità 2?",
+     "o": [
+      "13",
+      "7",
+      "17",
+      "20"
+     ],
+     "c": 2,
+     "s": "Si sommano le frequenze fino alla modalità 2 compresa: 4 + 6 + 7 = 17. Il valore 7 è la frequenza assoluta e 20 è il totale."
+    },
+    {
+     "d": "La percentuale cumulata della classe 60-69 anni è il 70%. Che cosa significa?",
+     "o": [
+      "Il 70% dei casi ha almeno 60 anni",
+      "Il 70% dei casi ha tra 60 e 69 anni",
+      "Il 70% dei casi supera i 69 anni",
+      "Il 70% dei casi non supera i 69 anni"
+     ],
+     "c": 3,
+     "s": "La cumulata conta tutti i casi «fino a» l’estremo superiore della classe. La quota compresa nella sola classe è invece la percentuale semplice."
+    },
+    {
+     "d": "La percentuale cumulata fino a 50 anni è il 65%. Quale percentuale di casi ha più di 50 anni?",
+     "o": [
+      "50%",
+      "15%",
+      "65%",
+      "35%"
+     ],
+     "c": 3,
+     "s": "La quota oltre un valore si ricava per differenza: 100% – 65% = 35%."
+    },
+    {
+     "d": "Per quali variabili si possono calcolare le frequenze cumulate?",
+     "o": [
+      "Per le variabili almeno ordinali",
+      "Per le variabili sconnesse",
+      "Per tutte le variabili, senza eccezioni",
+      "Per le sole variabili dicotomiche"
+     ],
+     "c": 0,
+     "s": "Dire «fino a» un certo valore ha senso solo se esiste un ordine. Con una variabile nominale, come il colore dei capelli, la cumulata non ha significato."
+    },
+    {
+     "d": "Qual è la differenza tra seriazione e serie?",
+     "o": [
+      "La seriazione riguarda caratteri quantitativi, la serie caratteri sconnessi",
+      "La seriazione usa frequenze cumulate, la serie usa frequenze relative",
+      "La seriazione riguarda il tempo, la serie riguarda i territori geografici",
+      "La seriazione riguarda caratteri sconnessi, la serie caratteri quantitativi"
+     ],
+     "c": 0,
+     "s": "Il nome della distribuzione dipende dal carattere: seriazione se è quantitativo, serie se è qualitativo sconnesso."
+    },
+    {
+     "d": "Che cos’è una serie storica?",
+     "o": [
+      "Una tavola che descrive quante volte si ripete ogni modalità",
+      "Una tavola che descrive l’andamento di un carattere nel tempo",
+      "Una tavola che descrive l’età e il sesso di una popolazione",
+      "Una tavola che descrive un carattere nei diversi territori"
+     ],
+     "c": 1,
+     "s": "Contiene un’informazione per ciascun istante, quindi non è una distribuzione di frequenza. I diversi territori riguardano la serie geografica."
+    },
+    {
+     "d": "Come va letta correttamente una serie storica?",
+     "o": [
+      "Prima si calcolano le cumulate, poi la densità di frequenza",
+      "Prima si individua la moda, poi la forma della distribuzione",
+      "Prima si individua il trend, poi gli scostamenti da esso",
+      "Prima si esamina ogni singolo punto, poi si calcola la mediana"
+     ],
+     "c": 2,
+     "s": "La serie non si esamina punto per punto: conta innanzitutto la direzione generale, crescente o decrescente."
+    },
+    {
+     "d": "Per quale tipo di variabile è adatto il diagramma a barre?",
+     "o": [
+      "Qualitativa sconnessa",
+      "Quantitativa cumulata",
+      "Ordinale divisa in classi",
+      "Quantitativa continua"
+     ],
+     "c": 0,
+     "s": "Le barre staccate indicano categorie distinte e senza ordine. Per variabili almeno ordinali o divise in classi si usa l’istogramma."
+    },
+    {
+     "d": "Sull’asse y di un diagramma a barre compaiono valori come 0,05 e 0,12. Quale frequenza è rappresentata?",
+     "o": [
+      "Assoluta",
+      "Cumulata assoluta",
+      "Relativa",
+      "Percentuale"
+     ],
+     "c": 2,
+     "s": "La frequenza assoluta è un numero intero e le percentuali sommano a 100: valori decimali di questo tipo indicano una frequenza relativa."
+    },
+    {
+     "d": "Perché in un diagramma a barre di categorie sconnesse non si può valutare la forma?",
+     "o": [
+      "Perché senza numeri le barre hanno tutte la stessa altezza",
+      "Perché le barre riportano sull’asse y frequenze relative",
+      "Perché senza un ordine le barre si possono scambiare di posto",
+      "Perché le barre sono adiacenti e non si distinguono tra loro"
+     ],
+     "c": 2,
+     "s": "Simmetria e code hanno senso solo se le modalità hanno una sequenza. Con semplici etichette l’ordine delle barre è arbitrario."
+    },
+    {
+     "d": "In una variabile qualitativa, quando si ha la massima variabilità?",
+     "o": [
+      "Quando tutte le modalità sono osservate con uguale frequenza",
+      "Quando una modalità ha una frequenza molto più alta delle altre",
+      "Quando le osservazioni si concentrano in due sole modalità",
+      "Quando tutte le osservazioni ricadono su un’unica modalità"
+     ],
+     "c": 0,
+     "s": "È uno dei due estremi: barre tutte della stessa altezza. L’estremo opposto, l’assenza di variabilità, si ha con un’unica modalità osservata."
+    },
+    {
+     "d": "In un gruppo con dieci categorie molto disperse, la più frequente riguarda il 12% dei soggetti. Che cosa si può dire della moda?",
+     "o": [
+      "Non è calcolabile, perché le categorie sono sconnesse",
+      "Non è informativa, perché rappresenta pochi soggetti",
+      "È molto informativa, perché la variabilità è elevata",
+      "Non esiste, perché nessuna categoria supera il 50%"
+     ],
+     "c": 1,
+     "s": "La moda esiste ed è calcolabile, ma con una variabilità così alta non descrive il gruppo nel suo insieme."
+    },
+    {
+     "d": "A che cosa è proporzionale l’ampiezza dei settori in un diagramma a torta?",
+     "o": [
+      "Alle ampiezze delle classi",
+      "Alle densità di frequenza",
+      "Alle frequenze cumulate",
+      "Alle frequenze delle modalità"
+     ],
+     "c": 3,
+     "s": "Il cerchio intero rappresenta il totale e ogni settore è tanto più ampio quanto più frequente è la modalità corrispondente."
+    },
+    {
+     "d": "Si vuole rappresentare la frequenza di una malattia nelle diverse regioni italiane. Quale grafico è adatto?",
+     "o": [
+      "Diagramma lineare",
+      "Ogiva",
+      "Cartogramma",
+      "Istogramma"
+     ],
+     "c": 2,
+     "s": "Nel cartogramma il colore, o la sua intensità, indica la frequenza in ciascun territorio. La distribuzione è una serie geografica."
+    },
+    {
+     "d": "Quale differenza visibile distingue l’istogramma dal diagramma a barre?",
+     "o": [
+      "Le barre dell’istogramma sono orizzontali, quelle del diagramma verticali",
+      "Le barre dell’istogramma sono staccate, quelle del diagramma adiacenti",
+      "Le barre dell’istogramma sono adiacenti, quelle del diagramma staccate",
+      "Le barre dell’istogramma sono uguali, quelle del diagramma tutte diverse"
+     ],
+     "c": 2,
+     "s": "L’adiacenza trasmette la continuità del fenomeno, tipica di variabili almeno ordinali o in classi; le barre staccate indicano concetti distinti."
+    },
+    {
+     "d": "Quale affermazione descrive correttamente il grado di dolore?",
+     "o": [
+      "È un concetto dicotomico, espresso con due sole modalità opposte",
+      "È un concetto sconnesso, espresso con etichette prive di un ordine",
+      "È un concetto latente, espresso con livelli ordinati di un continuum",
+      "È un concetto direttamente misurabile, espresso con uno zero assoluto"
+     ],
+     "c": 2,
+     "s": "Il dolore non si misura direttamente: si chiede al paziente di collocarlo su livelli, da assente a molto forte, che appartengono a uno stesso continuum."
+    },
+    {
+     "d": "Nella tabella descrittiva dei pazienti di un articolo scientifico, come si riportano di solito le variabili?",
+     "o": [
+      "Continue con moda e range, qualitative con mediana e deviazione standard",
+      "Continue con media e deviazione standard, qualitative con conteggi e percentuali",
+      "Continue con frequenze cumulate, qualitative con densità di frequenza e range",
+      "Continue con conteggi e percentuali, qualitative con media e deviazione standard"
+     ],
+     "c": 1,
+     "s": "Media e deviazione standard richiedono valori numerici; per le categorie si indicano invece quanti sono i casi e quale percentuale rappresentano."
+    },
+    {
+     "d": "In un diagramma lineare che rappresenta una serie storica, che cosa si riporta sui due assi?",
+     "o": [
+      "Il fenomeno sull’asse x e il tempo sull’asse y",
+      "Le classi sull’asse x e la densità sull’asse y",
+      "Le frequenze sull’asse x e l’età sull’asse y",
+      "Il tempo sull’asse x e il fenomeno sull’asse y"
+     ],
+     "c": 3,
+     "s": "I punti, uno per ciascun istante, vengono uniti da una linea che permette di riconoscere il trend."
+    },
+    {
+     "d": "Un grafico mostra che in un Paese le nascite calano dal 1980. Che cosa si può concludere sulle cause?",
+     "o": [
+      "Si può escludere ogni causa, perché manca una distribuzione",
+      "Si può indicare una causa unica, perché il trend è evidente",
+      "Si possono solo formulare ipotesi, perché i dati sono aggregati",
+      "Si può dimostrare la causa, perché i dati coprono molti anni"
+     ],
+     "c": 2,
+     "s": "I dati aggregati si riferiscono a un intero Paese e non alle singole persone: trovare relazioni causali è molto difficile, e la causa può non essere unica."
+    },
+    {
+     "d": "Quando un istogramma si dice a basi uguali?",
+     "o": [
+      "Quando tutte le classi hanno la stessa ampiezza",
+      "Quando tutte le classi hanno la stessa frequenza",
+      "Quando tutte le classi hanno la stessa densità",
+      "Quando tutte le classi hanno lo stesso valore centrale"
+     ],
+     "c": 0,
+     "s": "La base di ogni rettangolo corrisponde all’ampiezza della classe. Solo in questo caso l’altezza può essere direttamente la frequenza."
+    },
+    {
+     "d": "Che cos’è il poligono di frequenza?",
+     "o": [
+      "La linea che unisce le frequenze cumulate delle classi",
+      "La linea che unisce gli estremi superiori delle classi",
+      "La linea che unisce i valori osservati nei diversi anni",
+      "La linea che unisce i valori centrali delle classi"
+     ],
+     "c": 3,
+     "s": "La spezzata si traccia in corrispondenza dell’altezza delle barre dell’istogramma. Con le frequenze cumulate si ottiene invece l’ogiva."
+    },
+    {
+     "d": "In un istogramma delle frequenze relative, quanto vale l’area totale e che cosa rappresenta?",
+     "o": [
+      "Vale 100 e corrisponde al numero delle classi",
+      "Vale 1 e corrisponde all’ampiezza delle classi",
+      "Vale 0,5 e corrisponde al 50% dei soggetti",
+      "Vale 1 e corrisponde al 100% dei soggetti"
+     ],
+     "c": 3,
+     "s": "L’area si legge come percentuale di soggetti: una retta verticale può quindi separare, ad esempio, il primo 50% dall’altro 50%."
+    },
+    {
+     "d": "Si uniscono due classi contigue di un istogramma, con frequenze 30 e 20 e la stessa ampiezza. Quale altezza va data alla nuova barra per non cambiare il messaggio?",
+     "o": [
+      "Circa 10, cioè la differenza tra le due altezze",
+      "Circa 30, cioè la maggiore delle due altezze",
+      "Circa 25, cioè la media delle due altezze",
+      "Circa 50, cioè la somma delle due altezze"
+     ],
+     "c": 2,
+     "s": "La nuova classe è larga il doppio: sommando le altezze si altererebbe il messaggio del grafico. La densità dà invece un’altezza pari alla media."
+    },
+    {
+     "d": "Una classe da 10 a 30 ha frequenza relativa 0,4. Quanto vale la sua densità di frequenza?",
+     "o": [
+      "8",
+      "0,04",
+      "0,2",
+      "0,02"
+     ],
+     "c": 3,
+     "s": "La densità è la frequenza divisa per l’ampiezza: l’ampiezza è 30 – 10 = 20, quindi 0,4 / 20 = 0,02. Moltiplicare invece di dividere darebbe 8."
+    },
+    {
+     "d": "In un istogramma costruito con la densità, che cosa è proporzionale alla frequenza di una classe?",
+     "o": [
+      "La base del rettangolo",
+      "L’altezza del rettangolo",
+      "L’area del rettangolo",
+      "Il valore centrale della classe"
+     ],
+     "c": 2,
+     "s": "Base (ampiezza) per altezza (densità) restituisce la frequenza. Per questo classi larghe e strette possono essere confrontate alla pari."
+    },
+    {
+     "d": "Che cos’è l’ogiva?",
+     "o": [
+      "Il grafico delle frequenze cumulate, con forma a S",
+      "Il grafico delle serie storiche, con andamento oscillante",
+      "Il grafico delle frequenze relative, con settori circolari",
+      "Il grafico delle densità di frequenza, con forma a campana"
+     ],
+     "c": 0,
+     "s": "La curva cresce man mano che si aggiungono casi e, raggiunto il totale, si stabilizza su un asintoto orizzontale."
+    },
+    {
+     "d": "Come si ricava la mediana da un’ogiva costruita con frequenze cumulate relative?",
+     "o": [
+      "Si cerca il punto più alto della curva e si legge l’asse x",
+      "Si parte da 0,5 sull’asse y e si legge il valore sull’asse x",
+      "Si parte da 0,5 sull’asse x e si legge il valore sull’asse y",
+      "Si cerca il punto in cui la curva diventa orizzontale"
+     ],
+     "c": 1,
+     "s": "La mediana lascia prima di sé il 50% dei dati, che corrisponde a una cumulata relativa di 0,5: da lì si raggiunge la curva e si scende sull’asse x."
+    },
+    {
+     "d": "Che cosa descrive la piramide delle età?",
+     "o": [
+      "La mortalità per malattia di una popolazione",
+      "La distribuzione territoriale di una popolazione",
+      "L’andamento delle nascite di una popolazione",
+      "La struttura per sesso ed età di una popolazione"
+     ],
+     "c": 3,
+     "s": "È formata da due istogrammi, uno per i maschi e uno per le femmine, con le classi di età in verticale e le frequenze in orizzontale."
+    },
+    {
+     "d": "Una piramide delle età ha la base stretta e le classi anziane ben rappresentate. Che popolazione descrive?",
+     "o": [
+      "In crescita, con molte nascite e pochi anziani",
+      "In crescita, con un ricambio generazionale veloce",
+      "Giovane, con poche persone in età avanzata",
+      "Vecchia, con scarso ricambio generazionale"
+     ],
+     "c": 3,
+     "s": "La base corrisponde ai più giovani: se è stretta il ricambio è scarso, come in Italia. Una base larga indica invece una popolazione in crescita."
+    },
+    {
+     "d": "Da che cosa dipendono le strozzature che si osservano in una piramide delle età?",
+     "o": [
+      "Da shock che hanno colpito una generazione, come una guerra",
+      "Da un numero di maschi uguale a quello delle femmine",
+      "Da un ricambio generazionale regolare e molto veloce",
+      "Da errori nel calcolo della densità delle classi di età"
+     ],
+     "c": 0,
+     "s": "Una guerra o un’epidemia può ridurre una generazione, che appare come una fascia più stretta di quelle vicine."
+    },
+    {
+     "d": "In statistica, che cosa si intende per «media» in senso generale?",
+     "o": [
+      "Il valore più alto, cioè l’estremo superiore della distribuzione",
+      "Il valore ottenuto sommando i dati e dividendo per il loro numero",
+      "Il valore più frequente, cioè la modalità che prevale nettamente",
+      "Il valore più rappresentativo, cioè il centro della distribuzione"
+     ],
+     "c": 3,
+     "s": "In senso generale «media» indica una misura di tendenza centrale. Somma divisa per numero di dati è solo la media aritmetica, il valore più frequente è la moda."
+    },
+    {
+     "d": "Il peso di una persona viene misurato una volta al mese per sei mesi e se ne calcola la media. Che tipo di media è?",
+     "o": [
+      "Oggettiva",
+      "Quadratica",
+      "Armonica",
+      "Soggettiva"
+     ],
+     "c": 0,
+     "s": "La media è oggettiva quando le misure si riferiscono alla stessa persona. È soggettiva quando è calcolata su più unità statistiche, come gli studenti di una classe."
+    },
+    {
+     "d": "Quali tra queste sono tutte medie di posizione?",
+     "o": [
+      "Moda, media aritmetica e quantili",
+      "Mediana, media aritmetica e geometrica",
+      "Media geometrica, armonica e quadratica",
+      "Moda, mediana e quantili"
+     ],
+     "c": 3,
+     "s": "Le medie di posizione si individuano in base al posto che occupano nella distribuzione. Aritmetica, geometrica, armonica e quadratica sono medie analitiche."
+    },
+    {
+     "d": "Una distribuzione presenta due modalità con la stessa frequenza massima. Come si chiama e che cosa comporta?",
+     "o": [
+      "Bimodale: la moda diventa l’indice di centro migliore",
+      "Unimodale: la moda rappresenta molto bene il centro",
+      "Bimodale: la moda non rappresenta più bene il centro",
+      "Plurimodale: la moda coincide con la mediana dei dati"
+     ],
+     "c": 2,
+     "s": "Con due mode la distribuzione è bimodale; con più di due è plurimodale. In entrambi i casi la moda perde significato come indicatore del centro."
+    },
+    {
+     "d": "Quale limite ha la moda come indice di tendenza centrale?",
+     "o": [
+      "Richiede che i dati vengano prima ordinati per valore",
+      "Cambia se una modalità assume un valore più grande",
+      "Considera una sola modalità e ignora tutte le altre",
+      "Richiede che la variabile abbia uno zero assoluto"
+     ],
+     "c": 2,
+     "s": "La moda dipende solo dalla frequenza più alta e non sfrutta tutte le informazioni disponibili. Non richiede né un ordine né uno zero assoluto."
+    },
+    {
+     "d": "Quale vantaggio ha la moda rispetto agli altri indici di tendenza centrale?",
+     "o": [
+      "Si può calcolare qualunque sia la scala di misura",
+      "Resta valida anche quando le modalità sono equilibrate",
+      "Divide sempre la distribuzione in due metà uguali",
+      "Utilizza tutte le informazioni contenute nei dati"
+     ],
+     "c": 0,
+     "s": "Per la moda basta contare, quindi è calcolabile anche su caratteri nominali. Dividere i dati in due metà è invece la proprietà della mediana."
+    },
+    {
+     "d": "Le classi 0-5, 5-20 e 20-60 hanno frequenze 10, 15 e 20. Qual è la classe modale?",
+     "o": [
+      "0-5, perché ha la densità più alta",
+      "20-60, perché ha l’ampiezza più grande",
+      "5-20, perché occupa la posizione centrale",
+      "20-60, perché ha la frequenza più alta"
+     ],
+     "c": 0,
+     "s": "Con ampiezze diverse si confrontano le densità: 10 / 5 = 2; 15 / 15 = 1; 20 / 40 = 0,5. La classe più frequente non è quella modale."
+    },
+    {
+     "d": "Che cos’è la mediana?",
+     "o": [
+      "Il valore ottenuto dividendo la somma dei dati per n",
+      "Il valore che divide a metà la distribuzione ordinata",
+      "Il valore a metà tra il minimo e il massimo osservati",
+      "Il valore che compare più volte nella distribuzione"
+     ],
+     "c": 1,
+     "s": "Prima della mediana si trova il 50% dei valori ordinati e dopo l’altro 50%. Il valore più ripetuto è invece la moda."
+    },
+    {
+     "d": "Con 11 osservazioni ordinate, quale posizione occupa la mediana?",
+     "o": [
+      "La settima",
+      "La quinta",
+      "La sesta",
+      "La undicesima"
+     ],
+     "c": 2,
+     "s": "Se n è dispari la posizione è (n + 1) / 2, cioè (11 + 1) / 2 = 6: ci sono cinque valori prima e cinque dopo."
+    },
+    {
+     "d": "I dati rilevati sono 9, 3, 12, 5, 1. Qual è la mediana?",
+     "o": [
+      "12",
+      "3",
+      "6",
+      "5"
+     ],
+     "c": 3,
+     "s": "Ordinati, i dati sono 1, 3, 5, 9, 12: la posizione è (5 + 1) / 2 = 3 e il valore è 5. Il 12 è il terzo dato solo nell’elenco non ordinato; 6 è la media aritmetica."
+    },
+    {
+     "d": "I dati ordinati sono 2, 4, 6, 10, 11, 15. Quanto vale la mediana?",
+     "o": [
+      "6",
+      "3,5",
+      "8",
+      "10"
+     ],
+     "c": 2,
+     "s": "Con n = 6 si considerano le posizioni 3 e 4, occupate da 6 e 10: (6 + 10) / 2 = 8. Il valore 3,5 è la media delle posizioni, un errore tipico."
+    },
+    {
+     "d": "Come si individua la mediana in una tabella di frequenza?",
+     "o": [
+      "Si cerca la riga che si trova a metà dell’elenco delle modalità",
+      "Si cerca la riga che presenta la frequenza assoluta più alta di tutte",
+      "Si cerca la prima riga la cui frequenza relativa supera il valore 0,5",
+      "Si cerca la prima riga la cui cumulata raggiunge la posizione centrale"
+     ],
+     "c": 3,
+     "s": "Le frequenze cumulate contengono già le posizioni: trovata la riga, la mediana è la modalità corrispondente. La riga con la frequenza più alta indica la moda."
+    },
+    {
+     "d": "I voti 18, 24, 27 e 30 hanno frequenze 3, 4, 8 e 5, per un totale di 20 studenti. Qual è il voto mediano?",
+     "o": [
+      "10,5",
+      "27",
+      "24",
+      "25,5"
+     ],
+     "c": 1,
+     "s": "Le posizioni centrali sono la 10ª e la 11ª. Le cumulate sono 3, 7, 15, 20: entrambe le posizioni ricadono nella riga del 27. Il 10,5 è la media delle posizioni."
+    }
+   ]
   }
  ]
 }
