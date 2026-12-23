@@ -2530,6 +2530,83 @@
      ],
      "c": 3,
      "s": "Le forcelle avanzano in direzioni opposte: rispetto allo stesso stampo, la sintesi che per una è continua per l'altra è discontinua."
+    },
+    {
+     "d": "Da che cosa è costituita la telomerasi, l'enzima che allunga i telomeri?",
+     "o": [
+      "Da una DNA ligasi e da un DNA che fa da innesco",
+      "Da una elicasi e da un RNA che viene tradotto",
+      "Da una trascrittasi inversa e da un RNA che fa da stampo",
+      "Da una primasi e da una sequenza di istoni basici"
+     ],
+     "c": 2,
+     "s": "L'RNA della telomerasi funge da stampo e l'estremità 3' sporgente del telomero da innesco: l'enzima può così aggiungere nuovi nucleotidi."
+    },
+    {
+     "d": "Che cosa si intende per trascrizione?",
+     "o": [
+      "La produzione di RNA a partire dall'informazione dei geni",
+      "La produzione di cromosomi condensati a partire dal DNA",
+      "La produzione di proteine a partire dalla sequenza dell'mRNA",
+      "La produzione di una copia identica della molecola di DNA"
+     ],
+     "c": 0,
+     "s": "La trascrizione permette di utilizzare le informazioni dei geni copiandole in RNA. La produzione di proteine è la traduzione, la copia del DNA è la replicazione."
+    },
+    {
+     "d": "Dove si trova l'RNA nelle cellule eucariotiche?",
+     "o": [
+      "Soltanto all'interno dei mitocondri",
+      "Soltanto all'interno del citoplasma",
+      "Soltanto all'interno del nucleo",
+      "Sia nel nucleo sia nel citoplasma"
+     ],
+     "c": 3,
+     "s": "L'RNA è presente nel nucleo, in particolare nel nucleolo, e nel citoplasma, dove partecipa alla sintesi proteica. Il DNA si trova invece principalmente nel nucleo."
+    },
+    {
+     "d": "Perché la cellula duplica il proprio DNA prima di dividersi?",
+     "o": [
+      "Perché i geni possano essere trascritti più volte in RNA messaggero",
+      "Perché entrambe le cellule figlie ricevano il patrimonio genetico",
+      "Perché la cromatina possa raggiungere uno stato meno condensato",
+      "Perché i cromosomi omologhi si separino in due cellule differenti"
+     ],
+     "c": 1,
+     "s": "La duplicazione fornisce a ogni cellula figlia un patrimonio corrispondente a quello della cellula madre e origina i cromatidi fratelli."
+    },
+    {
+     "d": "Perché durante l'interfase la cromatina è generalmente meno condensata?",
+     "o": [
+      "Perché i processi cellulari richiedono l'accesso al DNA",
+      "Perché gli istoni vengono allontanati tutti dal nucleo",
+      "Perché le coesine sono state rimosse dal centromero",
+      "Perché i cromatidi fratelli devono migrare verso i poli"
+     ],
+     "c": 0,
+     "s": "Trascrizione e duplicazione sono possibili solo se il DNA è accessibile. La migrazione dei cromatidi avviene invece durante la divisione."
+    },
+    {
+     "d": "In un gene che codifica per una proteina, che cosa distingue gli esoni dagli introni?",
+     "o": [
+      "Gli esoni sono geni per RNA funzionali, gli introni per polipeptidi",
+      "Gli esoni sono regioni non codificanti, gli introni codificanti",
+      "Gli esoni sono sequenze spaziatrici, gli introni sequenze ripetute",
+      "Gli esoni sono regioni codificanti, gli introni non codificanti"
+     ],
+     "c": 3,
+     "s": "Nei geni per mRNA le regioni codificanti (esoni) sono intervallate da lunghe regioni non codificanti (introni)."
+    },
+    {
+     "d": "Che cosa si intende per genoma umano?",
+     "o": [
+      "L'insieme delle proteine che compattano il DNA nel nucleo",
+      "L'insieme completo del materiale genetico di un individuo",
+      "L'insieme dei soli cromosomi ereditati da uno dei genitori",
+      "L'insieme delle sole sequenze tradotte in proteine umane"
+     ],
+     "c": 1,
+     "s": "Il genoma comprende tutto il materiale genetico: quello nucleare, codificante e non codificante, e quello mitocondriale."
     }
    ]
   }
