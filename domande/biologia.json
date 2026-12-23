@@ -1536,6 +1536,1002 @@
      "s": "Alcune proteine sono una riserva energetica, quelle contrattili regolano il movimento e altre contribuiscono a stabilire quali geni esprimere."
     }
    ]
+  },
+  {
+   "n": 2,
+   "titolo": "Acidi nucleici, genoma e duplicazione del DNA",
+   "domande": [
+    {
+     "d": "Mediante quale reazione i monomeri si uniscono tra loro per formare le macromolecole biologiche?",
+     "o": [
+      "Una trascrizione, con passaggio dell'informazione all'RNA",
+      "Una condensazione, con eliminazione di una molecola d'acqua",
+      "Una denaturazione, con perdita della conformazione iniziale",
+      "Una rinaturazione, con recupero della conformazione iniziale"
+     ],
+     "c": 1,
+     "s": "A ogni legame tra monomeri viene eliminata una molecola d'acqua: per questo la reazione è detta di condensazione. Denaturazione e rinaturazione riguardano invece la forma delle proteine già costruite."
+    },
+    {
+     "d": "In quale livello strutturale di una proteina sono contenute le informazioni necessarie a determinarne la forma?",
+     "o": [
+      "Nella struttura quaternaria, cioè nell'associazione tra le subunità",
+      "Nella struttura primaria, cioè nella sequenza lineare di amminoacidi",
+      "Nella struttura secondaria, che si forma sulla base della primaria",
+      "Nella struttura terziaria, cioè nella conformazione tridimensionale"
+     ],
+     "c": 1,
+     "s": "L'ordine specifico degli amminoacidi determina il modo in cui la catena si ripiega, e quindi l'attività della proteina. Gli altri livelli derivano dalla struttura primaria."
+    },
+    {
+     "d": "A che cosa corrisponde la struttura terziaria di una proteina?",
+     "o": [
+      "All'associazione di due o più catene polipeptidiche tramite le subunità",
+      "Al complesso formato dalla catena polipeptidica e dagli chaperoni",
+      "Alla conformazione tridimensionale della singola catena polipeptidica",
+      "All'ordine lineare con cui si susseguono gli amminoacidi della catena"
+     ],
+     "c": 2,
+     "s": "La struttura terziaria è la forma nello spazio di una sola catena ed è necessaria alla funzione. L'associazione di più catene è invece la struttura quaternaria."
+    },
+    {
+     "d": "Quali proteine raggiungono la struttura quaternaria?",
+     "o": [
+      "Quelle che si ripiegano senza raggiungere la terziaria",
+      "Quelle costituite da un'unica catena polipeptidica",
+      "Quelle che hanno perso la conformazione per il calore",
+      "Quelle costituite da due o più catene polipeptidiche"
+     ],
+     "c": 3,
+     "s": "La struttura quaternaria nasce dall'associazione di più catene, ciascuna già nella propria struttura terziaria. Un esempio è l'emoglobina."
+    },
+    {
+     "d": "Che cosa accade a una proteina durante la denaturazione?",
+     "o": [
+      "Si alterano le interazioni che ne mantengono la conformazione",
+      "Si associano più subunità in una nuova struttura quaternaria",
+      "Si rompono i legami che uniscono gli amminoacidi in sequenza",
+      "Si sostituiscono alcuni amminoacidi con altri simili a essi"
+     ],
+     "c": 0,
+     "s": "Il calore o altri agenti alterano le interazioni che mantengono la forma tridimensionale, mentre la sequenza degli amminoacidi resta in genere intatta."
+    },
+    {
+     "d": "Perché alcune proteine denaturate possono recuperare la propria conformazione?",
+     "o": [
+      "Perché la struttura primaria conserva le informazioni per il ripiegamento",
+      "Perché il calore ristabilisce le interazioni che erano state alterate prima",
+      "Perché la cellula sintetizza di nuovo la sequenza corretta di amminoacidi",
+      "Perché la struttura quaternaria resta stabile e guida il nuovo ripiegamento"
+     ],
+     "c": 0,
+     "s": "Nella denaturazione la sequenza rimane in genere intatta, quindi la proteina può ripiegarsi di nuovo (rinaturazione), se le condizioni ambientali lo permettono."
+    },
+    {
+     "d": "Quale funzione svolgono gli chaperoni molecolari?",
+     "o": [
+      "Trasportano gli amminoacidi al ribosoma e ne assistono il legame",
+      "Riconoscono i nucleotidi errati e ne permettono la rimozione rapida",
+      "Avvolgono il DNA attorno a sé e ne favoriscono il compattamento",
+      "Stabilizzano le catene polipeptidiche e ne assistono il ripiegamento"
+     ],
+     "c": 3,
+     "s": "Gli chaperoni, tra cui le chaperonine, si legano alle catene e le aiutano a raggiungere il corretto folding. Il trasporto degli amminoacidi è compito del tRNA."
+    },
+    {
+     "d": "Che cosa si intende per proteina «misfolded»?",
+     "o": [
+      "Una proteina formata da più catene con funzioni diverse",
+      "Una proteina che assiste altre catene nel ripiegamento",
+      "Una proteina non ripiegata, o ripiegata in modo scorretto",
+      "Una proteina ripiegata correttamente e quindi funzionale"
+     ],
+     "c": 2,
+     "s": "Il termine indica un ripiegamento assente o scorretto, per cui la proteina può non essere funzionale. Una proteina ripiegata correttamente è detta invece «folded»."
+    },
+    {
+     "d": "Quali sono le funzioni principali degli acidi nucleici?",
+     "o": [
+      "Delimitare il nucleo e regolare il passaggio di molecole",
+      "Conservare, trasmettere ed esprimere l'informazione genetica",
+      "Separare, stabilizzare e ricongiungere i filamenti del DNA",
+      "Assistere, stabilizzare e guidare il ripiegamento proteico"
+     ],
+     "c": 1,
+     "s": "DNA e RNA custodiscono l'informazione, la trasmettono e la esprimono, cioè permettono di ottenere i prodotti che svolgono le funzioni cellulari."
+    },
+    {
+     "d": "Da quali componenti è formato un nucleotide?",
+     "o": [
+      "Zucchero pentoso, istone e gruppo ossidrile",
+      "Base azotata, zucchero pentoso e gruppo fosfato",
+      "Zucchero pentoso, lipide e base azotata",
+      "Base azotata, amminoacido e gruppo fosfato"
+     ],
+     "c": 1,
+     "s": "Il nucleotide è un monomero complesso, costituito da tre parti: una base azotata, uno zucchero a cinque atomi di carbonio e un gruppo fosfato."
+    },
+    {
+     "d": "Perché i termini «nucleotide» e «base azotata» non sono equivalenti?",
+     "o": [
+      "Perché la base contiene il fosfato che manca nel nucleotide",
+      "Perché la base è formata da più nucleotidi legati in sequenza",
+      "Perché la base si trova nel DNA e il nucleotide solo nell'RNA",
+      "Perché la base è solo una delle tre componenti del nucleotide"
+     ],
+     "c": 3,
+     "s": "La base conferisce l'identità al nucleotide, ma da sola non lo costituisce: mancano lo zucchero e il gruppo fosfato."
+    },
+    {
+     "d": "Quale caratteristica distingue il ribosio dal desossiribosio?",
+     "o": [
+      "Il gruppo –OH sul carbonio 3', al posto di un atomo di idrogeno",
+      "Il gruppo fosfato sul carbonio 5', al posto di un gruppo ossidrile",
+      "La base azotata sul carbonio 1', al posto di un gruppo ossidrile",
+      "Il gruppo –OH sul carbonio 2', al posto di un atomo di idrogeno"
+     ],
+     "c": 3,
+     "s": "I due zuccheri differiscono solo sul carbonio 2': –OH nel ribosio, –H nel desossiribosio. Il gruppo –OH sul carbonio 3' è invece presente in entrambi."
+    },
+    {
+     "d": "A quale atomo di carbonio dello zucchero si lega la base azotata?",
+     "o": [
+      "Al carbonio 2'",
+      "Al carbonio 3'",
+      "Al carbonio 5'",
+      "Al carbonio 1'"
+     ],
+     "c": 3,
+     "s": "Il carbonio 1' è impegnato nel legame glicosidico con la base. Il carbonio 5' lega in genere il fosfato, il 3' porta il gruppo –OH."
+    },
+    {
+     "d": "Quali basi azotate appartengono alle purine?",
+     "o": [
+      "Adenina e timina",
+      "Adenina e guanina",
+      "Guanina e citosina",
+      "Citosina e timina"
+     ],
+     "c": 1,
+     "s": "Le purine sono adenina e guanina. Citosina, timina e uracile sono invece pirimidine."
+    },
+    {
+     "d": "Quale differenza strutturale distingue le purine dalle pirimidine?",
+     "o": [
+      "Le purine hanno un anello, le pirimidine ne hanno due",
+      "Le purine hanno due anelli, le pirimidine ne hanno uno",
+      "Le purine contengono fosfato, le pirimidine il ribosio",
+      "Le purine contengono azoto, le pirimidine ne sono prive"
+     ],
+     "c": 1,
+     "s": "Entrambe sono composti eterociclici contenenti azoto, ma le purine hanno una struttura a due anelli e le pirimidine a un solo anello."
+    },
+    {
+     "d": "Da che cosa è costituito un nucleoside?",
+     "o": [
+      "Da una base azotata e da un gruppo fosfato",
+      "Da uno zucchero e da una base azotata",
+      "Da uno zucchero e da un gruppo fosfato",
+      "Da un ottamero di istoni e da un tratto di DNA"
+     ],
+     "c": 1,
+     "s": "Il nucleoside è formato da zucchero e base; con l'aggiunta di uno o più fosfati diventa un nucleotide. L'ottamero istonico con il DNA forma invece il nucleosoma."
+    },
+    {
+     "d": "Come si chiama il legame che unisce la base azotata allo zucchero?",
+     "o": [
+      "Legame estere",
+      "Legame fosfodiesterico",
+      "Legame a idrogeno",
+      "Legame N-glicosidico"
+     ],
+     "c": 3,
+     "s": "Il legame N-glicosidico unisce base e zucchero nel nucleoside. Il legame fosfodiesterico unisce invece due nucleotidi, il legame a idrogeno due basi complementari."
+    },
+    {
+     "d": "Tra quali gruppi si forma il legame fosfodiesterico?",
+     "o": [
+      "Tra il fosfato in 5' di un nucleotide e il gruppo –OH in 3' dell'altro",
+      "Tra la base di un nucleotide e la base complementare dell'altro filamento",
+      "Tra il fosfato in 3' di un nucleotide e il gruppo –OH in 2' dell'altro",
+      "Tra la base in 1' di un nucleotide e il fosfato in 5' dello stesso zucchero"
+     ],
+     "c": 0,
+     "s": "Il legame covalente collega il fosfato legato al carbonio 5' con il gruppo –OH del carbonio 3' del nucleotide adiacente. Tra basi complementari si formano invece legami a idrogeno."
+    },
+    {
+     "d": "Che cosa rimane libero dopo l'aggiunta di ogni nucleotide a una catena nascente, rendendo possibile il legame successivo?",
+     "o": [
+      "Il gruppo –OH sul carbonio 3' dell'ultimo nucleotide",
+      "La base azotata sul carbonio 1' dell'ultimo nucleotide",
+      "Il gruppo fosfato sul carbonio 5' dell'ultimo nucleotide",
+      "Il gruppo –OH sul carbonio 2' dell'ultimo nucleotide"
+     ],
+     "c": 0,
+     "s": "È il gruppo –OH in 3' a reagire con il fosfato del nucleotide seguente, permettendo l'allungamento della catena."
+    },
+    {
+     "d": "Da che cosa è costituito lo scheletro di un filamento di DNA o di RNA?",
+     "o": [
+      "Dall'alternanza di amminoacidi e zuccheri",
+      "Dall'alternanza di zuccheri e gruppi fosfato",
+      "Dall'alternanza di istoni e DNA linker",
+      "Dall'alternanza di purine e pirimidine"
+     ],
+     "c": 1,
+     "s": "La successione dei legami fosfodiesterici forma lo scheletro zucchero-fosfato. Le basi azotate non ne fanno parte, ma sporgono lateralmente."
+    },
+    {
+     "d": "Che cosa si trova generalmente alle due estremità di una catena di DNA non circolare?",
+     "o": [
+      "Un fosfato libero in 5' e un gruppo –OH libero in 3'",
+      "Una base azotata libera in 5' e un fosfato libero in 3'",
+      "Un gruppo –OH libero in 5' e un fosfato libero in 3'",
+      "Un gruppo –OH libero in 5' e una base libera in 3'"
+     ],
+     "c": 0,
+     "s": "Le estremità diverse danno alla catena la sua polarità: fosfato in 5', ossidrile in 3'."
+    },
+    {
+     "d": "In quale direzione si scrivono, per convenzione, le sequenze di DNA e di RNA?",
+     "o": [
+      "Da 5' a 3' per il DNA, da 3' a 5' per l'RNA",
+      "Dall'estremità 3' all'estremità 5'",
+      "Dall'estremità 5' all'estremità 3'",
+      "Da 3' a 5' per il DNA, da 5' a 3' per l'RNA"
+     ],
+     "c": 2,
+     "s": "La convenzione è unica per entrambi gli acidi nucleici: si parte dal 5' e si arriva al 3'."
+    },
+    {
+     "d": "Chi propose, nel 1953, il modello a doppia elica del DNA?",
+     "o": [
+      "Watson e Crick",
+      "Meselson e Stahl",
+      "Flemming",
+      "Okazaki"
+     ],
+     "c": 0,
+     "s": "Il modello si deve a Watson e Crick. Meselson e Stahl dimostrarono invece la replicazione semiconservativa, mentre Okazaki dà il nome ai frammenti del filamento lento."
+    },
+    {
+     "d": "Che cosa tiene uniti i due filamenti della doppia elica del DNA?",
+     "o": [
+      "I legami fosfodiesterici tra zuccheri e gruppi fosfato",
+      "I legami elettrostatici tra istoni e gruppi fosfato",
+      "I legami a idrogeno tra le basi azotate complementari",
+      "I legami N-glicosidici tra zuccheri e basi azotate"
+     ],
+     "c": 2,
+     "s": "I filamenti si associano tramite legami a idrogeno tra le basi. I legami fosfodiesterici uniscono invece i nucleotidi dello stesso filamento."
+    },
+    {
+     "d": "Quanti legami a idrogeno si formano nelle due coppie di basi del DNA?",
+     "o": [
+      "Due tra adenina e citosina, tre tra guanina e timina",
+      "Tre tra adenina e timina, due tra guanina e citosina",
+      "Tre tra adenina e guanina, due tra timina e citosina",
+      "Due tra adenina e timina, tre tra guanina e citosina"
+     ],
+     "c": 3,
+     "s": "La coppia A-T è unita da due legami, la coppia G-C da tre: per questo G-C è più forte."
+    },
+    {
+     "d": "Quali regioni della doppia elica si separano più facilmente e perché?",
+     "o": [
+      "Quelle ricche di G-C, perché hanno due legami a idrogeno per coppia",
+      "Quelle ricche di G-C, perché non hanno legami a idrogeno tra le basi",
+      "Quelle ricche di A-T, perché hanno tre legami a idrogeno per coppia",
+      "Quelle ricche di A-T, perché hanno due legami a idrogeno per coppia"
+     ],
+     "c": 3,
+     "s": "Tra adenina e timina i legami a idrogeno da rompere sono due, contro i tre tra guanina e citosina: serve quindi meno energia."
+    },
+    {
+     "d": "Che cosa significa che i filamenti del DNA sono antiparalleli?",
+     "o": [
+      "Che le basi di un filamento si appaiano con quelle dell'altro filamento",
+      "Che uno contiene desossiribosio e l'altro contiene al suo posto ribosio",
+      "Che entrambi sono orientati in direzione 5' → 3' lungo la doppia elica",
+      "Che uno è orientato in direzione 5' → 3' e l'altro in direzione 3' → 5'"
+     ],
+     "c": 3,
+     "s": "Antiparallelo indica l'orientamento opposto dei filamenti. L'appaiamento specifico delle basi corrisponde invece alla complementarietà."
+    },
+    {
+     "d": "Quale combinazione di caratteristiche è propria dell'RNA?",
+     "o": [
+      "Desossiribosio, uracile e singolo filamento",
+      "Desossiribosio, timina e doppio filamento",
+      "Ribosio, timina e doppio filamento",
+      "Ribosio, uracile e singolo filamento"
+     ],
+     "c": 3,
+     "s": "L'RNA si distingue per il ribosio, l'uracile al posto della timina e il singolo filamento. Desossiribosio, timina e doppio filamento caratterizzano il DNA."
+    },
+    {
+     "d": "Quale RNA viene tradotto in una sequenza di amminoacidi?",
+     "o": [
+      "Il microRNA",
+      "Il tRNA",
+      "L'rRNA",
+      "L'mRNA"
+     ],
+     "c": 3,
+     "s": "L'mRNA è l'unico RNA a essere tradotto. rRNA e tRNA partecipano alla traduzione senza essere tradotti, mentre i microRNA sono non codificanti."
+    },
+    {
+     "d": "Quale funzione svolge il tRNA durante la sintesi proteica?",
+     "o": [
+      "Regola l'espressione dei singoli geni",
+      "Porta gli amminoacidi al ribosoma",
+      "Porta la sequenza che viene tradotta",
+      "Forma la struttura dei ribosomi"
+     ],
+     "c": 1,
+     "s": "Il tRNA (di trasporto, o transfer) veicola gli amminoacidi al ribosoma. La componente strutturale e catalitica dei ribosomi è l'rRNA."
+    },
+    {
+     "d": "Quale ruolo ha l'rRNA nella cellula?",
+     "o": [
+      "È il messaggero che porta l'informazione dei geni",
+      "È il trasportatore degli amminoacidi verso i ribosomi",
+      "È il componente strutturale e catalitico dei ribosomi",
+      "È l'innesco che permette l'avvio della replicazione"
+     ],
+     "c": 2,
+     "s": "L'RNA ribosomiale costituisce i ribosomi e ne svolge l'attività catalitica. Il messaggero è l'mRNA, il trasportatore è il tRNA."
+    },
+    {
+     "d": "In quali processi intervengono i piccoli RNA non codificanti, come snRNA e microRNA?",
+     "o": [
+      "Nella regolazione dell'espressione genica e nello splicing",
+      "Nell'unione dei frammenti di Okazaki e nella loro rimozione",
+      "Nel compattamento del DNA e nella formazione del nucleosoma",
+      "Nel trasporto degli amminoacidi e nella traduzione dell'mRNA"
+     ],
+     "c": 0,
+     "s": "Questi RNA sono trascritti ma non tradotti, e agiscono nella regolazione dei geni e nello splicing."
+    },
+    {
+     "d": "Quale funzione svolgono i pori nucleari?",
+     "o": [
+      "Regolano il traffico di molecole tra nucleo e citoplasma",
+      "Proteggono le estremità dei cromosomi durante l'interfase",
+      "Compattano il DNA in modo che entri nello spazio nucleare",
+      "Separano i cromatidi fratelli durante la divisione cellulare"
+     ],
+     "c": 0,
+     "s": "I pori sono complessi proteici che interrompono l'involucro nucleare e regolano il passaggio di mRNA, proteine ed enzimi."
+    },
+    {
+     "d": "Perché il DNA nucleare deve essere fortemente compattato?",
+     "o": [
+      "Perché il DNA compattato può essere duplicato senza aprire la doppia elica",
+      "Perché circa 1,7 metri di DNA devono stare in un nucleo di circa 5 μm",
+      "Perché il DNA compattato viene trascritto più facilmente di quello disteso",
+      "Perché circa 5 μm di DNA devono attraversare i pori fino al citoplasma"
+     ],
+     "c": 1,
+     "s": "La lunghezza del DNA è enorme rispetto al diametro del nucleo. La compattazione, al contrario, riduce in genere l'accessibilità per trascrizione e duplicazione."
+    },
+    {
+     "d": "Che cos'è la cromatina?",
+     "o": [
+      "La regione ristretta che unisce i due cromatidi",
+      "L'insieme ordinato dei cromosomi di una cellula",
+      "Il tratto di DNA che collega due nucleosomi vicini",
+      "Il complesso formato da DNA e proteine nel nucleo"
+     ],
+     "c": 3,
+     "s": "La cromatina è il DNA associato alle proteine. Il tratto tra due nucleosomi è il DNA linker, l'insieme ordinato dei cromosomi è il cariotipo."
+    },
+    {
+     "d": "Perché gli istoni si legano facilmente al DNA?",
+     "o": [
+      "Perché formano legami fosfodiesterici con lo scheletro del DNA",
+      "Perché sono basici e positivi, e attraggono i fosfati negativi",
+      "Perché sono acidi e negativi, e attraggono i fosfati positivi",
+      "Perché formano legami a idrogeno con le basi complementari"
+     ],
+     "c": 1,
+     "s": "La carica positiva degli istoni interagisce elettrostaticamente con quella negativa dei gruppi fosfato dello scheletro."
+    },
+    {
+     "d": "Di quali amminoacidi sono particolarmente ricchi gli istoni?",
+     "o": [
+      "Valina e lisina",
+      "Arginina e acido glutammico",
+      "Lisina e arginina",
+      "Acido glutammico e valina"
+     ],
+     "c": 2,
+     "s": "Lisina e arginina sono amminoacidi basici e danno agli istoni la carica positiva."
+    },
+    {
+     "d": "Quale ruolo svolgono le proteine non istoniche associate al DNA?",
+     "o": [
+      "Stabilizzano l'entrata e l'uscita del DNA dal nucleosoma",
+      "Costituiscono il cappuccio protettivo delle estremità",
+      "Formano l'ottamero attorno al quale si avvolge il DNA",
+      "Regolano processi come la duplicazione e la trascrizione"
+     ],
+     "c": 3,
+     "s": "Le proteine non istoniche sono numerose e regolano i processi cellulari. L'avvolgimento e il compattamento sono invece compito degli istoni."
+    },
+    {
+     "d": "Da quali proteine è formato l'ottamero istonico?",
+     "o": [
+      "Da due copie ciascuna di H1, H2A, H2B e H3",
+      "Da quattro copie ciascuna di H1 e di H4",
+      "Da due copie ciascuna di H2A, H2B, H3 e H4",
+      "Da quattro copie ciascuna di H2A e di H2B"
+     ],
+     "c": 2,
+     "s": "L'ottamero contiene otto istoni organizzati in coppie: due H2A, due H2B, due H3 e due H4. L'H1 non ne fa parte."
+    },
+    {
+     "d": "Quanto DNA si avvolge attorno a ogni ottamero istonico?",
+     "o": [
+      "Circa 130 coppie di basi, pari a due giri completi",
+      "Circa 46 coppie di basi, pari a un solo mezzo giro",
+      "Circa 300 coppie di basi, pari a tre giri e un quarto",
+      "Circa 146 coppie di basi, pari a un giro e tre quarti"
+     ],
+     "c": 3,
+     "s": "Il DNA compie circa un giro e tre quarti, cioè circa 146 coppie di basi. Il numero 130 indica invece gli amminoacidi di un istone."
+    },
+    {
+     "d": "Quale funzione ha l'istone H1?",
+     "o": [
+      "Rimuove i superavvolgimenti che si formano nella cromatina",
+      "Forma, insieme a H4, il centro dell'ottamero del nucleosoma",
+      "Collega due nucleosomi adiacenti al posto del DNA linker",
+      "Stabilizza il punto di entrata e uscita del DNA dal nucleosoma"
+     ],
+     "c": 3,
+     "s": "L'H1 non appartiene all'ottamero, ma si trova dove il DNA entra ed esce dal nucleosoma. A collegare i nucleosomi è il DNA linker."
+    },
+    {
+     "d": "Che cos'è il DNA linker?",
+     "o": [
+      "Il breve tratto di RNA che avvia la sintesi del DNA",
+      "Il tratto di DNA avvolto attorno all'ottamero istonico",
+      "Il breve tratto di DNA non avvolto tra due nucleosomi",
+      "Il tratto di DNA ripetuto alle estremità del cromosoma"
+     ],
+     "c": 2,
+     "s": "Il linker collega un nucleosoma al successivo, come il filo che unisce due gomitoli. Il breve tratto di RNA è invece il primer."
+    },
+    {
+     "d": "Qual è la successione corretta dei livelli di compattamento del DNA, dal meno al più condensato?",
+     "o": [
+      "Fibra di nucleosomi, doppia elica, solenoide, cromosoma metafasico",
+      "Solenoide, doppia elica, cromosoma metafasico, fibra di nucleosomi",
+      "Doppia elica, solenoide, fibra di nucleosomi, cromosoma metafasico",
+      "Doppia elica, fibra di nucleosomi, solenoide, cromosoma metafasico"
+     ],
+     "c": 3,
+     "s": "Si passa dalla doppia elica (2 nm) alla fibra di nucleosomi (10-11 nm), al solenoide (30 nm) e, con ulteriori ripiegamenti, al cromosoma metafasico."
+    },
+    {
+     "d": "Quale diametro ha approssimativamente la doppia elica del DNA?",
+     "o": [
+      "Circa 11 nm",
+      "Circa 2 nm",
+      "Circa 30 nm",
+      "Circa 300 nm"
+     ],
+     "c": 1,
+     "s": "La doppia elica misura circa 2 nm. Circa 11 nm è la fibra di nucleosomi, circa 30 nm il solenoide."
+    },
+    {
+     "d": "In quale fase la cromatina raggiunge il massimo grado di condensazione?",
+     "o": [
+      "Nell'interfase del ciclo cellulare",
+      "Durante la duplicazione del DNA",
+      "Nella metafase della mitosi",
+      "Durante la trascrizione dei geni"
+     ],
+     "c": 2,
+     "s": "In metafase i cromosomi sono altamente condensati e facilmente osservabili. Nell'interfase la cromatina è invece in genere meno condensata."
+    },
+    {
+     "d": "Perché l'eucromatina favorisce la trascrizione genica?",
+     "o": [
+      "Perché è accessibile ai fattori di trascrizione e all'RNA polimerasi",
+      "Perché è priva di proteine e contiene soltanto geni per RNA funzionali",
+      "Perché è formata da sequenze ripetute che non codificano proteine",
+      "Perché è condensata in modo stabile nelle regioni centromeriche"
+     ],
+     "c": 0,
+     "s": "La minore condensazione lascia il DNA raggiungibile da fattori di trascrizione e RNA polimerasi, come avviene per il gene dell'insulina quando deve essere attivato."
+    },
+    {
+     "d": "Che cosa caratterizza l'eterocromatina costitutiva?",
+     "o": [
+      "Una condensazione variabile, secondo il tipo o lo stato cellulare",
+      "Una condensazione minima, in regioni con geni molto trascritti",
+      "Una condensazione stabile, in regioni poco o per nulla trascritte",
+      "Una condensazione assente, in regioni prive di proteine istoniche"
+     ],
+     "c": 2,
+     "s": "È costitutiva perché resta stabilmente condensata, come in alcune regioni centromeriche. Quella che può cambiare stato è l'eterocromatina facoltativa."
+    },
+    {
+     "d": "Che cosa caratterizza l'eterocromatina facoltativa?",
+     "o": [
+      "Rimane condensata in modo stabile in ogni tipo di cellula",
+      "Può passare da uno stato inattivo a uno più accessibile",
+      "Si trova soltanto nei telomeri, dove protegge le estremità",
+      "Coincide con il DNA linker posto tra nucleosomi adiacenti"
+     ],
+     "c": 1,
+     "s": "Il suo stato dipende dal tipo cellulare o dalle condizioni biologiche. Quella stabilmente condensata è l'eterocromatina costitutiva."
+    },
+    {
+     "d": "Che cos'è il corpo di Barr?",
+     "o": [
+      "Un aggregato di proteine misfolded nei neuroni",
+      "Un cromosoma Y attivo e scarsamente condensato",
+      "Un cromosoma X inattivato e fortemente condensato",
+      "Un complesso proteico che regola i pori nucleari"
+     ],
+     "c": 2,
+     "s": "È uno dei due X delle cellule somatiche femminili, inattivato e condensato: un esempio classico di eterocromatina facoltativa."
+    },
+    {
+     "d": "Che cosa sono i cromatidi fratelli?",
+     "o": [
+      "Le due copie derivate dalla duplicazione dello stesso cromosoma",
+      "I due filamenti complementari di una stessa doppia elica",
+      "Le due braccia di un cromosoma, separate dal centromero",
+      "I due cromosomi di una coppia, uno materno e uno paterno"
+     ],
+     "c": 0,
+     "s": "I cromatidi fratelli sono copie praticamente identiche dello stesso cromosoma. La coppia materno-paterna è formata invece da cromosomi omologhi."
+    },
+    {
+     "d": "Che cosa hanno in comune due cromosomi omologhi?",
+     "o": [
+      "Le stesse coesine, che li tengono uniti fino alla mitosi",
+      "Gli stessi geni, di cui possono avere varianti diverse",
+      "La stessa identica sequenza, prodotta per duplicazione",
+      "La stessa origine, perché ereditati entrambi dalla madre"
+     ],
+     "c": 1,
+     "s": "Gli omologhi, uno materno e uno paterno, contengono gli stessi geni nelle regioni corrispondenti, ma con possibili varianti. L'identità di sequenza riguarda i cromatidi fratelli."
+    },
+    {
+     "d": "Con quali lettere si indicano le braccia di un cromosoma?",
+     "o": [
+      "p per il braccio materno, q per il braccio paterno",
+      "q per il braccio corto, p per il braccio lungo",
+      "p per il braccio corto, q per il braccio lungo",
+      "q per il braccio materno, p per il braccio paterno"
+     ],
+     "c": 2,
+     "s": "La lettera p indica il braccio corto, la q il lungo. La loro lunghezza relativa dipende dalla posizione del centromero."
+    },
+    {
+     "d": "Quale funzione svolge il centromero durante la divisione cellulare?",
+     "o": [
+      "Protegge le estremità del cromosoma dall'accorciamento",
+      "Costituisce il punto da cui inizia la sintesi dei primer",
+      "Permette l'aggancio al fuso mitotico tramite il cinetocore",
+      "Contiene i geni che avviano la separazione dei cromatidi"
+     ],
+     "c": 2,
+     "s": "Al centromero si aggancia il cinetocore, al quale si collegano le fibre del fuso: così i cromosomi vengono distribuiti correttamente. In genere non contiene informazioni codificanti per proteine."
+    },
+    {
+     "d": "Quale ruolo hanno le coesine nella mitosi?",
+     "o": [
+      "Mantengono uniti i cromatidi fratelli fino alla separazione",
+      "Avvolgono il DNA in nucleosomi prima della condensazione",
+      "Collegano le fibre del fuso alla regione del centromero",
+      "Mantengono separati i filamenti di DNA fino alla copiatura"
+     ],
+     "c": 0,
+     "s": "Quando le coesine vengono rimosse o degradate, i cromatidi si separano e migrano ai poli opposti. A tenere separati i filamenti sono invece le proteine SSB."
+    },
+    {
+     "d": "Dove si trova il centromero nei cromosomi acrocentrici, come il 21 e il 22?",
+     "o": [
+      "Vicino a un'estremità del cromosoma",
+      "Su entrambe le estremità del cromosoma",
+      "Poco spostato rispetto al centro",
+      "Al centro esatto del cromosoma"
+     ],
+     "c": 0,
+     "s": "Negli acrocentrici il centromero è vicino alla regione telomerica. Nei metacentrici è centrale, nei submetacentrici è spostato rispetto al centro."
+    },
+    {
+     "d": "Come sono le braccia nei cromosomi metacentrici?",
+     "o": [
+      "Di lunghezza molto diversa, perché il centromero è terminale",
+      "Assenti, perché il centromero coincide con uno dei telomeri",
+      "Ben distinguibili in corto e lungo, perché il centromero è spostato",
+      "Di lunghezza simile, perché il centromero è centrale"
+     ],
+     "c": 3,
+     "s": "Nei metacentrici il centromero in posizione centrale divide il cromosoma in due braccia quasi uguali."
+    },
+    {
+     "d": "Che cosa sono i telomeri?",
+     "o": [
+      "Regioni ristrette in cui si agganciano le fibre del fuso",
+      "Regioni codificanti che dirigono la sintesi degli istoni",
+      "Sequenze spaziatrici che separano i geni di un cromosoma",
+      "Sequenze ripetute che proteggono le estremità dei cromosomi"
+     ],
+     "c": 3,
+     "s": "I telomeri formano una sorta di cappuccio protettivo alle estremità. In generale non codificano per proteine."
+    },
+    {
+     "d": "Che cosa accade ai telomeri nel corso delle divisioni cellulari?",
+     "o": [
+      "Si accorciano, finché la cellula smette di dividersi",
+      "Si trasformano in eucromatina, attivando nuovi geni",
+      "Si spostano verso il centro, formando il centromero",
+      "Si allungano, finché la cellula entra in metafase"
+     ],
+     "c": 0,
+     "s": "L'accorciamento progressivo dei telomeri è collegato all'invecchiamento. A contrastarlo è la telomerasi, attiva solo in alcune cellule."
+    },
+    {
+     "d": "In quali cellule dei mammiferi è attiva la telomerasi?",
+     "o": [
+      "Nervose, muscolari, pancreatiche e linfociti",
+      "Staminali, muscolari, cancerose e nervose",
+      "Embrionali, staminali, cancerose e linfociti",
+      "Embrionali, nervose, epiteliali e pancreatiche"
+     ],
+     "c": 2,
+     "s": "La telomerasi allunga i telomeri, ma nei mammiferi agisce solo in cellule embrionali, staminali, cancerose e nei linfociti."
+    },
+    {
+     "d": "Come sono suddivisi i 46 cromosomi delle cellule somatiche umane?",
+     "o": [
+      "44 autosomi e 2 cromosomi sessuali",
+      "23 autosomi e 23 cromosomi sessuali",
+      "42 autosomi e 4 cromosomi sessuali",
+      "45 autosomi e 1 cromosoma sessuale"
+     ],
+     "c": 0,
+     "s": "I 44 autosomi formano 22 coppie, i 2 cromosomi sessuali la ventitreesima."
+    },
+    {
+     "d": "Che cos'è il cariotipo?",
+     "o": [
+      "L'elenco delle origini di replicazione di un cromosoma",
+      "L'insieme completo dei geni che codificano per proteine",
+      "La successione dei livelli di compattamento della cromatina",
+      "La rappresentazione ordinata dei cromosomi di una cellula"
+     ],
+     "c": 3,
+     "s": "Il cariotipo permette di analizzare numero e struttura dei cromosomi. L'immagine in cui sono ordinati è detta anche cariogramma."
+    },
+    {
+     "d": "Perché per analizzare il cariotipo si usano cellule arrestate in metafase?",
+     "o": [
+      "Perché i cromosomi sono abbastanza distesi da essere trascritti",
+      "Perché i cromosomi sono abbastanza condensati da essere distinti",
+      "Perché i cromatidi fratelli si sono già separati ai poli opposti",
+      "Perché il DNA non è stato ancora duplicato in due cromatidi"
+     ],
+     "c": 1,
+     "s": "In metafase i cromosomi sono molto condensati e formati da due cromatidi fratelli, poiché il DNA è già duplicato ma i cromatidi non sono ancora separati."
+    },
+    {
+     "d": "A che cosa serve il bandeggio cromosomico?",
+     "o": [
+      "A distinguere cromosomi simili per dimensioni e forma",
+      "A localizzare le origini di replicazione dei cromosomi",
+      "A misurare la lunghezza totale del DNA di una cellula",
+      "A separare i cromatidi fratelli prima della metafase"
+     ],
+     "c": 0,
+     "s": "La colorazione evidenzia bande caratteristiche, una sorta di impronta identificativa utile quando dimensioni e forma non bastano."
+    },
+    {
+     "d": "Da quante coppie di basi è costituito circa il genoma nucleare diploide umano?",
+     "o": [
+      "64 milioni",
+      "640 milioni",
+      "6,4 miliardi",
+      "6,4 milioni"
+     ],
+     "c": 2,
+     "s": "Considerando il patrimonio diploide, il DNA nucleare umano conta complessivamente circa 6,4 miliardi di coppie di basi."
+    },
+    {
+     "d": "Quale forma ha il DNA del genoma mitocondriale?",
+     "o": [
+      "Una lunga molecola lineare, simile ai cromosomi del nucleo",
+      "Una lunga molecola circolare, simile a un cromosoma metafasico",
+      "Una piccola molecola lineare, simile a un frammento di Okazaki",
+      "Una piccola molecola circolare, simile al cromosoma batterico"
+     ],
+     "c": 3,
+     "s": "Il DNA mitocondriale è circolare e di piccole dimensioni, per alcuni aspetti simile a quello batterico. I cromosomi nucleari sono invece lineari."
+    },
+    {
+     "d": "Perché una sequenza codificante non produce necessariamente una proteina?",
+     "o": [
+      "Perché alcune sequenze servono soltanto a separare geni adiacenti",
+      "Perché alcuni geni non vengono trascritti e restano sempre inattivi",
+      "Perché alcune sequenze si ripetono più volte nelle regioni centromeriche",
+      "Perché alcuni geni producono RNA che funzionano senza essere tradotti"
+     ],
+     "c": 3,
+     "s": "Codificante significa trascritto in RNA: i geni per rRNA, tRNA e altri RNA funzionali producono molecole che svolgono direttamente la propria funzione."
+    },
+    {
+     "d": "Quali tipi di sequenze compongono il DNA non codificante, circa il 75% del genoma?",
+     "o": [
+      "Sequenze spaziatrici (25%) e sequenze ripetute (50%)",
+      "Sequenze spaziatrici (50%) e geni per RNA funzionali (25%)",
+      "Sequenze ripetute (25%) e geni per polipeptidi (50%)",
+      "Geni per RNA funzionali (25%) e geni per polipeptidi (50%)"
+     ],
+     "c": 0,
+     "s": "Le sequenze spaziatrici separano i geni, quelle ripetute si trovano ad esempio nei centromeri. I geni appartengono invece alla parte codificante."
+    },
+    {
+     "d": "Perché la definizione di «DNA spazzatura» è oggi considerata inappropriata?",
+     "o": [
+      "Perché parte di quel DNA ha funzioni strutturali e regolatorie",
+      "Perché quel DNA rappresenta una frazione minima del genoma",
+      "Perché tutto quel DNA viene trascritto e tradotto in proteine",
+      "Perché quel DNA si trova nei mitocondri e non nel nucleo"
+     ],
+     "c": 0,
+     "s": "Si pensava che il DNA non codificante fosse inutile, ma alcune sue regioni svolgono funzioni importanti per la struttura e la regolazione del genoma."
+    },
+    {
+     "d": "Qual è il flusso principale dell'informazione genetica secondo il dogma centrale?",
+     "o": [
+      "DNA → RNA → proteine",
+      "DNA → proteine → RNA",
+      "RNA → DNA → proteine",
+      "Proteine → RNA → DNA"
+     ],
+     "c": 0,
+     "s": "Il DNA è trascritto in RNA e l'mRNA è tradotto in proteine. La replicazione è un processo distinto, con cui il DNA copia sé stesso."
+    },
+    {
+     "d": "Quale processo consente il passaggio dal linguaggio dei nucleotidi a quello degli amminoacidi?",
+     "o": [
+      "La trascrizione",
+      "La replicazione",
+      "La rinaturazione",
+      "La traduzione"
+     ],
+     "c": 3,
+     "s": "Nella traduzione la sequenza dell'mRNA diventa una sequenza di amminoacidi. Nella trascrizione si passa invece da DNA a RNA, entrambi formati da nucleotidi."
+    },
+    {
+     "d": "Perché la replicazione del DNA è definita semiconservativa?",
+     "o": [
+      "Perché ogni filamento alterna segmenti vecchi e segmenti nuovi",
+      "Perché un filamento si forma in modo continuo e l'altro a tratti",
+      "Perché ogni nuova molecola ha un filamento parentale e uno nuovo",
+      "Perché una molecola resta intatta e l'altra è interamente nuova"
+     ],
+     "c": 2,
+     "s": "Ogni filamento originario fa da stampo e resta nella nuova molecola: metà del DNA è conservata, metà è sintetizzata ex novo. La sintesi continua e a tratti riguarda invece la semidiscontinuità."
+    },
+    {
+     "d": "Che cosa dimostrarono gli esperimenti di Meselson e Stahl?",
+     "o": [
+      "Che la struttura del DNA è una doppia elica",
+      "Che la cromatina è formata da DNA e proteine",
+      "Che la replicazione del DNA è semiconservativa",
+      "Che il filamento lento è formato da frammenti"
+     ],
+     "c": 2,
+     "s": "I loro esperimenti confermarono il modello ipotizzato da Watson e Crick ed esclusero quello conservativo e quello a segmenti mescolati."
+    },
+    {
+     "d": "Che cosa significa che la replicazione del DNA è bidirezionale?",
+     "o": [
+      "Che la DNA polimerasi può sintetizzare in entrambe le direzioni",
+      "Che da ogni origine partono due forcelle in direzioni opposte",
+      "Che i due filamenti stampo hanno orientamenti opposti tra loro",
+      "Che un filamento viene copiato prima e l'altro in un secondo tempo"
+     ],
+     "c": 1,
+     "s": "Le due forcelle avanzano in versi opposti a partire dalla stessa origine. La DNA polimerasi, invece, sintetizza solo in direzione 5' → 3'."
+    },
+    {
+     "d": "Perché negli eucarioti sono presenti numerose origini di replicazione?",
+     "o": [
+      "Perché il DNA è molto lungo e da un solo punto servirebbe troppo tempo",
+      "Perché ogni origine produce uno soltanto dei due filamenti complementari",
+      "Perché ogni DNA polimerasi può leggere un solo gene prima di staccarsi",
+      "Perché il DNA è circolare e deve essere aperto in più punti simmetrici"
+     ],
+     "c": 0,
+     "s": "Con molte origini più regioni vengono duplicate contemporaneamente. I batteri, con un cromosoma circolare, hanno invece in genere un'unica origine."
+    },
+    {
+     "d": "In quali regioni la replicazione tende a iniziare prima negli eucarioti?",
+     "o": [
+      "Nell'eterocromatina, che è più condensata",
+      "Nel corpo di Barr, che è un X inattivo",
+      "Nell'eucromatina, che è meno condensata",
+      "Nei telomeri, che sono alle estremità"
+     ],
+     "c": 2,
+     "s": "Il DNA meno condensato è più accessibile e viene replicato per primo; le regioni di eterocromatina seguono."
+    },
+    {
+     "d": "Quale funzione svolge l'elicasi nella replicazione del DNA?",
+     "o": [
+      "Separa i due filamenti rompendo i legami a idrogeno",
+      "Unisce i frammenti formando legami fosfodiesterici",
+      "Riduce la tensione torsionale tagliando i filamenti",
+      "Stabilizza i filamenti singoli evitandone la riassociazione"
+     ],
+     "c": 0,
+     "s": "L'elicasi apre la doppia elica e permette la formazione della bolla. Le altre funzioni spettano rispettivamente a SSB, topoisomerasi e DNA ligasi."
+    },
+    {
+     "d": "Quale problema risolvono le proteine SSB durante la replicazione?",
+     "o": [
+      "Impediscono che i filamenti separati si riassocino",
+      "Impediscono che vengano inseriti nucleotidi errati",
+      "Impediscono che si formino superavvolgimenti a valle",
+      "Impediscono che restino primer di RNA nel filamento"
+     ],
+     "c": 0,
+     "s": "Le SSB si legano al DNA a singolo filamento e lo mantengono disponibile come stampo. I superavvolgimenti sono invece controllati dalle topoisomerasi."
+    },
+    {
+     "d": "Con quale meccanismo le topoisomerasi riducono i superavvolgimenti davanti alla forcella?",
+     "o": [
+      "Tagliano temporaneamente uno o entrambi i filamenti e li ricongiungono",
+      "Si legano ai filamenti singoli e ne impediscono la nuova associazione",
+      "Sintetizzano brevi tratti di RNA e li sostituiscono poi con il DNA",
+      "Rompono i legami a idrogeno tra le basi e allontanano i due filamenti"
+     ],
+     "c": 0,
+     "s": "Il taglio temporaneo permette al DNA di rilassarsi, scaricando la tensione torsionale creata dall'elicasi. Nei batteri è importante la DNA girasi."
+    },
+    {
+     "d": "Quale limite della DNA polimerasi rende necessario il primer?",
+     "o": [
+      "Può aggiungere nucleotidi solo a un'estremità 3'-OH già disponibile",
+      "Può copiare soltanto regioni di DNA molto ricche di guanina e citosina",
+      "Può copiare soltanto filamenti che non siano legati alle proteine SSB",
+      "Può aggiungere nucleotidi solo a un'estremità 5' fosfato già libera"
+     ],
+     "c": 0,
+     "s": "La DNA polimerasi non può iniziare da zero: il primer le fornisce il gruppo 3'-OH da cui partire."
+    },
+    {
+     "d": "Che cos'è il primer e quale enzima lo sintetizza?",
+     "o": [
+      "Un breve tratto di RNA, sintetizzato dall'elicasi",
+      "Un breve tratto di RNA, sintetizzato dalla primasi",
+      "Un breve tratto di DNA, sintetizzato dalla ligasi",
+      "Un breve tratto di DNA, sintetizzato dalla primasi"
+     ],
+     "c": 1,
+     "s": "La primasi produce un innesco di RNA complementare allo stampo. Essendo di RNA, alla fine deve essere rimosso e sostituito con DNA."
+    },
+    {
+     "d": "In quale direzione la DNA polimerasi sintetizza il nuovo filamento?",
+     "o": [
+      "5' → 3' sul guida, 3' → 5' sul lento",
+      "3' → 5' sul guida, 5' → 3' sul lento",
+      "Sempre in direzione 3' → 5'",
+      "Sempre in direzione 5' → 3'"
+     ],
+     "c": 3,
+     "s": "La DNA polimerasi aggiunge nucleotidi solo al 3'-OH, quindi la direzione è 5' → 3' su entrambi i nuovi filamenti. Il lento, per questo, si forma a frammenti."
+    },
+    {
+     "d": "A che cosa serve l'attività di correzione delle bozze della DNA polimerasi?",
+     "o": [
+      "A rimuovere le coesine che uniscono i cromatidi fratelli",
+      "A rimuovere i superavvolgimenti davanti alla forcella",
+      "A rimuovere alcuni nucleotidi inseriti in modo errato",
+      "A rimuovere i primer di RNA dai frammenti di Okazaki"
+     ],
+     "c": 2,
+     "s": "Riconoscendo ed eliminando nucleotidi sbagliati, la DNA polimerasi aumenta la precisione della replicazione."
+    },
+    {
+     "d": "Perché il filamento guida (leading) può essere sintetizzato in modo continuo?",
+     "o": [
+      "Perché la sua sintesi non richiede alcun primer per essere avviata",
+      "Perché la sua sintesi procede in direzione opposta alla forcella",
+      "Perché la sua sintesi procede nella stessa direzione della forcella",
+      "Perché la sua sintesi avviene in direzione 3' → 5' senza interruzioni"
+     ],
+     "c": 2,
+     "s": "La DNA polimerasi segue l'apertura della doppia elica e trova sempre un 3'-OH libero. Un primer è comunque necessario all'inizio."
+    },
+    {
+     "d": "Perché il filamento lento (lagging) è sintetizzato in modo discontinuo?",
+     "o": [
+      "Perché lo stampo di questo filamento contiene meno basi complementari",
+      "Perché la direzione di sintesi è opposta all'avanzamento della forcella",
+      "Perché la DNA polimerasi impiega più tempo ad aggiungere ogni nucleotide",
+      "Perché le proteine SSB impediscono l'accesso a gran parte dello stampo"
+     ],
+     "c": 1,
+     "s": "La polimerasi lavora solo in direzione 5' → 3': su questo stampo si allontana dalla forcella e deve ripartire più volte da nuovi primer."
+    },
+    {
+     "d": "Che cosa sono i frammenti di Okazaki?",
+     "o": [
+      "I segmenti di DNA sintetizzati sul filamento lento",
+      "I segmenti di DNA che separano geni adiacenti",
+      "I segmenti di RNA che avviano il filamento guida",
+      "I segmenti di DNA avvolti attorno agli istoni"
+     ],
+     "c": 0,
+     "s": "Ogni frammento parte da un proprio primer di RNA e si allunga fino a raggiungere quello sintetizzato in precedenza."
+    },
+    {
+     "d": "Perché i primer devono essere rimossi al termine della sintesi?",
+     "o": [
+      "Perché bloccano l'elicasi e impediscono l'apertura della forcella",
+      "Perché sono di DNA, mentre lo stampo originario è fatto di RNA",
+      "Perché sono di RNA, mentre il prodotto finale deve essere DNA",
+      "Perché contengono errori che la DNA polimerasi non può correggere"
+     ],
+     "c": 2,
+     "s": "Enzimi specifici rimuovono i primer e le DNA polimerasi riempiono gli spazi con nucleotidi di DNA."
+    },
+    {
+     "d": "Quale funzione svolge la DNA ligasi nella replicazione?",
+     "o": [
+      "Unisce i due filamenti nuovi in una sola doppia elica",
+      "Unisce le basi complementari con legami a idrogeno",
+      "Unisce i frammenti di Okazaki con legami fosfodiesterici",
+      "Unisce i nucleotidi al primer in direzione 5' → 3'"
+     ],
+     "c": 2,
+     "s": "La ligasi salda le interruzioni rimaste nello scheletro zucchero-fosfato, trasformando i frammenti in un filamento continuo. L'allungamento dal primer spetta alla DNA polimerasi."
+    },
+    {
+     "d": "Nella maturazione del filamento lento, quali ruoli hanno la DNA polimerasi III e la DNA polimerasi I?",
+     "o": [
+      "La III sintetizza il primer, la I unisce i frammenti adiacenti",
+      "La III separa i filamenti, la I stabilizza quelli già separati",
+      "La III allunga il frammento, la I sostituisce il primer con DNA",
+      "La III sostituisce il primer con DNA, la I allunga il frammento"
+     ],
+     "c": 2,
+     "s": "La DNA polimerasi III allunga il frammento di Okazaki fino al primer precedente; la DNA polimerasi I rimuove il primer e lo sostituisce con DNA. La ligasi unisce infine i frammenti."
+    },
+    {
+     "d": "Da quali due fattori dipende il carattere semidiscontinuo della replicazione?",
+     "o": [
+      "Dalle numerose origini e dalla lunghezza dei cromosomi",
+      "Dai filamenti antiparalleli e dall'unica direzione di sintesi",
+      "Dai legami a idrogeno e dalla presenza delle proteine SSB",
+      "Dai primer di RNA e dal grado di condensazione del DNA"
+     ],
+     "c": 1,
+     "s": "Gli stampi hanno orientamenti opposti, ma la DNA polimerasi lavora solo in direzione 5' → 3': un filamento può quindi essere continuo, l'altro no."
+    },
+    {
+     "d": "In una stessa bolla di replicazione, che rapporto c'è tra i filamenti sintetizzati dalle due forcelle lungo lo stesso stampo?",
+     "o": [
+      "I filamenti guida si trovano in una sola delle forcelle",
+      "Il guida di una forcella corrisponde al guida dell'altra",
+      "Il lento di una forcella corrisponde al lento dell'altra",
+      "Il guida di una forcella corrisponde al lento dell'altra"
+     ],
+     "c": 3,
+     "s": "Le forcelle avanzano in direzioni opposte: rispetto allo stesso stampo, la sintesi che per una è continua per l'altra è discontinua."
+    }
+   ]
   }
  ]
 }
