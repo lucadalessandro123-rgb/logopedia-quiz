@@ -2609,6 +2609,1332 @@
      "s": "Il genoma comprende tutto il materiale genetico: quello nucleare, codificante e non codificante, e quello mitocondriale."
     }
    ]
+  },
+  {
+   "n": 3,
+   "titolo": "Dal DNA alla proteina: replicazione, trascrizione e traduzione",
+   "domande": [
+    {
+     "d": "In quale momento del ciclo cellulare avviene la replicazione del DNA?",
+     "o": [
+      "Al termine della mitosi, dopo la separazione dei cromatidi",
+      "Nella fase S dell'interfase, mentre la cellula cresce",
+      "Nella metafase, quando i cromosomi sono ben distinguibili",
+      "All'inizio della mitosi, mentre si duplicano gli organelli"
+     ],
+     "c": 1,
+     "s": "La replicazione appartiene all'interfase, e precisamente alla fase S, in cui la cellula cresce e duplica anche gli organelli. In metafase il DNA è già raddoppiato."
+    },
+    {
+     "d": "Perché in metafase i cromosomi hanno una struttura bicromatidica?",
+     "o": [
+      "Perché i due filamenti della doppia elica si sono separati",
+      "Perché i cromosomi omologhi si sono appaiati tra loro",
+      "Perché il DNA è già stato replicato in due copie identiche",
+      "Perché il centromero ha diviso ogni cromosoma in due braccia"
+     ],
+     "c": 2,
+     "s": "Dopo la fase S ogni cromosoma è formato da due cromatidi fratelli, l'uno copia esatta dell'altro. È proprio questo raddoppio a rendere possibile la mitosi."
+    },
+    {
+     "d": "Quale caratteristica delle origini di replicazione facilita il lavoro dell'elicasi?",
+     "o": [
+      "La ricchezza in guanina e citosina, tipica delle sequenze ripetute",
+      "La presenza di proteine SSB già legate alla doppia elica chiusa",
+      "La presenza di primer di RNA già appaiati al filamento stampo",
+      "La ricchezza in adenina e timina, unite da due legami idrogeno"
+     ],
+     "c": 3,
+     "s": "Le coppie A-T hanno due soli legami idrogeno, quindi in quei punti la doppia elica si apre più facilmente. Le proteine SSB si legano solo dopo, al DNA già aperto."
+    },
+    {
+     "d": "Come si dividono il lavoro le DNA polimerasi delta e alfa negli eucarioti?",
+     "o": [
+      "Una opera sul filamento guida, l'altra sul filamento lento",
+      "Una opera nel nucleo, l'altra opera nel citoplasma",
+      "Una sintetizza il nuovo DNA, l'altra allunga i telomeri",
+      "Una apre la doppia elica, l'altra la ricompone dopo il taglio"
+     ],
+     "c": 0,
+     "s": "Le due polimerasi lavorano su filamenti diversi della stessa forcella. L'allungamento dei telomeri spetta alla telomerasi, l'apertura dell'elica all'elicasi."
+    },
+    {
+     "d": "In quale direzione la DNA polimerasi percorre il filamento stampo mentre sintetizza quello nuovo?",
+     "o": [
+      "Dall'estremità 5' verso la 3' dello stampo",
+      "Dall'estremità 3' verso la 5' dello stampo",
+      "Dal centro dello stampo verso le due estremità",
+      "Dall'estremità amminica verso la carbossilica"
+     ],
+     "c": 1,
+     "s": "I due filamenti sono antiparalleli: se quello nuovo cresce in direzione 5'→3', lo stampo viene percorso in senso inverso. Le estremità amminica e carbossilica appartengono alle proteine."
+    },
+    {
+     "d": "Perché sul filamento ritardato un unico primer iniziale non sarebbe sufficiente?",
+     "o": [
+      "Perché il primer viene degradato appena la forcella comincia ad aprirsi",
+      "Perché la polimerasi alfa richiede due primer per ogni nucleotide inserito",
+      "Perché il DNA aperto in seguito resta alle spalle della polimerasi",
+      "Perché le proteine SSB impediscono al primer di restare unito allo stampo"
+     ],
+     "c": 2,
+     "s": "La polimerasi si allontana dall'apice della forcella, quindi non può copiare il tratto che si apre dietro di sé. Serve un nuovo primer più avanti per ogni tratto."
+    },
+    {
+     "d": "Da che cosa deriva il nome di filamento «ritardato»?",
+     "o": [
+      "Dalla minore velocità con cui la polimerasi inserisce ogni nucleotide",
+      "Dal fatto che è copiato soltanto dopo la fine del filamento guida",
+      "Dal tempo richiesto per rimuovere i primer alla fine della sintesi",
+      "Dall'attesa che la forcella si apra quanto basta per il primo primer"
+     ],
+     "c": 3,
+     "s": "Non è un vero ritardo: occorre solo attendere che si liberi lo spazio per il primo primer. I due filamenti vengono comunque copiati mentre la forcella avanza."
+    },
+    {
+     "d": "Come viene colmato il vuoto lasciato da un primer rimosso all'interno del filamento ritardato?",
+     "o": [
+      "La polimerasi parte dal 3'-OH del frammento di Okazaki vicino",
+      "La topoisomerasi taglia l'elica e ne ricompone le due estremità",
+      "La trascrittasi inversa copia un frammento di RNA complementare",
+      "La telomerasi aggiunge sequenze ripetute ricche in guanina e citosina"
+     ],
+     "c": 0,
+     "s": "Ogni frammento vicino offre un 3'-OH libero da cui ripartire. Solo all'estremità del cromosoma questo punto di partenza manca, e lì interviene la telomerasi."
+    },
+    {
+     "d": "Da che cosa dipende il fatto che un filamento sia sintetizzato in modo continuo o ritardato?",
+     "o": [
+      "Dalla polarità del filamento, qualunque sia la forcella",
+      "Dalla polarità insieme al senso di apertura della forcella",
+      "Dal tipo di primer che si appaia al filamento stampo",
+      "Dalla ricchezza in adenina e timina del filamento stampo"
+     ],
+     "c": 1,
+     "s": "Lo stesso stampo è copiato in modo continuo in una forcella e a frammenti nell'altra, perché cambia il verso di apertura. La sola polarità quindi non basta."
+    },
+    {
+     "d": "Perché il vuoto lasciato dall'ultimo primer, alla fine del cromosoma, non può essere colmato dalla DNA polimerasi?",
+     "o": [
+      "Perché in quel punto lo stampo è formato da RNA e non da DNA",
+      "Perché in quel punto i due filamenti hanno la stessa polarità",
+      "Perché oltre quel punto manca un frammento che offra un 3'-OH",
+      "Perché le sequenze ripetute impediscono alla polimerasi di legarsi"
+     ],
+     "c": 2,
+     "s": "Lo stampo è finito, quindi non c'è un altro frammento da cui ripartire. Il gap resta e lo stampo rimane più lungo del filamento nuovo."
+    },
+    {
+     "d": "Quale composizione hanno le sequenze ripetute dei telomeri all'estremità 3'?",
+     "o": [
+      "Sono ricche in guanina e uracile e vengono trascritte",
+      "Sono ricche in adenina e uracile e vengono tradotte",
+      "Sono ricche in adenina e timina e regolano i geni",
+      "Sono ricche in guanina e citosina e non codificano"
+     ],
+     "c": 3,
+     "s": "I telomeri sono formati da centinaia di ripetizioni ricche in G e C e appartengono al DNA non codificante. La ricchezza in A e T è tipica delle origini di replicazione e della TATA box."
+    },
+    {
+     "d": "Quale attività svolge la trascrittasi inversa nel complesso della telomerasi?",
+     "o": [
+      "Sintetizza DNA usando l'RNA come stampo",
+      "Sintetizza RNA usando il DNA come stampo",
+      "Unisce i frammenti di DNA tra loro contigui",
+      "Rimuove l'RNA del primer dal DNA nuovo"
+     ],
+     "c": 0,
+     "s": "È «inversa» perché procede dall'RNA al DNA, al contrario della trascrizione, in cui è l'RNA polimerasi a copiare il DNA in RNA."
+    },
+    {
+     "d": "Che cosa permette all'RNA della telomerasi di fare da stampo per nuovo DNA?",
+     "o": [
+      "È ricco di adenina e si appaia alla coda finale del trascritto",
+      "È più lungo dell'estremità 3' e sporge oltre la fine del cromosoma",
+      "È identico al primer e resta inserito nel filamento nuovo",
+      "È legato alle proteine SSB, che lo mantengono a singolo filamento"
+     ],
+     "c": 1,
+     "s": "L'RNA si appaia in parte al telomero e la porzione sporgente viene copiata in DNA. L'RNA fa solo da stampo e non entra a far parte del cromosoma."
+    },
+    {
+     "d": "A che cosa serve il tratto di DNA aggiunto dalla telomerasi?",
+     "o": [
+      "A segnalare alla cellula che deve diventare senescente",
+      "A legare le proteine che bloccano la forcella di replicazione",
+      "A creare spazio per un altro primer, da cui riempire il gap",
+      "A codificare le proteine necessarie alla divisione cellulare"
+     ],
+     "c": 2,
+     "s": "Sul tratto aggiunto si appaia un nuovo primer, il cui 3'-OH permette alla polimerasi di riempire il gap. Il tratto in sé non contiene informazione utile."
+    },
+    {
+     "d": "Perché la rimozione dell'ultimo primer, dopo l'azione della telomerasi, non danneggia il telomero originario?",
+     "o": [
+      "Perché il vuoto viene subito riempito dall'RNA della telomerasi stessa",
+      "Perché la polimerasi riempie il vuoto partendo dal frammento successivo",
+      "Perché l'ultimo primer è fatto di DNA e viene conservato nel cromosoma",
+      "Perché il vuoto cade sul tratto aggiunto, estraneo al patrimonio genetico"
+     ],
+     "c": 3,
+     "s": "Anche il nuovo primer lascia un vuoto, ma soltanto sul tratto aggiunto. Il telomero originario è già stato copiato per intero."
+    },
+    {
+     "d": "Che cosa rappresenta, nella maggior parte delle cellule, l'accorciamento dei telomeri a ogni divisione?",
+     "o": [
+      "Il meccanismo fisiologico dell'invecchiamento cellulare",
+      "Una mutazione che rende la cellula capace di dividersi",
+      "Il segnale patologico che riattiva la telomerasi",
+      "Un danno accidentale che la cellula ripara di continuo"
+     ],
+     "c": 0,
+     "s": "Nella maggior parte delle cellule la telomerasi manca e i telomeri si accorciano: non è un danno, ma il normale invecchiamento, per cui le cellule vanno sostituite."
+    },
+    {
+     "d": "Che cosa accadrebbe se una cellula continuasse a dividersi oltre l'esaurimento delle sequenze telomeriche?",
+     "o": [
+      "Perderebbe gli introni e genererebbe proteine più corte",
+      "Perderebbe geni importanti e genererebbe cellule mutate",
+      "Produrrebbe telomeri più lunghi di quelli della cellula madre",
+      "Produrrebbe cromosomi privi di centromero e di cromatidi"
+     ],
+     "c": 1,
+     "s": "Finché si perdono sequenze ripetute non ci sono conseguenze, perché non contengono geni. Oltre quel limite andrebbe persa informazione genetica importante."
+    },
+    {
+     "d": "Che cos'è il limite di Hayflick?",
+     "o": [
+      "La distanza minima tra due origini di replicazione sullo stesso cromosoma",
+      "Il numero di primer necessari a completare la replicazione di un cromosoma",
+      "La soglia critica di lunghezza dei telomeri oltre cui la cellula non si divide",
+      "La lunghezza massima che la telomerasi può aggiungere a ogni telomero"
+     ],
+     "c": 2,
+     "s": "Il limite indica la lunghezza dei telomeri sotto la quale la divisione si blocca. Serve a evitare che vada persa informazione genetica."
+    },
+    {
+     "d": "A quante divisioni cellulari corrisponde, all'incirca, il limite di Hayflick?",
+     "o": [
+      "100-200",
+      "70-80",
+      "20-30",
+      "50-70"
+     ],
+     "c": 3,
+     "s": "Dopo circa 50-70 cicli replicativi i telomeri risultano eccessivamente accorciati. L'intervallo 70-80 è invece il numero di nucleotidi di un tRNA."
+    },
+    {
+     "d": "Quale sequenza di eventi segue il raggiungimento del limite di Hayflick?",
+     "o": [
+      "La cellula diventa senescente, poi va in apoptosi",
+      "La cellula diventa staminale, poi si differenzia",
+      "La cellula va in mitosi, poi diventa senescente",
+      "La cellula riattiva la telomerasi, poi si divide"
+     ],
+     "c": 0,
+     "s": "La cellula «anziana» smette di replicarsi e va incontro alla morte programmata, l'apoptosi. Sarà poi sostituita da una cellula nuova."
+    },
+    {
+     "d": "Quale differenza c'è tra la telomerasi attiva nei linfociti e quella attiva nelle cellule tumorali?",
+     "o": [
+      "Nei linfociti accorcia i telomeri, nei tumori li mantiene invece costanti",
+      "Nei linfociti è fisiologica, nei tumori deriva da mutazioni o alterazioni",
+      "Nei linfociti provoca l'apoptosi, nei tumori provoca la senescenza cellulare",
+      "Nei linfociti usa uno stampo di DNA, nei tumori usa uno stampo di RNA"
+     ],
+     "c": 1,
+     "s": "I linfociti devono replicarsi di continuo, quindi l'attività è normale. Le cellule tumorali dovrebbero invece morire, ma l'attivazione patologica del complesso toglie il segnale di arresto."
+    },
+    {
+     "d": "Quale differenza di scopo distingue la replicazione dalla trascrizione?",
+     "o": [
+      "La replicazione serve alla sintesi proteica, la trascrizione alla divisione",
+      "La replicazione copia i geni attivi, la trascrizione copia l'intero genoma",
+      "La replicazione serve alla divisione, la trascrizione all'espressione genica",
+      "La replicazione produce ribonucleotidi, la trascrizione desossiribonucleotidi"
+     ],
+     "c": 2,
+     "s": "La replicazione copia l'intero genoma prima della divisione. La trascrizione riguarda solo i geni da esprimere in quel momento."
+    },
+    {
+     "d": "Perché il gene dell'insulina, presente anche nelle cellule della pelle, si esprime soltanto nel pancreas?",
+     "o": [
+      "Perché le cellule della pelle sono prive di RNA polimerasi II",
+      "Perché le cellule della pelle ne possiedono una versione mutata",
+      "Perché nella pelle il gene si trova su un cromosoma diverso",
+      "Perché ogni tipo di cellula attiva solo una parte dello stesso DNA"
+     ],
+     "c": 3,
+     "s": "Il DNA è identico in tutte le cellule, ma ciascuna ne usa parti diverse. L'espressione dipende dal tipo di cellula e dagli stimoli ricevuti."
+    },
+    {
+     "d": "Che cosa determina quali geni vengono trascritti in un certo momento?",
+     "o": [
+      "Gli stimoli che raggiungono la cellula, come il livello di glucosio",
+      "Il numero di ribosomi liberi presenti in quel momento nel citoplasma",
+      "La lunghezza dei telomeri, che si riduce a ogni ciclo cellulare",
+      "La posizione del centromero sul cromosoma che contiene il gene"
+     ],
+     "c": 0,
+     "s": "Gli stimoli inducono il genoma ad attivare un determinato segmento genico. Per l'insulina il segnale è il glucosio nel sangue, per altre proteine sono segnali diversi."
+    },
+    {
+     "d": "Perché alcuni geni sono trascritti ma non tradotti?",
+     "o": [
+      "Perché il loro trascritto è letto soltanto da ribosomi liberi",
+      "Perché il loro prodotto finale è un RNA, come tRNA e rRNA",
+      "Perché il loro promotore non viene riconosciuto dai fattori",
+      "Perché il loro trascritto è privo di introni da rimuovere"
+     ],
+     "c": 1,
+     "s": "Per tRNA, rRNA, RNA regolatori e piccoli RNA il processo si ferma all'RNA, che è già la molecola funzionale."
+    },
+    {
+     "d": "Che cosa si intende per corrispondenza lineare tra gene, mRNA e proteina?",
+     "o": [
+      "Ogni base del DNA corrisponde a un solo amminoacido della catena",
+      "La lunghezza del gene è uguale alla lunghezza della proteina",
+      "L'ordine delle basi del DNA determina l'ordine degli amminoacidi",
+      "La forma della doppia elica determina la forma della proteina"
+     ],
+     "c": 2,
+     "s": "L'ordine delle basi del DNA determina quello delle basi dell'mRNA, e questo l'ordine degli amminoacidi. La lettura avviene però a triplette, non base per base."
+    },
+    {
+     "d": "Uno stampo di DNA ha sequenza 3'-ACC-5'. Quale tripletta di mRNA ne deriva?",
+     "o": [
+      "5'-ACC-3'",
+      "5'-UCC-3'",
+      "5'-TGG-3'",
+      "5'-UGG-3'"
+     ],
+     "c": 3,
+     "s": "Ad A si appaia U e a C si appaia G. La sequenza 5'-TGG-3' è invece quella del filamento codificante del DNA, che contiene la timina."
+    },
+    {
+     "d": "Quali differenze chimiche distinguono i nucleotidi inseriti nella trascrizione da quelli inseriti nella replicazione?",
+     "o": [
+      "Sono ribonucleotidi, con l'uracile al posto della timina",
+      "Sono desossiribonucleotidi, con l'uracile al posto dell'adenina",
+      "Sono desossiribonucleotidi, con la timina al posto della citosina",
+      "Sono ribonucleotidi, con la timina al posto dell'uracile"
+     ],
+     "c": 0,
+     "s": "Nell'RNA lo zucchero è il ribosio e di fronte all'adenina del DNA si trova l'uracile. Il legame tra i nucleotidi resta invece fosfodiesterico in entrambi i casi."
+    },
+    {
+     "d": "Perché nei procarioti la trascrizione e la traduzione possono avvenire contemporaneamente?",
+     "o": [
+      "Perché l'mRNA riceve il cappuccio prima della sintesi",
+      "Perché DNA e ribosomi si trovano nello stesso ambiente",
+      "Perché i ribosomi sono attaccati al reticolo rugoso",
+      "Perché il trascritto primario perde subito gli introni"
+     ],
+     "c": 1,
+     "s": "Senza compartimenti interni l'RNA può essere tradotto mentre viene ancora sintetizzato. Per questo la produzione di proteine è più veloce che negli eucarioti."
+    },
+    {
+     "d": "Per quali due ragioni negli eucarioti la traduzione non può iniziare durante la trascrizione?",
+     "o": [
+      "RNA polimerasi lenta e mancanza del primer iniziale",
+      "Ribosomi troppo grandi e assenza di codoni di inizio",
+      "Compartimenti separati e trascritto primario da maturare",
+      "DNA circolare e geni che contengono più proteine"
+     ],
+     "c": 2,
+     "s": "La trascrizione avviene nel nucleo e la sintesi proteica nel citoplasma; inoltre il gene contiene introni, quindi il trascritto primario non è subito utilizzabile."
+    },
+    {
+     "d": "Che cosa significa che i geni dei procarioti sono policistronici?",
+     "o": [
+      "Che un solo gene contiene numerosi esoni e introni",
+      "Che un solo mRNA è letto da numerosi ribosomi",
+      "Che più geni diversi producono la stessa proteina",
+      "Che un solo mRNA può dare origine a più proteine"
+     ],
+     "c": 3,
+     "s": "Nei procarioti un mRNA può portare l'informazione per più proteine. Negli eucarioti i geni sono monocistronici: un mRNA dà una sola catena polipeptidica."
+    },
+    {
+     "d": "Quale percorso compie l'informazione genetica di un gene eucariotico, dalla sintesi dell'RNA alla proteina?",
+     "o": [
+      "Trascritto primario, maturazione, esportazione, traduzione",
+      "Maturazione, trascritto primario, traduzione, esportazione",
+      "Esportazione, trascritto primario, traduzione, maturazione",
+      "Trascritto primario, esportazione, maturazione, traduzione"
+     ],
+     "c": 0,
+     "s": "L'RNA matura nel nucleo e solo dopo viene esportato nel citoplasma, dove è tradotto. L'ordine è obbligato perché i compartimenti sono separati."
+    },
+    {
+     "d": "Quale differenza rende la trascrizione più semplice della replicazione?",
+     "o": [
+      "L'RNA polimerasi può sintetizzare anche in direzione 3'→5'",
+      "L'RNA polimerasi posiziona da sola il primo nucleotide",
+      "L'RNA polimerasi legge le basi senza aprire la doppia elica",
+      "L'RNA polimerasi riconosce il promotore senza altre proteine"
+     ],
+     "c": 1,
+     "s": "L'RNA polimerasi non richiede un innesco. Lavora però anch'essa solo in direzione 5'→3', ha bisogno del DNA aperto e, per trovare il promotore, dei fattori di trascrizione."
+    },
+    {
+     "d": "Quali condizioni del DNA sono necessarie perché le sue basi possano essere trascritte?",
+     "o": [
+      "Stato di eterocromatina e doppia elica ben chiusa",
+      "Presenza della telomerasi e di sequenze ripetute",
+      "Stato di eucromatina e apertura della doppia elica",
+      "Presenza di un primer e di frammenti di Okazaki"
+     ],
+     "c": 2,
+     "s": "L'eterocromatina è troppo compatta per essere trascritta, e finché i filamenti sono appaiati le basi non si possono leggere."
+    },
+    {
+     "d": "Che cosa accade nel sito di riavvolgimento durante la trascrizione?",
+     "o": [
+      "I due filamenti di DNA si separano davanti all'enzima",
+      "L'RNA trascritto si riappaia al filamento codificante",
+      "L'RNA trascritto si ripiega formando un cappio chiuso",
+      "I due filamenti di DNA si riappaiano dietro all'enzima"
+     ],
+     "c": 3,
+     "s": "Il DNA si svolge davanti all'RNA polimerasi e si riavvolge dietro di essa. Il DNA rimane quindi intatto e a doppia elica."
+    },
+    {
+     "d": "Perché il filamento di DNA che non viene copiato è detto «codificante»?",
+     "o": [
+      "Perché l'RNA ha la sua stessa sequenza, con U al posto di T",
+      "Perché è quello letto dall'RNA polimerasi durante la trascrizione",
+      "Perché è complementare all'RNA e si appaia con esso nel nucleo",
+      "Perché contiene soltanto esoni, mentre lo stampo contiene introni"
+     ],
+     "c": 0,
+     "s": "Filamento codificante e RNA sono entrambi complementari allo stesso stampo, quindi hanno la stessa sequenza. A essere letto è invece il filamento stampo."
+    },
+    {
+     "d": "Quale percentuale del genoma è formata all'incirca da geni, cioè da sequenze trascritte in RNA?",
+     "o": [
+      "50%",
+      "25%",
+      "61%",
+      "75%"
+     ],
+     "c": 1,
+     "s": "I geni sono circa un quarto del genoma, mentre il restante 75% è formato da sequenze extrageniche."
+    },
+    {
+     "d": "Quali RNA sono prodotti dai geni di classe I?",
+     "o": [
+      "L'rRNA piccolo 5S e i tRNA",
+      "Gli snRNA e l'rRNA piccolo 5S",
+      "Gli rRNA grandi: 28S, 18S e 5,8S",
+      "Gli mRNA e molti snRNA"
+     ],
+     "c": 2,
+     "s": "I geni di classe I sono trascritti dalla RNA polimerasi I e danno gli rRNA di grandi dimensioni. Il 5S e i tRNA appartengono alla classe III."
+    },
+    {
+     "d": "Quale RNA polimerasi trascrive i geni per i tRNA e per l'rRNA 5S?",
+     "o": [
+      "La polimerasi II",
+      "La poli(A) polimerasi",
+      "La polimerasi I",
+      "La polimerasi III"
+     ],
+     "c": 3,
+     "s": "tRNA e rRNA 5S sono prodotti di geni di classe III, e classe e polimerasi hanno lo stesso numero. La poli(A) polimerasi aggiunge invece la coda all'mRNA."
+    },
+    {
+     "d": "[Da esame] Che cosa distingue i geni di classe II da quelli delle altre due classi?",
+     "o": [
+      "I loro mRNA vengono tradotti in proteine",
+      "I loro prodotti restano all'interno del nucleo",
+      "I loro trascritti sono privi di introni e di coda",
+      "I loro prodotti sono rRNA di grandi dimensioni"
+     ],
+     "c": 0,
+     "s": "La classe II è l'unica i cui trascritti sono tradotti in proteine; produce anche molti snRNA, che non lo sono."
+    },
+    {
+     "d": "[Da esame] Quale enzima trascrive i geni di classe II, che danno origine alle proteine?",
+     "o": [
+      "La DNA polimerasi alfa",
+      "L'RNA polimerasi II",
+      "L'RNA polimerasi I",
+      "L'RNA polimerasi III"
+     ],
+     "c": 1,
+     "s": "Ogni classe di geni è trascritta dalla polimerasi con lo stesso numero. Ai fini del corso interessa quindi soprattutto l'RNA polimerasi II."
+    },
+    {
+     "d": "Quali sono le due parti che compongono un gene di classe II?",
+     "o": [
+      "Il cappuccio e la coda di poli-A",
+      "Il codone di inizio e il centromero",
+      "Il promotore e l'unità trascrizionale",
+      "Lo spliceosoma e la regione codificante"
+     ],
+     "c": 2,
+     "s": "Il promotore regola la trascrizione, l'unità trascrizionale (o regione codificante) contiene esoni e introni. Cappuccio e coda si trovano sull'mRNA, non sul gene."
+    },
+    {
+     "d": "Quale ruolo svolge il promotore di un gene?",
+     "o": [
+      "Contiene l'informazione per i primi amminoacidi della proteina codificata",
+      "Fornisce il primo tratto dell'mRNA, dove si agganciano poi i ribosomi",
+      "Segnala alla polimerasi il punto in cui il trascritto deve staccarsi",
+      "Indica dove assemblarsi ai fattori e alla polimerasi, senza essere trascritto"
+     ],
+     "c": 3,
+     "s": "Il promotore è una regione esclusivamente regolatrice. Il tratto iniziale dell'mRNA a cui si agganciano i ribosomi è invece la 5'-UTR, che viene trascritta."
+    },
+    {
+     "d": "Che cosa sono la GC box e la CAAT box?",
+     "o": [
+      "Elementi di controllo prossimale del promotore",
+      "Segnali di poliadenilazione dell'ultimo esone",
+      "Codoni che non corrispondono ad amminoacidi",
+      "Sequenze conservate interne agli introni"
+     ],
+     "c": 0,
+     "s": "Sono sequenze del promotore che legano altri fattori regolatori, a circa −100 e −80. Il segnale di poliadenilazione è invece AAUAAA."
+    },
+    {
+     "d": "[Da esame] In quale posizione si trova la TATA box rispetto al sito di inizio della trascrizione?",
+     "o": [
+      "A −80, cioè 80 nucleotidi a monte",
+      "A −25, cioè 25 nucleotidi a monte",
+      "A +1, cioè sul primo nucleotide",
+      "A +25, cioè 25 nucleotidi a valle"
+     ],
+     "c": 1,
+     "s": "Il segno meno indica le posizioni a monte: la trascrizione comincia 25 nucleotidi dopo la TATA box. A −80 si trova la CAAT box."
+    },
+    {
+     "d": "[Da esame] Che cos'è la TATA box?",
+     "o": [
+      "La sequenza finale dei geni di classe III, ricca in G e C",
+      "Il primo esone dei geni di classe II, da cui parte la traduzione",
+      "Il cuore del promotore dei geni di classe II, ricco in A e T",
+      "La sequenza ripetuta dei telomeri, su cui si appaia l'RNA"
+     ],
+     "c": 2,
+     "s": "La TATA box, o core promoter, è una regione ricca in adenina e timina, caratteristica del promotore dei geni di classe II."
+    },
+    {
+     "d": "[Da esame] Da quali proteine è riconosciuta la TATA box?",
+     "o": [
+      "Dalle proteine Aly e dalle proteine TAP",
+      "Dalle ribonucleoproteine dello spliceosoma",
+      "Dai fattori di rilascio citoplasmatici",
+      "Dai fattori generali della trascrizione"
+     ],
+     "c": 3,
+     "s": "I fattori generali si legano alla TATA box e permettono alla polimerasi di posizionarsi. Aly e TAP intervengono invece nell'esportazione dell'mRNA."
+    },
+    {
+     "d": "Quale vantaggio deriva dalla ricchezza in adenina e timina della TATA box?",
+     "o": [
+      "La doppia elica si apre più facilmente in quel punto",
+      "La doppia elica resta più compatta in quel punto",
+      "La sequenza è trascritta in un tratto ricco di uracile",
+      "La polimerasi riconosce la sequenza senza altri fattori"
+     ],
+     "c": 0,
+     "s": "Le coppie A-T sono unite da due soli legami idrogeno, come nelle origini di replicazione. La TATA box, inoltre, non viene trascritta."
+    },
+    {
+     "d": "Che cosa indica la posizione +1 di un gene?",
+     "o": [
+      "Il codone di inizio della traduzione",
+      "Il sito di inizio della trascrizione",
+      "Il primo nucleotide della coda di poli-A",
+      "Il primo nucleotide della TATA box"
+     ],
+     "c": 1,
+     "s": "Il +1 è il primo nucleotide trascritto e cade nella sequenza Inr. La traduzione comincia più avanti, al codone AUG."
+    },
+    {
+     "d": "[Da esame] In quali fasi si divide la trascrizione?",
+     "o": [
+      "Attivazione, splicing ed esportazione",
+      "Capping, poliadenilazione e splicing",
+      "Inizio, allungamento e terminazione",
+      "Replicazione, maturazione e traduzione"
+     ],
+     "c": 2,
+     "s": "Le tre fasi vanno dall'assemblaggio del complesso di inizio al distacco del trascritto. Capping, poliadenilazione e splicing sono invece le tappe della maturazione."
+    },
+    {
+     "d": "Perché l'RNA polimerasi ha bisogno di altre proteine per iniziare, pur non richiedendo un primer?",
+     "o": [
+      "Perché non può lavorare in direzione 5'→3'",
+      "Perché non sa legare da sola i ribonucleotidi",
+      "Perché non dispone di un filamento da copiare",
+      "Perché non sa riconoscere da sola il promotore"
+     ],
+     "c": 3,
+     "s": "Servono proteine già legate alla TATA box che le indichino dove posizionarsi. L'indipendenza riguarda solo l'innesco."
+    },
+    {
+     "d": "Quale ruolo hanno i fattori specifici della trascrizione?",
+     "o": [
+      "Collegano lo stimolo ricevuto dalla cellula al gene da attivare",
+      "Si legano alla TATA box di tutti i geni in modo indistinto",
+      "Aggiungono il cappuccio quando l'RNA supera i 30 nucleotidi",
+      "Rimuovono gli introni riconoscendo le sequenze conservate"
+     ],
+     "c": 0,
+     "s": "Sono propri di ciascun gene: per esempio, quando il glucosio è alto viene prodotto il fattore dell'insulina. Alla TATA box si legano invece i fattori generali."
+    },
+    {
+     "d": "[Da esame] In che cosa consiste, in sostanza, la fase di inizio della trascrizione?",
+     "o": [
+      "Nel legame del ribosoma al codone AUG",
+      "Nell'assemblaggio dei fattori sul promotore",
+      "Nell'appaiamento di un primer allo stampo",
+      "Nella rimozione degli introni dal trascritto"
+     ],
+     "c": 1,
+     "s": "L'inizio è l'assemblaggio di fattori generali, specifici e polimerasi sul promotore, cioè la formazione del complesso di inizio."
+    },
+    {
+     "d": "[Da esame] Quale fattore generale della trascrizione si lega alla TATA box, avviando l'assemblaggio?",
+     "o": [
+      "TFIIH",
+      "TFIIF",
+      "TFIID",
+      "TFIIB"
+     ],
+     "c": 2,
+     "s": "TFIID è il primo a legarsi e crea il punto di aggancio per TFIIB. Gli altri fattori arrivano dopo."
+    },
+    {
+     "d": "Che cosa permette alla polimerasi II di staccarsi dai fattori e cominciare a trascrivere?",
+     "o": [
+      "L'idrolisi di GTP da parte di EF-Tu, nel sito A",
+      "Il legame di TFIIB alla subunità TBP, sulla TATA box",
+      "La rimozione di un fosfato da parte della fosfoidrolasi",
+      "La fosforilazione da parte di TFIIH, in presenza di ATP"
+     ],
+     "c": 3,
+     "s": "TFIIH è una proteina chinasi che fosforila la polimerasi. Questa si distacca dal complesso, scorre di 25 nucleotidi e inizia la sintesi."
+    },
+    {
+     "d": "A quale estremità dell'RNA in crescita vengono aggiunti i nucleotidi durante l'allungamento della trascrizione?",
+     "o": [
+      "All'estremità 3', leggendo lo stampo da 3' a 5'",
+      "All'estremità 5', leggendo lo stampo da 5' a 3'",
+      "All'estremità 3', leggendo lo stampo da 5' a 3'",
+      "All'estremità 5', leggendo lo stampo da 3' a 5'"
+     ],
+     "c": 0,
+     "s": "L'RNA cresce in direzione 5'→3', quindi al suo 3', mentre lo stampo antiparallelo è letto da 3' a 5'."
+    },
+    {
+     "d": "Che cos'è il trascritto primario?",
+     "o": [
+      "La copia in RNA del promotore, a cui si legano i fattori",
+      "La copia in RNA dell'intera unità trascrizionale, introni compresi",
+      "La copia in RNA dei soli esoni, pronta per essere tradotta",
+      "La copia in DNA di un RNA, ottenuta dalla trascrittasi inversa"
+     ],
+     "c": 1,
+     "s": "Va dal sito di inizio a quello di terminazione e riproduce tutta la sequenza del gene. Diventa utilizzabile solo dopo la maturazione."
+    },
+    {
+     "d": "In quale compartimento avviene la maturazione dell'mRNA?",
+     "o": [
+      "Nel citoplasma, subito prima della traduzione",
+      "Nel reticolo rugoso, durante la sintesi proteica",
+      "Nel nucleo, quasi insieme alla trascrizione",
+      "Nell'apparato di Golgi, prima dello smistamento"
+     ],
+     "c": 2,
+     "s": "La maturazione è interamente nucleare e quasi contemporanea alla trascrizione. Solo l'mRNA già maturo viene esportato."
+    },
+    {
+     "d": "Perché il trascritto primario non può essere tradotto così com'è?",
+     "o": [
+      "Ha una sequenza complementare a quella dei codoni",
+      "È privo del codone di inizio e dei codoni di stop",
+      "È a doppio filamento e deve prima essere aperto",
+      "Ha estremità fragili e contiene ancora gli introni"
+     ],
+     "c": 3,
+     "s": "Cappuccio, coda di poli-A e splicing risolvono questi problemi, proteggendo le estremità ed eliminando gli introni."
+    },
+    {
+     "d": "Quando viene aggiunto il cappuccio di 7-metilguanosina?",
+     "o": [
+      "Quando sono stati sintetizzati circa 30 nucleotidi di RNA",
+      "Quando la trascrizione è terminata e l'RNA si è staccato",
+      "Quando l'mRNA è uscito dal poro nucleare nel citoplasma",
+      "Quando tutti gli introni sono stati rimossi dal trascritto"
+     ],
+     "c": 0,
+     "s": "L'estremità 5' è la prima a essere sintetizzata, quindi è anche la prima a essere modificata. L'aggiunta è precoce perché l'RNA è fragile."
+    },
+    {
+     "d": "Quali sono le funzioni del cappuccio al 5' dell'mRNA?",
+     "o": [
+      "Unisce gli esoni e permette la rimozione degli introni",
+      "Protegge l'RNA e regola l'inizio della sintesi proteica",
+      "Protegge l'RNA e segnala il punto di arresto della traduzione",
+      "Lega le proteine Aly e segnala la presenza della coda"
+     ],
+     "c": 1,
+     "s": "Durante la sintesi difende l'RNA dalla degradazione, e nel citoplasma è il sito riconosciuto dai ribosomi. Le proteine Aly riconoscono invece la coda."
+    },
+    {
+     "d": "Da che cosa deriva l'urgenza di proteggere l'RNA nascente?",
+     "o": [
+      "Dalla sua doppia elica e dai suoi superavvolgimenti",
+      "Dalla sua lunghezza e dalla presenza degli introni",
+      "Dalla sua instabilità e dalla presenza delle RNasi",
+      "Dalla sua carica e dal contatto con gli istoni"
+     ],
+     "c": 2,
+     "s": "L'RNA è molto più instabile del DNA: risente della temperatura e può essere tagliato dalle RNasi, enzimi numerosissimi."
+    },
+    {
+     "d": "Quale tipo di legame unisce la 7-metilguanosina all'RNA?",
+     "o": [
+      "Un legame peptidico 5'-3'",
+      "Un legame estereo 3'-OH",
+      "Un legame fosfodiesterico 3'-5'",
+      "Un ponte trifosfato 5'-5'"
+     ],
+     "c": 3,
+     "s": "È un legame diverso da quello 3'-5' che unisce gli altri nucleotidi. Il legame estereo è quello tra tRNA e amminoacido."
+    },
+    {
+     "d": "Quale reazione prepara l'estremità 5' dell'RNA all'aggiunta del cappuccio?",
+     "o": [
+      "La rimozione di un fosfato da parte di una fosfoidrolasi",
+      "L'unione di due estremità da parte di una ligasi",
+      "Il taglio di 30 nucleotidi da parte di una nucleasi",
+      "L'aggiunta di un fosfato da parte di una proteina chinasi"
+     ],
+     "c": 0,
+     "s": "La fosfoidrolasi rimuove un gruppo fosfato dal terminale 5'. Vengono poi metilati anche i primi nucleotidi, sull'ossigeno in 2' del ribosio."
+    },
+    {
+     "d": "Da che cosa è formata la coda di poli-A?",
+     "o": [
+      "Da circa 250 nucleotidi di uracile al 3'",
+      "Da circa 200 nucleotidi di adenina al 3'",
+      "Da circa 30 nucleotidi di adenina al 5'",
+      "Da circa 1.000 nucleotidi di adenina al 5'"
+     ],
+     "c": 1,
+     "s": "La coda è aggiunta al 3' alla fine della trascrizione e rende l'RNA più stabile, anche nel citoplasma."
+    },
+    {
+     "d": "Perché la coda di poli-A è considerata un segno di riconoscimento dell'mRNA maturo?",
+     "o": [
+      "Perché soltanto grazie a essa il ribosoma trova il codone di inizio",
+      "Perché solo gli RNA che la possiedono contengono ancora gli introni",
+      "Perché solo gli RNA che la possiedono possono uscire dal nucleo",
+      "Perché soltanto grazie a essa la polimerasi si stacca dal promotore"
+     ],
+     "c": 2,
+     "s": "Non tutti gli RNA primari devono raggiungere il citoplasma: coda e cappuccio indicano quelli maturi. Senza coda nessun trascritto potrebbe uscire."
+    },
+    {
+     "d": "Che cosa accade al trascritto subito prima dell'aggiunta della coda di poli-A?",
+     "o": [
+      "Viene metilato sulla sequenza UAG",
+      "Viene allungato con la sequenza CCA",
+      "Viene reciso a monte della sequenza TATAAA",
+      "Viene reciso a valle della sequenza AAUAAA"
+     ],
+     "c": 3,
+     "s": "Un fattore di taglio lo recide 20-30 nucleotidi a valle del sito di poliadenilazione AAUAAA; poi la poli(A) polimerasi aggiunge la coda al nuovo 3'."
+    },
+    {
+     "d": "Perché i geni eucariotici sono detti «geni interrotti»?",
+     "o": [
+      "Perché gli esoni sono separati da introni molto più grandi",
+      "Perché il promotore è separato dal gene da circa 25 introni",
+      "Perché la loro trascrizione si arresta a ogni codone di stop",
+      "Perché gli esoni si trovano su cromosomi diversi tra loro"
+     ],
+     "c": 0,
+     "s": "I piccoli esoni sono distanziati da introni di circa 1.000 nucleotidi, da uno solo fino a 50 per gene."
+    },
+    {
+     "d": "Quale funzione è attribuita agli introni, pur essendo privi di informazione per la proteina?",
+     "o": [
+      "Fungono da sito di aggancio per i ribosomi",
+      "Regolano il processo di inizio della trascrizione",
+      "Trasportano gli amminoacidi verso il ribosoma",
+      "Proteggono le estremità del trascritto dalle RNasi"
+     ],
+     "c": 1,
+     "s": "Gli introni non sono quindi inutili, anche se vengono eliminati. La protezione delle estremità spetta al cappuccio e alla coda."
+    },
+    {
+     "d": "In che cosa consiste lo splicing?",
+     "o": [
+      "Nella rimozione degli esoni e nell'unione degli introni",
+      "Nell'aggiunta del cappuccio al 5' e della coda al 3'",
+      "Nella rimozione degli introni e nell'unione degli esoni",
+      "Nella separazione delle due subunità del ribosoma"
+     ],
+     "c": 2,
+     "s": "È l'ultima tappa della maturazione. L'mRNA maturo, privo di introni, è molto più corto del trascritto primario e del gene."
+    },
+    {
+     "d": "Da che cosa è costituito lo spliceosoma?",
+     "o": [
+      "Da rRNA e proteine L e S",
+      "Da un enzima e uno stampo di RNA",
+      "Da fattori generali e polimerasi II",
+      "Da snRNP e altre proteine nucleari"
+     ],
+     "c": 3,
+     "s": "È un complesso ribonucleoproteico: le snRNP sono formate da proteine e da un piccolo RNA di circa 250 nucleotidi. rRNA e proteine L e S formano il ribosoma."
+    },
+    {
+     "d": "A quali punti si legano U1 e U2 all'avvio dello splicing?",
+     "o": [
+      "U1 al sito di splicing 5', U2 all'interno dell'introne",
+      "U1 al cappuccio in 5', U2 alla coda di poli-A in 3'",
+      "U1 alla TATA box, U2 al sito di inizio della trascrizione",
+      "U1 al sito di splicing 3', U2 all'interno dell'esone"
+     ],
+     "c": 0,
+     "s": "Alle due snRNP si aggiungono poi U5 e U4/U6, completando lo spliceosoma."
+    },
+    {
+     "d": "Perché è essenziale che i due siti di splicing si avvicinino prima del taglio?",
+     "o": [
+      "Perché altrimenti il cappuccio si staccherebbe dall'estremità 5'",
+      "Perché altrimenti gli esoni resterebbero lontani e non si unirebbero",
+      "Perché altrimenti gli introni verrebbero tradotti insieme agli esoni",
+      "Perché altrimenti la ligasi degraderebbe le estremità del trascritto"
+     ],
+     "c": 1,
+     "s": "L'avvicinamento forma il cappio e accosta i due esoni. Così, dopo i tagli, la ligasi può ricongiungerne le estremità."
+    },
+    {
+     "d": "In quale ordine avvengono i tagli durante lo splicing?",
+     "o": [
+      "Contemporaneamente ai due siti, prima che si formi il cappio",
+      "Prima al centro dell'introne, poi alle due estremità degli esoni",
+      "Prima al sito 5', con formazione del cappio, poi al sito 3'",
+      "Prima al sito 3', con formazione del cappio, poi al sito 5'"
+     ],
+     "c": 2,
+     "s": "Il primo passaggio comprende il cappio e il taglio in 5', il secondo il taglio in 3' e la legatura degli esoni. L'introne sarà degradato nel nucleo."
+    },
+    {
+     "d": "Quale enzima ricongiunge due esoni dopo la rimozione dell'introne, e in che modo?",
+     "o": [
+      "Una chinasi, che trasferisce un gruppo fosfato",
+      "Una nucleasi, che rompe il legame fosfodiesterico",
+      "Una sintetasi, che forma un legame di tipo estereo",
+      "Una ligasi, che ricrea il legame fosfodiesterico"
+     ],
+     "c": 3,
+     "s": "Il taglio endonucleolitico rompe i legami fosfodiesterici ai due lati dell'introne, la ligasi ne ricrea uno tra gli esoni."
+    },
+    {
+     "d": "Che cosa garantisce che gli introni siano rimossi con precisione?",
+     "o": [
+      "La presenza di sequenze conservate negli introni",
+      "La lunghezza uguale di tutti gli introni del gene",
+      "La lunghezza uguale di tutti gli esoni del gene",
+      "La presenza di triplette di stop dentro gli esoni"
+     ],
+     "c": 0,
+     "s": "Le sequenze conservate permettono di rimuovere esattamente l'introne, senza perdere informazioni negli esoni."
+    },
+    {
+     "d": "Quale caratteristica permette alle proteine Aly di distinguere l'mRNA maturo?",
+     "o": [
+      "La presenza degli introni",
+      "La coda di poli-A",
+      "Il codone di inizio",
+      "La tripletta CCA in 3'"
+     ],
+     "c": 1,
+     "s": "Aly riconosce la coda di poli-A e non lega il trascritto primario, che deve restare nel nucleo. La sequenza CCA è tipica del tRNA."
+    },
+    {
+     "d": "Quale ruolo svolgono le proteine TAP?",
+     "o": [
+      "Aggiungono circa 200 nucleotidi di adenina al trascritto",
+      "Assistono la catena polipeptidica nel ripiegamento corretto",
+      "Accompagnano l'mRNA, legato ad Aly, attraverso il poro",
+      "Posizionano il tRNA iniziatore sulla subunità minore"
+     ],
+     "c": 2,
+     "s": "Aly si lega alle TAP, che mediano l'uscita dal poro nucleare. Del ripiegamento si occupano invece gli chaperoni."
+    },
+    {
+     "d": "Come può un segnale esterno, attraverso un recettore di membrana, attivare la trascrizione di un gene?",
+     "o": [
+      "Il recettore entra nel nucleo e si lega alla coda di poli-A",
+      "Il recettore compatta la cromatina e ne blocca la lettura",
+      "Il recettore si stacca e diventa una subunità della polimerasi",
+      "Il recettore dimerizza e attiva un fattore che entra nel nucleo"
+     ],
+     "c": 3,
+     "s": "Il recettore attivato attiva un fattore di trascrizione. La cromatina si decompatta e il gene viene trascritto."
+    },
+    {
+     "d": "Quali subunità compongono il ribosoma eucariotico?",
+     "o": [
+      "Una maggiore 60S e una minore 40S",
+      "Una maggiore 60S e una minore 18S",
+      "Una maggiore 28S e una minore 5,8S",
+      "Una maggiore 40S e una minore 18S"
+     ],
+     "c": 0,
+     "s": "I valori 28S, 18S e 5,8S si riferiscono agli rRNA contenuti nelle subunità, non alle subunità stesse."
+    },
+    {
+     "d": "Quale rRNA si trova nella subunità minore del ribosoma eucariotico?",
+     "o": [
+      "5,8S",
+      "18S",
+      "28S",
+      "5S"
+     ],
+     "c": 1,
+     "s": "La subunità 40S contiene solo l'rRNA 18S; gli altri tre si trovano nella subunità maggiore 60S."
+    },
+    {
+     "d": "Che cosa esprime l'unità S (Svedberg) usata per le subunità ribosomiali?",
+     "o": [
+      "La lunghezza degli rRNA misurata in numero di nucleotidi",
+      "Il peso complessivo delle proteine e degli RNA contenuti",
+      "La velocità media di sedimentazione in un campo centrifugo",
+      "Il diametro medio della particella osservata al microscopio"
+     ],
+     "c": 2,
+     "s": "La S non misura né il peso né le dimensioni della particella, ma la velocità con cui sedimenta."
+    },
+    {
+     "d": "Come si comportano le due subunità ribosomiali durante la sintesi proteica?",
+     "o": [
+      "Restano separate e leggono due mRNA differenti",
+      "Restano unite in modo stabile anche dopo la sintesi",
+      "La maggiore lavora per prima, poi si unisce la minore",
+      "La minore lavora per prima, poi si unisce la maggiore"
+     ],
+     "c": 3,
+     "s": "Le subunità si associano e si dissociano: dopo l'inizio il ribosoma si completa, e alla terminazione le due parti si separano di nuovo."
+    },
+    {
+     "d": "Che cos'è un codone?",
+     "o": [
+      "Un gruppo di tre nucleotidi adiacenti che specifica un amminoacido",
+      "Un gruppo di tre amminoacidi adiacenti che specifica una proteina",
+      "Una tripletta del tRNA che si appaia all'estremità 3' dell'mRNA",
+      "Un insieme di triplette che corrisponde a tutti i venti amminoacidi"
+     ],
+     "c": 0,
+     "s": "Il codone, o tripletta, si trova sull'mRNA. L'insieme dei codoni che corrispondono agli amminoacidi è il codice genetico; la tripletta del tRNA è l'anticodone."
+    },
+    {
+     "d": "Perché il codice genetico è detto degenerato?",
+     "o": [
+      "Perché ogni organismo usa codoni diversi dagli altri",
+      "Perché più codoni possono indicare lo stesso amminoacido",
+      "Perché un codone può indicare più amminoacidi diversi",
+      "Perché alcuni codoni perdono significato nel tempo"
+     ],
+     "c": 1,
+     "s": "I codoni sono 64 e gli amminoacidi 20. Degenerato non significa ambiguo: ogni tripletta specifica un solo amminoacido."
+    },
+    {
+     "d": "Da quale calcolo risulta il numero complessivo dei codoni?",
+     "o": [
+      "Tre basi a gruppi di quattro: 3⁴ = 81",
+      "Venti amminoacidi per tre basi: 20 × 3 = 60",
+      "Quattro basi a gruppi di tre: 4³ = 64",
+      "Quattro basi a gruppi di due: 4² = 16"
+     ],
+     "c": 2,
+     "s": "Ognuna delle tre posizioni del codone può contenere una delle quattro basi, quindi 4 × 4 × 4 = 64."
+    },
+    {
+     "d": "Che cosa sono i codoni sinonimi?",
+     "o": [
+      "Codoni complementari tra loro, posti sull'mRNA e sul relativo tRNA",
+      "Codoni che segnalano l'arresto della sintesi, privi di amminoacido",
+      "Codoni uguali letti in modo diverso, a seconda del tipo di ribosoma",
+      "Codoni diversi per lo stesso amminoacido, spesso con terza base diversa"
+     ],
+     "c": 3,
+     "s": "UUA e UUG, per esempio, codificano entrambi per la leucina e differiscono solo nella terza base."
+    },
+    {
+     "d": "Che cosa significa che il codice genetico è universale?",
+     "o": [
+      "Che è lo stesso per tutti gli organismi viventi",
+      "Che comprende tutte le combinazioni di basi",
+      "Che è letto da tutti e tre i tipi di polimerasi",
+      "Che specifica tutti gli amminoacidi esistenti"
+     ],
+     "c": 0,
+     "s": "I codoni hanno lo stesso significato in tutti i viventi, con l'eccezione di alcuni microrganismi in cui le triplette di stop specificano amminoacidi."
+    },
+    {
+     "d": "[Da esame] Qual è il codone di inizio della traduzione e per quale amminoacido codifica?",
+     "o": [
+      "UAG, che codifica per la metionina",
+      "AUG, che codifica per la metionina",
+      "UUG, che codifica per la tirosina",
+      "AUG, che codifica per la leucina"
+     ],
+     "c": 1,
+     "s": "AUG segnala l'inizio della sintesi ed è l'unico codone della metionina. UAG è invece un codone di stop."
+    },
+    {
+     "d": "[Da esame] Quali sono i tre codoni di stop?",
+     "o": [
+      "UAU, UAG e UGA",
+      "UUA, UUG e UGA",
+      "UAA, UAG e UGA",
+      "UAA, UGG e AUG"
+     ],
+     "c": 2,
+     "s": "I tre codoni di stop non codificano per alcun amminoacido. UAU indica invece la tirosina, UUA e UUG la leucina, AUG la metionina."
+    },
+    {
+     "d": "[Da esame] Che cosa segnalano i codoni di stop al ribosoma?",
+     "o": [
+      "Che l'mRNA deve ricevere la coda, perché manca il cappuccio",
+      "Che la subunità maggiore deve unirsi, perché c'è la metionina",
+      "Che il trascritto deve staccarsi, perché è finito lo stampo",
+      "Che la sintesi deve interrompersi, perché manca l'amminoacido"
+     ],
+     "c": 3,
+     "s": "I codoni di stop non corrispondono ad alcun amminoacido. Per questo i codoni codificanti sono 61 su 64."
+    },
+    {
+     "d": "In quale modo da un codone dell'mRNA si può risalire alla tripletta del DNA stampo?",
+     "o": [
+      "Scrivendo le basi complementari, con T di fronte ad A",
+      "Leggendo l'amminoacido, con la tabella del codice",
+      "Cercando i codoni sinonimi, con la terza base diversa",
+      "Copiando le stesse basi, con T al posto dell'uracile"
+     ],
+     "c": 0,
+     "s": "L'mRNA è lo specchio del filamento stampo: CUU proviene da GAA. Copiando le stesse basi con T si ottiene invece il filamento codificante."
+    },
+    {
+     "d": "Quale forma e quale dimensione caratterizzano il tRNA?",
+     "o": [
+      "Una doppia elica di circa 250 nucleotidi",
+      "Un filamento a trifoglio di circa 70-80 nucleotidi",
+      "Un cappio chiuso di circa 1.000 nucleotidi",
+      "Un filamento lineare di circa 200 nucleotidi"
+     ],
+     "c": 1,
+     "s": "Il tRNA è un singolo filamento ripiegato su sé stesso, con alcuni nucleotidi modificati. Circa 200 sono i nucleotidi della coda di poli-A, 250 quelli dell'RNA nelle snRNP."
+    },
+    {
+     "d": "[Da esame] In quale regione del tRNA si lega l'amminoacido?",
+     "o": [
+      "Nel braccio TψC, che lega l'rRNA 5S",
+      "Nel braccio D, che contiene diidrouridina",
+      "Nel braccio accettore, all'estremità 3'-OH",
+      "Nel sito dell'anticodone, opposto al 3'-OH"
+     ],
+     "c": 2,
+     "s": "Il braccio accettore si trova dal lato opposto rispetto all'anticodone e porta il 3'-OH a cui si unisce l'amminoacido."
+    },
+    {
+     "d": "[Da esame] Quale sequenza si trova sempre all'estremità 3' del tRNA?",
+     "o": [
+      "UAG",
+      "AAA",
+      "AUG",
+      "CCA"
+     ],
+     "c": 3,
+     "s": "La sequenza CCA è comune a tutti i tRNA e, partendo dal 3', si legge A-C-C. Non serve quindi a distinguere un tRNA dall'altro."
+    },
+    {
+     "d": "[Da esame] Che cosa conferisce al tRNA la specificità per un amminoacido?",
+     "o": [
+      "L'anticodone, complementare al codone dell'mRNA",
+      "La sequenza CCA, complementare all'amminoacido",
+      "Il braccio variabile, che ne cambia la dimensione",
+      "La forma a trifoglio, diversa per ogni molecola"
+     ],
+     "c": 0,
+     "s": "L'anticodone è la tripletta che cambia da un tRNA all'altro. La sequenza CCA e la forma a trifoglio sono invece comuni a tutti."
+    },
+    {
+     "d": "Quale reazione è catalizzata dall'amminoacil-tRNA sintetasi?",
+     "o": [
+      "Il legame tra il carbossile e il gruppo amminico di due amminoacidi",
+      "Il legame tra il 3'-OH del tRNA e il carbossile dell'amminoacido",
+      "Il distacco della catena completa dal tRNA nel sito P del ribosoma",
+      "L'appaiamento tra l'anticodone del tRNA e il codone dell'mRNA"
+     ],
+     "c": 1,
+     "s": "La sintetasi carica l'amminoacido sul tRNA con un legame covalente di tipo estereo. Il legame tra due amminoacidi è invece opera della peptidil-transferasi."
+    },
+    {
+     "d": "Perché è decisivo che ogni amminoacil-tRNA sintetasi sia specifica?",
+     "o": [
+      "Perché ogni tRNA può essere caricato una sola volta nella sua vita",
+      "Perché il ribosoma controlla l'amminoacido e non l'anticodone",
+      "Perché il ribosoma controlla l'anticodone e non l'amminoacido",
+      "Perché ogni amminoacido possiede un proprio codone di inizio"
+     ],
+     "c": 2,
+     "s": "Se un tRNA fosse caricato con l'amminoacido sbagliato, il ribosoma lo inserirebbe comunque nella proteina."
+    },
+    {
+     "d": "Che cosa si trova nel sito A del ribosoma?",
+     "o": [
+      "Il tRNA scarico, che sta per lasciare il ribosoma",
+      "Il tRNA iniziatore, nel momento in cui il ribosoma si completa",
+      "Il tRNA che regge la catena polipeptidica in crescita",
+      "Il tRNA carico appena arrivato, che legge il nuovo codone"
+     ],
+     "c": 3,
+     "s": "Il sito A accoglie l'amminoacil-tRNA. La catena in crescita e il tRNA iniziatore si trovano nel sito P, il tRNA scarico nel sito E."
+    },
+    {
+     "d": "Quale percorso compie nel ribosoma un tRNA che arriva durante l'allungamento?",
+     "o": [
+      "Sito A, sito P, sito E",
+      "Sito E, sito P, sito A",
+      "Sito A, sito E, sito P",
+      "Sito P, sito A, sito E"
+     ],
+     "c": 0,
+     "s": "Il tRNA entra carico nel sito A, passa nel sito P reggendo la catena ed esce, scarico, dal sito E."
+    },
+    {
+     "d": "A che cosa si lega la subunità minore, insieme al tRNA iniziatore, per cominciare la traduzione?",
+     "o": [
+      "Alla TATA box, da cui scorre per 25 nucleotidi",
+      "Al cappuccio in 5', da cui scorre fino ad AUG",
+      "Alla coda di poli-A, da cui risale fino ad AUG",
+      "Al codone AUG, da cui scorre fino al cappuccio"
+     ],
+     "c": 1,
+     "s": "Il complesso si aggancia al cappuccio e percorre l'mRNA senza sintetizzare, finché l'anticodone incontra AUG."
+    },
+    {
+     "d": "Quale funzione svolge il fattore di inizio IF2 nella traduzione?",
+     "o": [
+      "Riconosce la TATA box e avvia l'assemblaggio sul promotore",
+      "Lega il codone di stop e provoca il distacco della catena completa",
+      "Consente il posizionamento del tRNA iniziatore sulla subunità minore",
+      "Accompagna ogni nuovo amminoacil-tRNA al sito A del ribosoma"
+     ],
+     "c": 2,
+     "s": "IF2 agisce nella fase di inizio, insieme a IF1 e IF3. L'accompagnamento al sito A spetta a EF-Tu, nell'allungamento."
+    },
+    {
+     "d": "In quale momento la subunità maggiore si unisce al complesso di inizio della traduzione?",
+     "o": [
+      "Prima del legame al cappuccio, quando arriva il tRNA iniziatore",
+      "Dopo la formazione del primo legame peptidico, nel sito P",
+      "Durante lo scorrimento lungo la 5'-UTR, prima di trovare AUG",
+      "Dopo il riconoscimento di AUG, quando i fattori si dissociano"
+     ],
+     "c": 3,
+     "s": "Solo quando AUG è stato riconosciuto il ribosoma si completa e la sintesi può cominciare, con la metionina già nel sito P."
+    },
+    {
+     "d": "Quale enzima forma il legame peptidico durante l'allungamento?",
+     "o": [
+      "La peptidil-transferasi",
+      "La trascrittasi inversa",
+      "La poli(A) polimerasi",
+      "L'amminoacil-tRNA sintetasi"
+     ],
+     "c": 0,
+     "s": "La peptidil-transferasi unisce l'amminoacido, o la catena, del sito P all'amminoacido del sito A. La sintetasi carica invece l'amminoacido sul tRNA."
+    },
+    {
+     "d": "In che cosa consiste la traslocazione durante l'allungamento della traduzione?",
+     "o": [
+      "Il ribosoma si sposta sul reticolo e la catena entra nel suo interno",
+      "Il ribosoma avanza di tre nucleotidi e il peptidil-tRNA passa nel sito P",
+      "Il ribosoma avanza di un nucleotide e il peptidil-tRNA passa nel sito E",
+      "Il ribosoma torna sul cappuccio e la catena si stacca dal tRNA"
+     ],
+     "c": 1,
+     "s": "Lo spostamento di un codone libera il sito A per il tRNA successivo. L'energia necessaria proviene dall'idrolisi di GTP."
+    },
+    {
+     "d": "Che cosa accade quando un codone di stop raggiunge il sito A?",
+     "o": [
+      "Vi si lega un tRNA privo di amminoacido, che poi esce dal sito E",
+      "Vi si legano i fattori di inizio, che richiamano la subunità maggiore",
+      "Vi si legano i fattori di rilascio, che sono proteine citoplasmatiche",
+      "Vi si lega il tRNA iniziatore, che avvia una seconda catena"
+     ],
+     "c": 2,
+     "s": "Nessun tRNA porta un amminoacido per i codoni di stop. I fattori di rilascio provocano il distacco di tutti i componenti."
+    },
+    {
+     "d": "In quale modo i fattori di rilascio liberano la catena polipeptidica?",
+     "o": [
+      "Fanno aggiungere un fosfato al peptidil-tRNA, invece di un nucleotide",
+      "Tagliano l'mRNA nel punto in cui si trova il codone di stop",
+      "Sostituiscono l'ultimo amminoacido con una molecola di metionina",
+      "Fanno aggiungere acqua al peptidil-tRNA, invece di un amminoacido"
+     ],
+     "c": 3,
+     "s": "L'attività della peptidil-transferasi viene alterata: con l'aggiunta di acqua si libera l'estremità carbossilica e la catena si stacca dal tRNA."
+    },
+    {
+     "d": "Quale sorte hanno mRNA e ribosoma dopo la terminazione della traduzione?",
+     "o": [
+      "L'mRNA è degradato e le due subunità si dissociano",
+      "L'mRNA torna nel nucleo e le due subunità restano unite",
+      "L'mRNA perde gli introni e le subunità vengono degradate",
+      "L'mRNA è ricopiato in DNA e il ribosoma torna al cappuccio"
+     ],
+     "c": 0,
+     "s": "Concluso il proprio compito, l'mRNA viene degradato, mentre il ribosoma si separa nelle due subunità."
+    },
+    {
+     "d": "Dove si trova la regione 5'-UTR dell'mRNA?",
+     "o": [
+      "Tra la TATA box e il sito +1",
+      "Tra il cappuccio e il codone AUG",
+      "Tra il codone di stop e la coda",
+      "Tra il primo e il secondo esone"
+     ],
+     "c": 1,
+     "s": "La 5'-UTR serve da sito di aggancio per il ribosoma ma non viene tradotta. Tra il codone di stop e la coda si trova invece la 3'-UTR."
+    },
+    {
+     "d": "Quale funzione svolge la regione 3'-UTR dell'mRNA?",
+     "o": [
+      "Serve a segnalare alla polimerasi il sito di inizio +1",
+      "Serve a codificare gli ultimi amminoacidi della catena",
+      "Serve a far dissociare l'intero complesso della traduzione",
+      "Serve ad agganciare il ribosoma prima del codone di inizio"
+     ],
+     "c": 2,
+     "s": "La 3'-UTR segue il codone di stop ed è trascritta ma non tradotta. L'aggancio del ribosoma avviene al 5'."
+    },
+    {
+     "d": "Perché i confini della trascrizione non coincidono con quelli della traduzione?",
+     "o": [
+      "La traduzione inizia dal cappuccio e finisce alla coda di poli-A",
+      "La trascrizione inizia dopo AUG e finisce prima dello stop",
+      "La traduzione inizia dal promotore e finisce al codone AUG",
+      "La trascrizione inizia prima di AUG e finisce dopo lo stop"
+     ],
+     "c": 3,
+     "s": "La trascrizione va dal sito +1 al sito di terminazione, la traduzione da AUG al codone di stop. Restano così due regioni trascritte ma non tradotte."
+    },
+    {
+     "d": "Come si legge il codone di inizio sul filamento di DNA complementare allo stampo?",
+     "o": [
+      "ATG",
+      "TAG",
+      "TAC",
+      "AUG"
+     ],
+     "c": 0,
+     "s": "Il filamento complementare allo stampo ha la stessa sequenza dell'mRNA, con T al posto di U. TAC si trova invece sullo stampo, mentre TAG è uno stop."
+    },
+    {
+     "d": "Quale elemento è presente nel gene ma non compare nel trascritto primario?",
+     "o": [
+      "Gli esoni",
+      "Il promotore",
+      "Gli introni",
+      "La 5'-UTR"
+     ],
+     "c": 1,
+     "s": "Il promotore regola la trascrizione ma non viene trascritto. Introni, UTR ed esoni sono tutti copiati nel trascritto primario."
+    },
+    {
+     "d": "Quali elementi si trovano nell'mRNA maturo ma non sono presenti nel gene?",
+     "o": [
+      "Il promotore e la sequenza TATA box",
+      "Gli esoni e il codone di stop finale",
+      "Il cappuccio al 5' e la coda di poli-A",
+      "Gli introni e le regioni non tradotte"
+     ],
+     "c": 2,
+     "s": "Cappuccio e coda vengono aggiunti durante la maturazione e non derivano dalla copia del DNA."
+    },
+    {
+     "d": "Che cosa si intende per modifiche post-traduzionali di una proteina?",
+     "o": [
+      "Le modifiche che subisce il trascritto, come l'aggiunta del cappuccio al 5'",
+      "Le modifiche della sequenza genica, come le mutazioni nei telomeri corti",
+      "Le modifiche che avvengono nel ribosoma, come la formazione del legame peptidico",
+      "Le modifiche che avvengono dopo la sintesi, come l'unione a gruppi prostetici"
+     ],
+     "c": 3,
+     "s": "Dopo la sintesi alcune proteine vengono complessate con altri gruppi. Il cappuccio è invece una modifica dell'RNA, che precede la traduzione."
+    },
+    {
+     "d": "Che cosa determina se un mRNA viene tradotto da ribosomi liberi o da ribosomi del RER?",
+     "o": [
+      "La destinazione finale della proteina",
+      "La classe di appartenenza del gene",
+      "La lunghezza della coda di poli-A",
+      "Il numero di introni nel suo gene"
+     ],
+     "c": 0,
+     "s": "È lo smistamento, o sorting, guidato da segnali specifici: le proteine di membrana o da secernere passano dal RER."
+    },
+    {
+     "d": "Quali proteine sono sintetizzate dai ribosomi liberi?",
+     "o": [
+      "Quelle che fanno parte delle glicoproteine e delle lipoproteine",
+      "Quelle che restano nella cellula, come istoni e proteine mitocondriali",
+      "Quelle che escono dalla cellula, come i messaggeri tra le cellule",
+      "Quelle che raggiungono la membrana plasmatica, dopo il Golgi"
+     ],
+     "c": 1,
+     "s": "Le proteine di citoplasma, nucleo, mitocondri e perossisomi non hanno bisogno di entrare nel sistema del reticolo. Le altre sono sintetizzate sul RER."
+    },
+    {
+     "d": "Quale percorso segue una proteina destinata all'esterno della cellula?",
+     "o": [
+      "RER, poro nucleare, perossisomi, membrana plasmatica",
+      "Ribosomi liberi, poro nucleare, Golgi, membrana plasmatica",
+      "RER, apparato di Golgi, vescicole, versante extracellulare",
+      "Ribosomi liberi, mitocondri, vescicole, versante extracellulare"
+     ],
+     "c": 2,
+     "s": "Il reticolo è collegato al Golgi, che impacchetta le proteine in vescicole. La proteina deve quindi entrare in questo sistema fin dalla sintesi."
+    },
+    {
+     "d": "Da quale estremità comincia a formarsi la catena polipeptidica?",
+     "o": [
+      "Dall'estremità 3'-OH",
+      "Dall'estremità carbossilica",
+      "Dall'estremità 5'-fosfato",
+      "Dall'estremità amminica"
+     ],
+     "c": 3,
+     "s": "La catena nasce dall'estremità amminica, mentre quella carbossilica resta legata al tRNA fino alla terminazione. 3' e 5' indicano invece le estremità degli acidi nucleici."
+    },
+    {
+     "d": "In quale modo gli chaperoni molecolari intervengono su una proteina appena sintetizzata?",
+     "o": [
+      "Si legano alla struttura primaria e ne aiutano il ripiegamento",
+      "Si legano ai segnali di smistamento e bloccano la sintesi",
+      "Si legano al peptidil-tRNA e ne provocano il distacco con acqua",
+      "Si legano ai gruppi prostetici e li trasportano fino al Golgi"
+     ],
+     "c": 0,
+     "s": "La catena appena sintetizzata è una semplice sequenza di amminoacidi: gli chaperoni la aiutano a raggiungere il corretto ripiegamento (folding)."
+    }
+   ]
   }
  ]
 }
