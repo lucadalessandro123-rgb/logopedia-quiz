@@ -3935,6 +3935,1002 @@
      "s": "La catena appena sintetizzata è una semplice sequenza di amminoacidi: gli chaperoni la aiutano a raggiungere il corretto ripiegamento (folding)."
     }
    ]
+  },
+  {
+   "n": 4,
+   "titolo": "La cellula: organelli, membrana, morte e ciclo cellulare",
+   "domande": [
+    {
+     "d": "Se tutte le cellule di un organismo hanno la stessa informazione genetica, come possono produrre proteine diverse?",
+     "o": [
+      "Ognuna elimina dal nucleo i geni che non le servono per lavorare",
+      "Ognuna legge i codoni dell'mRNA secondo un codice genetico diverso",
+      "Ognuna conserva nel nucleo un numero di cromosomi differente",
+      "Ognuna esprime soltanto una parte dell'informazione che possiede"
+     ],
+     "c": 3,
+     "s": "È l'espressione genica: il DNA è lo stesso in tutte le cellule, ma ciascuna ne usa solo una parte e per questo si specializza. Il codice genetico, invece, è universale."
+    },
+    {
+     "d": "Nella fase di inizio della sintesi proteica, quando si aggiunge la subunità maggiore del ribosoma?",
+     "o": [
+      "Dopo che il complesso con la subunità minore ha raggiunto il codone AUG",
+      "Prima che il tRNA iniziatore si associ alla subunità minore del ribosoma",
+      "Dopo che la peptidiltransferasi ha formato il primo legame peptidico",
+      "Prima che il complesso si leghi al cappuccio al 5′ dell'mRNA maturo"
+     ],
+     "c": 0,
+     "s": "La subunità minore, con il tRNA iniziatore, si lega al cappuccio e scorre fino ad AUG: solo allora arriva la subunità maggiore. I legami peptidici si formano dopo, nell'allungamento."
+    },
+    {
+     "d": "Secondo la teoria cellulare, da che cosa hanno origine le nuove cellule?",
+     "o": [
+      "Soltanto dalle cellule staminali del tessuto",
+      "Soltanto da altre cellule già esistenti",
+      "Dall'unione di organelli già formati",
+      "Dall'aggregazione di macromolecole organiche"
+     ],
+     "c": 1,
+     "s": "È la terza affermazione della teoria cellulare: ogni cellula deriva da una cellula preesistente. Per questo un tessuto resta giovane solo se la duplicazione rimpiazza le cellule morte."
+    },
+    {
+     "d": "Quale microscopio fornisce un'immagine tridimensionale della cellula o dell'organello?",
+     "o": [
+      "Il microscopio elettronico a trasmissione (TEM)",
+      "Il microscopio ottico con limite di 0,2 µm",
+      "Il microscopio ottico in immunofluorescenza",
+      "Il microscopio elettronico a scansione (SEM)"
+     ],
+     "c": 3,
+     "s": "Il SEM (scanning electron microscopy) restituisce la forma tridimensionale. Il TEM, invece, raggiunge la risoluzione di 0,1 nm e mostra gli organelli interni."
+    },
+    {
+     "d": "Che cosa indica il limite di risoluzione di un microscopio, per esempio 0,2 µm per quello ottico e 0,1 nm per il TEM?",
+     "o": [
+      "Quanto è grande l'ingrandimento: più è piccolo, meno si ingrandisce",
+      "Quanto sono fini i dettagli visibili: più è piccolo, più se ne vedono",
+      "Quanto è spesso il campione: più è piccolo, più deve essere sottile",
+      "Quanta luce serve per osservare: più è piccolo, più ne occorre"
+     ],
+     "c": 1,
+     "s": "Un limite più piccolo permette di distinguere dettagli più fini. Per questo il TEM mostra tutti gli organelli, mentre il microscopio ottico non rivela i dettagli interni."
+    },
+    {
+     "d": "Quale caratteristica distingue le cellule eucariotiche da quelle procariotiche nell'organizzazione interna?",
+     "o": [
+      "Sono rivestite da peptidoglicano, membrana esterna e capsula protettiva",
+      "Sono prive di citoscheletro e di flussi all'interno del citoplasma",
+      "Sono divise in organelli con funzioni specifiche, che comunicano tra loro",
+      "Sono dotate di DNA circolare, contenuto in una zona del citoplasma"
+     ],
+     "c": 2,
+     "s": "La compartimentalizzazione è tipica degli eucarioti. Peptidoglicano, capsula, DNA circolare e assenza di citoscheletro caratterizzano invece i procarioti."
+    },
+    {
+     "d": "Dove avvengono la sintesi dell'RNA e quella delle proteine nei procarioti e negli eucarioti?",
+     "o": [
+      "Nello stesso compartimento nei procarioti, in compartimenti diversi negli eucarioti",
+      "In compartimenti diversi nei procarioti, nello stesso compartimento negli eucarioti",
+      "Nel nucleo in entrambi i casi, ma con ribosomi di dimensioni molto diverse tra loro",
+      "Nel citoplasma in entrambi i casi, ma in momenti del ciclo ben distinti tra loro"
+     ],
+     "c": 0,
+     "s": "I procarioti non hanno nucleo, quindi trascrizione e traduzione avvengono insieme. Negli eucarioti l'RNA è prodotto nel nucleo e le proteine nel citoplasma."
+    },
+    {
+     "d": "Quale struttura è formata da cilindri di microtubuli, si trova nel centrosoma e partecipa alla divisione cellulare?",
+     "o": [
+      "Il nucleolo",
+      "Il centriolo",
+      "Il perossisoma",
+      "Il cinetocore"
+     ],
+     "c": 1,
+     "s": "I centrioli sono cilindri di microtubuli contenuti nel centrosoma e mancano nelle cellule vegetali. Il cinetocore, invece, è un insieme di proteine che si forma sul centromero."
+    },
+    {
+     "d": "Perché il rivestimento del nucleo viene chiamato involucro nucleare e non semplicemente membrana?",
+     "o": [
+      "Perché è formato da due membrane separate dallo spazio perinucleare",
+      "Perché è formato da una membrana sostenuta dalla lamina nucleare",
+      "Perché è formato da una rete proteica priva di strati lipidici",
+      "Perché è formato da una membrana in continuità con il Golgi"
+     ],
+     "c": 0,
+     "s": "Il nucleo ha un doppio sistema di membrane; tra quella interna e quella esterna c'è lo spazio perinucleare, di circa 30 nm."
+    },
+    {
+     "d": "Quali molecole devono entrare nel nucleo attraverso i pori perché sono sintetizzate fuori ma lavorano al suo interno?",
+     "o": [
+      "RNA polimerasi, istoni e fattori di trascrizione",
+      "mRNA maturo, ribosomi e proteine di secrezione",
+      "Idrolasi acide, ossidasi e catalasi degli organelli",
+      "Connessine, integrine e recettori di membrana"
+     ],
+     "c": 0,
+     "s": "Queste proteine sono prodotte nel citoplasma ma servono al DNA, quindi devono entrare. L'mRNA segue il percorso opposto, perché deve raggiungere i ribosomi."
+    },
+    {
+     "d": "Come attraversano il poro nucleare le macromolecole?",
+     "o": [
+      "Trasportate da proteine: le importine in entrata, le esportine in uscita",
+      "Da sole, seguendo il proprio gradiente di concentrazione tra i due lati",
+      "Trasportate da vescicole che si fondono con la membrana nucleare esterna",
+      "Da sole, dopo la fosforilazione delle nucleoporine che formano gli otto raggi"
+     ],
+     "c": 0,
+     "s": "Le macromolecole non passano mai da sole. Un istone, per esempio, entra nel nucleo legato a un'importina."
+    },
+    {
+     "d": "Quale struttura mantiene la forma del nucleo dall'interno e ancora i telomeri durante la meiosi?",
+     "o": [
+      "La matrice nucleare",
+      "La lamina nucleare",
+      "Il nucleolo",
+      "Il trasportatore centrale"
+     ],
+     "c": 1,
+     "s": "La lamina è una rete di proteine insolubili che aderisce alla membrana nucleare interna: senza di essa il nucleo collasserebbe. La matrice, invece, ancora i complessi di duplicazione e trascrizione."
+    },
+    {
+     "d": "Quale funzione svolge la matrice nucleare nei processi di duplicazione e trascrizione?",
+     "o": [
+      "Lascia fluttuare DNA, enzimi e fattori, che così possono incontrarsi",
+      "Fornisce l'energia che serve a enzimi e fattori per legarsi al DNA",
+      "Tiene in posizione DNA, enzimi e fattori, che così possono lavorare",
+      "Trasporta enzimi e fattori dal citoplasma fino al DNA nel nucleo"
+     ],
+     "c": 2,
+     "s": "Nella cellula nulla nuota liberamente: la matrice, rete proteica fibrogranulare, ancora i complessi che duplicano e trascrivono il DNA."
+    },
+    {
+     "d": "Che cosa sono i cromosomi rispetto alla cromatina?",
+     "o": [
+      "La forma distesa che la cromatina assume durante la trascrizione",
+      "La parte proteica che resta quando la cromatina perde il DNA",
+      "La parte di cromatina che si trova soltanto nel nucleolo",
+      "La forma condensata che la cromatina assume prima della divisione"
+     ],
+     "c": 3,
+     "s": "La cromatina è un complesso di DNA e proteine; quando il nucleo sta per dividersi si condensa e i cromosomi diventano visibili al microscopio ottico."
+    },
+    {
+     "d": "Qual è la funzione principale del nucleolo?",
+     "o": [
+      "Sintetizzare l'RNA messaggero e avviare la rimozione degli introni",
+      "Sintetizzare gli istoni e avviare la condensazione della cromatina",
+      "Sintetizzare le nucleoporine e avviare l'assemblaggio dei pori",
+      "Sintetizzare l'RNA ribosomiale e avviare l'assemblaggio dei ribosomi"
+     ],
+     "c": 3,
+     "s": "L'RNA ribosomiale serve ai ribosomi, quindi il loro assemblaggio inizia nello stesso luogo in cui è prodotto. Gli istoni, invece, sono sintetizzati fuori dal nucleo."
+    },
+    {
+     "d": "Nel nucleolo, che cosa si trova nelle zone fibrillari?",
+     "o": [
+      "Le particelle ribosomiali, a diversi stadi del loro assemblaggio",
+      "L'RNA polimerasi II, con i geni di seconda classe già attivi",
+      "L'organizzatore nucleolare, con RNA polimerasi I e geni ribosomiali",
+      "Le nucleoporine, disposte in cerchio a formare le «rosette»"
+     ],
+     "c": 2,
+     "s": "Nelle zone fibrillari la cromatina è parzialmente compatta e vi si associa l'RNA polimerasi I. Le particelle in assemblaggio stanno invece nelle zone granulari."
+    },
+    {
+     "d": "In quale parte del mitocondrio si trovano gli enzimi della respirazione cellulare?",
+     "o": [
+      "Sulla membrana esterna liscia o nel citosol vicino",
+      "Nello spazio tra il mitocondrio e il reticolo rugoso",
+      "Sulle creste della membrana interna o nella matrice",
+      "Sui ribosomi liberi che circondano l'organello"
+     ],
+     "c": 2,
+     "s": "La membrana interna si ripiega in creste e racchiude la matrice: qui lavorano gli enzimi che trasferiscono l'energia dei composti organici all'ATP."
+    },
+    {
+     "d": "Che aspetto ha il DNA mitocondriale?",
+     "o": [
+      "È formato da piccole molecole circolari, simili a quelle batteriche",
+      "È formato da lunghe molecole lineari, simili a quelle nucleari",
+      "È formato da una sola molecola lineare, priva di geni attivi",
+      "È formato da corti frammenti a filamento singolo, simili all'mRNA"
+     ],
+     "c": 0,
+     "s": "Il genoma mitocondriale ricorda quello dei batteri ed è presente di solito in più copie per ogni mitocondrio. Le lunghe molecole lineari sono tipiche del nucleo."
+    },
+    {
+     "d": "Quale rapporto esiste tra il mitocondrio e le proteine codificate dai due genomi, nucleare e mitocondriale?",
+     "o": [
+      "Usa solo proteine del proprio DNA, che codifica anche per proteine del citoplasma",
+      "Usa solo proteine del DNA nucleare, perché il suo DNA non codifica per proteine",
+      "Usa proteine di entrambi, ma il suo DNA codifica solo per proteine che restano lì",
+      "Usa proteine di entrambi, e il suo DNA codifica anche per proteine del nucleo"
+     ],
+     "c": 2,
+     "s": "La relazione non è simmetrica: il nucleo fornisce proteine al mitocondrio, ma non avviene il contrario. Per questo le alterazioni del DNA mitocondriale colpiscono la funzionalità del mitocondrio."
+    },
+    {
+     "d": "Come raggiunge il mitocondrio una proteina codificata dal DNA nucleare?",
+     "o": [
+      "È prodotta dai ribosomi del reticolo, modificata dal Golgi e portata da vescicole",
+      "È prodotta dai ribosomi del mitocondrio, dove l'mRNA nucleare entra da un poro",
+      "È prodotta dai ribosomi liberi, riconosciuta dal segnale e importata da TOM-TIM",
+      "È prodotta nel nucleo, legata a un'esportina e rilasciata sulla membrana esterna"
+     ],
+     "c": 2,
+     "s": "La sequenza segnale funziona da indirizzo e il sistema TOM-TIM fa attraversare le membrane. Il percorso reticolo-Golgi riguarda invece le proteine destinate alla membrana o all'esterno."
+    },
+    {
+     "d": "Quale differenza strutturale spiega la diversa funzione del reticolo rugoso e di quello liscio?",
+     "o": [
+      "Il rugoso porta idrolasi e digerisce proteine, il liscio ne è privo e digerisce lipidi",
+      "Il rugoso porta ribosomi e produce proteine, il liscio ne è privo e produce lipidi",
+      "Il liscio porta ribosomi e produce proteine, il rugoso ne è privo e produce lipidi",
+      "Il rugoso porta pompe e accumula calcio, il liscio ne è privo e accumula glucosio"
+     ],
+     "c": 1,
+     "s": "La presenza dei ribosomi determina la sintesi proteica. Il liscio, che non li ha, sintetizza acidi grassi, fosfolipidi e steroidi."
+    },
+    {
+     "d": "Perché nelle cellule esocrine del pancreas prevale il reticolo rugoso?",
+     "o": [
+      "Perché producono di continuo enzimi, che sono proteine",
+      "Perché producono di continuo ormoni di natura steroidea",
+      "Perché devono immagazzinare calcio per la contrazione",
+      "Perché devono eliminare i farmaci arrivati con il sangue"
+     ],
+     "c": 0,
+     "s": "Tutte le cellule hanno entrambi i reticoli, ma abbonda quello che serve all'attività principale. Ormoni steroidei e detossificazione richiedono invece il reticolo liscio."
+    },
+    {
+     "d": "Quale funzione svolge il reticolo sarcoplasmatico, cioè il reticolo liscio modificato delle cellule muscolari?",
+     "o": [
+      "Immagazzina calcio",
+      "Sintetizza actina",
+      "Demolisce glicogeno",
+      "Produce fosfolipidi"
+     ],
+     "c": 0,
+     "s": "Il reticolo liscio assume questa forma e questo nome solo nelle cellule muscolari, dove fa da deposito di calcio."
+    },
+    {
+     "d": "Quando si uniscono le due subunità di un ribosoma?",
+     "o": [
+      "Quando si lega un mRNA",
+      "Quando escono dal nucleolo",
+      "Quando toccano il reticolo",
+      "Quando termina la sintesi"
+     ],
+     "c": 0,
+     "s": "Le subunità, fatte di RNA e proteine, restano separate finché non si lega un mRNA da tradurre."
+    },
+    {
+     "d": "Quale differenza c'è tra la regione cis e la regione trans dell'apparato del Golgi?",
+     "o": [
+      "La cis rilascia le vescicole in uscita, la trans riceve quelle dal reticolo",
+      "La cis modifica soltanto le proteine, la trans modifica soltanto i lipidi",
+      "La cis riceve le vescicole dal reticolo, la trans rilascia quelle in uscita",
+      "La cis è rivolta verso la membrana plasmatica, la trans verso il nucleo"
+     ],
+     "c": 2,
+     "s": "Il materiale entra dalla regione cis, attraversa le cisterne dove viene modificato e lascia il Golgi dalla regione trans, che è quella secretoria."
+    },
+    {
+     "d": "Con quale processo il contenuto di una vescicola proveniente dal Golgi viene rilasciato all'esterno della cellula?",
+     "o": [
+      "Endocitosi",
+      "Fagocitosi",
+      "Esocitosi",
+      "Autofagia"
+     ],
+     "c": 2,
+     "s": "L'esocitosi, o secrezione, versa il contenuto nel compartimento extracellulare. Endocitosi e fagocitosi portano invece materiale verso l'interno."
+    },
+    {
+     "d": "Che cosa significa che le idrolasi del lisosoma sono «acide»?",
+     "o": [
+      "Che funzionano soltanto a pH 5",
+      "Che degradano soltanto gli acidi grassi",
+      "Che liberano acidi durante l'idrolisi",
+      "Che funzionano al pH del citosol"
+     ],
+     "c": 0,
+     "s": "Il termine idrolasi indica che rompono un legame aggiungendo acqua; l'aggettivo acide si riferisce al pH di attività. Nel citosol, dove il pH è circa 7,2, non funzionano."
+    },
+    {
+     "d": "Come passa il lisosoma dalla forma primaria, inattiva, a quella secondaria, attiva?",
+     "o": [
+      "Si fonde con la membrana plasmatica e un canale protonico alza il pH",
+      "Riceve dal Golgi le idrolasi mancanti e una pompa del sodio alza il pH",
+      "Si fonde con un vacuolo alimentare e una pompa protonica abbassa il pH",
+      "Riceve dal nucleo un segnale e un antiporto porta il pH a quello del citosol"
+     ],
+     "c": 2,
+     "s": "Il lisosoma primario contiene già gli enzimi, ma non è acido. La pompa, che consuma ATP, porta protoni all'interno e il pH scende a 5, così le idrolasi si attivano."
+    },
+    {
+     "d": "In quale modo il pH protegge la cellula dagli enzimi contenuti nei propri lisosomi?",
+     "o": [
+      "Nel citosol il pH è circa 7,2 e le idrolasi non sono attive",
+      "Nel citosol il pH è circa 5 e le idrolasi vengono distrutte",
+      "Nel lisosoma il pH è circa 7,2 e le idrolasi restano legate",
+      "Nel lisosoma il pH cambia di continuo e blocca le idrolasi"
+     ],
+     "c": 0,
+     "s": "Gli enzimi potrebbero demolire le macromolecole della cellula, ma lavorano solo nell'ambiente acido del lisosoma."
+    },
+    {
+     "d": "Con quale processo la cellula consegna al lisosoma un proprio componente da eliminare, per esempio un mitocondrio?",
+     "o": [
+      "Fagocitosi",
+      "Endocitosi",
+      "Autofagia",
+      "Esocitosi"
+     ],
+     "c": 2,
+     "s": "Il componente viene chiuso in un autofagosoma, che poi si unisce al lisosoma. La fagocitosi riguarda invece microrganismi o cellule estranee."
+    },
+    {
+     "d": "Quali enzimi usa il perossisoma e che cosa degrada soprattutto?",
+     "o": [
+      "Idrolasi acide, con cui degrada soprattutto cellule estranee",
+      "Nucleasi e proteasi, con cui degrada soprattutto acidi nucleici",
+      "Fosfatasi e lipasi, con cui degrada soprattutto organelli vecchi",
+      "Ossidasi e catalasi, con cui degrada soprattutto acidi grassi"
+     ],
+     "c": 3,
+     "s": "Il perossisoma è simile al lisosoma, ma ha enzimi diversi; degrada anche composti tossici. Idrolasi, nucleasi, proteasi, fosfatasi e lipasi sono enzimi lisosomiali."
+    },
+    {
+     "d": "Quale funzione svolgono i vacuoli nella cellula vegetale?",
+     "o": [
+      "Accumulano riserve e mantengono struttura e turgore",
+      "Digeriscono microrganismi e organelli danneggiati",
+      "Producono ATP a partire dai composti organici",
+      "Modificano le proteine destinate alla secrezione"
+     ],
+     "c": 0,
+     "s": "I vacuoli contengono sostanze come acqua e zuccheri e danno sostegno alla cellula. La digestione spetta ai lisosomi, la modifica delle proteine al Golgi."
+    },
+    {
+     "d": "Quali filamenti del citoscheletro sono insieme resistenti e flessibili e rendono possibile il movimento ameboide?",
+     "o": [
+      "I filamenti intermedi",
+      "I microtubuli",
+      "I tonofilamenti",
+      "I filamenti di actina"
+     ],
+     "c": 3,
+     "s": "La resistenza dà sostegno alla cellula, la flessibilità le permette di deformarsi e quasi strisciare. I tonofilamenti sono filamenti intermedi."
+    },
+    {
+     "d": "Quale compito svolgono soprattutto i filamenti intermedi, formati da polipeptidi fibrosi simili a una corda ritorta?",
+     "o": [
+      "Spostano gli organelli grazie alle proteine motrici associate",
+      "Separano i cromosomi formando le fibre del fuso mitotico",
+      "Permettono alla cellula di strisciare con movimento ameboide",
+      "Sostengono dall'esterno il nucleo e la membrana plasmatica"
+     ],
+     "c": 3,
+     "s": "Hanno un diametro medio di 10 nm e reggono il nucleo dall'esterno, mentre la lamina lo sostiene dall'interno. Lo spostamento degli organelli dipende dai microtubuli."
+    },
+    {
+     "d": "Perché i microtubuli vengono paragonati a rotaie?",
+     "o": [
+      "Perché le molecole segnale scorrono su di essi e raggiungono i recettori",
+      "Perché le molecole motrici scorrono su di essi e spostano gli organelli",
+      "Perché sono disposti a coppie parallele lungo tutta la membrana plasmatica",
+      "Perché tengono fermi gli organelli in una posizione stabile e definitiva"
+     ],
+     "c": 1,
+     "s": "I microtubuli, fatti di tubulina, partono dalla regione perinucleare e guidano il trasporto degli organelli; sono fondamentali anche nella divisione cellulare."
+    },
+    {
+     "d": "Perché le piccole molecole apolari attraversano facilmente la membrana, mentre gli ioni passano con difficoltà?",
+     "o": [
+      "Le prime sono spinte dall'ATP, i secondi sono privi di una fonte di energia",
+      "Le prime sono affini ai lipidi, i secondi sono ostacolati dalla carica",
+      "Le prime si legano ai carrier, i secondi sono troppo grandi per i carrier",
+      "Le prime si sciolgono nell'acqua, i secondi sono respinti dalle proteine"
+     ],
+     "c": 1,
+     "s": "La membrana è un doppio strato lipidico, quindi lascia passare ciò che è affine ai lipidi. La carica elettrica ostacola invece il passaggio degli ioni."
+    },
+    {
+     "d": "Che cosa si intende per gradiente elettrochimico di uno ione?",
+     "o": [
+      "L'effetto combinato della sua dimensione e della sua affinità lipidica",
+      "L'effetto combinato della sua concentrazione e della sua carica",
+      "La differenza tra l'ATP consumato e quello prodotto per trasportarlo",
+      "La differenza tra i canali aperti e quelli chiusi ai lati della membrana"
+     ],
+     "c": 1,
+     "s": "Per un soluto senza carica conta solo la concentrazione; per uno ione conta anche la carica, che lo attrae o lo respinge."
+    },
+    {
+     "d": "Che cosa distingue il trasporto passivo da quello attivo?",
+     "o": [
+      "Il passivo va contro il gradiente e richiede ATP, l'attivo non spende energia",
+      "Il passivo usa sempre proteine di membrana, l'attivo attraversa i lipidi",
+      "Il passivo segue il gradiente senza spesa di energia, l'attivo richiede ATP",
+      "Il passivo riguarda soltanto l'acqua, l'attivo riguarda soltanto gli ioni"
+     ],
+     "c": 2,
+     "s": "Il trasporto passivo comprende diffusione semplice, diffusione facilitata e osmosi. Quello attivo è svolto dalle pompe e avviene di solito contro gradiente."
+    },
+    {
+     "d": "Un trasportatore sposta insieme due sostanze diverse, una verso l'interno e l'altra verso l'esterno della cellula. Come si chiama questo trasporto?",
+     "o": [
+      "Simporto",
+      "Antiporto",
+      "Uniporto",
+      "Osmosi"
+     ],
+     "c": 1,
+     "s": "Nel cotrasporto si spostano due composti: se vanno in direzioni opposte è un antiporto, se vanno nella stessa direzione è un simporto. L'uniporto ne trasporta uno solo."
+    },
+    {
+     "d": "In che cosa una proteina carrier si differenzia da una proteina canale?",
+     "o": [
+      "Il carrier lega il soluto e cambia forma, il canale offre un poro idrofilico",
+      "Il carrier offre un poro idrofilico, il canale lega il soluto e cambia forma",
+      "Il carrier trasporta contro gradiente con ATP, il canale secondo gradiente",
+      "Il carrier trasporta soluti liposolubili, il canale soltanto molecole d'acqua"
+     ],
+     "c": 0,
+     "s": "I carrier seguono il modello delle conformazioni alternative; i canali non legano il soluto. Entrambi lavorano secondo gradiente, nella diffusione facilitata."
+    },
+    {
+     "d": "Con quale meccanismo il glucosio entra nella cellula attraverso GLUT1?",
+     "o": [
+      "Diffusione facilitata, con un carrier uniporto",
+      "Diffusione semplice, attraverso i lipidi",
+      "Trasporto attivo primario, con una pompa",
+      "Diffusione facilitata, con un canale ionico"
+     ],
+     "c": 0,
+     "s": "Il glucosio è idrofilo e non passa tra i lipidi: GLUT1 lo lega e cambia conformazione. Trasporta una sola specie, quindi è un uniporto."
+    },
+    {
+     "d": "Da che cosa dipende quali ioni possono passare in una proteina canale?",
+     "o": [
+      "Dalla loro affinità per i lipidi e dalla distanza dal canale più vicino",
+      "Dalla quantità di ATP disponibile e dal numero di pompe attive",
+      "Dalla loro capacità di legare il canale e di cambiarne la forma",
+      "Dalla loro dimensione e dalla compatibilità della carica con il poro"
+     ],
+     "c": 3,
+     "s": "Il poro lascia passare ciò che ha dimensione adatta e carica compatibile con gli amminoacidi delle sue pareti. Il legame con cambio di forma è tipico dei carrier."
+    },
+    {
+     "d": "Che cosa provoca l'apertura dei canali del sodio voltaggio-dipendenti durante l'impulso nervoso?",
+     "o": [
+      "La depolarizzazione della membrana fino a circa −55 mV",
+      "La ripolarizzazione della membrana fino a circa −70 mV",
+      "Il legame del sodio al canale quando si è a circa +30 mV",
+      "L'idrolisi dell'ATP quando la membrana è a circa −70 mV"
+     ],
+     "c": 0,
+     "s": "A riposo il canale è chiuso e l'interno è a circa −70 mV. Quando l'interno diventa meno negativo e raggiunge la soglia, il canale si apre e il sodio entra secondo gradiente."
+    },
+    {
+     "d": "Quale effetto ha l'uscita del potassio dopo che il sodio è entrato nella cellula?",
+     "o": [
+      "Depolarizza la membrana, portandola fino a +30 mV",
+      "Chiude i canali di perdita, bloccandola a −55 mV",
+      "Ripolarizza la membrana, riportandola verso −70 mV",
+      "Attiva i canali del sodio, facendola salire di nuovo"
+     ],
+     "c": 2,
+     "s": "Con la membrana a +30 mV si aprono i canali del K⁺ voltaggio-dipendenti: il potassio esce e l'interno torna negativo."
+    },
+    {
+     "d": "Nel trasporto attivo secondario, da dove viene l'energia che muove una sostanza contro il proprio gradiente?",
+     "o": [
+      "Dall'idrolisi diretta dell'ATP da parte dello stesso trasportatore",
+      "Dalla fosforilazione del recettore che riconosce la sostanza",
+      "Dal movimento di un altro soluto che segue il proprio gradiente",
+      "Dalla differenza di temperatura tra i due lati della membrana"
+     ],
+     "c": 2,
+     "s": "Così il glucosio entra insieme al sodio nelle cellule epiteliali di intestino e rene. L'uso diretto dell'ATP caratterizza invece il trasporto attivo primario, come nella pompa Na⁺/K⁺."
+    },
+    {
+     "d": "Tra le funzioni delle proteine di membrana, quale svolgono le integrine?",
+     "o": [
+      "Catalizzano reazioni chimiche sulla superficie esterna della cellula",
+      "Fanno riconoscere i batteri come elementi estranei all'organismo",
+      "Formano canali di comunicazione tra i citoplasmi di due cellule",
+      "Ancorano la cellula alla matrice extracellulare e ai microfilamenti"
+     ],
+     "c": 3,
+     "s": "Le integrine collegano l'ambiente esterno al citoscheletro. I canali tra due cellule sono formati invece dalle connessine."
+    },
+    {
+     "d": "Quale differenza c'è tra le giunzioni occludenti e quelle adesive?",
+     "o": [
+      "Le occludenti lasciano passare ioni tra le cellule, le adesive li bloccano",
+      "Le occludenti legano la cellula alla matrice, le adesive ad altre cellule",
+      "Le occludenti si collegano ai filamenti intermedi, le adesive ai microtubuli",
+      "Le occludenti annullano lo spazio tra le membrane, le adesive lo mantengono"
+     ],
+     "c": 3,
+     "s": "Nelle giunzioni strette le membrane sono addossate. Le aderenti e i desmosomi uniscono le cellule lasciando uno spazio e sono legati al citoscheletro."
+    },
+    {
+     "d": "Quale giunzione unisce due cellule in punti localizzati ed è associata ai filamenti intermedi?",
+     "o": [
+      "La giunzione aderente",
+      "Il desmosoma",
+      "L'adesione focale",
+      "La giunzione occludente"
+     ],
+     "c": 1,
+     "s": "I desmosomi sono punti localizzati legati ai tonofilamenti. La giunzione aderente è invece una fascia continua associata all'actina, e l'adesione focale unisce la cellula alla matrice."
+    },
+    {
+     "d": "Da che cosa sono formate le giunzioni comunicanti?",
+     "o": [
+      "Da integrine, le cui estremità si legano alla lamina basale",
+      "Da connessoni, le cui connessine si allineano tra due cellule",
+      "Da tonofilamenti, le cui fibre attraversano le due membrane",
+      "Da nucleoporine, le cui unità formano un canale ottagonale"
+     ],
+     "c": 1,
+     "s": "I connessoni sono complessi proteici con pori di circa 3 nm: allineandosi formano canali che permettono lo scambio di ioni e molecole."
+    },
+    {
+     "d": "Nella comunicazione cellulare, che cosa avviene durante la trasduzione?",
+     "o": [
+      "Il segnale viene rilasciato da una cellula nell'ambiente circostante",
+      "Il segnale viene captato dal recettore posto sulla cellula bersaglio",
+      "Il segnale viene degradato dopo che la cellula ha modificato un processo",
+      "Il segnale esterno viene convertito in un messaggio interno alla cellula"
+     ],
+     "c": 3,
+     "s": "La molecola segnale resta fuori: il recettore attiva quindi una catena di molecole interne. Il rilascio è la trasmissione, il legame al recettore è la ricezione."
+    },
+    {
+     "d": "Quale tipo di comunicazione si serve di ormoni trasportati dal sangue fino a bersagli distanti?",
+     "o": [
+      "Quella paracrina",
+      "Quella sinaptica",
+      "Quella per contatto",
+      "Quella endocrina"
+     ],
+     "c": 3,
+     "s": "Le cellule endocrine rilasciano ormoni nel sangue. Nella regolazione paracrina, invece, un regolatore locale diffonde soltanto fino alle cellule vicine."
+    },
+    {
+     "d": "Perché le molecole segnale idrofobiche possono avere il recettore nel citosol o nel nucleo?",
+     "o": [
+      "Perché vengono portate dentro da una pompa ad ATP",
+      "Perché sono prodotte all'interno della cellula bersaglio",
+      "Perché riescono ad attraversare la membrana plasmatica",
+      "Perché si legano prima a un recettore di superficie"
+     ],
+     "c": 2,
+     "s": "Essendo affini ai lipidi entrano nella cellula. Le molecole idrofiliche, che non attraversano la membrana, si legano invece a recettori di superficie."
+    },
+    {
+     "d": "Che cosa accade alla proteina G quando si associa al recettore a cui si è legato il segnale?",
+     "o": [
+      "Il GTP sostituisce il GDP e una subunità si stacca dalle altre due",
+      "Il GDP sostituisce il GTP e le tre subunità si uniscono tra loro",
+      "Le tre subunità vengono fosforilate e si forma un dimero attivo",
+      "Le tre subunità aprono un canale e lasciano entrare ioni sodio"
+     ],
+     "c": 0,
+     "s": "A riposo le tre subunità sono unite. La formazione di un dimero fosforilato riguarda i recettori accoppiati a enzimi, l'ingresso di sodio quelli accoppiati a canali ionici."
+    },
+    {
+     "d": "Che cosa si intende per omeostasi cellulare di un tessuto?",
+     "o": [
+      "L'equilibrio tra il pH dei lisosomi e quello del citosol che li circonda",
+      "L'equilibrio tra le cellule in fase G1 e quelle entrate nella fase S",
+      "L'equilibrio tra le mitosi e la morte di un numero equivalente di cellule",
+      "L'equilibrio tra le proteine prodotte e quelle degradate nella cellula"
+     ],
+     "c": 2,
+     "s": "Il ricambio è continuo: ogni giorno muoiono per apoptosi 50-70 miliardi di cellule, che devono essere rimpiazzate."
+    },
+    {
+     "d": "Che cosa succede in un tessuto se le cellule muoiono più velocemente di quanto si dividano?",
+     "o": [
+      "Si sviluppa una massa tumorale per eccesso di proliferazione",
+      "Insorgono patologie da perdita cellulare, come il Parkinson",
+      "Aumenta la telomerasi e tutte le cellule tornano staminali",
+      "Si mantiene l'omeostasi, perché il ricambio è più rapido"
+     ],
+     "c": 1,
+     "s": "La perdita prevale sulla divisione, come nelle malattie neurodegenerative (Parkinson e Alzheimer). Il tumore nasce dallo squilibrio opposto."
+    },
+    {
+     "d": "Quale differenza fondamentale c'è tra necrosi e apoptosi?",
+     "o": [
+      "La necrosi è accidentale e subita, l'apoptosi è programmata e attiva",
+      "La necrosi è programmata e attiva, l'apoptosi è accidentale e subita",
+      "La necrosi colpisce singole cellule, l'apoptosi colpisce interi tessuti",
+      "La necrosi richiede energia, l'apoptosi avviene senza consumarne affatto"
+     ],
+     "c": 0,
+     "s": "Nella necrosi la cellula muore per un danno, come un trauma o l'ipossia. Nell'apoptosi realizza la propria morte spendendo energia."
+    },
+    {
+     "d": "Perché l'apoptosi, a differenza della necrosi, non danneggia le cellule vicine?",
+     "o": [
+      "Il contenuto viene liberato con la lisi e neutralizzato dalle caspasi",
+      "Il contenuto resta chiuso in corpi apoptotici, che vengono fagocitati",
+      "Il contenuto viene spostato nel nucleo, che si rigonfia e lo trattiene",
+      "Il contenuto viene secreto dal Golgi e portato lontano dal sangue"
+     ],
+     "c": 1,
+     "s": "I frammenti sono circondati da membrana. Nella necrosi, invece, la lisi libera il contenuto cellulare e provoca un'infiammazione che si estende."
+    },
+    {
+     "d": "Quale ruolo hanno le caspasi nell'apoptosi?",
+     "o": [
+      "Degradano molti componenti e portano la cellula a morte",
+      "Bloccano la morte e stimolano la crescita della cellula",
+      "Riconoscono i corpi apoptotici e li inglobano per digerirli",
+      "Riparano il DNA danneggiato ed evitano la morte cellulare"
+     ],
+     "c": 0,
+     "s": "Le caspasi sono tra i protagonisti di un meccanismo molto complesso. A bloccare la morte e favorire la crescita sono invece i fattori di crescita."
+    },
+    {
+     "d": "Quale tra questi eventi attiva l'apoptosi?",
+     "o": [
+      "Il legame dei fattori di crescita al loro recettore",
+      "L'adesione stabile della cellula alla sua superficie",
+      "L'accumulo di proteine con struttura terziaria scorretta",
+      "L'ingresso della cellula differenziata nella fase G0"
+     ],
+     "c": 2,
+     "s": "Anche il danno al DNA e i segnali di morte la attivano. I fattori di crescita e l'adesione alla superficie, al contrario, la inibiscono."
+    },
+    {
+     "d": "Perché l'apoptosi protegge l'organismo quando il DNA di una cellula è danneggiato?",
+     "o": [
+      "Corregge i nucleotidi sbagliati prima che inizi la nuova fase S",
+      "Provoca un'infiammazione che isola il tessuto colpito dal danno",
+      "Elimina la cellula prima che trasmetta il danno alle cellule figlie",
+      "Trasforma la cellula in staminale, così può sostituire quelle perse"
+     ],
+     "c": 2,
+     "s": "Un sensore riconosce il danno e avvia la morte programmata. La correzione dei singoli nucleotidi è invece compito del proofreading della DNA polimerasi."
+    },
+    {
+     "d": "Che cosa indica la presenza del citocromo c fuori dai mitocondri?",
+     "o": [
+      "Che la mitosi è conclusa",
+      "Che l'apoptosi è in atto",
+      "Che il DNA è stato riparato",
+      "Che la respirazione aumenta"
+     ],
+     "c": 1,
+     "s": "Durante l'apoptosi i mitocondri si lisano e rilasciano il citocromo c, che diventa così un segno del processo."
+    },
+    {
+     "d": "Quale cambiamento della membrana segnala che una cellula sta morendo per apoptosi?",
+     "o": [
+      "La fosfatidilserina scompare dal foglietto extracellulare",
+      "Le connessine si allineano con quelle della cellula vicina",
+      "Le integrine si legano con più forza alla matrice esterna",
+      "La fosfatidilserina compare sul foglietto extracellulare"
+     ],
+     "c": 3,
+     "s": "La fosfatidilserina esposta all'esterno è un segno di morte in corso, insieme al blebbing, cioè alla formazione di protrusioni della membrana."
+    },
+    {
+     "d": "[Da esame] Quale definizione descrive correttamente il ciclo cellulare?",
+     "o": [
+      "Insieme di eventi ordinati che regolano crescita e divisione in relazione a stimoli esterni",
+      "Insieme di eventi casuali che portano una cellula alla morte in relazione a danni esterni",
+      "Serie di reazioni che trasferiscono l'energia dei composti organici nella molecola di ATP",
+      "Serie di segnali con cui una cellula modifica il comportamento di un'altra cellula distante"
+     ],
+     "c": 0,
+     "s": "Gli elementi della definizione sono l'ordine degli eventi, la crescita, la divisione e il rapporto con gli stimoli esterni. Il ciclo alterna interfase e divisione."
+    },
+    {
+     "d": "[Da esame] Quali cellule si dividono per mitosi e quali per meiosi?",
+     "o": [
+      "Per mitosi soltanto le germinali, per meiosi le somatiche e i loro precursori",
+      "Per mitosi soltanto le somatiche, per meiosi le germinali e tutte le staminali",
+      "Per mitosi le somatiche e i precursori germinali, per meiosi solo le germinali",
+      "Per mitosi le somatiche e le germinali mature, per meiosi solo i precursori"
+     ],
+     "c": 2,
+     "s": "I precursori delle cellule germinali si moltiplicano per mitosi e solo dopo passano alla meiosi, che riguarda esclusivamente la linea germinale."
+    },
+    {
+     "d": "[Da esame] Che cosa avviene nella fase G1 del ciclo cellulare?",
+     "o": [
+      "La cellula replica il DNA e forma i cromatidi fratelli",
+      "La cellula sintetizza gli organelli da ripartire tra le figlie",
+      "La cellula cresce e attiva trascrizione e sintesi proteica",
+      "La cellula separa i cromatidi e divide il proprio citoplasma"
+     ],
+     "c": 2,
+     "s": "In G1 la cellula deve accumulare materiale sufficiente per due cellule. La replicazione avviene in S, la sintesi degli organelli in G2, la separazione in M."
+    },
+    {
+     "d": "[Da esame] Perché durante la fase S la cellula deve replicare tutto il proprio DNA?",
+     "o": [
+      "Perché ogni cellula figlia deve riceverne una copia completa",
+      "Perché ogni cellula figlia deve avere il doppio dei cromosomi",
+      "Perché il DNA danneggiato deve essere sostituito prima di G2",
+      "Perché la sintesi proteica richiede due copie di ogni gene"
+     ],
+     "c": 0,
+     "s": "La fase S prepara la ripartizione equa del materiale genetico. Raddoppia la quantità di DNA, ma il numero di cromosomi non cambia."
+    },
+    {
+     "d": "[Da esame] Che cosa distingue la fase G2 dalle altre fasi dell'interfase?",
+     "o": [
+      "La cellula inizia a crescere e attiva la sintesi proteica",
+      "La cellula continua a crescere e sintetizza gli organelli",
+      "La cellula replica il DNA e colma i gap lasciati dai primer",
+      "La cellula smette di crescere ed esce dal ciclo cellulare"
+     ],
+     "c": 1,
+     "s": "Gli organelli prodotti in G2 saranno distribuiti tra le due figlie. L'uscita dal ciclo porta invece alla fase G0."
+    },
+    {
+     "d": "[Da esame] Quale fase del ciclo cellulare è la più breve e che cosa comprende?",
+     "o": [
+      "La fase M, che comprende mitosi e citochinesi",
+      "La fase S, che comprende replicazione e controllo",
+      "La fase G2, che comprende crescita e sintesi degli organelli",
+      "La fase G1, che comprende trascrizione e sintesi proteica"
+     ],
+     "c": 0,
+     "s": "Nella fase M la cellula si divide in due. L'interfase, che riunisce G1, S e G2, è invece la parte più lunga del ciclo."
+    },
+    {
+     "d": "[Da esame] In quale condizione si trova una cellula entrata in fase G0?",
+     "o": [
+      "È ferma tra S e G2, in attesa di completare il DNA",
+      "È in divisione, con i cromosomi già condensati e visibili",
+      "È in crescita rapida, per prepararsi alla replicazione",
+      "È uscita dal ciclo, di solito dopo essersi differenziata"
+     ],
+     "c": 3,
+     "s": "La G0 è la fase di quiescenza: la cellula vi entra da G1 e di norma svolge il suo compito senza più dividersi."
+    },
+    {
+     "d": "Quali cellule differenziate possono uscire dalla fase G0 e tornare a dividersi se ricevono stimoli specifici?",
+     "o": [
+      "Le cellule del fegato, del rene e i fibroblasti",
+      "I neuroni e le cellule del muscolo cardiaco",
+      "Le cellule del sangue e quelle dell'epidermide",
+      "Le cellule dell'epitelio intestinale e i neuroni"
+     ],
+     "c": 0,
+     "s": "Il fegato lo fa dopo un danno, i fibroblasti quando si rimargina una ferita. Sangue, epidermide ed epitelio intestinale si rinnovano invece grazie alle cellule staminali."
+    },
+    {
+     "d": "In che modo si rinnovano tessuti come il sangue e l'epidermide, le cui cellule differenziate non si dividono più?",
+     "o": [
+      "Cellule mature escono da G0 e tornano nel ciclo",
+      "Cellule vicine si fondono e formano nuovi elementi",
+      "Cellule senescenti riattivano la propria telomerasi",
+      "Cellule staminali si dividono e poi si differenziano"
+     ],
+     "c": 3,
+     "s": "Le staminali alimentano il tessuto con nuove cellule. Il rientro nel ciclo di cellule già mature è tipico, per esempio, del fegato."
+    },
+    {
+     "d": "Perché una cellula differenziata ferma in G0 non ha bisogno della telomerasi?",
+     "o": [
+      "Perché non si divide, quindi i suoi telomeri non si accorciano",
+      "Perché non ha più telomeri, dato che li perde differenziandosi",
+      "Perché li allunga con la DNA polimerasi durante la quiescenza",
+      "Perché si divide di rado, ma con telomeri che non si copiano"
+     ],
+     "c": 0,
+     "s": "I telomeri si accorciano a ogni divisione. La telomerasi serve alle cellule che si dividono per tutta la vita, come staminali, germinali e tumorali."
+    },
+    {
+     "d": "Che cosa accade a una cellula priva di telomerasi, come un fibroblasto, dopo molte divisioni?",
+     "o": [
+      "I telomeri diventano troppo lunghi ed entra in necrosi",
+      "I telomeri diventano troppo corti ed entra in senescenza",
+      "I telomeri restano invariati e continua a proliferare",
+      "I telomeri si staccano e la cellula torna staminale"
+     ],
+     "c": 1,
+     "s": "A ogni divisione i telomeri si accorciano; raggiunto il limite, la cellula non si divide più."
+    },
+    {
+     "d": "[Da esame] Che cosa succede se un checkpoint del ciclo cellulare riscontra un'anomalia?",
+     "o": [
+      "Il ciclo prosegue e il danno passa a una sola figlia",
+      "Il ciclo si interrompe e la cellula viene eliminata",
+      "Il ciclo accelera e la cellula salta la fase seguente",
+      "Il ciclo riparte da G1 e il DNA viene copiato di nuovo"
+     ],
+     "c": 1,
+     "s": "I controlli riguardano soprattutto il materiale genetico: se è alterato, è alterato tutto il messaggio trasmesso alla cellula figlia."
+    },
+    {
+     "d": "[Da esame] Che cosa verifica il checkpoint G1, posto alla fine della fase G1?",
+     "o": [
+      "Che il DNA non abbia danni, prima che venga copiato",
+      "Che non restino frammenti di Okazaki sul DNA copiato",
+      "Che le fibre del fuso si siano polimerizzate bene",
+      "Che gli organelli siano stati prodotti in numero doppio"
+     ],
+     "c": 0,
+     "s": "Un danno non riconosciuto in G1 verrebbe copiato nella fase S. Il controllo dei frammenti di Okazaki appartiene invece al checkpoint S."
+    },
+    {
+     "d": "[Da esame] Quali aspetti controlla il checkpoint della fase S?",
+     "o": [
+      "Assenza di introni, cappuccio al 5′ presente e coda di poli(A) completa",
+      "Formazione del fuso, attacco delle fibre e corretto taglio delle coesine",
+      "Assenza di frammenti di Okazaki, gap colmati e copia priva di errori",
+      "Crescita della cellula, sintesi proteica attiva e organelli duplicati"
+     ],
+     "c": 2,
+     "s": "Il checkpoint S verifica che la replicazione sia completa e fedele, compresi i gap lasciati dai primer. Il fuso è controllato dal checkpoint M."
+    },
+    {
+     "d": "[Da esame] Quale compito ha il checkpoint G2, l'ultimo dell'interfase?",
+     "o": [
+      "Controllare ancora i danni al DNA prima della divisione",
+      "Controllare per la prima volta il DNA prima della copia",
+      "Controllare il fuso mitotico durante la divisione",
+      "Controllare la separazione dei cromatidi in anafase"
+     ],
+     "c": 0,
+     "s": "È un ulteriore controllo del materiale genetico, dopo quelli delle fasi G1 e S e prima che la cellula entri in divisione."
+    },
+    {
+     "d": "[Da esame] In che cosa il checkpoint M è diverso dagli altri tre?",
+     "o": [
+      "Riguarda la presenza di gap nel DNA e non il fuso",
+      "Riguarda la quantità di cicline e non la divisione",
+      "Riguarda la formazione del fuso mitotico e non il DNA",
+      "Riguarda la crescita cellulare e non i cromosomi"
+     ],
+     "c": 2,
+     "s": "Il checkpoint M verifica che le fibre del fuso si polimerizzino senza errori. Gli altri checkpoint controllano invece l'integrità del DNA."
+    },
+    {
+     "d": "Quale differenza c'è tra il proofreading e il checkpoint della fase S?",
+     "o": [
+      "Il proofreading corregge subito il nucleotide, il checkpoint verifica il risultato",
+      "Il proofreading verifica il risultato finale, il checkpoint corregge il nucleotide",
+      "Il proofreading elimina la cellula alterata, il checkpoint ripara i suoi cromosomi",
+      "Il proofreading controlla il fuso mitotico, il checkpoint controlla la DNA polimerasi"
+     ],
+     "c": 0,
+     "s": "Il proofreading è opera della DNA polimerasi mentre copia; il checkpoint valuta invece la replicazione nel suo insieme."
+    },
+    {
+     "d": "[Da esame] Che cosa determina il passaggio da una fase all'altra del ciclo cellulare?",
+     "o": [
+      "Il legame delle cicline alle CDK, che così si attivano",
+      "Il distacco delle cicline dalle CDK, che così si attivano",
+      "Il legame della telomerasi ai telomeri di ogni cromosoma",
+      "Il legame delle caspasi alle proteine presenti nel nucleo"
+     ],
+     "c": 0,
+     "s": "Le CDK, cioè protein-chinasi ciclina-dipendenti, da sole sono inattive. Anche il loro legame con le cicline è altamente regolato."
+    },
+    {
+     "d": "[Da esame] Che cosa sono, rispettivamente, le cicline e le CDK?",
+     "o": [
+      "Protein-chinasi sempre attive e proteine citoplasmatiche che le degradano",
+      "Proteine del fuso mitotico e proteine che formano il centromero dei cromosomi",
+      "Proteine della lamina nucleare e protein-chinasi legate ai pori del nucleo",
+      "Proteine citoplasmatiche regolatrici e protein-chinasi che dipendono da esse"
+     ],
+     "c": 3,
+     "s": "Le cicline regolano l'attività delle CDK legandosi a esse; per questo le CDK sono dette ciclina-dipendenti."
+    },
+    {
+     "d": "[Da esame] Quale coppia ciclina-CDK agisce nella fase G1?",
+     "o": [
+      "Cicline E e A associate a CDK2",
+      "Cicline B e A associate a CDK1",
+      "Ciclina D associata a CDK4",
+      "Ciclina D associata a CDK1"
+     ],
+     "c": 2,
+     "s": "La ciclina D lavora con CDK4 in G1. Le cicline E e A con CDK2 agiscono in S, le cicline B e A con CDK1 in M."
+    },
+    {
+     "d": "[Da esame] Quali cicline agiscono nella fase S, e con quale CDK?",
+     "o": [
+      "Cicline B e A, con CDK1",
+      "Cicline E e A, con CDK2",
+      "Cicline D ed E, con CDK4",
+      "Cicline B ed E, con CDK2"
+     ],
+     "c": 1,
+     "s": "In fase S le cicline E e A si associano a CDK2. La ciclina A si ritrova anche in fase M, ma lì è associata a CDK1."
+    },
+    {
+     "d": "[Da esame] Quali cicline agiscono nella fase M, e con quale CDK?",
+     "o": [
+      "Cicline E e A, con CDK2",
+      "Cicline B e A, con CDK1",
+      "Cicline B e D, con CDK4",
+      "Cicline D e A, con CDK1"
+     ],
+     "c": 1,
+     "s": "In fase M le cicline B e A si associano a CDK1. La coppia E e A con CDK2 è invece quella della fase S."
+    },
+    {
+     "d": "[Da esame] Perché l'emivita breve delle cicline è importante per la regolazione del ciclo?",
+     "o": [
+      "Perché il segnale si spegne e la cellula attende la ciclina successiva",
+      "Perché il segnale resta acceso e la cellula può dividersi di continuo",
+      "Perché le CDK vengono degradate con esse e devono essere risintetizzate",
+      "Perché il DNA resta accessibile e può essere controllato in ogni fase"
+     ],
+     "c": 0,
+     "s": "Le cicline sono sintetizzate quando servono e degradate subito dopo, così ogni passaggio avviene al momento giusto."
+    },
+    {
+     "d": "[Da esame] Quale conseguenza può avere la mutazione di una ciclina che non viene più degradata?",
+     "o": [
+      "Resta sempre inattiva e la cellula si blocca nella fase G1",
+      "Attiva le caspasi e la cellula va incontro ad apoptosi",
+      "Resta sempre attiva e la cellula prolifera senza fermarsi",
+      "Perde il legame con la CDK e la cellula entra in fase G0"
+     ],
+     "c": 2,
+     "s": "La ciclina diventa costitutivamente attiva e il segnale di divisione non si spegne: per questo alcuni tumori derivano da mutazioni nelle cicline."
+    },
+    {
+     "d": "Perché la mitosi viene definita divisione esatta della cellula?",
+     "o": [
+      "Il materiale genetico è dimezzato e distribuito tra quattro cellule figlie",
+      "Il citoplasma è diviso in parti uguali, il DNA in quantità diverse",
+      "Il numero di organelli raddoppia, quello dei cromosomi si dimezza",
+      "Il materiale genetico è ripartito in modo equo e identico tra due figlie"
+     ],
+     "c": 3,
+     "s": "Da una cellula madre si formano due figlie con lo stesso materiale genetico, identico anche a quello della madre: è una ripartizione equa e precisa."
+    },
+    {
+     "d": "[Da esame] Quanti cromosomi ha una cellula somatica umana dopo la fase S e come sono fatti?",
+     "o": [
+      "92, ciascuno formato da un cromatidio",
+      "92, ciascuno formato da due cromatidi",
+      "46, ciascuno formato da due cromatidi",
+      "46, ciascuno formato da un cromatidio"
+     ],
+     "c": 2,
+     "s": "Dire che sono 92 è sbagliato: la copia non è un cromosoma a sé. Raddoppia la quantità di DNA, mentre il numero di cromosomi, ora bicromatidici, resta 46."
+    },
+    {
+     "d": "Che cosa tiene uniti i due cromatidi fratelli di un cromosoma duplicato?",
+     "o": [
+      "La coesina, un anello di proteine che circonda entrambi",
+      "La lamina, una rete di proteine che avvolge i cromosomi",
+      "I legami a idrogeno tra le basi dei due cromatidi",
+      "I legami peptidici tra gli istoni dei due cromatidi"
+     ],
+     "c": 0,
+     "s": "Tra i DNA dei due cromatidi non c'è un legame chimico diretto. I legami a idrogeno uniscono invece i due filamenti all'interno di ciascun cromatidio."
+    },
+    {
+     "d": "Quale differenza c'è tra centromero e cinetocore?",
+     "o": [
+      "Il centromero è fatto di proteine, il cinetocore è una regione del DNA",
+      "Il centromero sta alle estremità, il cinetocore nella strozzatura centrale",
+      "Il centromero è una regione del DNA, il cinetocore è fatto di proteine",
+      "Il centromero lega le fibre del fuso, il cinetocore lega i due telomeri"
+     ],
+     "c": 2,
+     "s": "Il cinetocore si forma sopra il centromero ed è il punto a cui si attaccano le fibre del fuso. Alle estremità del cromosoma si trovano i telomeri."
+    }
+   ]
   }
  ]
 }
