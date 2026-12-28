@@ -4929,6 +4929,402 @@
      ],
      "c": 2,
      "s": "Il cinetocore si forma sopra il centromero ed è il punto a cui si attaccano le fibre del fuso. Alle estremità del cromosoma si trovano i telomeri."
+    },
+    {
+     "d": "In che modo il differenziamento cellulare si distingue dalla semplice crescita di una cellula?",
+     "o": [
+      "La cellula aumenta di volume e sintetizza nuovi organelli da ripartire",
+      "La cellula raddoppia il DNA e si prepara a dividersi in due figlie",
+      "La cellula si specializza in un tipo preciso, con una funzione precisa",
+      "La cellula perde i telomeri e smette di svolgere la propria funzione"
+     ],
+     "c": 2,
+     "s": "Con il differenziamento una cellula diventa, per esempio, un neurone o una cellula del fegato; di norma poi esce dal ciclo ed entra in G0."
+    },
+    {
+     "d": "Come si separano i cromosomi durante la divisione nei procarioti e negli eucarioti?",
+     "o": [
+      "Con un fuso di citoscheletro nei procarioti, per attacco alla membrana negli eucarioti",
+      "Per attacco alla capsula nei procarioti, per attacco alla lamina nucleare negli eucarioti",
+      "Con filamenti di actina nei procarioti, con filamenti intermedi negli eucarioti",
+      "Per attacco alla membrana nei procarioti, con un fuso di citoscheletro negli eucarioti"
+     ],
+     "c": 3,
+     "s": "I procarioti non hanno citoscheletro, quindi non possono formare un fuso: i cromosomi si attaccano alla membrana plasmatica."
+    },
+    {
+     "d": "Quali dimensioni hanno in genere le cellule procariotiche e quelle eucariotiche?",
+     "o": [
+      "Da 5 a 100 µm le procariotiche, da 1 a 10 µm le eucariotiche",
+      "Da 1 a 10 nm le procariotiche, da 5 a 100 nm le eucariotiche",
+      "Da 0,1 a 1 µm le procariotiche, da 1 a 10 µm le eucariotiche",
+      "Da 1 a 10 µm le procariotiche, da 5 a 100 µm le eucariotiche"
+     ],
+     "c": 3,
+     "s": "Le cellule eucariotiche sono di solito più grandi e contengono molti organelli; i due intervalli però si sovrappongono in parte."
+    },
+    {
+     "d": "Che cos'è un poliribosoma?",
+     "o": [
+      "Un ribosoma formato da più subunità maggiori unite tra loro",
+      "Un gruppo di ribosomi in fase di assemblaggio nel nucleolo",
+      "Una fila di ribosomi che sintetizzano insieme la stessa proteina",
+      "Una serie di ribosomi che producono proteine diverse tra loro"
+     ],
+     "c": 2,
+     "s": "Più ribosomi lavorano in fila e producono la stessa proteina. L'assemblaggio delle particelle ribosomiali è invece compito delle zone granulari del nucleolo."
+    },
+    {
+     "d": "Come è organizzato il complesso del poro nucleare?",
+     "o": [
+      "Otto proteine simmetriche unite da raggi a un canale centrale",
+      "Due anelli di lipidi separati da uno spazio di circa trenta nanometri",
+      "Quattro subunità di tubulina disposte attorno a un canale ionico",
+      "Sei connessine allineate con quelle della membrana più vicina"
+     ],
+     "c": 0,
+     "s": "Le nucleoporine danno al poro un'organizzazione ottagonale. Gli otto raggi legano le proteine di sostegno al trasportatore, il canale in cui passano le macromolecole."
+    },
+    {
+     "d": "Quale funzione ha il segnale NLS presente in alcune proteine?",
+     "o": [
+      "Indirizzarle verso il Golgi",
+      "Avviarne la degradazione",
+      "Indirizzarle verso il nucleo",
+      "Ancorarle alla membrana"
+     ],
+     "c": 2,
+     "s": "L'NLS è il segnale che guida al nucleo le proteine sintetizzate nel citoplasma, così come altre sequenze segnale le indirizzano ad altri organelli."
+    },
+    {
+     "d": "Quali conseguenze possono avere le mutazioni delle proteine della lamina nucleare?",
+     "o": [
+      "Malattie neurodegenerative, tra cui il Parkinson e l'Alzheimer",
+      "Tumori dovuti a cicline che non vengono mai degradate",
+      "Gravi malattie ereditarie, tra cui alcune distrofie muscolari",
+      "Processi infiammatori estesi, con fenomeni di autoimmunità"
+     ],
+     "c": 2,
+     "s": "La lamina è lo scheletro del nucleo, quindi le sue alterazioni hanno effetti importanti. Parkinson e Alzheimer sono invece legati alla perdita eccessiva di cellule."
+    },
+    {
+     "d": "Che cosa caratterizza i cromosomi di una specie rispetto a quelli di un'altra?",
+     "o": [
+      "Il numero e la struttura, che sono tipici di ciascuna specie",
+      "Il codice genetico, che cambia da una specie all'altra",
+      "La presenza degli istoni, che è propria della specie umana",
+      "La forma circolare, che distingue gli animali dalle piante"
+     ],
+     "c": 0,
+     "s": "L'uomo, per esempio, ha 46 cromosomi, con 22 coppie di omologhi. Il codice genetico è invece universale."
+    },
+    {
+     "d": "Quale ruolo ha l'ATP nel metabolismo energetico della cellula?",
+     "o": [
+      "Immagazzina l'energia ricavata dai composti organici",
+      "Trasporta le proteine dal citoplasma al nucleo",
+      "Fornisce gli atomi con cui si costruisce il glucosio",
+      "Demolisce i trigliceridi e gli amminoacidi in eccesso"
+     ],
+     "c": 0,
+     "s": "Le reazioni enzimatiche del mitocondrio trasferiscono all'ATP l'energia di glucosio, amminoacidi e trigliceridi: per questo l'ATP è la moneta energetica universale."
+    },
+    {
+     "d": "Perché le alterazioni del DNA mitocondriale si manifestano in modo diverso da un tessuto all'altro?",
+     "o": [
+      "Perché i tessuti hanno codici genetici diversi nei propri mitocondri",
+      "Perché in alcuni tessuti il DNA mitocondriale è lineare e non circolare",
+      "Perché in alcuni tessuti i mitocondri sono sostituiti dai perossisomi",
+      "Perché i tessuti hanno un bisogno diverso dell'attività dei mitocondri"
+     ],
+     "c": 3,
+     "s": "Queste alterazioni colpiscono la funzionalità mitocondriale, quindi pesano di più dove il tessuto dipende molto dai mitocondri."
+    },
+    {
+     "d": "In quali cellule abbonda il reticolo endoplasmatico liscio?",
+     "o": [
+      "In quelle che producono ormoni steroidei e in quelle del fegato",
+      "In quelle che producono enzimi digestivi e in quelle del pancreas",
+      "In quelle che producono actina e in quelle della cute",
+      "In quelle che producono ribosomi e in quelle prive di membrane"
+     ],
+     "c": 0,
+     "s": "Il liscio sintetizza steroidi e altri lipidi e, nelle cellule epatiche, partecipa alla detossificazione dei farmaci. Dove si producono molti enzimi abbonda invece il rugoso."
+    },
+    {
+     "d": "Quale percorso segue una proteina destinata a essere secreta dalla cellula?",
+     "o": [
+      "Reticolo rugoso, regione cis del Golgi, regione trans, membrana plasmatica",
+      "Reticolo liscio, regione trans del Golgi, regione cis, membrana plasmatica",
+      "Ribosomi liberi, regione cis del Golgi, reticolo rugoso, membrana plasmatica",
+      "Reticolo rugoso, regione trans del Golgi, lisosoma, membrana plasmatica"
+     ],
+     "c": 0,
+     "s": "Le vescicole di trasporto portano la proteina dal reticolo al Golgi, che la modifica nelle cisterne e la impacchetta in nuove vescicole dirette alla membrana."
+    },
+    {
+     "d": "Quale materiale giunge al lisosoma attraverso la fagocitosi?",
+     "o": [
+      "Mitocondri e organelli invecchiati",
+      "Proteine appena prodotte dal Golgi",
+      "Microrganismi o cellule estranee",
+      "Ioni e piccole molecole apolari"
+     ],
+     "c": 2,
+     "s": "Il materiale inglobato viene chiuso in un fagosoma. I componenti della cellula stessa arrivano invece con l'autofagia, le macromolecole con l'endocitosi."
+    },
+    {
+     "d": "Quale tra queste capacità della cellula dipende dal citoscheletro?",
+     "o": [
+      "Cambiare forma, muoversi e organizzare i propri organelli",
+      "Ricavare energia dai composti organici e accumularla nell'ATP",
+      "Far diffondere le molecole apolari attraverso il doppio strato",
+      "Trasformare in lipidi le proteine provenienti dal reticolo"
+     ],
+     "c": 0,
+     "s": "Il citoscheletro sostiene la cellula ma la lascia dinamica; permette anche di interagire con l'ambiente e di formare giunzioni con altre cellule."
+    },
+    {
+     "d": "Quali sostanze attraversano la membrana per diffusione semplice, senza l'aiuto di proteine?",
+     "o": [
+      "I soluti idrofili, che si legano a un carrier",
+      "Gli ioni, che percorrono un poro idrofilico",
+      "I soluti liposolubili, che passano tra i lipidi",
+      "I protoni, che vengono spinti da una pompa"
+     ],
+     "c": 2,
+     "s": "La diffusione semplice avviene direttamente nel doppio strato lipidico. I soluti idrofili hanno bisogno di carrier o canali, cioè della diffusione facilitata."
+    },
+    {
+     "d": "Che cosa si intende per osmosi nel trasporto di membrana?",
+     "o": [
+      "Il passaggio passivo delle molecole d'acqua",
+      "Il passaggio passivo degli ioni sodio",
+      "Il passaggio attivo delle molecole d'acqua",
+      "Il passaggio attivo dei soluti idrofili"
+     ],
+     "c": 0,
+     "s": "L'osmosi è una delle tre forme di trasporto passivo, insieme alla diffusione semplice e a quella facilitata, e riguarda l'acqua."
+    },
+    {
+     "d": "In che cosa una pompa somiglia a un carrier e in che cosa se ne differenzia?",
+     "o": [
+      "Entrambi cambiano conformazione, ma la pompa lavora contro gradiente",
+      "Entrambi lavorano contro gradiente, ma la pompa non lega il soluto",
+      "Entrambi consumano ATP, ma la pompa trasporta soltanto molecole d'acqua",
+      "Entrambi formano un poro, ma la pompa resta aperta senza alcun segnale"
+     ],
+     "c": 0,
+     "s": "Pompe e carrier legano il soluto. Il carrier però sfrutta il gradiente, mentre la pompa lo contrasta e per questo ha bisogno di energia."
+    },
+    {
+     "d": "Quale ruolo svolgono i canali di perdita del potassio quando la membrana è a riposo?",
+     "o": [
+      "Lasciano entrare potassio e aiutano a rendere positivo l'interno",
+      "Lasciano uscire potassio e aiutano a mantenere negativo l'interno",
+      "Lasciano uscire sodio e aiutano a raggiungere la soglia di apertura",
+      "Restano chiusi e si aprono quando la membrana arriva a +30 mV"
+     ],
+     "c": 1,
+     "s": "Il potassio è più concentrato all'interno, quindi esce secondo gradiente. I canali che si aprono con la depolarizzazione sono quelli voltaggio-dipendenti."
+    },
+    {
+     "d": "Quale funzione svolgono alcune glicoproteine di membrana nel riconoscimento cellulare?",
+     "o": [
+      "Fanno da pompe che spostano gli ioni contro il loro gradiente",
+      "Fanno da rotaie lungo le quali scorrono le proteine motrici",
+      "Fanno da marcatori che permettono di identificare una cellula",
+      "Fanno da enzimi che digeriscono le cellule riconosciute estranee"
+     ],
+     "c": 2,
+     "s": "Le proteine di superficie dei batteri, gli antigeni, vengono per esempio riconosciute come estranee all'organismo."
+    },
+    {
+     "d": "Che cosa collegano le adesioni focali e gli emidesmosomi?",
+     "o": [
+      "La cellula a un'altra cellula dello stesso tessuto",
+      "La cellula alla matrice o alla lamina basale",
+      "Il nucleo ai filamenti intermedi del citoplasma",
+      "Il centromero alle fibre del fuso mitotico"
+     ],
+     "c": 1,
+     "s": "Sono adesioni cellula-matrice: le focali si associano all'actina, gli emidesmosomi ai filamenti intermedi. Desmosomi e giunzioni aderenti uniscono invece due cellule."
+    },
+    {
+     "d": "In quale ordine si susseguono i quattro processi della comunicazione cellulare?",
+     "o": [
+      "Ricezione, trasmissione, risposta, trasduzione",
+      "Trasmissione, ricezione, trasduzione, risposta",
+      "Trasmissione, trasduzione, ricezione, risposta",
+      "Trasduzione, ricezione, trasmissione, risposta"
+     ],
+     "c": 1,
+     "s": "Il segnale è rilasciato, poi captato dal recettore, quindi convertito in un messaggio interno che porta la cellula a modificare un proprio processo."
+    },
+    {
+     "d": "Da che cosa dipende il tipo di risposta che una cellula dà a un segnale?",
+     "o": [
+      "Dalla distanza tra la cellula bersaglio e quella che ha inviato il segnale",
+      "Dalla quantità di DNA contenuta nel nucleo della cellula bersaglio",
+      "Dalla velocità con cui il sangue trasporta la molecola segnale",
+      "Dalla proteina che si trova alla fine della catena di trasduzione"
+     ],
+     "c": 3,
+     "s": "Se è una proteina di membrana può cambiare la permeabilità, se è un enzima il metabolismo, se regola un gene l'attività genica."
+    },
+    {
+     "d": "Che cosa avviene nei recettori accoppiati a enzimi dopo il legame con la molecola segnale?",
+     "o": [
+      "Formano un dimero e vengono fosforilati con fosfati dell'ATP",
+      "Si dividono in tre subunità e legano il GTP al posto del GDP",
+      "Aprono un canale centrale e lasciano entrare ioni sodio",
+      "Si staccano dalla membrana e raggiungono il DNA nel nucleo"
+     ],
+     "c": 0,
+     "s": "La dimerizzazione e la fosforilazione avviano la trasduzione. Lo scambio tra GDP e GTP riguarda invece i recettori accoppiati a proteine G."
+    },
+    {
+     "d": "Che cosa accade nella regolazione paracrina?",
+     "o": [
+      "Un ormone raggiunge con il sangue cellule distanti",
+      "Un neurone trasmette il segnale attraverso una sinapsi",
+      "Una cellula tocca direttamente la cellula bersaglio",
+      "Un regolatore locale diffonde fino alle cellule vicine"
+     ],
+     "c": 3,
+     "s": "Il segnale agisce a breve distanza. Il trasporto con il sangue è tipico delle cellule endocrine, le sinapsi sono proprie dei neuroni."
+    },
+    {
+     "d": "Quale squilibrio dell'omeostasi cellulare porta allo sviluppo di un tumore?",
+     "o": [
+      "Le cellule muoiono più velocemente di quanto si dividano",
+      "Le cellule si dividono più velocemente di quanto muoiano",
+      "Le cellule si differenziano prima di uscire dalla fase G1",
+      "Le cellule entrano in G0 più spesso di quanto si dividano"
+     ],
+     "c": 1,
+     "s": "Nell'omeostasi le mitosi sono bilanciate da un numero equivalente di morti. Se prevale la morte, si hanno invece patologie da perdita cellulare."
+    },
+    {
+     "d": "Quali cambiamenti si osservano in una cellula che va incontro a necrosi?",
+     "o": [
+      "Si rigonfia, forma vacuoli chiari e infine va incontro a lisi",
+      "Si frammenta in corpi chiusi da membrana e viene fagocitata",
+      "Forma protrusioni sulla membrana ed espone fosfatidilserina",
+      "Condensa i cromosomi, forma il fuso e divide il citoplasma"
+     ],
+     "c": 0,
+     "s": "Si dilata anche il reticolo e si alterano membrana, mitocondri e nucleo. Frammentazione, blebbing e fosfatidilserina esposta sono invece segni di apoptosi."
+    },
+    {
+     "d": "In che modo i fattori di crescita agiscono sull'apoptosi?",
+     "o": [
+      "La inibiscono, legandosi al loro recettore sulla cellula",
+      "La attivano, legandosi al DNA danneggiato nel nucleo",
+      "La inibiscono, staccando la cellula dalla sua superficie",
+      "La attivano, facendo uscire il citocromo c dai mitocondri"
+     ],
+     "c": 0,
+     "s": "Una volta legati al recettore bloccano la morte e stimolano la crescita. Anche l'adesione alla superficie inibisce l'apoptosi: se si perde, il processo parte."
+    },
+    {
+     "d": "Che cos'è il blebbing, uno dei segni morfologici dell'apoptosi?",
+     "o": [
+      "La rottura dei mitocondri con uscita di materiale nel citosol",
+      "La formazione di protrusioni della membrana simili a palline",
+      "La condensazione del nucleo con degradazione della cromatina",
+      "La dilatazione del reticolo con comparsa di vacuoli chiari"
+     ],
+     "c": 1,
+     "s": "Il blebbing riguarda la superficie della cellula. Condensazione del nucleo e lisi dei mitocondri sono altri segni di apoptosi, la dilatazione del reticolo è tipica della necrosi."
+    },
+    {
+     "d": "[Da esame] Quali fasi compongono l'interfase, nell'ordine corretto?",
+     "o": [
+      "G1, G2 e S",
+      "S, G1 e M",
+      "G1, S e G2",
+      "G0, S e M"
+     ],
+     "c": 2,
+     "s": "L'interfase prepara la cellula alla divisione ed è la parte più lunga del ciclo; dopo G2 segue la fase M. G sta per gap, cioè intervallo."
+    },
+    {
+     "d": "[Da esame] In quali punti del ciclo cellulare si trovano i checkpoint?",
+     "o": [
+      "In G0, in G1, in S e in G2",
+      "In G0, in S, in G2 e in M",
+      "In G1, in S, in G2 e in M",
+      "In G0, in G1, in G2 e in M"
+     ],
+     "c": 2,
+     "s": "I punti di controllo sono quattro, uno per ogni fase del ciclo. La G0 è invece una condizione di uscita dal ciclo."
+    },
+    {
+     "d": "[Da esame] In quale stato si trova una CDK a cui non è legata alcuna ciclina?",
+     "o": [
+      "È attiva e fa avanzare la cellula alla fase successiva",
+      "È degradata e viene risintetizzata nella fase seguente",
+      "È spenta e non fa avanzare la cellula alla fase successiva",
+      "È legata al fuso mitotico e controlla le sue fibre"
+     ],
+     "c": 2,
+     "s": "Le CDK sono enzimi che si accendono solo quando si lega una ciclina: da qui il nome di protein-chinasi ciclina-dipendenti."
+    },
+    {
+     "d": "[Da esame] Che cosa raddoppia e che cosa resta invariato in una cellula durante la fase S?",
+     "o": [
+      "Raddoppia il numero di cromosomi, resta invariata la quantità di DNA",
+      "Raddoppiano il DNA e i cromosomi, resta invariato il numero di cromatidi",
+      "Raddoppia la quantità di DNA, resta invariato il numero di cromosomi",
+      "Raddoppia il numero di centromeri, resta invariato il numero di cromatidi"
+     ],
+     "c": 2,
+     "s": "Ogni cromosoma possiede ora la copia di se stesso, sotto forma di secondo cromatidio, ma resta un'unica entità genetica."
+    },
+    {
+     "d": "Per quali cellule umane vale il punto di partenza di 46 cromosomi bicromatidici all'inizio della divisione?",
+     "o": [
+      "Per somatiche e germinali, sia in mitosi sia in meiosi",
+      "Per le sole somatiche, che si dividono per mitosi",
+      "Per le sole germinali, che si dividono per meiosi",
+      "Per somatiche e germinali, ma soltanto in mitosi"
+     ],
+     "c": 0,
+     "s": "La fase S precede sia la mitosi sia la meiosi, quindi lo stato del nucleo all'inizio della divisione è identico."
+    },
+    {
+     "d": "Quali cellule, una volta perse, non vengono quasi mai sostituite?",
+     "o": [
+      "Le cellule del sangue e quelle dell'epidermide",
+      "Le cellule del fegato e quelle del rene",
+      "I fibroblasti e le cellule dell'intestino",
+      "I neuroni e le cellule del muscolo cardiaco"
+     ],
+     "c": 3,
+     "s": "Per sangue, epidermide e intestino intervengono le staminali; fegato, rene e fibroblasti possono invece rientrare nel ciclo da G0."
+    },
+    {
+     "d": "Da che cosa sono riparate le fibre muscolari danneggiate, dato che non si dividono più?",
+     "o": [
+      "Dalle cellule satelliti",
+      "Dai fibroblasti in G0",
+      "Dalle cellule germinali",
+      "Dai corpi apoptotici"
+     ],
+     "c": 0,
+     "s": "Le cellule satelliti intervengono come staminali del muscolo: si dividono e si differenziano per riparare la fibra."
+    },
+    {
+     "d": "Quali parti si riconoscono in un cromosoma, oltre al centromero?",
+     "o": [
+      "Un braccio corto (p), un braccio lungo (q) e i telomeri alle estremità",
+      "Un braccio corto (q), un braccio lungo (p) e i telomeri nella parte centrale",
+      "Due bracci sempre uguali (p e q) e i cinetocori posti alle estremità",
+      "Un braccio unico (p), un anello di coesina (q) e i telomeri al centro"
+     ],
+     "c": 0,
+     "s": "Il centromero è la strozzatura che separa i due bracci; i telomeri sono le parti terminali."
     }
    ]
   }
