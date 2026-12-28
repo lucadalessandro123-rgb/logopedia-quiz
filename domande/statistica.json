@@ -2989,6 +2989,991 @@
      "s": "Si confrontano i coefficienti di variazione: 10 / 200 = 5% per A e 2 / 10 = 20% per B. La relazione tra le deviazioni standard si inverte."
     }
    ]
+  },
+  {
+   "n": 4,
+   "titolo": "Sintesi di una variabile e relazioni tra due variabili",
+   "domande": [
+    {
+     "d": "[Da esame] Qual è la differenza tra un indice di variabilità assoluto e uno relativo?",
+     "o": [
+      "L’assoluto misura la variabilità di un campione, il relativo confronta quella di due campioni",
+      "L’assoluto descrive la variabilità dei dati, il relativo descrive la forma della distribuzione",
+      "L’assoluto confronta la variabilità di due campioni, il relativo misura quella di un campione",
+      "L’assoluto si calcola sulla popolazione intera, il relativo si calcola su un campione estratto"
+     ],
+     "c": 0,
+     "s": "L’indice assoluto conserva l’unità di misura e descrive un solo campione. Quello relativo ne è privo e permette quindi di stabilire quale di due campioni sia più variabile."
+    },
+    {
+     "d": "[Da esame] A che cosa serve un indice di asimmetria relativo, rispetto a uno assoluto?",
+     "o": [
+      "A stabilire quale di due distribuzioni sia la più variabile",
+      "A stabilire se una distribuzione contenga valori anomali",
+      "A stabilire se una distribuzione abbia una coda a destra",
+      "A stabilire quale di due distribuzioni sia la più asimmetrica"
+     ],
+     "c": 3,
+     "s": "Per sapere se una distribuzione è asimmetrica, e da quale lato, basta l’indice assoluto. Quello relativo serve a confrontare l’asimmetria di due campioni."
+    },
+    {
+     "d": "[Da esame] Come si ricava un indice di asimmetria relativo da quello assoluto?",
+     "o": [
+      "Si moltiplica per la deviazione standard",
+      "Si divide per una misura di variabilità",
+      "Si divide per una misura di tendenza centrale",
+      "Si divide per il numero delle osservazioni"
+     ],
+     "c": 1,
+     "s": "L’indice basato sui quartili si divide per lo scarto interquartile, quello di Pearson per la deviazione standard: sono entrambe misure di variabilità. Per la misura di tendenza centrale si dividono invece gli indici di variabilità."
+    },
+    {
+     "d": "[Da esame] Nella scelta tra media e mediana si valuta la resistenza agli estremi e alle asimmetrie. Quale affermazione è corretta?",
+     "o": [
+      "La media resiste di più, perché si trova al centro della scatola",
+      "La mediana resiste di più, perché dipende dalle frequenze dei dati",
+      "La media resiste di più, perché utilizza il valore di tutti i dati",
+      "La mediana resiste di più, perché dipende dalla posizione dei dati"
+     ],
+     "c": 3,
+     "s": "La mediana guarda la posizione e non il valore dei dati, perciò un valore estremo non la sposta. La media usa tutti i valori e viene attirata da quelli più lontani."
+    },
+    {
+     "d": "[Da esame] Che cosa misurano il range interquartile e il range interquartile percentuale?",
+     "o": [
+      "La tendenza centrale: il primo in valore assoluto, il secondo in percentuale",
+      "La variabilità: il primo descrive un campione, il secondo ne confronta due",
+      "La variabilità: il primo riguarda la media, il secondo riguarda la mediana",
+      "La forma: il primo descrive un campione, il secondo ne confronta due"
+     ],
+     "c": 1,
+     "s": "Sono entrambi misure di variabilità. Il range interquartile (Q3 – Q1) è assoluto e vale per un solo campione, mentre quello percentuale è relativo e consente il confronto."
+    },
+    {
+     "d": "[Da esame] Per quale motivo, nel range interquartile percentuale, si divide Q3 – Q1 per la mediana?",
+     "o": [
+      "Per rendere l’indice compreso tra il valore –1 e il valore +1",
+      "Per riportare l’indice alla stessa unità di misura dei dati",
+      "Per correggere la sottostima dovuta all’uso di un campione",
+      "Per depurare il confronto dalla posizione e dall’unità di misura"
+     ],
+     "c": 3,
+     "s": "Lo scarto interquartile dipende da quanto sono grandi i valori e dalla loro unità. Dividendo per la mediana si perde l’unità di misura, ma il confronto diventa possibile."
+    },
+    {
+     "d": "[Da esame] La media del gruppo A è 30, quella del gruppo B è 40, e il rapporto A / B vale 0,75. Come si interpreta?",
+     "o": [
+      "La media di A è più bassa di 0,75 unità",
+      "La media di A è 0,75 volte la media di B",
+      "La media di A è più bassa di B del 75%",
+      "La media di B è 0,75 volte la media di A"
+     ],
+     "c": 1,
+     "s": "Chi sta al numeratore vale «tot volte» chi sta al denominatore: A è 0,75 volte B. In percentuale la differenza è (0,75 – 1) × 100 = –25%, non –75%."
+    },
+    {
+     "d": "[Da esame] Il rapporto tra la media del gruppo A e quella del gruppo B è 2. Che cosa significa in termini percentuali?",
+     "o": [
+      "La media di A è del 100% più alta",
+      "La media di A è del 50% più alta",
+      "La media di A è del 200% più alta",
+      "La media di A è del 20% più alta"
+     ],
+     "c": 0,
+     "s": "(2 – 1) × 100 = 100%: la media di A è il doppio di quella di B. Dire 200% significa dimenticare di sottrarre 1."
+    },
+    {
+     "d": "[Da esame] Il rapporto tra la media del gruppo A e quella del gruppo B è 1,5. Quale interpretazione è corretta?",
+     "o": [
+      "A supera B del 150%",
+      "A supera B del 50%",
+      "A supera B del 5%",
+      "A supera B del 15%"
+     ],
+     "c": 1,
+     "s": "(1,5 – 1) × 100 = 50%. L’errore tipico è leggere «1,5 volte» come «150% in più»."
+    },
+    {
+     "d": "[Da esame] Il rapporto tra le medie di due gruppi è uguale a 1. Che cosa se ne conclude?",
+     "o": [
+      "Le due medie sono uguali",
+      "Una media è più alta dell’1%",
+      "Una media è il doppio dell’altra",
+      "Le due medie differiscono di 1"
+     ],
+     "c": 0,
+     "s": "Un rapporto vale 1 quando numeratore e denominatore sono uguali, quindi non c’è differenza tra le medie: (1 – 1) × 100 = 0%."
+    },
+    {
+     "d": "Quali strumenti si possono usare per descrivere ciascuno dei tre aspetti di una distribuzione?",
+     "o": [
+      "Media, varianza e indice di asimmetria",
+      "Parametri, stime e test di significatività",
+      "Grafici, tabelle e statistiche descrittive",
+      "Quartili, decili e percentili ordinati"
+     ],
+     "c": 2,
+     "s": "Tendenza centrale, variabilità e forma si descrivono con grafici, tabelle e statistiche descrittive, dette anche misure di sintesi. Media, varianza e indici di asimmetria sono esempi di queste ultime."
+    },
+    {
+     "d": "Con quali altri nomi si può indicare il quantile Q0,3?",
+     "o": [
+      "Terzo decile e 3° percentile",
+      "Terzo percentile e 30° decile",
+      "Terzo decile e 30° percentile",
+      "Terzo quartile e 30° percentile"
+     ],
+     "c": 2,
+     "s": "La quota 0,3 moltiplicata per 10 dà il terzo decile e moltiplicata per 100 il 30° percentile. Il terzo quartile corrisponde invece a Q0,75."
+    },
+    {
+     "d": "Quali valori sono riportati nel grafico chiamato ogiva?",
+     "o": [
+      "Gli scarti dalla media",
+      "Le densità di frequenza",
+      "Le frequenze cumulate",
+      "Le frequenze congiunte"
+     ],
+     "c": 2,
+     "s": "L’ogiva mostra, per ogni valore, quale quota dei soggetti arriva fino a lì. La densità di frequenza è usata invece nell’istogramma."
+    },
+    {
+     "d": "Come si legge la mediana su un’ogiva costruita con frequenze cumulate relative?",
+     "o": [
+      "Si parte da 1 sull’asse verticale, si raggiunge la curva e si divide per due il valore",
+      "Si parte dal centro dell’asse orizzontale, si raggiunge la curva e si legge l’asse verticale",
+      "Si cerca il punto più alto della curva e da lì si scende fino all’asse orizzontale",
+      "Si parte da 0,5 sull’asse verticale, si raggiunge la curva e si scende sull’asse orizzontale"
+     ],
+     "c": 3,
+     "s": "La mediana è il quantile con quota 0,5, che si trova sull’asse delle frequenze cumulate. Il valore corrispondente si legge poi sull’asse orizzontale."
+    },
+    {
+     "d": "Quali cinque numeri sono sufficienti per costruire un box plot privo di outlier?",
+     "o": [
+      "Minimo, Q1, media, Q3 e massimo",
+      "Minimo, massimo, media, varianza e moda",
+      "Minimo, Q1, mediana, Q3 e massimo",
+      "Moda, mediana, media, Q1 e Q3"
+     ],
+     "c": 2,
+     "s": "Minimo e massimo sono gli estremi dei baffi, Q1 e Q3 delimitano la scatola e la mediana è la linea interna. La media non fa parte dei cinque numeri."
+    },
+    {
+     "d": "Quali due misure di variabilità si ricavano direttamente da un box plot?",
+     "o": [
+      "La varianza e il coefficiente di variazione",
+      "La devianza e lo scarto interquartile",
+      "Il range e lo scarto interquartile",
+      "Il range e la deviazione standard"
+     ],
+     "c": 2,
+     "s": "Il range è la distanza tra gli estremi, lo scarto interquartile è la lunghezza della scatola. Devianza, varianza e deviazione standard richiedono invece gli scarti dalla media."
+    },
+    {
+     "d": "In un box plot la mediana è vicina a Q3 e il baffo sinistro è più lungo del destro. Di quale forma si tratta?",
+     "o": [
+      "Asimmetria negativa, o a destra",
+      "Asimmetria negativa, o a sinistra",
+      "Asimmetria positiva, o a destra",
+      "Asimmetria positiva, o a sinistra"
+     ],
+     "c": 1,
+     "s": "L’asimmetria prende il nome dal lato in cui i dati si allungano: baffo lungo a sinistra significa asimmetria negativa. In quella positiva la mediana si avvicina invece a Q1."
+    },
+    {
+     "d": "In una distribuzione Q1 = 40 e Q3 = 60. Quali sono i due limiti, calcolati con 1,5 × (Q3 – Q1), oltre i quali un valore è un outlier?",
+     "o": [
+      "25 e 75",
+      "20 e 80",
+      "30 e 70",
+      "10 e 90"
+     ],
+     "c": 3,
+     "s": "Lo scarto interquartile è 20 e 1,5 × 20 = 30. I limiti sono quindi 40 – 30 = 10 e 60 + 30 = 90."
+    },
+    {
+     "d": "Quale misura di variabilità si affianca alla media e quale alla mediana?",
+     "o": [
+      "Alla media la deviazione standard, alla mediana lo scarto interquartile",
+      "Alla media la devianza, alla mediana lo scostamento semplice medio",
+      "Alla media lo scarto interquartile, alla mediana la deviazione standard",
+      "Alla media il range, alla mediana il coefficiente di variazione"
+     ],
+     "c": 0,
+     "s": "La deviazione standard si calcola dagli scarti dalla media, lo scarto interquartile dai quartili, come la mediana. Le due coppie non vanno mescolate."
+    },
+    {
+     "d": "Su quale informazione dei dati si basa la moda?",
+     "o": [
+      "Sulla somma di tutti i valori",
+      "Sulla frequenza delle modalità",
+      "Sulla posizione delle osservazioni",
+      "Sulla distanza dei dati dal centro"
+     ],
+     "c": 1,
+     "s": "La moda è la modalità più frequente. La posizione è l’informazione usata dalla mediana, mentre la somma dei valori serve per la media."
+    },
+    {
+     "d": "Da quale misura si ricava, grazie a un teorema, l’errore standard della media?",
+     "o": [
+      "Dalla deviazione standard",
+      "Dallo scarto interquartile",
+      "Dall’indice di Pearson",
+      "Dal coefficiente di variazione"
+     ],
+     "c": 0,
+     "s": "L’errore standard, cioè l’errore commesso stimando la media della popolazione con quella del campione, si calcola a partire dalla deviazione standard, che a sua volta dipende dalla media."
+    },
+    {
+     "d": "Il campione A ha Q3 – Q1 = 6 e mediana 20; il campione B ha Q3 – Q1 = 10 e mediana 100. Quale è più variabile secondo l’indice relativo?",
+     "o": [
+      "A, con il 60% contro il 10%",
+      "A, con il 30% contro il 10%",
+      "B, con il 60% contro il 50%",
+      "B, con 10 unità contro 6"
+     ],
+     "c": 1,
+     "s": "Si divide lo scarto interquartile per la mediana: 6 / 20 × 100 = 30% e 10 / 100 × 100 = 10%. Il confronto tra 10 e 6 non è corretto, perché non tiene conto della posizione."
+    },
+    {
+     "d": "Se i dati sono espressi in centimetri, in quale unità è espressa la varianza e perché?",
+     "o": [
+      "In percentuale, perché si divide per la media",
+      "In cm², perché gli scarti sono elevati al quadrato",
+      "In cm, perché gli scarti sono distanze dalla media",
+      "In cm, perché si estrae la radice della devianza"
+     ],
+     "c": 1,
+     "s": "L’elevamento al quadrato degli scarti coinvolge anche l’unità di misura. Per tornare ai centimetri si estrae la radice quadrata, ottenendo la deviazione standard."
+    },
+    {
+     "d": "Che cosa sono i gradi di libertà, uguali a n – 1, nel calcolo della varianza campionaria?",
+     "o": [
+      "Il numero di scarti liberi di variare",
+      "Il numero di valori diversi dalla media",
+      "Il numero di osservazioni del campione",
+      "Il numero di campioni confrontabili"
+     ],
+     "c": 0,
+     "s": "Poiché la somma degli scarti è 0, l’ultimo è obbligato quando gli altri sono noti. Gli scarti liberi sono quindi n – 1, uno in meno delle osservazioni."
+    },
+    {
+     "d": "In quale caso la varianza si calcola dividendo la devianza per il numero totale delle osservazioni?",
+     "o": [
+      "Quando la distribuzione dei dati è asimmetrica",
+      "Quando si possiedono i dati di tutta la popolazione",
+      "Quando si confrontano due campioni diversi",
+      "Quando si lavora su un campione della popolazione"
+     ],
+     "c": 1,
+     "s": "Con l’intera popolazione la media è quella vera e si divide per N. Con un campione la media è una stima, quindi si divide per n – 1 per correggere la sottostima."
+    },
+    {
+     "d": "Una distribuzione circa simmetrica ha media 50 e deviazione standard 5. Tra quali valori è approssimativamente compresa, usando 3 deviazioni standard?",
+     "o": [
+      "Tra 40 e 60",
+      "Tra 35 e 65",
+      "Tra 47 e 53",
+      "Tra 45 e 55"
+     ],
+     "c": 1,
+     "s": "Si calcola 50 – 3 × 5 = 35 e 50 + 3 × 5 = 65. L’intervallo tra 45 e 55 corrisponde a una sola deviazione standard."
+    },
+    {
+     "d": "Con quali lettere si indicano i valori della popolazione e quelli del campione?",
+     "o": [
+      "Maiuscole per la popolazione, greche per il campione",
+      "Greche per la popolazione, latine per il campione",
+      "Latine per la popolazione, greche per il campione",
+      "Greche per la popolazione, maiuscole per il campione"
+     ],
+     "c": 1,
+     "s": "I parametri della popolazione si scrivono con lettere greche (μ, σ), le statistiche del campione con lettere latine (M, s)."
+    },
+    {
+     "d": "Perché il coefficiente di variazione è definito un numero puro?",
+     "o": [
+      "Perché è privo di unità di misura",
+      "Perché è resistente agli outlier",
+      "Perché è compreso tra –1 e +1",
+      "Perché è calcolato sui dati originali"
+     ],
+     "c": 0,
+     "s": "Deviazione standard e media hanno la stessa unità, che si elimina nella divisione. L’intervallo tra –1 e +1 riguarda invece l’indice di asimmetria basato sui quartili."
+    },
+    {
+     "d": "Il gruppo A ha media 50 e deviazione standard 10; il gruppo B ha media 200 e deviazione standard 20. Quale affermazione è corretta?",
+     "o": [
+      "B è più variabile, perché il suo CV è 20% e quello di A è 10%",
+      "A è più variabile, perché il suo CV è 20% e quello di B è 10%",
+      "B è più variabile, perché la sua deviazione standard è doppia",
+      "A e B sono ugualmente variabili, perché il loro CV è uguale"
+     ],
+     "c": 1,
+     "s": "CV di A: 10 / 50 × 100 = 20%. CV di B: 20 / 200 × 100 = 10%. La deviazione standard più alta di B dipende dai suoi valori più grandi."
+    },
+    {
+     "d": "A quale condizione due deviazioni standard si possono confrontare direttamente, senza calcolare il coefficiente di variazione?",
+     "o": [
+      "Se i campioni hanno la stessa numerosità e la stessa mediana",
+      "Se i campioni sono estratti da popolazioni molto grandi",
+      "Se i campioni hanno la stessa unità di misura e la stessa media",
+      "Se i campioni hanno una distribuzione senza valori anomali"
+     ],
+     "c": 2,
+     "s": "La deviazione standard è un indice assoluto, influenzato da unità di misura e posizione. Se queste coincidono il confronto è lecito, ma è una situazione difficile da trovare."
+    },
+    {
+     "d": "In quale situazione è necessario calcolare un indice di asimmetria, anziché limitarsi a guardare il grafico?",
+     "o": [
+      "Quando la distribuzione contiene molti soggetti",
+      "Quando l’asimmetria è leggera e poco riconoscibile",
+      "Quando l’asimmetria è evidente nell’istogramma",
+      "Quando la variabile osservata è di tipo nominale"
+     ],
+     "c": 1,
+     "s": "Le asimmetrie evidenti si riconoscono dal box plot o dall’istogramma. Quelle più leggere hanno bisogno di un indice numerico."
+    },
+    {
+     "d": "Che cosa confronta l’indice di asimmetria basato sui quartili?",
+     "o": [
+      "Le due metà della scatola, Q3 – Me e Me – Q1",
+      "Le due code, massimo – media e media – minimo",
+      "I due baffi, massimo – Q3 e Q1 – minimo",
+      "I due indici centrali, media – Me e Me – moda"
+     ],
+     "c": 0,
+     "s": "L’indice assoluto è (Q3 – Me) – (Me – Q1), cioè la metà destra della scatola meno la metà sinistra. Se sono uguali vale 0 e la distribuzione è simmetrica."
+    },
+    {
+     "d": "Una distribuzione ha Q1 = 10, mediana 12 e Q3 = 20. Quanto vale l’indice di asimmetria relativo basato sui quartili?",
+     "o": [
+      "0,5",
+      "0,8",
+      "0,3",
+      "0,6"
+     ],
+     "c": 3,
+     "s": "La metà destra è 20 – 12 = 8, la sinistra 12 – 10 = 2 e la differenza è 6. Dividendo per Q3 – Q1 = 10 si ottiene 0,6."
+    },
+    {
+     "d": "Tra quali valori è compreso l’indice di asimmetria relativo basato sui quartili?",
+     "o": [
+      "Tra –∞ e +∞",
+      "Tra 0 e 1",
+      "Tra –1 e +1",
+      "Tra 0 e +∞"
+     ],
+     "c": 2,
+     "s": "La differenza tra le due metà della scatola non può superare la lunghezza della scatola, per cui il rapporto sta tra –1 e +1. L’intervallo tra 0 e +∞ è invece quello dell’odds ratio."
+    },
+    {
+     "d": "Che cosa indica un indice di asimmetria minore di 0?",
+     "o": [
+      "Una coda più lunga verso i valori bassi",
+      "Una distribuzione con variabilità molto ridotta",
+      "Una coda più lunga verso i valori alti",
+      "Una distribuzione simmetrica rispetto al centro"
+     ],
+     "c": 0,
+     "s": "Un indice negativo indica asimmetria negativa, o a sinistra, cioè verso i valori bassi. La simmetria corrisponde a 0 e la coda a destra a un valore positivo."
+    },
+    {
+     "d": "Quale caratteristica possiede l’indice di asimmetria basato sui quartili?",
+     "o": [
+      "È robusto agli outlier",
+      "È calcolato dalla moda",
+      "È sempre maggiore di zero",
+      "È sensibile agli outlier"
+     ],
+     "c": 0,
+     "s": "Dipende solo da Q1, mediana e Q3, che non risentono dei valori estremi. L’indice che usa la moda è quello di Pearson."
+    },
+    {
+     "d": "Su quale differenza si basa l’indice di asimmetria di Pearson?",
+     "o": [
+      "Media meno mediana",
+      "Q3 meno mediana",
+      "Mediana meno moda",
+      "Media meno moda"
+     ],
+     "c": 3,
+     "s": "L’indice assoluto è M – Mo, utile quando si conoscono solo queste due misure. La differenza Q3 – Me fa parte invece dell’indice basato sui quartili."
+    },
+    {
+     "d": "Una distribuzione ha media 20, moda 24 e deviazione standard 8. Quanto vale l’indice di Pearson relativo e che cosa indica?",
+     "o": [
+      "–0,5: asimmetria negativa",
+      "–4: asimmetria positiva",
+      "+2: asimmetria negativa",
+      "+0,5: asimmetria positiva"
+     ],
+     "c": 0,
+     "s": "(20 – 24) / 8 = –4 / 8 = –0,5. Il segno meno indica che la media è più bassa della moda, quindi l’asimmetria è negativa."
+    },
+    {
+     "d": "Se interessa sapere soltanto se una distribuzione è asimmetrica, che cosa basta calcolare dell’indice di Pearson?",
+     "o": [
+      "Il numeratore, cioè M – Mo",
+      "Il denominatore, cioè s",
+      "Il rapporto tra s e M",
+      "Il rapporto tra M e Mo"
+     ],
+     "c": 0,
+     "s": "Il segno di M – Mo basta a riconoscere la forma. La divisione per s serve quando si vuole confrontare l’asimmetria di due campioni."
+    },
+    {
+     "d": "Nella classificazione delle variabili in base al ruolo, che cos’è la variabile risposta?",
+     "o": [
+      "La variabile che si vuole spiegare",
+      "La variabile che divide in gruppi",
+      "La variabile che altera la relazione",
+      "La variabile che spiega il fenomeno"
+     ],
+     "c": 0,
+     "s": "La variabile risposta è l’esito da spiegare, spesso la malattia. A spiegarla sono le variabili esplicative, cioè fattori di rischio e confondenti."
+    },
+    {
+     "d": "Quali variabili fanno parte del gruppo delle variabili esplicative?",
+     "o": [
+      "I fattori di rischio e i confondenti",
+      "I parametri e le statistiche",
+      "Le risposte e i confondenti",
+      "I fattori di rischio e le risposte"
+     ],
+     "c": 0,
+     "s": "Le variabili esplicative comprendono i fattori di rischio e le variabili confondenti. La risposta è la variabile che viene spiegata."
+    },
+    {
+     "d": "Quale legame ha una variabile confondente con la variabile risposta?",
+     "o": [
+      "Una totale assenza di relazione statistica",
+      "Una relazione causale reciproca con la risposta",
+      "Una relazione causale diretta e unidirezionale",
+      "Un’associazione che non è di tipo causale"
+     ],
+     "c": 3,
+     "s": "La confondente è associata alla risposta dal punto di vista statistico, ma non ne è la causa. La relazione causale è quella attribuita al fattore di rischio."
+    },
+    {
+     "d": "Quando si dice che due variabili sono in relazione tra loro?",
+     "o": [
+      "Quando entrambe sono misurate sullo stesso gruppo di soggetti",
+      "Quando al variare dei valori dell’una cambiano i valori dell’altra",
+      "Quando entrambe sono misurate con la stessa unità di misura",
+      "Quando al variare dei valori dell’una restano costanti quelli dell’altra"
+     ],
+     "c": 1,
+     "s": "Se i valori di una variabile restano costanti al variare dell’altra, le due variabili non sono in relazione. Misurarle sugli stessi soggetti non basta a renderle collegate."
+    },
+    {
+     "d": "Come si distinguono associazione e correlazione in base al tipo di variabili?",
+     "o": [
+      "L’associazione riguarda variabili continue, la correlazione variabili discrete",
+      "L’associazione riguarda variabili qualitative, la correlazione variabili quantitative",
+      "L’associazione riguarda variabili quantitative, la correlazione variabili qualitative",
+      "L’associazione riguarda una sola variabile, la correlazione ne riguarda due"
+     ],
+     "c": 1,
+     "s": "Per due variabili qualitative si parla di associazione, per due quantitative di correlazione."
+    },
+    {
+     "d": "Il numero di parole che un bambino capisce e il numero di parole che dice aumentano insieme e si influenzano a vicenda. Di quale relazione si tratta?",
+     "o": [
+      "Interdipendenza, o correlazione",
+      "Confondimento tra due variabili",
+      "Dipendenza causale, o regressione",
+      "Associazione tra variabili qualitative"
+     ],
+     "c": 0,
+     "s": "Nell’interdipendenza x influenza y e viceversa. Nella regressione l’influenza va invece in una sola direzione."
+    },
+    {
+     "d": "Che cosa caratterizza la regressione rispetto alla correlazione?",
+     "o": [
+      "Le variabili x e y non si influenzano affatto",
+      "Le variabili x e y sono entrambe qualitative",
+      "La variabile x influenza y, e anche viceversa",
+      "La variabile x influenza y, ma non viceversa"
+     ],
+     "c": 3,
+     "s": "La regressione è una relazione di tipo causale e a senso unico: il peso, per esempio, aumenta con la statura e non il contrario. La reciprocità è propria della correlazione."
+    },
+    {
+     "d": "Si studia la relazione tra una variabile qualitativa e una quantitativa. Quale ruolo svolge la variabile qualitativa?",
+     "o": [
+      "Stabilisce la scala dell’asse del box plot",
+      "Fornisce i valori di cui calcolare la media",
+      "Divide i soggetti nei gruppi da confrontare",
+      "Indica quali soggetti sono valori anomali"
+     ],
+     "c": 2,
+     "s": "La variabile qualitativa forma i gruppi, come maschi e femmine. In ciascuno si osserva poi la distribuzione della variabile quantitativa, come l’altezza."
+    },
+    {
+     "d": "Quale rappresentazione grafica è adatta a studiare la relazione tra una variabile qualitativa e una quantitativa?",
+     "o": [
+      "Un istogramma unico per tutti i gruppi",
+      "Barre appaiate, una coppia per gruppo",
+      "Un’ogiva unica per tutti i gruppi",
+      "Box plot affiancati, uno per gruppo"
+     ],
+     "c": 3,
+     "s": "I box plot affiancati mostrano la distribuzione della variabile quantitativa in ciascun gruppo. Le barre appaiate si usano invece per due variabili qualitative."
+    },
+    {
+     "d": "Due box plot affiancati hanno la stessa forma, ma uno è interamente spostato verso valori più alti. Che cosa suggerisce?",
+     "o": [
+      "Che c’è una relazione, perché le distribuzioni differiscono per posizione",
+      "Che non c’è relazione, perché le due scatole hanno la stessa lunghezza",
+      "Che non c’è relazione, perché le due distribuzioni hanno la stessa forma",
+      "Che c’è una relazione, perché le distribuzioni differiscono per variabilità"
+     ],
+     "c": 0,
+     "s": "Se la tendenza centrale cambia da un gruppo all’altro, la variabile che divide i gruppi è in relazione con quella misurata. L’uguaglianza di forma non esclude la relazione."
+    },
+    {
+     "d": "Le distribuzioni di due gruppi sono quasi sovrapposte e le mediane sono 100 e 104. Perché non si può concludere subito che ci sia una relazione significativa?",
+     "o": [
+      "Perché le mediane non si possono confrontare tra due gruppi",
+      "Perché una differenza si valuta soltanto tra variabili qualitative",
+      "Perché le mediane dovrebbero differire almeno del doppio",
+      "Perché una differenza così piccola può essere dovuta al caso"
+     ],
+     "c": 3,
+     "s": "Due campioni possono avere quasi la stessa distribuzione e mediane leggermente diverse per effetto del caso. Occorre quindi valutare la significatività."
+    },
+    {
+     "d": "Che cosa si intende per relazione statisticamente significativa?",
+     "o": [
+      "Una relazione di cui si conosce la causa",
+      "Una relazione depurata dall’unità di misura",
+      "Una relazione depurata dall’effetto del caso",
+      "Una relazione con differenza maggiore di 1"
+     ],
+     "c": 2,
+     "s": "La significatività riguarda il ruolo del caso, non la causa: stabilire se la relazione è causale è un passaggio successivo."
+    },
+    {
+     "d": "In quale ordine si affrontano le tre letture di una differenza tra gruppi?",
+     "o": [
+      "Causalità, significatività, descrittiva",
+      "Descrittiva, significatività, causalità",
+      "Descrittiva, causalità, significatività",
+      "Significatività, descrittiva, causalità"
+     ],
+     "c": 1,
+     "s": "Prima si osserva se c’è una differenza, poi si valuta se sia reale o dovuta al caso, infine se la relazione sia causale o una semplice associazione."
+    },
+    {
+     "d": "Il gruppo A ha media 45 e il gruppo B ha media 60. Qual è la differenza percentuale di A rispetto a B?",
+     "o": [
+      "–33%",
+      "–75%",
+      "–15%",
+      "–25%"
+     ],
+     "c": 3,
+     "s": "(45 – 60) / 60 × 100 = –25%. Il valore –15 è la differenza semplice, mentre 0,75 è il rapporto tra le medie."
+    },
+    {
+     "d": "Quale formula trasforma un rapporto tra due valori in una differenza percentuale?",
+     "o": [
+      "(1 / rapporto) × 100",
+      "(rapporto – 1) × 100",
+      "(rapporto × 100) + 1",
+      "(rapporto + 1) × 100"
+     ],
+     "c": 1,
+     "s": "Si sottrae 1, che corrisponde all’assenza di differenza, e si moltiplica per 100. Un risultato negativo si legge «in meno»."
+    },
+    {
+     "d": "Che cos’è una tabella di contingenza?",
+     "o": [
+      "Una tabella che riassume cinque valori di una variabile quantitativa",
+      "Una tabella che elenca le frequenze cumulate di una sola variabile",
+      "Una tabella che riporta gli scarti di ogni osservazione dalla media",
+      "Una tabella che incrocia le modalità di due variabili qualitative"
+     ],
+     "c": 3,
+     "s": "Una variabile sta sulle righe e l’altra sulle colonne; ogni cella conta i soggetti che presentano quella combinazione di modalità."
+    },
+    {
+     "d": "In una tabella di contingenza, che cosa si legge nelle celle interne delle frequenze assolute?",
+     "o": [
+      "Quanti soggetti presentano ogni combinazione di modalità",
+      "Quanti soggetti presentano ogni modalità di una variabile",
+      "Quale percentuale di soggetti appartiene a ogni riga",
+      "Quale rapporto esiste tra i casi e i non casi"
+     ],
+     "c": 0,
+     "s": "Le celle interne riguardano le due variabili insieme, per esempio maschio e nella norma. Una sola variabile per volta si legge invece nei totali."
+    },
+    {
+     "d": "In una tabella di contingenza, che cos’è la distribuzione marginale?",
+     "o": [
+      "La distribuzione di una variabile dentro un gruppo dell’altra",
+      "La distribuzione delle celle interne divise per il totale",
+      "La distribuzione di una sola variabile, letta nei totali",
+      "La distribuzione dei soggetti con le modalità più rare"
+     ],
+     "c": 2,
+     "s": "I totali di riga e di colonna descrivono una variabile senza guardare all’altra. Se si osserva una variabile dentro un gruppo dell’altra, la distribuzione è condizionata."
+    },
+    {
+     "d": "Come si ottiene la distribuzione percentuale congiunta di una tabella di contingenza?",
+     "o": [
+      "Dividendo ogni cella per il totale generale",
+      "Dividendo ogni totale di riga per il totale generale",
+      "Dividendo ogni cella per il totale della sua riga",
+      "Dividendo ogni cella per il totale della sua colonna"
+     ],
+     "c": 0,
+     "s": "Nella congiunta il denominatore è lo stesso per tutte le celle, quindi le celle interne sommano a 100%. Con i totali di riga o di colonna si ottengono le condizionate."
+    },
+    {
+     "d": "Una tabella ha il sesso sulle righe e l’esito sulle colonne, e ogni cella è divisa per il totale della sua riga. Che cosa si ottiene?",
+     "o": [
+      "La distribuzione del sesso dato l’esito",
+      "La distribuzione congiunta di sesso ed esito",
+      "La distribuzione marginale dell’esito",
+      "La distribuzione dell’esito dato il sesso"
+     ],
+     "c": 3,
+     "s": "Dividendo per il totale di riga ogni sesso diventa il 100% e si vede come l’esito si distribuisce al suo interno. Per avere il sesso dato l’esito si divide per il totale di colonna."
+    },
+    {
+     "d": "In una tabella di percentuali ogni colonna somma a 100%. Di quale distribuzione si tratta?",
+     "o": [
+      "Condizionata di colonna",
+      "Condizionata di riga",
+      "Marginale percentuale",
+      "Congiunta percentuale"
+     ],
+     "c": 0,
+     "s": "La posizione del 100% rivela il denominatore usato: qui è il totale di colonna. Nella congiunta il 100% riguarda invece l’insieme di tutte le celle."
+    },
+    {
+     "d": "Su 100 soggetti, 40 sono maschi; i malati sono 20, di cui 10 maschi. Quale percentuale dei maschi è malata?",
+     "o": [
+      "20%",
+      "10%",
+      "25%",
+      "50%"
+     ],
+     "c": 2,
+     "s": "Ci si condiziona ai maschi: 10 / 40 × 100 = 25%. Il 10% è la percentuale congiunta (10 / 100), il 50% è la quota di maschi tra i malati (10 / 20)."
+    },
+    {
+     "d": "Come si legge una percentuale congiunta del 6% nella cella «maschio e ritardo grave»?",
+     "o": [
+      "Il 6% di tutti i soggetti è maschio oppure ha un ritardo grave",
+      "Il 6% dei maschi del campione ha un ritardo grave",
+      "Il 6% dei soggetti con ritardo grave è di sesso maschile",
+      "Il 6% di tutti i soggetti è maschio e ha un ritardo grave"
+     ],
+     "c": 3,
+     "s": "Nella congiunta il riferimento è il totale generale, quindi «di tutti i soggetti». «Dei maschi» e «di quelli con ritardo grave» sono letture delle distribuzioni condizionate."
+    },
+    {
+     "d": "In un grafico a barre appaiate con l’esito dato il sesso, che cosa si osserverebbe in assenza di associazione?",
+     "o": [
+      "Percentuali più alte nelle femmine nella sola modalità estrema",
+      "Percentuali più alte nei maschi per ogni modalità dell’esito",
+      "Percentuali quasi uguali nei due sessi per ogni modalità dell’esito",
+      "Percentuali quasi uguali tra le diverse modalità dell’esito"
+     ],
+     "c": 2,
+     "s": "Senza associazione, l’esito si distribuisce allo stesso modo nei due sessi. Non è necessario che le modalità dell’esito abbiano la stessa frequenza tra loro."
+    },
+    {
+     "d": "In un grafico a barre appaiate i maschi prevalgono in alcune modalità dell’esito e le femmine in altre. Che cosa suggerisce questa inversione?",
+     "o": [
+      "Un’associazione tra sesso ed esito",
+      "Un errore nel calcolo delle percentuali",
+      "Un’assenza di relazione tra sesso ed esito",
+      "Una relazione causale tra sesso ed esito"
+     ],
+     "c": 0,
+     "s": "Se il rapporto tra i sessi cambia da una modalità all’altra, sesso ed esito sono associati. Il grafico non permette però di stabilire una causa."
+    },
+    {
+     "d": "Si vuole sapere se il sesso è associato al ritardo grave. Quali percentuali si confrontano?",
+     "o": [
+      "La percentuale di ritardi gravi e quella di soggetti nella norma",
+      "La percentuale di maschi e quella di femmine tra i ritardi gravi",
+      "La percentuale di ritardo grave tra i maschi e quella tra le femmine",
+      "La percentuale di maschi e quella di femmine in tutto il campione"
+     ],
+     "c": 2,
+     "s": "Le percentuali vanno calcolate dentro ciascun gruppo da confrontare, cioè dentro ciascun sesso. La composizione dei ritardi gravi dipende anche da quanti maschi e femmine ci sono nel campione."
+    },
+    {
+     "d": "Perché la quota di maschi tra i soggetti malati non basta a dimostrare che i maschi si ammalino di più?",
+     "o": [
+      "Perché descrive la distribuzione dell’esito dato il sesso",
+      "Perché dipende anche da quanti maschi ci sono nel campione",
+      "Perché si può calcolare soltanto nella popolazione intera",
+      "Perché dipende anche dall’unità di misura della malattia"
+     ],
+     "c": 1,
+     "s": "Se nel campione i maschi sono molti, saranno molti anche tra i malati. È una percentuale di colonna, cioè il sesso dato l’esito, e descrive la composizione del gruppo dei malati."
+    },
+    {
+     "d": "Quale domanda occorre porsi prima di costruire la tabella delle percentuali?",
+     "o": [
+      "Quale gruppo è il più numeroso",
+      "Quali valori sono anomali",
+      "Quale media è la più alta",
+      "Quali gruppi si vogliono confrontare"
+     ],
+     "c": 3,
+     "s": "I gruppi da confrontare determinano il denominatore: le percentuali si calcolano dentro ciascuno di essi."
+    },
+    {
+     "d": "La malattia è presente nel 20% del gruppo A e nel 10% del gruppo B. Quale affermazione è corretta?",
+     "o": [
+      "A supera B di 100 punti percentuali, cioè del 10%",
+      "A supera B di 10 punti percentuali, cioè del 10%",
+      "A supera B di 20 punti percentuali, cioè del 200%",
+      "A supera B di 10 punti percentuali, cioè del 100%"
+     ],
+     "c": 3,
+     "s": "La differenza assoluta è 20 – 10 = 10 punti percentuali. Quella relativa è 10 / 10 = 1, cioè il 100% in più: la frequenza in A è il doppio."
+    },
+    {
+     "d": "Una differenza relativa è calcolata prima rispetto alle femmine e poi rispetto ai maschi. Perché i due risultati sono diversi in valore?",
+     "o": [
+      "Perché cambia la modalità dell’esito che viene confrontata",
+      "Perché cambia il valore di riferimento posto al denominatore",
+      "Perché cambia la differenza assoluta tra le due percentuali",
+      "Perché cambia il numero di soggetti presenti nel campione"
+     ],
+     "c": 1,
+     "s": "La differenza assoluta è la stessa, a parte il segno, ma viene divisa per una percentuale diversa. Per questo «85% in più» può corrispondere a «46% in meno» nel verso opposto."
+    },
+    {
+     "d": "Che cosa indica l’odds di una malattia?",
+     "o": [
+      "Il rapporto tra i non casi e i casi",
+      "Il rapporto tra i non casi e il totale",
+      "Il rapporto tra i casi e i non casi",
+      "Il rapporto tra i casi e il totale"
+     ],
+     "c": 2,
+     "s": "L’odds, o quota, dice quanti malati ci sono per ogni non malato. Il rapporto tra casi e totale è invece il rischio."
+    },
+    {
+     "d": "In un gruppo ci sono 10 malati e 40 non malati. Quanto valgono la frequenza relativa dei malati e l’odds?",
+     "o": [
+      "Frequenza relativa 0,20 e odds 4,00",
+      "Frequenza relativa 0,25 e odds 0,50",
+      "Frequenza relativa 0,20 e odds 0,25",
+      "Frequenza relativa 0,25 e odds 0,20"
+     ],
+     "c": 2,
+     "s": "La frequenza relativa è 10 / 50 = 0,20, l’odds è 10 / 40 = 0,25. Il denominatore è il totale nel primo caso e i soli non malati nel secondo."
+    },
+    {
+     "d": "L’odds di una malattia è «1 a 4». Come si interpreta?",
+     "o": [
+      "C’è un malato ogni 4 soggetti in totale",
+      "Ci sono 4 malati ogni non malato",
+      "Ci sono 4 malati ogni 5 soggetti in totale",
+      "C’è un malato ogni 4 non malati"
+     ],
+     "c": 3,
+     "s": "L’odds confronta i casi con i non casi: un malato e quattro non malati, cioè un malato su 5 soggetti in totale."
+    },
+    {
+     "d": "Che cosa esprime l’odds ratio?",
+     "o": [
+      "Quante volte il numero di malati supera quello dei non malati",
+      "Quanti malati ci sono in un gruppo per ogni non malato",
+      "Quante volte l’odds di un gruppo è più alto di quello dell’altro",
+      "Quanti punti percentuali separano gli odds di due gruppi"
+     ],
+     "c": 2,
+     "s": "L’odds ratio è un rapporto tra due odds, uno per gruppo. Il numero di malati per ogni non malato è invece il singolo odds."
+    },
+    {
+     "d": "Su quale tipo di tabella si calcola l’odds ratio?",
+     "o": [
+      "Su una tabella 2 × 2, con due modalità per ciascuna variabile",
+      "Su una tabella a classi, con le densità di ogni classe",
+      "Su una tabella 2 × 4, con quattro modalità per la risposta",
+      "Su una tabella ordinata, con le frequenze cumulate relative"
+     ],
+     "c": 0,
+     "s": "L’odds ratio misura l’associazione tra due variabili qualitative con due modalità ciascuna, come fattore presente o assente e malattia presente o assente."
+    },
+    {
+     "d": "In una tabella 2 × 2 la riga con il fattore contiene a (malati) e b (non malati), quella senza fattore contiene c (malati) e d (non malati). Qual è il prodotto incrociato che dà l’odds ratio?",
+     "o": [
+      "(a × c) / (b × d)",
+      "(a × b) / (c × d)",
+      "(a × d) / (b × c)",
+      "(b × c) / (a × d)"
+     ],
+     "c": 2,
+     "s": "Il rapporto tra gli odds a / b e c / d equivale a (a × d) / (b × c). La formula inversa, (b × c) / (a × d), confronterebbe i gruppi al contrario."
+    },
+    {
+     "d": "Tra chi ha il fattore ci sono 20 malati e 40 sani; tra chi non lo ha 10 malati e 100 sani. Quanto vale l’odds ratio?",
+     "o": [
+      "5",
+      "10",
+      "0,2",
+      "2"
+     ],
+     "c": 0,
+     "s": "Gli odds sono 20 / 40 = 0,5 e 10 / 100 = 0,1, e 0,5 / 0,1 = 5. Con il prodotto incrociato: (20 × 100) / (40 × 10) = 2000 / 400 = 5."
+    },
+    {
+     "d": "Quali soggetti devono trovarsi nella cella a della tabella 2 × 2 per calcolare correttamente l’odds ratio?",
+     "o": [
+      "Quelli con il fattore e senza la malattia",
+      "Quelli senza il fattore e con la malattia",
+      "Quelli senza il fattore e senza la malattia",
+      "Quelli con il fattore e con la malattia"
+     ],
+     "c": 3,
+     "s": "Nella cella a va la combinazione «sì e sì»: fattore presente e malattia presente. Se la disposizione è errata, anche il risultato è sbagliato."
+    },
+    {
+     "d": "Un odds ratio corretto vale 4. Quale risultato si otterrebbe scambiando per errore le due righe della tabella 2 × 2?",
+     "o": [
+      "4, perché l’ordine delle righe non influisce sul risultato",
+      "0,25, che farebbe sembrare protettivo un fattore di rischio",
+      "–4, che farebbe sembrare protettivo un fattore di rischio",
+      "8, perché l’odds del gruppo a rischio viene contato due volte"
+     ],
+     "c": 1,
+     "s": "Scambiando le righe si calcola il rapporto inverso, 1 / 4 = 0,25, minore di 1. Un valore negativo non è possibile per un odds ratio."
+    },
+    {
+     "d": "Quali valori può assumere l’odds ratio?",
+     "o": [
+      "Da 0 a 1",
+      "Da –1 a +1",
+      "Da 0 a +∞",
+      "Da –∞ a +∞"
+     ],
+     "c": 2,
+     "s": "È un rapporto tra quantità non negative, quindi non può essere minore di 0 e non ha un limite superiore. L’intervallo da 0 a 1 è quello di una probabilità."
+    },
+    {
+     "d": "Che cosa indica un odds ratio uguale a 1?",
+     "o": [
+      "Che il fattore è protettivo",
+      "Che ogni esposto è malato",
+      "Che l’associazione è massima",
+      "Che non c’è associazione"
+     ],
+     "c": 3,
+     "s": "Se l’odds è uguale nei due gruppi, il loro rapporto vale 1: il fattore non è associato alla malattia. I fattori protettivi hanno un odds ratio minore di 1."
+    },
+    {
+     "d": "Un fattore ha un odds ratio maggiore di 1. Come viene interpretato?",
+     "o": [
+      "Come fattore non associato, con odds uguali nei gruppi",
+      "Come causa accertata, che provoca la malattia nei gruppi",
+      "Come possibile fattore di rischio, associato a più casi",
+      "Come possibile fattore protettivo, associato a meno casi"
+     ],
+     "c": 2,
+     "s": "Un valore maggiore di 1 indica che l’odds della malattia è più alto in chi ha il fattore. È un’associazione e, da sola, non dimostra la causa."
+    },
+    {
+     "d": "Un’abitudine ha un odds ratio di 0,4 rispetto a una malattia. Che cosa suggerisce?",
+     "o": [
+      "Che è un possibile fattore protettivo",
+      "Che è un possibile fattore di rischio",
+      "Che è presente nel 40% dei malati",
+      "Che non è associata alla malattia"
+     ],
+     "c": 0,
+     "s": "L’odds ratio è minore di 1, quindi l’abitudine è associata a meno casi. L’assenza di associazione corrisponderebbe a 1."
+    },
+    {
+     "d": "L’odds ratio tra soggetti esposti e non esposti è 3. Come si esprime in differenza percentuale?",
+     "o": [
+      "L’odds negli esposti è più alto del 30%",
+      "L’odds negli esposti è più alto del 300%",
+      "L’odds negli esposti è più alto del 67%",
+      "L’odds negli esposti è più alto del 200%"
+     ],
+     "c": 3,
+     "s": "(3 – 1) × 100 = 200%. L’odds è tre volte quello dei non esposti, cioè il 200% in più e non il 300%."
+    },
+    {
+     "d": "L’odds ratio di una malattia tra chi legge ogni giorno e chi non lo fa è 0,5. Quale frase è corretta?",
+     "o": [
+      "L’odds in chi legge è uguale a quello in chi non legge",
+      "L’odds in chi legge è più alto del 50% rispetto agli altri",
+      "L’odds in chi legge è il doppio di quello in chi non legge",
+      "L’odds in chi legge è la metà di quello in chi non legge"
+     ],
+     "c": 3,
+     "s": "(0,5 – 1) × 100 = –50%: l’odds è più basso del 50%, cioè la metà. Il doppio è l’odds di chi non legge rispetto a chi legge."
+    },
+    {
+     "d": "Tra un fattore e una malattia si osserva un’associazione. Perché non si può concludere che il fattore ne sia la causa?",
+     "o": [
+      "Perché la causa si può stabilire solo quando l’odds ratio è uguale a 1",
+      "Perché dietro l’associazione può esserci altro, da verificare con altri strumenti",
+      "Perché un’associazione descrive i singoli soggetti e non i gruppi confrontati",
+      "Perché un’associazione riguarda le variabili quantitative e non le malattie"
+     ],
+     "c": 1,
+     "s": "Associazione non vuol dire causa: due variabili possono andare insieme per l’effetto di altri fattori. Per verificare una relazione causale servono altri strumenti."
+    },
+    {
+     "d": "Che differenza c’è tra il denominatore del rischio e quello dell’odds?",
+     "o": [
+      "Nel rischio sono i soli non casi, nell’odds il totale dei soggetti",
+      "Nel rischio è il totale dei soggetti, nell’odds i soli casi",
+      "Nel rischio è il totale dei soggetti, nell’odds i soli non casi",
+      "Nel rischio sono i soli casi, nell’odds il totale dei soggetti"
+     ],
+     "c": 2,
+     "s": "Il numeratore è lo stesso, cioè i casi. Cambia il denominatore: tutti i soggetti per il rischio, i soli non malati per l’odds."
+    },
+    {
+     "d": "In quale situazione rischio e odds hanno valori molto vicini?",
+     "o": [
+      "Quando i casi sono la maggioranza",
+      "Quando i casi sono pochi",
+      "Quando i casi sono uguali nei gruppi",
+      "Quando i casi sono la metà"
+     ],
+     "c": 1,
+     "s": "Se l’evento è raro, il totale e i non casi sono quasi uguali: con 1 malato su 100 il rischio è 0,01 e l’odds 0,0101. Con 50 malati su 100 sono invece 0,5 e 1."
+    },
+    {
+     "d": "L’odds ratio ottenuto in uno studio è 0,5. Perché si dice che è l’odds, e non il rischio, a essere più basso del 50%?",
+     "o": [
+      "Perché il rischio si calcola solo per eventi rari",
+      "Perché il rischio si misura in punti percentuali",
+      "Perché odds e rischio sono vicini, ma non uguali",
+      "Perché l’odds è uguale a 1 quando manca la malattia"
+     ],
+     "c": 2,
+     "s": "L’odds ratio confronta due odds, che hanno un denominatore diverso dal rischio. La riduzione del rischio può quindi avere un valore diverso."
+    },
+    {
+     "d": "Quale domanda ci si pone per valutare se un odds ratio è significativo?",
+     "o": [
+      "Se è significativamente diverso da –1",
+      "Se è significativamente diverso da 0",
+      "Se è significativamente diverso da 1",
+      "Se è significativamente maggiore di 2"
+     ],
+     "c": 2,
+     "s": "Poiché 1 significa assenza di associazione, un odds ratio significativamente diverso da 1 indica un’associazione non dovuta al caso. Lo si stabilisce con un test statistico."
+    }
+   ]
   }
  ]
 }
