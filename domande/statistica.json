@@ -3972,6 +3972,237 @@
      ],
      "c": 2,
      "s": "Poiché 1 significa assenza di associazione, un odds ratio significativamente diverso da 1 indica un’associazione non dovuta al caso. Lo si stabilisce con un test statistico."
+    },
+    {
+     "d": "[Da esame] Il rapporto tra la media del gruppo A e quella del gruppo B è 0,5. Quale interpretazione è corretta?",
+     "o": [
+      "La media di A è più bassa dello 0,5%",
+      "La media di A è più alta di B del 50%",
+      "La media di A è il doppio di quella di B",
+      "La media di A è la metà di quella di B"
+     ],
+     "c": 3,
+     "s": "(0,5 – 1) × 100 = –50%: A, che sta al numeratore, vale la metà di B. Il doppio corrisponderebbe a un rapporto uguale a 2."
+    },
+    {
+     "d": "In un box plot la distanza Me – Q1 è più piccola della distanza Q3 – Me. Quale segno ha l’indice di asimmetria basato sui quartili?",
+     "o": [
+      "Nullo, perché le due metà contengono lo stesso numero di dati",
+      "Positivo, perché la metà sinistra della scatola è più lunga",
+      "Negativo, perché la metà sinistra della scatola è più corta",
+      "Positivo, perché la metà destra della scatola è più lunga"
+     ],
+     "c": 3,
+     "s": "L’indice è (Q3 – Me) – (Me – Q1): se la metà destra è maggiore il risultato supera 0 e l’asimmetria è positiva. Le due metà contengono lo stesso numero di dati anche quando sono lunghe diversamente."
+    },
+    {
+     "d": "Il campione A ha indice di asimmetria assoluto 8 e scarto interquartile 40; il campione B ha indice assoluto 2 e scarto interquartile 4. Quale è più asimmetrico?",
+     "o": [
+      "B, perché il suo indice relativo è 0,5 contro 0,2",
+      "A, perché il suo indice assoluto è 8 contro 2",
+      "A, perché il suo indice relativo è 0,5 contro 0,2",
+      "B, perché il suo scarto interquartile è più piccolo"
+     ],
+     "c": 0,
+     "s": "Per il confronto serve l’indice relativo: 8 / 40 = 0,2 per A e 2 / 4 = 0,5 per B. L’indice assoluto più alto di A non basta a dire che sia il più asimmetrico."
+    },
+    {
+     "d": "Si studiano insieme fumo, sesso e malattie cardiovascolari. Come si classificano le tre variabili, se si vuole valutare l’effetto del fumo?",
+     "o": [
+      "Fumo risposta, sesso confondente, malattia fattore di rischio",
+      "Fumo fattore di rischio, sesso risposta, malattia confondente",
+      "Fumo fattore di rischio, sesso confondente, malattia risposta",
+      "Fumo confondente, sesso fattore di rischio, malattia risposta"
+     ],
+     "c": 2,
+     "s": "La malattia è ciò che si vuole spiegare, il fumo è la possibile causa in esame e il sesso è associato alla malattia senza essere considerato una causa."
+    },
+    {
+     "d": "Qual è, nella classificazione per ruolo, la caratteristica di un fattore di rischio rispetto alla variabile risposta?",
+     "o": [
+      "È associato, ma senza causarla",
+      "È indipendente dai suoi valori",
+      "In qualche modo ne è causato",
+      "In qualche modo la causa"
+     ],
+     "c": 3,
+     "s": "Tra fattore di rischio e risposta c’è una relazione di causalità. Un’associazione senza causalità è invece quella della variabile confondente."
+    },
+    {
+     "d": "La percentuale di malati è diversa nei maschi e nelle femmine. Quale quantità è una misura della relazione tra sesso e malattia?",
+     "o": [
+      "La somma delle due percentuali",
+      "Il rapporto tra le due percentuali",
+      "La percentuale di maschi nel campione",
+      "Il numero totale dei malati"
+     ],
+     "c": 1,
+     "s": "Il rapporto dice quante volte la malattia è più frequente in un sesso rispetto all’altro. Il totale dei malati non mette invece a confronto i due gruppi."
+    },
+    {
+     "d": "Quali sono i due passaggi corretti per analizzare due box plot affiancati?",
+     "o": [
+      "Prima si legge ogni grafico singolarmente, poi si confrontano gli indici dei due gruppi",
+      "Prima si stabilisce la causa della differenza, poi si descrive la forma dei due grafici",
+      "Prima si calcola la significatività, poi si legge la mediana di ciascuno dei gruppi",
+      "Prima si confrontano i valori anomali, poi si uniscono i due gruppi in un solo grafico"
+     ],
+     "c": 0,
+     "s": "Di ogni gruppo si descrivono centro, variabilità e forma; poi si confrontano medie, mediane, Q1 e Q3 per vedere se una distribuzione è spostata rispetto all’altra."
+    },
+    {
+     "d": "Quale aspetto delle distribuzioni si mette a confronto per stabilire se due gruppi differiscono, e con quali misure?",
+     "o": [
+      "La variabilità, con range o varianza",
+      "La forma, con l’indice dei quartili",
+      "La tendenza centrale, con media o mediana",
+      "La numerosità, con i totali di riga"
+     ],
+     "c": 2,
+     "s": "Se la tendenza centrale è la stessa nei due gruppi non c’è relazione. Per il confronto si usa la media oppure la mediana."
+    },
+    {
+     "d": "In quali tre modi si può esprimere il confronto tra le medie di due gruppi?",
+     "o": [
+      "Rapporto, devianza e coefficiente di variazione",
+      "Differenza, rapporto e differenza percentuale",
+      "Differenza, varianza e differenza interquartile",
+      "Somma, rapporto e percentuale cumulata"
+     ],
+     "c": 1,
+     "s": "La differenza conserva l’unità di misura, il rapporto dice «quante volte» e la differenza percentuale dice «quanto in più o in meno» su 100."
+    },
+    {
+     "d": "Il gruppo A ha media 45 parole al minuto e il gruppo B 60 parole al minuto. Come si legge la differenza semplice A – B?",
+     "o": [
+      "A legge in media il 15% in meno rispetto a B",
+      "A legge in media 0,15 volte la velocità di B",
+      "A legge in media 15 parole al minuto in meno di B",
+      "A legge in media 15 parole al minuto in più di B"
+     ],
+     "c": 2,
+     "s": "45 – 60 = –15: il segno meno significa «in meno» e il risultato è nella stessa unità dei dati. Non è una percentuale, che sarebbe –25%."
+    },
+    {
+     "d": "Un campione di 50 soggetti comprende 30 femmine e 20 maschi. Quale distribuzione percentuale marginale del sesso si ottiene?",
+     "o": [
+      "40% femmine e 60% maschi",
+      "30% femmine e 20% maschi",
+      "50% femmine e 50% maschi",
+      "60% femmine e 40% maschi"
+     ],
+     "c": 3,
+     "s": "La marginale percentuale si ottiene dividendo ogni totale per il totale generale: 30 / 50 × 100 = 60% e 20 / 50 × 100 = 40%."
+    },
+    {
+     "d": "Quante distribuzioni condizionate di riga e quante congiunte si ricavano da una tabella con 2 righe e 4 colonne?",
+     "o": [
+      "Due condizionate di riga e una congiunta",
+      "Una condizionata di riga e due congiunte",
+      "Quattro condizionate di riga e una congiunta",
+      "Due condizionate di riga e otto congiunte"
+     ],
+     "c": 0,
+     "s": "C’è una condizionata per ogni gruppo: 2 di riga, una per riga, e 4 di colonna. La congiunta è invece una sola e comprende tutte le otto celle."
+    },
+    {
+     "d": "Una tabella di percentuali di riga ha il sesso sulle righe e l’esito sulle colonne. Che cosa rappresenta la riga dei totali?",
+     "o": [
+      "La distribuzione dell’esito nell’intero campione",
+      "La distribuzione dell’esito nel solo gruppo più numeroso",
+      "La distribuzione del sesso nell’intero campione",
+      "La distribuzione del sesso in ciascuna modalità dell’esito"
+     ],
+     "c": 0,
+     "s": "La riga dei totali unisce maschi e femmine, quindi mostra come l’esito si distribuisce in tutti i soggetti, senza condizionarlo al sesso."
+    },
+    {
+     "d": "Tra 20 soggetti con esito grave, 15 sono maschi e 5 femmine. Quale distribuzione descrivono le percentuali 75% e 25%?",
+     "o": [
+      "Quella congiunta di sesso ed esito",
+      "Quella del sesso, dato l’esito grave",
+      "Quella dell’esito grave, dato il sesso",
+      "Quella marginale del sesso"
+     ],
+     "c": 1,
+     "s": "Il denominatore è il gruppo con esito grave (15 / 20 e 5 / 20), quindi l’esito è fissato e si osserva il sesso. Per avere l’esito dato il sesso servirebbero i totali di maschi e femmine."
+    },
+    {
+     "d": "In un grafico a barre appaiate, le barre dei maschi sommano a 100% e così quelle delle femmine. Che cosa rappresenta il grafico?",
+     "o": [
+      "Il sesso dato l’esito",
+      "L’esito dato il sesso",
+      "La marginale del sesso",
+      "La congiunta di sesso ed esito"
+     ],
+     "c": 1,
+     "s": "Il 100% si raggiunge dentro ciascun sesso, che è quindi la variabile condizionante. Nel sesso dato l’esito sommerebbero a 100% le barre di ogni modalità dell’esito."
+    },
+    {
+     "d": "Per valutare l’associazione tra sesso ed esito di uno screening, perché conviene confrontare la modalità «ritardo grave» anziché «nella norma»?",
+     "o": [
+      "Perché è la modalità più frequente",
+      "Perché è la modalità posta nell’ultima colonna",
+      "Perché è la modalità più numerosa nei maschi",
+      "Perché è la modalità più estrema"
+     ],
+     "c": 3,
+     "s": "La modalità più estrema mette meglio in luce la differenza tra i gruppi, mentre il confronto tra i soggetti nella norma farebbe capire poco."
+    },
+    {
+     "d": "La malattia è presente nel 30% del gruppo A e nel 20% del gruppo B. Come si interpreta il rapporto tra le due percentuali?",
+     "o": [
+      "La frequenza in A è 10 volte quella in B",
+      "La frequenza in A è 0,5 volte quella in B",
+      "La frequenza in A è 1,5 volte quella in B",
+      "La frequenza in A è 1,1 volte quella in B"
+     ],
+     "c": 2,
+     "s": "30 / 20 = 1,5, cioè (1,5 – 1) × 100 = 50% in più. Il 10 è invece la differenza assoluta in punti percentuali."
+    },
+    {
+     "d": "Con quali misure si può esprimere la differenza tra le percentuali di due gruppi?",
+     "o": [
+      "Quelle ricavate dagli scarti dalla media",
+      "Le stesse usate per confrontare le medie",
+      "Le stesse usate per misurare l’asimmetria",
+      "Quelle basate sui quartili della scatola"
+     ],
+     "c": 1,
+     "s": "Differenza assoluta, differenza relativa e rapporto sono misure di base, valide allo stesso modo per medie, mediane e percentuali."
+    },
+    {
+     "d": "Che cosa stima la frequenza relativa dei malati in un gruppo e tra quali valori è compresa?",
+     "o": [
+      "La probabilità, tra 0 e 1",
+      "La probabilità, tra –1 e +1",
+      "L’odds ratio, tra 0 e 1",
+      "L’odds, tra 0 e +∞"
+     ],
+     "c": 0,
+     "s": "È il rapporto tra i malati e il totale, che non può superare 1. L’odds usa invece come denominatore i non malati e può essere maggiore di 1."
+    },
+    {
+     "d": "L’odds di una malattia è 0,5 in chi ha un fattore e 0,1 in chi non lo ha. Come si interpreta il confronto?",
+     "o": [
+      "L’odds in chi ha il fattore è 5 volte quello di chi non lo ha",
+      "L’odds in chi non ha il fattore è 5 volte quello di chi lo ha",
+      "L’odds in chi ha il fattore è 0,4 volte quello di chi non lo ha",
+      "L’odds in chi ha il fattore è più alto del 40% rispetto agli altri"
+     ],
+     "c": 0,
+     "s": "L’odds ratio è 0,5 / 0,1 = 5. La sottrazione tra i due odds, 0,4, non dice quante volte uno sia più grande dell’altro."
+    },
+    {
+     "d": "Un odds ratio vale 0,25. Di quanto è più basso l’odds nel gruppo con il fattore?",
+     "o": [
+      "Dello 0,25%",
+      "Del 125%",
+      "Del 75%",
+      "Del 25%"
+     ],
+     "c": 2,
+     "s": "(0,25 – 1) × 100 = –75%. Il 25% è la parte che resta: l’odds è 0,25 volte, cioè un quarto, di quello dell’altro gruppo."
     }
    ]
   }
