@@ -4205,6 +4205,936 @@
      "s": "(0,25 – 1) × 100 = –75%. Il 25% è la parte che resta: l’odds è 0,25 volte, cioè un quarto, di quello dell’altro gruppo."
     }
    ]
+  },
+  {
+   "n": 5,
+   "titolo": "Relazione tra due variabili: odds ratio e correlazione",
+   "domande": [
+    {
+     "d": "[Da esame] L’odds ratio di una malattia, tra chi ha un certo fattore e chi non lo ha, vale circa 4. Quale frase lo interpreta correttamente?",
+     "o": [
+      "Con il fattore la probabilità della malattia è circa 4 volte quella di chi non lo ha",
+      "Con il fattore l’odds della malattia è circa il 4% più alto di quello di chi non lo ha",
+      "Con il fattore l’odds della malattia è circa 4 volte quello di chi non lo ha",
+      "Senza il fattore l’odds della malattia è circa 4 volte quello di chi lo ha"
+     ],
+     "c": 2,
+     "s": "L’odds ratio confronta due odds, quindi la frase deve parlare di odds e indicare il gruppo con il fattore rispetto a quello senza. Dire «probabilità» è l’errore più insidioso, perché le probabilità stanno in un rapporto diverso."
+    },
+    {
+     "d": "[Da esame] Nella frase che commenta un odds ratio, perché bisogna scrivere «odds» e non «probabilità»?",
+     "o": [
+      "Perché la probabilità divide i casi per i non casi, mentre l’odds li divide per tutti",
+      "Perché la probabilità si calcola solo per il gruppo che non ha il fattore studiato",
+      "Perché il rapporto tra le probabilità dei due gruppi ha un valore diverso dall’odds ratio",
+      "Perché il rapporto tra due probabilità può essere negativo, mentre l’odds ratio non può esserlo"
+     ],
+     "c": 2,
+     "s": "L’odds divide i casi per i non casi, la probabilità li divide per tutti: i due rapporti non coincidono. Un odds ratio di 4 non significa quindi che la probabilità sia 4 volte più alta."
+    },
+    {
+     "d": "[Da esame] Quali tre elementi deve contenere la frase che commenta un coefficiente di correlazione r?",
+     "o": [
+      "La covarianza, il numero di soggetti e l’unità di misura",
+      "La media, la mediana e la deviazione standard delle variabili",
+      "Il segno, la pendenza della retta e la causa della relazione",
+      "Il segno, la forza e il significato concreto della relazione"
+     ],
+     "c": 3,
+     "s": "Il segno dice la direzione, la forza dice quanto il legame è stretto e il significato concreto spiega che cosa succede alle due variabili. Pendenza e causa non si ricavano da r."
+    },
+    {
+     "d": "[Da esame] Tra le ore di esercizio e il punteggio in un test si trova r = 0,60. Quale commento è corretto?",
+     "o": [
+      "Correlazione positiva e debole: con più esercizio il punteggio tende a crescere",
+      "Correlazione positiva e buona: l’esercizio è la causa del punteggio più alto",
+      "Correlazione positiva e forte: con più esercizio il punteggio cresce in tutti i soggetti",
+      "Correlazione positiva e buona: con più esercizio il punteggio tende a crescere"
+     ],
+     "c": 3,
+     "s": "Il segno è positivo e 0,60 cade tra 0,50 e 0,79, quindi il legame è buono. Si dice «tende» perché il legame non è perfetto, e non si parla di causa perché r non spiega il perché."
+    },
+    {
+     "d": "[Da esame] Tra due variabili X e Y si trova r = −0,85. Quale commento è corretto?",
+     "o": [
+      "Correlazione negativa e forte: al crescere di X, Y tende a calare",
+      "Correlazione negativa e forte: al calare di X, anche Y tende a calare",
+      "Correlazione negativa e debole: al crescere di X, Y tende a calare",
+      "Correlazione trascurabile: il valore è minore di zero, quindi non c’è legame"
+     ],
+     "c": 0,
+     "s": "Il segno meno indica che una variabile cresce mentre l’altra cala. La forza si legge sul valore assoluto, 0,85, che cade nella fascia del legame forte."
+    },
+    {
+     "d": "[Da esame] Commentando r = 0,75 tra età e velocità di lettura si scrive che la velocità «tende» a crescere. Perché si usa questo verbo?",
+     "o": [
+      "Perché il segno di r indica la direzione della relazione in modo approssimato",
+      "Perché la relazione tra età e velocità segue una curva e non una linea retta",
+      "Perché la velocità di lettura cresce con l’età soltanto nei bambini più piccoli",
+      "Perché bambini della stessa età leggono a velocità diverse e il legame non è perfetto"
+     ],
+     "c": 3,
+     "s": "Un valore di 0,75 indica un legame chiaro ma non perfetto: i punti stanno vicino alla retta, non tutti sopra. A parità di età la velocità varia da un bambino all’altro."
+    },
+    {
+     "d": "Che cosa significa studiare la relazione tra due variabili X e Y?",
+     "o": [
+      "Chiedersi se la media di X sia maggiore della media di Y nel campione",
+      "Chiedersi se conoscere X su un individuo informi sul valore probabile di Y",
+      "Chiedersi se X e Y abbiano la stessa unità di misura negli stessi individui",
+      "Chiedersi se il valore di X sia la causa certa del valore di Y"
+     ],
+     "c": 1,
+     "s": "C’è una relazione quando conoscere una variabile aiuta a prevedere il valore probabile dell’altra sullo stesso individuo. Questo non implica che la prima sia la causa della seconda."
+    },
+    {
+     "d": "Con quale metodo si studia una relazione di dipendenza e con quale una di interdipendenza?",
+     "o": [
+      "La dipendenza con la correlazione, l’interdipendenza con la regressione",
+      "La dipendenza con la regressione, l’interdipendenza con la correlazione",
+      "La dipendenza con l’odds ratio, l’interdipendenza con la regressione",
+      "La dipendenza con la covarianza, l’interdipendenza con il boxplot"
+     ],
+     "c": 1,
+     "s": "Nella dipendenza una variabile spiega l’altra e si usa la regressione. Nell’interdipendenza le due variabili vanno insieme senza che una dipenda dall’altra, e si usa la correlazione."
+    },
+    {
+     "d": "Si vuole studiare la relazione tra due variabili quantitative. Quali strumenti sono adatti?",
+     "o": [
+      "Le barre appaiate, la tabella di contingenza e l’odds ratio",
+      "Un boxplot per ogni gruppo, con media, mediana e quartili",
+      "Lo scatterplot, la covarianza e i coefficienti di Pearson e di Spearman",
+      "Le percentuali di riga, le percentuali di colonna e il rischio relativo"
+     ],
+     "c": 2,
+     "s": "Lo strumento dipende dalla natura delle variabili. Barre appaiate, tabella di contingenza e odds ratio servono per due variabili qualitative, i boxplot per una qualitativa e una quantitativa."
+    },
+    {
+     "d": "Due variabili qualitative sono in relazione tra loro. Con quali strumenti la si studia?",
+     "o": [
+      "Con le barre appaiate, la tabella di contingenza e l’odds ratio",
+      "Con lo scatterplot, i ranghi e il coefficiente di Spearman",
+      "Con lo scatterplot, la covarianza e il coefficiente di Pearson",
+      "Con i boxplot affiancati, le medie e la differenza interquartile"
+     ],
+     "c": 0,
+     "s": "Le variabili qualitative sono fatte di categorie, che si incrociano in una tabella di contingenza. Scatterplot, covarianza e coefficienti di correlazione richiedono valori o ranghi."
+    },
+    {
+     "d": "Il gruppo A legge in media 30 parole e il gruppo B, preso come riferimento, ne legge 40. Quanto vale il rapporto e che cosa esprime?",
+     "o": [
+      "0,75: A legge il 75% in meno di B",
+      "1,33: A legge il 33% in più di B",
+      "0,75: A legge il 25% in meno di B",
+      "0,25: A legge il 25% in meno di B"
+     ],
+     "c": 2,
+     "s": "Il riferimento va al denominatore: 30 / 40 = 0,75. La differenza relativa è rapporto − 1 = −0,25, cioè il 25% in meno."
+    },
+    {
+     "d": "In che cosa si distinguono gli indici di posizione e quelli di dispersione, quando si confrontano due gruppi?",
+     "o": [
+      "I primi dicono se c’è associazione, i secondi quale variabile ne è la causa",
+      "I primi dicono quanto i dati sono sparsi, i secondi dove si colloca il gruppo",
+      "I primi dicono dove si colloca il gruppo, i secondi quanto i suoi dati sono sparsi",
+      "I primi dicono quanti soggetti ha il gruppo, i secondi quali sono i valori anomali"
+     ],
+     "c": 2,
+     "s": "Media e mediana sono indici di posizione, quartili e differenza interquartile di dispersione. Due gruppi possono avere posizioni molto diverse e una dispersione simile."
+    },
+    {
+     "d": "In un gruppo la media è 48 e la mediana è 55. Che cosa suggerisce questo confronto?",
+     "o": [
+      "Una distribuzione asimmetrica, con pochi valori molto bassi che abbassano la mediana",
+      "Una distribuzione asimmetrica, con pochi valori molto bassi che abbassano la media",
+      "Una distribuzione asimmetrica, con pochi valori molto alti che alzano la mediana",
+      "Una distribuzione simmetrica, con i valori sparsi in modo uguale ai due lati"
+     ],
+     "c": 1,
+     "s": "La media usa tutti i valori ed è attirata da quelli molto bassi, mentre la mediana dipende dalla posizione e non si sposta. Se la media è sotto la mediana, la distribuzione è asimmetrica."
+    },
+    {
+     "d": "Quali sono, nell’ordine, i quattro passi per confrontare una variabile quantitativa tra due gruppi?",
+     "o": [
+      "Idea, grafico, indici, misure",
+      "Idea, misure, indici, grafico",
+      "Misure, indici, grafico, idea",
+      "Indici, idea, misure, grafico"
+     ],
+     "c": 0,
+     "s": "Si parte dall’idea di confrontare i gruppi, si disegnano i boxplot, si calcolano gli indici di ogni gruppo e infine si misura la differenza. Il grafico viene prima dei numeri."
+    },
+    {
+     "d": "Per quale motivo, in una tabella di contingenza, i numeri assoluti di due gruppi non si confrontano direttamente?",
+     "o": [
+      "Perché le celle interne contano i soggetti di tutte le categorie insieme",
+      "Perché i numeri assoluti descrivono una sola delle due variabili alla volta",
+      "Perché le percentuali eliminano l’effetto dei valori anomali sui totali",
+      "Perché i gruppi possono avere grandezze diverse, e servono quindi le percentuali"
+     ],
+     "c": 3,
+     "s": "Un gruppo più numeroso può avere più casi soltanto perché ha più soggetti. Le percentuali calcolate dentro ciascun gruppo rendono il confronto corretto."
+    },
+    {
+     "d": "Quale distribuzione di una tabella di contingenza descrive il campione intero, ma non serve a confrontare i gruppi?",
+     "o": [
+      "La condizionata, con ogni cella divisa per la cella vicina",
+      "La congiunta, con ogni cella divisa per il totale generale",
+      "La condizionata di colonna, con ogni cella divisa per il totale di colonna",
+      "La condizionata di riga, con ogni cella divisa per il totale di riga"
+     ],
+     "c": 1,
+     "s": "Nella distribuzione congiunta è l’intera tabella a sommare a 100%, perciò le percentuali risentono di quanto è grande ciascun gruppo. Per confrontare i gruppi si usano le condizionate."
+    },
+    {
+     "d": "In una tabella di percentuali di riga, le righe dei maschi e delle femmine sono identiche. Che cosa se ne conclude?",
+     "o": [
+      "Che il sesso e l’esito non sono associati",
+      "Che l’esito ha categorie tutte ugualmente frequenti",
+      "Che i maschi e le femmine sono in numero uguale",
+      "Che il sesso è un fattore di rischio per l’esito"
+     ],
+     "c": 0,
+     "s": "Se l’esito si distribuisce allo stesso modo nei due sessi, conoscere il sesso non dà informazioni sull’esito. Il numero di maschi e femmine può invece essere diverso."
+    },
+    {
+     "d": "Qual è l’errore più comune nella lettura delle percentuali di una tabella di contingenza?",
+     "o": [
+      "Confondere il totale generale con il numero di categorie",
+      "Confondere le distribuzioni marginali con i valori anomali",
+      "Confondere le percentuali di riga con quelle di colonna",
+      "Confondere le celle interne con le variabili quantitative"
+     ],
+     "c": 2,
+     "s": "Le due percentuali rispondono a domande diverse: quanti sono malati tra i maschi, oppure quanti sono maschi tra i malati. Scambiarle porta a conclusioni sbagliate."
+    },
+    {
+     "d": "La frequenza di un disturbo è 20% in un gruppo e 30% nell’altro. Come si esprime correttamente l’aumento?",
+     "o": [
+      "1,5 punti percentuali, cioè il 50% in più in termini relativi",
+      "10 punti percentuali, cioè il 10% in più in termini relativi",
+      "10 punti percentuali, cioè il 50% in più in termini relativi",
+      "50 punti percentuali, cioè il 10% in più in termini relativi"
+     ],
+     "c": 2,
+     "s": "La sottrazione tra due percentuali si esprime in punti percentuali: 30 − 20 = 10. L’aumento relativo divide la differenza per il riferimento: 10 / 20 = 50%."
+    },
+    {
+     "d": "Da che cosa dipendono sia la differenza relativa sia il rapporto tra le percentuali di due gruppi?",
+     "o": [
+      "Dal numero di categorie dell’esito, che sta al denominatore",
+      "Dal gruppo scelto come riferimento, che sta al denominatore",
+      "Dal gruppo più numeroso, che sta comunque al numeratore",
+      "Dal totale generale della tabella, che sta al numeratore"
+     ],
+     "c": 1,
+     "s": "Cambiando il gruppo di riferimento cambia il denominatore, e quindi il risultato. La differenza assoluta, invece, cambia soltanto di segno."
+    },
+    {
+     "d": "Come si definisce l’odds di una malattia in un gruppo?",
+     "o": [
+      "Il rapporto tra il numero di casi e il numero di non casi",
+      "Il rapporto tra il numero di casi e il totale dei soggetti",
+      "Il rapporto tra i casi con il fattore e i casi senza il fattore",
+      "Il rapporto tra il numero di non casi e il totale dei soggetti"
+     ],
+     "c": 0,
+     "s": "L’odds dice quanti malati ci sono per ogni non malato. Se si dividono i casi per tutti i soggetti si ottiene invece la probabilità."
+    },
+    {
+     "d": "In un gruppo di 12 persone 3 sono malate. Quanto valgono l’odds e la probabilità della malattia?",
+     "o": [
+      "Odds 0,33 e probabilità 0,75",
+      "Odds 0,25 e probabilità 0,33",
+      "Odds 0,33 e probabilità 0,25",
+      "Odds 0,25 e probabilità 0,75"
+     ],
+     "c": 2,
+     "s": "I non casi sono 9, quindi l’odds è 3 / 9 = 0,33. La probabilità divide per tutti: 3 / 12 = 0,25."
+    },
+    {
+     "d": "Da quale ambito proviene il termine odds, che in italiano si traduce con «quota»?",
+     "o": [
+      "Dal linguaggio della geometria",
+      "Dal linguaggio delle scommesse",
+      "Dal linguaggio della medicina",
+      "Dal linguaggio della finanza"
+     ],
+     "c": 1,
+     "s": "Nelle scommesse si dice, per esempio, «1 a 3»: è lo stesso modo in cui si legge un odds, cioè un caso ogni tre non casi."
+    },
+    {
+     "d": "In una tabella 2 × 2 costruita per calcolare l’odds ratio, dove si collocano per convenzione esposizione ed evento?",
+     "o": [
+      "L’esposizione nelle celle e l’evento nei totali",
+      "L’esposizione in riga e l’evento in colonna",
+      "L’esposizione nei totali e l’evento nelle celle",
+      "L’esposizione in colonna e l’evento in riga"
+     ],
+     "c": 1,
+     "s": "L’esposizione, cioè il possibile fattore, va in riga e l’evento in colonna. Così a e b descrivono chi ha il fattore, c e d chi non lo ha."
+    },
+    {
+     "d": "L’esito di uno screening ha quattro categorie. Come si può comunque calcolare un odds ratio?",
+     "o": [
+      "Si sostituiscono le categorie con i ranghi e poi si applica la formula di Spearman",
+      "Si raggruppano le categorie fino ad averne due, per esempio ritardo grave sì / no",
+      "Si calcola la covarianza tra le quattro categorie e poi si divide per il totale",
+      "Si sommano gli odds di tutte e quattro le categorie, poi si divide per quattro"
+     ],
+     "c": 1,
+     "s": "L’odds ratio richiede una tabella 2 × 2, con due categorie per variabile. Quando sono di più si raggruppano in modo da ottenere un esito sì / no."
+    },
+    {
+     "d": "In una tabella 2 × 2 si ha: con il fattore 8 malati e 16 sani, senza il fattore 5 malati e 30 sani. Quanto vale l’odds ratio?",
+     "o": [
+      "2,3",
+      "0,33",
+      "3",
+      "6"
+     ],
+     "c": 2,
+     "s": "Con il prodotto incrociato: (8 × 30) / (16 × 5) = 240 / 80 = 3. Scambiando le righe si otterrebbe il reciproco, 0,33."
+    },
+    {
+     "d": "Che rapporto c’è tra il prodotto incrociato (a × d) / (b × c) e il calcolo dell’odds ratio come divisione dei due odds?",
+     "o": [
+      "Danno risultati reciproci, perché il primo scambia i due gruppi tra loro",
+      "Danno risultati diversi, perché il primo misura il rischio e non l’odds",
+      "Danno lo stesso risultato, perché il primo è una scorciatoia del secondo",
+      "Danno risultati simili solo quando la malattia studiata è molto rara"
+     ],
+     "c": 2,
+     "s": "Dividere a / b per c / d equivale a calcolare (a × d) / (b × c). Il prodotto incrociato evita di calcolare separatamente i due odds."
+    },
+    {
+     "d": "Un odds ratio vale 5. Di quanto è più alto l’odds nel gruppo con il fattore, in termini percentuali?",
+     "o": [
+      "Del 400%, perché si calcola (5 − 1) × 100",
+      "Del 500%, perché si calcola 5 × 100",
+      "Del 20%, perché si calcola (1 / 5) × 100",
+      "Del 5%, perché l’odds ratio è già una percentuale"
+     ],
+     "c": 0,
+     "s": "Essere 5 volte tanto significa avere il 400% in più: bisogna togliere il valore di partenza, che è 1. Dire 500% è l’errore tipico."
+    },
+    {
+     "d": "Quale intervallo di valori può assumere l’odds ratio, e perché?",
+     "o": [
+      "Da 0 a 1, perché è una probabilità calcolata su tutti i soggetti",
+      "Da meno infinito a più infinito, perché il segno dà la direzione",
+      "Da 0 a più infinito, perché è un rapporto tra quantità non negative",
+      "Da −1 a +1, perché è una misura ricavata dalle deviazioni standard"
+     ],
+     "c": 2,
+     "s": "Casi e non casi sono conteggi, quindi il loro rapporto non può essere negativo. L’intervallo da −1 a +1 riguarda r, quello da 0 a 1 la probabilità."
+    },
+    {
+     "d": "Un’abitudine ha un odds ratio di 0,7 rispetto a un disturbo. Come si interpreta?",
+     "o": [
+      "Possibile fattore di rischio: l’odds è più alto del 70%",
+      "Possibile fattore protettivo: l’odds è più basso del 30%",
+      "Possibile fattore protettivo: l’odds è più basso del 70%",
+      "Possibile fattore di rischio: l’odds è più alto del 30%"
+     ],
+     "c": 1,
+     "s": "Un odds ratio minore di 1 indica meno casi tra chi ha l’abitudine. La riduzione si calcola con (1 − OR) × 100 = (1 − 0,7) × 100 = 30%."
+    },
+    {
+     "d": "Perché un odds ratio molto diverso da 1 non dimostra che il fattore provochi la malattia?",
+     "o": [
+      "Perché si calcola sulle probabilità, che non tengono conto dei soggetti sani",
+      "Perché indica che le due cose vanno insieme, anche per un possibile terzo motivo",
+      "Perché misura quanto i punti sono allineati, non quanto la retta è ripida",
+      "Perché il suo valore dipende dall’unità di misura usata per il fattore studiato"
+     ],
+     "c": 1,
+     "s": "Associazione non vuol dire causa. Fattore e malattia possono comparire insieme perché entrambi legati a qualcos’altro."
+    },
+    {
+     "d": "Che cosa si intende per rischio in senso stretto?",
+     "o": [
+      "Un rapporto tra due odds, compreso tra 0 e infinito",
+      "Una differenza tra due odds, compresa tra −1 e +1",
+      "Un odds, cioè casi / non casi, compreso tra 0 e infinito",
+      "Una probabilità, cioè casi / tutti, compresa tra 0 e 1"
+     ],
+     "c": 3,
+     "s": "Il rischio divide i casi per tutti i soggetti ed è quindi una probabilità. Riferito a un periodo di tempo, indica quanti nuovi casi compaiono."
+    },
+    {
+     "d": "Che cos’è il rischio relativo?",
+     "o": [
+      "La differenza tra i rischi di due gruppi",
+      "Il rapporto tra gli odds di due gruppi",
+      "Il rapporto tra i rischi di due gruppi",
+      "Il rapporto tra casi e non casi di un gruppo"
+     ],
+     "c": 2,
+     "s": "Il rischio relativo confronta due probabilità, l’odds ratio confronta due odds. I due valori sono diversi perché l’odds divide per i non casi e non per il totale."
+    },
+    {
+     "d": "Nel gruppo A si ammalano 20 persone su 100, nel gruppo B 40 su 100. Quanto vale il rischio relativo di A rispetto a B?",
+     "o": [
+      "0,38",
+      "0,20",
+      "2,00",
+      "0,50"
+     ],
+     "c": 3,
+     "s": "I rischi sono 0,20 e 0,40, quindi il rapporto è 0,50. Il valore 0,38 è l’odds ratio: (20 / 80) / (40 / 60) = 0,25 / 0,67."
+    },
+    {
+     "d": "Perché, quando una malattia è rara, odds e rischio sono quasi uguali?",
+     "o": [
+      "Perché i casi e i non casi sono presenti in numero quasi uguale",
+      "Perché i non casi sono quasi quanto il totale dei soggetti",
+      "Perché il numero di casi non entra nel calcolo dell’odds",
+      "Perché i casi sono quasi quanto il totale dei soggetti"
+     ],
+     "c": 1,
+     "s": "Con 1 malato su 100 si divide per 99 oppure per 100: il risultato è quasi lo stesso. Se i casi sono molti, invece, i due denominatori sono molto diversi."
+    },
+    {
+     "d": "Due gruppi hanno entrambi 10 malati, ma il primo conta 30 soggetti e il secondo 110. Quale affermazione sugli odds è corretta?",
+     "o": [
+      "L’odds è più alto nel primo gruppo: 0,5 contro 0,1",
+      "L’odds è più alto nel secondo gruppo: 0,5 contro 0,1",
+      "L’odds è più alto nel primo gruppo: 0,33 contro 0,09",
+      "L’odds è uguale nei due gruppi: 10 casi in entrambi"
+     ],
+     "c": 0,
+     "s": "I non casi sono 20 e 100, quindi gli odds sono 10 / 20 = 0,5 e 10 / 100 = 0,1. I valori 0,33 e 0,09 sono invece le probabilità, calcolate sul totale."
+    },
+    {
+     "d": "Che cosa rappresenta ogni punto di uno scatterplot?",
+     "o": [
+      "Una categoria, individuata dalla sua frequenza assoluta",
+      "Una variabile, individuata dalla media e dalla mediana",
+      "Un soggetto, individuato dai valori delle due variabili",
+      "Un gruppo, individuato dalle medie delle due variabili"
+     ],
+     "c": 2,
+     "s": "Nel diagramma di dispersione a ogni soggetto corrisponde un punto: una coordinata è il valore di X, l’altra il valore di Y."
+    },
+    {
+     "d": "In una relazione di dipendenza, come si dispongono le variabili sugli assi di uno scatterplot?",
+     "o": [
+      "L’indipendente sull’asse x e la dipendente sull’asse y",
+      "La dipendente sull’asse x e l’indipendente sull’asse y",
+      "L’ordine è indifferente, come per l’interdipendenza",
+      "La più variabile sull’asse x e l’altra sull’asse y"
+     ],
+     "c": 0,
+     "s": "La variabile che spiega va sull’asse x, quella che viene spiegata sull’asse y. L’ordine è indifferente soltanto quando nessuna delle due dipende dall’altra."
+    },
+    {
+     "d": "Si studiano età e statura nei bambini, considerando la statura spiegata dall’età. Qual è la variabile dipendente?",
+     "o": [
+      "L’età, perché si riporta sull’asse orizzontale",
+      "La statura, perché ha i valori numerici più alti",
+      "La statura, perché è quella che viene spiegata",
+      "L’età, perché è quella che spiega l’altra"
+     ],
+     "c": 2,
+     "s": "La variabile dipendente è quella che viene spiegata dall’altra e si mette sull’asse y. L’età, che spiega, è la variabile indipendente."
+    },
+    {
+     "d": "Che cosa caratterizza una relazione lineare tra due variabili?",
+     "o": [
+      "A ogni passo di X, Y cambia all’incirca della stessa quantità",
+      "A ogni passo di X, Y resta all’incirca allo stesso valore",
+      "A ogni passo di X, Y cambia di una quantità sempre maggiore",
+      "A ogni passo di X, Y prima diminuisce e poi aumenta"
+     ],
+     "c": 0,
+     "s": "Se la variazione di Y è costante, i punti si dispongono lungo una retta. Variazioni crescenti danno una curva, un calo seguito da un aumento dà una forma a U."
+    },
+    {
+     "d": "In uno scatterplot, da che cosa si capisce che una relazione lineare è forte?",
+     "o": [
+      "Dalla retta che sale in modo molto ripido",
+      "Dal numero molto alto di punti",
+      "Dai punti molto distanti tra loro",
+      "Dai punti molto vicini alla retta"
+     ],
+     "c": 3,
+     "s": "La forza dipende da quanto i punti stanno vicini alla retta. Una retta ripida con i punti molto sparsi indica invece un legame debole."
+    },
+    {
+     "d": "Quando si raggiunge la massima correlazione lineare tra due variabili?",
+     "o": [
+      "Quando la retta forma un angolo di 45° con l’asse x",
+      "Quando le due variabili hanno la stessa media",
+      "Quando tutti i punti stanno esattamente sulla retta",
+      "Quando i punti riempiono in modo uniforme il grafico"
+     ],
+     "c": 2,
+     "s": "Più i punti si avvicinano alla retta, più il legame è forte; il massimo si ha quando ci stanno tutti sopra. L’inclinazione della retta non conta."
+    },
+    {
+     "d": "Perché prima di calcolare un indice di correlazione conviene disegnare lo scatterplot?",
+     "o": [
+      "Perché fornisce il valore esatto del coefficiente r",
+      "Perché indica quale variabile è la causa dell’altra",
+      "Perché elimina i valori anomali prima del calcolo",
+      "Perché mostra se c’è un legame e quale forma ha"
+     ],
+     "c": 3,
+     "s": "Dalla sola tabella è difficile capire se c’è un legame, e un indice non ne rivela la forma. Il grafico mostra subito se i punti seguono una retta, una curva o nessuna direzione."
+    },
+    {
+     "d": "In uno studio, più aumentano le ore di rumore ambientale più cala il punteggio di attenzione. Di quale relazione si tratta?",
+     "o": [
+      "Diretta",
+      "Inversa",
+      "A forma di U",
+      "Assente"
+     ],
+     "c": 1,
+     "s": "In una relazione inversa una variabile cresce mentre l’altra cala. Nella relazione diretta crescerebbero insieme."
+    },
+    {
+     "d": "Come appare lo scatterplot quando tra due variabili non c’è alcuna relazione?",
+     "o": [
+      "Come una fila di punti disposti a cerchio",
+      "Come una nuvola di punti senza forma",
+      "Come una curva che sale in modo rapido",
+      "Come una fila di punti lungo una retta"
+     ],
+     "c": 1,
+     "s": "Se le variabili non hanno alcun legame i punti si sparpagliano senza una direzione. Una curva o un cerchio sono invece forme precise, anche se non lineari."
+    },
+    {
+     "d": "L’analisi mostra che tra due variabili non c’è correlazione lineare. Che cosa si può affermare?",
+     "o": [
+      "Potrebbe comunque esserci una relazione non lineare",
+      "Potrebbe comunque esserci una relazione lineare forte",
+      "Le due variabili hanno la stessa deviazione standard",
+      "Le due variabili sono indipendenti in ogni caso"
+     ],
+     "c": 0,
+     "s": "L’assenza di correlazione lineare non significa assenza di relazione, perché i punti possono seguire una curva. Soltanto il grafico permette di capirlo."
+    },
+    {
+     "d": "Che cosa serve per misurare correttamente una relazione non lineare?",
+     "o": [
+      "La covarianza calcolata dividendo per n",
+      "Un modello apposito, diverso dagli indici lineari",
+      "Il coefficiente di Pearson moltiplicato per 100",
+      "Un odds ratio calcolato sulle due variabili"
+     ],
+     "c": 1,
+     "s": "Covarianza e r di Pearson descrivono bene le relazioni lineari. Una relazione non lineare si può misurare, ma richiede un modello adatto alla sua forma."
+    },
+    {
+     "d": "Che cosa si riporta sugli assi nella distribuzione temporale di un carattere quantitativo?",
+     "o": [
+      "Il tempo sull’asse x e il carattere sull’asse y",
+      "Il carattere sull’asse x e il tempo sull’asse y",
+      "Il tempo sull’asse x e i soggetti sull’asse y",
+      "I ranghi sull’asse x e il carattere sull’asse y"
+     ],
+     "c": 0,
+     "s": "È un caso particolare di relazione tra due variabili quantitative: si segue il carattere nel tempo, come il tasso di natalità anno dopo anno."
+    },
+    {
+     "d": "Covarianza, coefficiente r e regressione rispondono a domande diverse. A quale risponde la regressione lineare?",
+     "o": [
+      "Quale posizione in classifica occupa ogni soggetto?",
+      "Quanto è forte il legame, su una scala da −1 a +1?",
+      "Quanto vale all’incirca una variabile, conoscendo l’altra?",
+      "In che direzione si muovono insieme le due variabili?"
+     ],
+     "c": 2,
+     "s": "La regressione serve a stimare una variabile a partire dall’altra. La covarianza dà la direzione, il coefficiente r dà direzione e forza."
+    },
+    {
+     "d": "Quale informazione si ricava dalla covarianza tra due variabili?",
+     "o": [
+      "La causa della relazione, data dal segno",
+      "La direzione della relazione, data dal segno",
+      "La pendenza della retta, data dal valore",
+      "La forza della relazione, data dal valore"
+     ],
+     "c": 1,
+     "s": "Della covarianza interessa il segno: positivo se le variabili crescono insieme, negativo se vanno in direzioni opposte. Il valore in sé è poco interpretabile."
+    },
+    {
+     "d": "Un soggetto ha X sotto la media e anche Y sotto la media. Quale contributo dà alla covarianza?",
+     "o": [
+      "Positivo, perché i due scarti hanno lo stesso segno",
+      "Negativo, perché i due scarti sono entrambi negativi",
+      "Negativo, perché i due valori sono sotto la media",
+      "Nullo, perché i due scarti si annullano a vicenda"
+     ],
+     "c": 0,
+     "s": "Il contributo è il prodotto dei due scarti, e meno per meno dà più. È negativo quando un valore è sopra la media e l’altro sotto."
+    },
+    {
+     "d": "Che cosa si intende per scarto nel calcolo della covarianza?",
+     "o": [
+      "Il valore del soggetto meno la media della variabile",
+      "Il rango del soggetto in X meno il suo rango in Y",
+      "Il valore massimo della variabile meno il minimo",
+      "Il valore di X del soggetto meno il suo valore di Y"
+     ],
+     "c": 0,
+     "s": "Lo scarto è positivo se il valore supera la media e negativo se è inferiore. La differenza tra i ranghi si usa invece nel coefficiente di Spearman."
+    },
+    {
+     "d": "Quale procedimento porta al valore della covarianza in un campione?",
+     "o": [
+      "Si moltiplicano le due medie, si sottrae la somma dei valori e si divide per n − 1",
+      "Si sommano i due scarti di ogni soggetto, si elevano al quadrato e si divide per n − 1",
+      "Si moltiplicano i due ranghi di ogni soggetto, si sommano i prodotti e si divide per n − 1",
+      "Si moltiplicano i due scarti di ogni soggetto, si sommano i prodotti e si divide per n − 1"
+     ],
+     "c": 3,
+     "s": "Il prodotto dei due scarti dice, soggetto per soggetto, se X e Y si allontanano dalla media dalla stessa parte. La somma si divide per n − 1, come per la varianza di un campione."
+    },
+    {
+     "d": "Tre soggetti hanno X = 1, 2, 3 e Y = 5, 3, 1. Le medie sono 2 e 3. Quanto vale la covarianza?",
+     "o": [
+      "−2",
+      "+2",
+      "0",
+      "−4"
+     ],
+     "c": 0,
+     "s": "I prodotti degli scarti sono (−1)(2) = −2, 0 e (1)(−2) = −2. La somma è −4 e, divisa per n − 1 = 2, dà −2: la relazione è inversa."
+    },
+    {
+     "d": "Qual è il principale limite della covarianza?",
+     "o": [
+      "Il valore dipende dalle unità di misura delle variabili",
+      "Il segno non indica la direzione della relazione",
+      "Il calcolo richiede che le variabili siano qualitative",
+      "Il risultato è compreso soltanto tra −1 e +1"
+     ],
+     "c": 0,
+     "s": "Se si cambia unità, per esempio da anni a mesi, la covarianza cambia pur restando identica la relazione. Per questo non si può dire se un valore sia grande o piccolo."
+    },
+    {
+     "d": "Come si definisce il coefficiente di correlazione lineare di Pearson?",
+     "o": [
+      "La covarianza moltiplicata per la somma delle due deviazioni standard",
+      "La varianza di X divisa per la varianza di Y e poi moltiplicata per 100",
+      "La covarianza divisa per il prodotto delle medie delle due variabili",
+      "La covarianza divisa per il prodotto delle due deviazioni standard"
+     ],
+     "c": 3,
+     "s": "Dividendo la covarianza per le due deviazioni standard le unità di misura si cancellano. Si ottiene così un numero confrontabile, sempre tra −1 e +1."
+    },
+    {
+     "d": "Due variabili hanno covarianza 6 e deviazioni standard 3 e 4. Quanto vale r?",
+     "o": [
+      "0,86",
+      "0,72",
+      "0,50",
+      "2,00"
+     ],
+     "c": 2,
+     "s": "Si divide la covarianza per il prodotto delle deviazioni standard: 6 / (3 × 4) = 6 / 12 = 0,50. Il valore 2,00 è impossibile, perché r non supera 1."
+    },
+    {
+     "d": "L’età di un campione viene convertita da anni a mesi. Che cosa succede agli indici che la legano alla velocità di lettura?",
+     "o": [
+      "La covarianza e r restano entrambe invariate",
+      "La covarianza resta uguale, mentre r cambia",
+      "La covarianza cambia, mentre r resta uguale",
+      "La covarianza e r aumentano entrambe di 12 volte"
+     ],
+     "c": 2,
+     "s": "Passando ai mesi aumentano insieme la covarianza e la deviazione standard dell’età. Nel rapporto l’effetto si annulla, perché r è un numero puro."
+    },
+    {
+     "d": "Uno studente calcola r e ottiene 1,30. Che cosa si deve concludere?",
+     "o": [
+      "Che c’è un errore, perché r non può superare +1",
+      "Che la retta è molto ripida, perché r supera +1",
+      "Che il legame è fortissimo, perché r supera +1",
+      "Che le unità di misura sono diverse, perché r supera +1"
+     ],
+     "c": 0,
+     "s": "Il coefficiente di Pearson è sempre compreso tra −1 e +1. Un valore esterno a questo intervallo indica necessariamente un errore di calcolo."
+    },
+    {
+     "d": "Nel coefficiente r, quali informazioni danno il segno e il valore assoluto?",
+     "o": [
+      "Il segno la forza, il valore assoluto la direzione",
+      "Il segno la direzione, il valore assoluto la forza",
+      "Il segno la pendenza, il valore assoluto la forza",
+      "Il segno la causa, il valore assoluto la pendenza"
+     ],
+     "c": 1,
+     "s": "Il segno dice se le variabili crescono insieme o in senso opposto. Il numero senza segno dice quanto il legame è stretto: più è vicino a 1, più è forte."
+    },
+    {
+     "d": "Quale tra questi coefficienti indica il legame lineare più forte?",
+     "o": [
+      "r = +0,70",
+      "r = −0,10",
+      "r = +0,45",
+      "r = −0,90"
+     ],
+     "c": 3,
+     "s": "La forza si valuta sul valore assoluto: 0,90 è il più vicino a 1. Il segno meno indica soltanto che la relazione è inversa."
+    },
+    {
+     "d": "Secondo le soglie presentate, come si classifica un legame con |r| = 0,35?",
+     "o": [
+      "Buono",
+      "Trascurabile",
+      "Debole",
+      "Forte"
+     ],
+     "c": 2,
+     "s": "Il legame è debole tra 0,20 e 0,49, buono tra 0,50 e 0,79, forte da 0,80 in su e trascurabile sotto 0,20. Le soglie sono convenzionali."
+    },
+    {
+     "d": "Come vanno considerate le soglie che classificano la forza di r (forte, buono, debole, trascurabile)?",
+     "o": [
+      "Come leggi matematiche, ricavate dalla formula",
+      "Come valori validi per i soli coefficienti positivi",
+      "Come valori da ricalcolare in ogni campione",
+      "Come convenzioni, che cambiano tra autori"
+     ],
+     "c": 3,
+     "s": "Le soglie sono un aiuto alla lettura e possono cambiare da un autore all’altro. Si applicano al valore assoluto, quindi valgono anche per i coefficienti negativi."
+    },
+    {
+     "d": "Età e velocità di lettura sono correlate positivamente. Perché non si dice che l’età in sé «causa» la velocità?",
+     "o": [
+      "Perché il legame tra le due variabili è negativo nei bambini della stessa età",
+      "Perché la velocità di lettura è la variabile indipendente, che spiega l’età",
+      "Perché l’età è una variabile qualitativa, che non può avere una correlazione",
+      "Perché a crescere con l’età è l’esperienza scolastica, che può spiegare il legame"
+     ],
+     "c": 3,
+     "s": "La correlazione dice che le due variabili vanno insieme, non perché. In questo caso conta l’esperienza scolastica, che aumenta con l’età."
+    },
+    {
+     "d": "Due scatterplot hanno tutti i punti esattamente su una retta che sale: una ripida, l’altra quasi piatta. Quanto vale r?",
+     "o": [
+      "1 in entrambi i casi",
+      "1 per la ripida, circa 0 per la piatta",
+      "Circa 0 in entrambi i casi",
+      "0,5 per la ripida, 1 per la piatta"
+     ],
+     "c": 0,
+     "s": "Il coefficiente r misura quanto i punti sono allineati, non quanto la retta è inclinata. Se la retta sale e i punti ci stanno tutti sopra, r = 1."
+    },
+    {
+     "d": "Y ha lo stesso valore in tutti i soggetti, mentre X varia. Che cosa si può dire di r?",
+     "o": [
+      "È uguale a 0, perché tra X e Y non c’è un legame lineare",
+      "È uguale a 1, perché i punti sono tutti sulla stessa retta",
+      "È negativo, perché Y non cresce al crescere di X",
+      "Non è definito, perché la deviazione standard di Y è 0"
+     ],
+     "c": 3,
+     "s": "Nella formula si dovrebbe dividere per zero, quindi r non si può calcolare. È diverso da r = 0, che si calcola e indica assenza di legame lineare."
+    },
+    {
+     "d": "Quale misura dice di quanto cambia Y al variare di X?",
+     "o": [
+      "Il coefficiente per ranghi di Spearman",
+      "La pendenza della retta di regressione",
+      "Il valore assoluto del coefficiente r",
+      "Il segno della covarianza tra X e Y"
+     ],
+     "c": 1,
+     "s": "La pendenza esprime la variazione di Y per ogni passo di X. Il coefficiente r dice invece quanto i punti stanno vicini alla retta."
+    },
+    {
+     "d": "Perché in una relazione a forma di U il coefficiente di Pearson è circa zero?",
+     "o": [
+      "Perché tra le due variabili non esiste alcun tipo di relazione",
+      "Perché la deviazione standard di una delle variabili è uguale a zero",
+      "Perché i punti sono troppo pochi per calcolare le due medie",
+      "Perché la parte che scende e quella che sale si annullano a vicenda"
+     ],
+     "c": 3,
+     "s": "La relazione a U è forte, ma non lineare: una metà darebbe un segno negativo e l’altra uno positivo. Per questo r = 0 non vuol dire «nessuna relazione»."
+    },
+    {
+     "d": "In uno studio r = 0,85. Che cosa si può dire della forma della relazione, senza aver visto il grafico?",
+     "o": [
+      "È di sicuro una retta, perché soltanto una retta può dare un r alto",
+      "Non è detto che sia una retta, perché anche una curva può dare un r alto",
+      "Non è detto che esista, perché un r alto può indicare assenza di legame",
+      "È di sicuro una curva, perché una retta darebbe un r uguale a 1"
+     ],
+     "c": 1,
+     "s": "Un r alto non vuol dire «una retta»: una curva sempre crescente può dare un valore elevato. Per conoscere la forma bisogna guardare il grafico."
+    },
+    {
+     "d": "Quale effetto possono avere pochi punti molto lontani dagli altri sul coefficiente di Pearson?",
+     "o": [
+      "Lo rendono non definito, perché azzerano la deviazione standard",
+      "Possono modificarlo, perché r è sensibile ai valori anomali",
+      "Non lo modificano, perché r si basa sui ranghi dei valori",
+      "Lo portano fuori dall’intervallo compreso tra −1 e +1"
+     ],
+     "c": 1,
+     "s": "Il coefficiente di Pearson usa i valori misurati, quindi i punti estremi pesano molto. Il coefficiente di Spearman, che usa i ranghi, è preferibile in questi casi."
+    },
+    {
+     "d": "Quando una relazione tra due variabili si dice monotona?",
+     "o": [
+      "Quando è sempre crescente o sempre decrescente",
+      "Quando i punti sono esattamente su una linea retta",
+      "Quando prima decresce e poi cresce in modo regolare",
+      "Quando una delle due variabili ha un valore costante"
+     ],
+     "c": 0,
+     "s": "Una relazione monotona non cambia mai direzione, ma può seguire una curva. Quella a U cambia direzione, quindi non è monotona."
+    },
+    {
+     "d": "Che cos’è il rango di un valore?",
+     "o": [
+      "La sua differenza dal valore minimo, espressa in percentuale",
+      "La sua posizione in classifica, dal più piccolo al più grande",
+      "La sua frequenza nel campione, divisa per il totale dei valori",
+      "La sua distanza dalla media, divisa per la deviazione standard"
+     ],
+     "c": 1,
+     "s": "Per assegnare i ranghi si ordinano i valori e si numerano. Conta solo il posto occupato, non quanto un valore supera l’altro."
+    },
+    {
+     "d": "Come si può definire il coefficiente di correlazione di Spearman (ρ)?",
+     "o": [
+      "Come il coefficiente di Pearson calcolato sui ranghi",
+      "Come la covarianza calcolata sulle due mediane",
+      "Come l’odds ratio calcolato sui ranghi",
+      "Come il quadrato del coefficiente di Pearson"
+     ],
+     "c": 0,
+     "s": "Si sostituiscono i valori con i ranghi e si calcola la correlazione su questi. Così si misura se le variabili salgono o scendono insieme, anche lungo una curva."
+    },
+    {
+     "d": "Un ricercatore studia il grado di un disturbo (lieve, moderato, grave) e il punteggio di un questionario. Quale coefficiente è adatto?",
+     "o": [
+      "Spearman, perché la relazione è a forma di U",
+      "Pearson, perché le variabili sono ordinali",
+      "Pearson, perché le variabili hanno unità diverse",
+      "Spearman, perché le variabili sono ordinali"
+     ],
+     "c": 3,
+     "s": "Le categorie ordinate si possono mettere in classifica, ma non hanno distanze misurabili: servono i ranghi. Molte misure cliniche in logopedia sono di questo tipo."
+    },
+    {
+     "d": "Al crescere di X, Y cresce sempre, ma lungo una curva. Come risultano di solito i due coefficienti?",
+     "o": [
+      "ρ di Spearman è più basso di r di Pearson",
+      "ρ di Spearman e r di Pearson sono circa 0",
+      "ρ di Spearman è più alto di r di Pearson",
+      "ρ di Spearman è negativo, r è positivo"
+     ],
+     "c": 2,
+     "s": "Spearman guarda soltanto se le due variabili salgono insieme, quindi è vicino a 1. Pearson è più basso perché i punti non stanno su una retta."
+    },
+    {
+     "d": "Per quale tipo di relazione non è adatto nemmeno il coefficiente di Spearman?",
+     "o": [
+      "Per una relazione a U",
+      "Per una relazione curva che cala sempre",
+      "Per una relazione lineare che cala sempre",
+      "Per una relazione curva che cresce sempre"
+     ],
+     "c": 0,
+     "s": "Spearman misura le relazioni monotone, rette o curve. Nella U la direzione cambia, perciò i ranghi non salgono né scendono insieme."
+    },
+    {
+     "d": "Le osservazioni di X sono 12, 4 e 9, nell’ordine dei soggetti A, B e C. Quali ranghi ricevono per il coefficiente di Spearman?",
+     "o": [
+      "A = 1, B = 3, C = 2",
+      "A = 3, B = 2, C = 1",
+      "A = 3, B = 1, C = 2",
+      "A = 1, B = 2, C = 3"
+     ],
+     "c": 2,
+     "s": "Il rango 1 va al valore più piccolo: 4 è il primo, 9 il secondo e 12 il terzo. Assegnare 1 al valore più grande è l’errore da evitare."
+    },
+    {
+     "d": "I valori di una variabile sono 5, 8, 8 e 12. Quali ranghi si assegnano nel metodo di Spearman?",
+     "o": [
+      "1; 1,5; 1,5; 2",
+      "1; 2,5; 2,5; 3",
+      "1; 2; 3; 4",
+      "1; 2,5; 2,5; 4"
+     ],
+     "c": 3,
+     "s": "I due valori uguali occuperebbero il 2° e il 3° posto, quindi ricevono entrambi la media, 2,5. Con i pari merito la formula di Spearman è approssimata."
+    },
+    {
+     "d": "Quali passaggi si seguono, dopo aver assegnato i ranghi, per applicare la formula di Spearman?",
+     "o": [
+      "Si calcola la somma dei ranghi, la si divide per due e si moltiplicano le medie",
+      "Si calcola lo scarto dalla media, lo si eleva al quadrato e si divide per n − 1",
+      "Si calcola il prodotto dei ranghi, lo si divide per n e si sommano i quozienti",
+      "Si calcola la differenza d tra i ranghi, la si eleva al quadrato e si sommano i d²"
+     ],
+     "c": 3,
+     "s": "La formula ρ = 1 − 6Σd² / [n(n² − 1)] usa la somma dei quadrati delle differenze. L’ultimo procedimento è invece quello della varianza."
+    },
+    {
+     "d": "In un campione di 4 soggetti senza pari merito Σd² = 2. Sapendo che ρ = 1 − 6Σd² / [n(n² − 1)], quanto vale ρ?",
+     "o": [
+      "0,20",
+      "0,90",
+      "0,97",
+      "0,80"
+     ],
+     "c": 3,
+     "s": "Si ha 6 × 2 = 12 e 4 × (16 − 1) = 60, quindi ρ = 1 − 12 / 60 = 0,80. Il valore 0,20 si ottiene dimenticando di sottrarre da 1."
+    },
+    {
+     "d": "Nel calcolo di Spearman, perché è indifferente quale dei due ranghi si sottrae dall’altro?",
+     "o": [
+      "Perché la somma delle differenze viene divisa per n",
+      "Perché i due ranghi di ogni soggetto sono uguali",
+      "Perché la differenza viene poi sottratta dalla media",
+      "Perché la differenza viene poi elevata al quadrato"
+     ],
+     "c": 3,
+     "s": "Invertendo la sottrazione cambia solo il segno di d. Il quadrato elimina il segno, quindi Σd² resta la stessa."
+    },
+    {
+     "d": "Due classifiche degli stessi soggetti, senza pari merito, sono esattamente opposte. Quanto vale ρ di Spearman?",
+     "o": [
+      "+1",
+      "−1",
+      "Non è definito",
+      "0"
+     ],
+     "c": 1,
+     "s": "Il primo in una classifica è l’ultimo nell’altra: è la massima relazione inversa, quindi ρ = −1. Se le classifiche fossero identiche tutte le d sarebbero 0 e ρ = +1."
+    },
+    {
+     "d": "Come si distingue, nella notazione, il coefficiente di Pearson del campione da quello della popolazione?",
+     "o": [
+      "Si usa r per il campione e ρ per la popolazione",
+      "Si usa r per il campione e d per la popolazione",
+      "Si usa ρ per il campione e r per la popolazione",
+      "Si usa n per il campione e ρ per la popolazione"
+     ],
+     "c": 0,
+     "s": "La lettera r indica il valore calcolato sul campione. La lettera ρ indica il valore dell’intera popolazione, ma anche il coefficiente di Spearman: occorre guardare il contesto."
+    },
+    {
+     "d": "Uno scatterplot mostra punti che scendono da sinistra a destra, piuttosto sparsi attorno a una retta. Quale valore di r è compatibile?",
+     "o": [
+      "0",
+      "+0,5",
+      "−1",
+      "−0,5"
+     ],
+     "c": 3,
+     "s": "I punti scendono, quindi r è negativo; sono sparsi, quindi non può essere −1, che richiede tutti i punti sulla retta. Il valore 0 indicherebbe assenza di direzione."
+    }
+   ]
   }
  ]
 }
