@@ -5327,6 +5327,1332 @@
      "s": "Il centromero è la strozzatura che separa i due bracci; i telomeri sono le parti terminali."
     }
    ]
+  },
+  {
+   "n": 5,
+   "titolo": "Divisione cellulare: mitosi, meiosi e gametogenesi",
+   "domande": [
+    {
+     "d": "[Da esame] Qual è la differenza fondamentale tra cromatidi fratelli e cromosomi omologhi?",
+     "o": [
+      "I fratelli sono uno materno e uno paterno, gli omologhi sono copie dello stesso cromosoma",
+      "I fratelli si trovano solo nei gameti, gli omologhi si trovano solo nelle cellule somatiche",
+      "I fratelli sono copie dello stesso cromosoma, gli omologhi sono uno materno e uno paterno",
+      "I fratelli portano geni per caratteri diversi, gli omologhi portano gli stessi alleli"
+     ],
+     "c": 2,
+     "s": "I cromatidi fratelli nascono dalla duplicazione in fase S di uno stesso cromosoma. Gli omologhi sono invece due cromosomi distinti, ereditati uno dalla madre e uno dal padre."
+    },
+    {
+     "d": "[Da esame] Perché due cromatidi fratelli, prima di un eventuale crossing over, portano gli stessi alleli?",
+     "o": [
+      "Perché il centromero uniforma le loro sequenze in G2",
+      "Perché sono stati ereditati dallo stesso genitore in G1",
+      "Perché le coesine eliminano le varianti differenti",
+      "Perché uno è stato prodotto copiando l'altro in fase S"
+     ],
+     "c": 3,
+     "s": "La duplicazione del DNA produce una copia identica: se un cromatide porta un certo allele, lo porta anche il fratello. Le coesine li tengono soltanto uniti."
+    },
+    {
+     "d": "[Da esame] Che cosa hanno in comune due cromosomi omologhi e che cosa può invece essere diverso?",
+     "o": [
+      "Hanno la stessa origine parentale, ma la dimensione può essere diversa",
+      "Hanno gli stessi loci nello stesso ordine, ma gli alleli possono essere diversi",
+      "Hanno lo stesso numero di geni, ma i caratteri controllati sono diversi",
+      "Hanno gli stessi alleli nello stesso ordine, ma i loci possono essere molto diversi"
+     ],
+     "c": 1,
+     "s": "Gli omologhi portano, in loci corrispondenti, geni che controllano gli stessi caratteri, non necessariamente in forma identica: ciò che può cambiare è l'allele."
+    },
+    {
+     "d": "[Da esame] In quale momento si separano i cromosomi omologhi e in quali i cromatidi fratelli?",
+     "o": [
+      "Gli omologhi in anafase I e II, i cromatidi soltanto in anafase mitotica",
+      "Gli omologhi in anafase mitotica, i cromatidi in anafase I e in anafase II",
+      "Gli omologhi in anafase II, i cromatidi in anafase mitotica e in anafase I",
+      "Gli omologhi in anafase I, i cromatidi in anafase mitotica e in anafase II"
+     ],
+     "c": 3,
+     "s": "Nella meiosi I si separano gli omologhi, mentre i fratelli restano uniti. I cromatidi fratelli si separano nella mitosi e nella meiosi II."
+    },
+    {
+     "d": "[Da esame] Il cromosoma 1 paterno porta l'allele «capelli neri», quello materno l'allele «capelli rossi». Come si interpreta questa situazione?",
+     "o": [
+      "I due omologhi hanno lo stesso locus con alleli diversi",
+      "I due cromosomi appartengono a coppie di omologhi differenti",
+      "I due cromatidi fratelli hanno alleli diversi tra loro",
+      "I due omologhi hanno loci diversi con lo stesso allele"
+     ],
+     "c": 0,
+     "s": "Il gene per il colore dei capelli occupa la stessa posizione su entrambi gli omologhi: cambia soltanto la variante, cioè l'allele."
+    },
+    {
+     "d": "[Da esame] Per quanto tempo esistono, nel ciclo della cellula, i cromatidi fratelli uniti e le coppie di omologhi?",
+     "o": [
+      "I fratelli dalla fase S alla separazione, gli omologhi per tutto il ciclo",
+      "I fratelli soltanto in fase G1, gli omologhi soltanto in metafase",
+      "I fratelli per tutto il ciclo, gli omologhi dalla fase S alla separazione",
+      "I fratelli dalla telofase alla fase G1, gli omologhi solo in fase S"
+     ],
+     "c": 0,
+     "s": "Il cromatide fratello è un gemello momentaneo, che compare con la duplicazione. La coppia di omologhi è invece presente in ogni cellula diploide."
+    },
+    {
+     "d": "[Da esame] Dovendo disegnare una meiosi fisiologica, perché conviene rappresentare almeno due coppie di cromosomi?",
+     "o": [
+      "Per mostrare che il DNA si duplica prima di ciascuna divisione",
+      "Per mostrare che i cromatidi fratelli si separano già in meiosi I",
+      "Per mostrare che gli omologhi si appaiano anche durante la mitosi",
+      "Per mostrare che ogni coppia si separa indipendentemente dall'altra"
+     ],
+     "c": 3,
+     "s": "Con una sola coppia non si vede che la disposizione di una tetrade non influenza quella delle altre, cioè la separazione casuale degli omologhi."
+    },
+    {
+     "d": "[Da esame] Nel disegno di una meiosi fisiologica con due coppie, come deve apparire la cellula di partenza prima della fase S?",
+     "o": [
+      "Aploide, con due cromosomi formati da due cromatidi",
+      "Diploide, con quattro cromosomi formati da due cromatidi",
+      "Aploide, con due cromosomi formati da un solo cromatide",
+      "Diploide, con quattro cromosomi formati da un solo cromatide"
+     ],
+     "c": 3,
+     "s": "La cellula è 2n: per ciascuna delle due coppie ha un omologo materno e uno paterno. I cromosomi diventano bicromatidici solo dopo la fase S."
+    },
+    {
+     "d": "[Da esame] In un disegno con due coppie, in metafase I si trovano a sinistra 1 materno e 2 paterno. Che cosa ricevono le due cellule al termine della meiosi I?",
+     "o": [
+      "Una 1 materno e 2 materno, l'altra 1 paterno e 2 paterno",
+      "Una 1 materno e 2 paterno, l'altra 1 paterno e 2 materno",
+      "Entrambe un 1 materno e un 2 paterno, monocromatidici",
+      "Una 1 materno e 1 paterno, l'altra 2 materno e 2 paterno"
+     ],
+     "c": 1,
+     "s": "Ciò che si trova da un lato della piastra va in una cellula, il resto nell'altra. Ogni cellula riceve un solo omologo per coppia, ancora bicromatidico."
+    },
+    {
+     "d": "[Da esame] Nel disegno di una meiosi fisiologica, che cosa si deve rappresentare nel passaggio dalle due alle quattro cellule?",
+     "o": [
+      "La separazione dei cromosomi omologhi, senza una nuova duplicazione",
+      "La separazione dei cromatidi fratelli, senza una nuova duplicazione",
+      "La separazione dei cromatidi fratelli, dopo una nuova duplicazione",
+      "La separazione dei cromosomi omologhi, dopo una nuova duplicazione"
+     ],
+     "c": 1,
+     "s": "È la meiosi II: da ogni cellula se ne ottengono due, con gli stessi cromosomi in forma monocromatidica. Gli omologhi si sono già separati in meiosi I."
+    },
+    {
+     "d": "[Da esame] In una meiosi fisiologica, perché differiscono tra loro due gameti nati dalla stessa cellula della meiosi I?",
+     "o": [
+      "Per il crossing over avvenuto in profase I",
+      "Per una nuova duplicazione in meiosi II",
+      "Per la divisione ineguale del citoplasma",
+      "Per la separazione casuale degli omologhi"
+     ],
+     "c": 0,
+     "s": "Le due cellule derivano dalla separazione di cromatidi fratelli, che sarebbero identici senza lo scambio. Gli omologhi diversi distinguono invece le cellule nate da cellule differenti della meiosi I."
+    },
+    {
+     "d": "[Da esame] Una cellula con tre coppie di cromosomi (2n = 6) compie una meiosi fisiologica. Quali cellule si ottengono?",
+     "o": [
+      "Due gameti con n = 3",
+      "Quattro gameti con n = 3",
+      "Due gameti con 2n = 6",
+      "Quattro gameti con n = 6"
+     ],
+     "c": 1,
+     "s": "La meiosi corretta produce quattro cellule aploidi, ciascuna con un solo rappresentante per ognuna delle tre coppie."
+    },
+    {
+     "d": "Quale ruolo svolgono gli istoni nell'organizzazione del DNA all'interno del nucleo?",
+     "o": [
+      "Uniscono i due cromatidi fratelli e ne impediscono la separazione",
+      "Tagliano il DNA in segmenti più corti e ne permettono così la trascrizione",
+      "Neutralizzano le cariche negative del DNA e ne permettono la compattazione",
+      "Aumentano le cariche negative del DNA e ne impediscono la duplicazione"
+     ],
+     "c": 2,
+     "s": "Le parti del DNA, cariche negativamente, tendono a respingersi: gli istoni, proteine basiche, neutralizzano queste cariche. A tenere uniti i cromatidi sono invece le coesine."
+    },
+    {
+     "d": "Che cosa si intende per cromatina?",
+     "o": [
+      "L'insieme dei cromosomi allineati in metafase",
+      "Il DNA complessato con le proteine istoniche",
+      "L'insieme dei geni attivi nella cellula",
+      "Il DNA privo di proteine in fase S"
+     ],
+     "c": 1,
+     "s": "La cromatina è lo stato in cui il DNA si trova nel nucleo, associato agli istoni. Il cromosoma ne rappresenta soltanto il massimo grado di condensazione."
+    },
+    {
+     "d": "Perché il DNA umano non potrebbe trovarsi nel nucleo come semplice doppia elica lineare?",
+     "o": [
+      "È spesso circa 1400 nm, mentre il nucleo ha un diametro di circa 700 nm",
+      "È lungo circa 5 metri, mentre il nucleo ha un diametro di circa 1,7 µm",
+      "È spesso circa 30 nm, mentre i pori nucleari misurano circa 11 nm",
+      "È lungo circa 1,7 metri, mentre il nucleo ha un diametro di circa 5 µm"
+     ],
+     "c": 3,
+     "s": "La sproporzione tra la lunghezza del DNA e le dimensioni del nucleo rende indispensabile la compattazione, resa possibile dagli istoni."
+    },
+    {
+     "d": "Quale livello di organizzazione della cromatina corrisponde allo spessore di 11 nm?",
+     "o": [
+      "Il cromosoma metafasico intero",
+      "La doppia elica del DNA priva di proteine",
+      "La «collana di perle» formata dai nucleosomi",
+      "La fibra formata da nucleosomi impacchettati"
+     ],
+     "c": 2,
+     "s": "Il DNA avvolto attorno agli istoni forma i nucleosomi, con uno spessore di 11 nm. La doppia elica misura 2 nm, la fibra impacchettata 30 nm, il cromosoma intero 1400 nm."
+    },
+    {
+     "d": "Perché il cromosoma condensato è definito una struttura momentanea?",
+     "o": [
+      "Viene prodotto ex novo in ogni fase G1",
+      "È presente soltanto in due fasi della divisione",
+      "È presente soltanto nelle cellule della linea germinale",
+      "Viene distrutto alla fine di ogni divisione"
+     ],
+     "c": 1,
+     "s": "Il DNA resta nel nucleo per tutto il ciclo, ma assume la forma compatta del cromosoma solo per poco; in interfase i cromosomi non sono distinguibili."
+    },
+    {
+     "d": "Quale relazione esiste tra il grado di condensazione del DNA e la sua attività?",
+     "o": [
+      "Il grado di condensazione non modifica l'accesso degli enzimi",
+      "Più è condensato, più è accessibile agli enzimi della duplicazione",
+      "Più è condensato, meno è accessibile agli enzimi della trascrizione",
+      "Meno è condensato, meno viene trascritto dagli enzimi cellulari"
+     ],
+     "c": 2,
+     "s": "Gli enzimi della duplicazione, della trascrizione e dell'espressione genica devono poter raggiungere il DNA: la compattazione lo impedisce."
+    },
+    {
+     "d": "Quale affermazione descrive correttamente eucromatina ed eterocromatina?",
+     "o": [
+      "L'eucromatina è molto impaccata e inattiva, l'eterocromatina poco impaccata e attiva",
+      "L'eucromatina è molto impaccata e attiva, l'eterocromatina poco impaccata e inattiva",
+      "L'eucromatina è poco impaccata e attiva, l'eterocromatina molto impaccata e inattiva",
+      "L'eucromatina è poco impaccata e inattiva, l'eterocromatina molto impaccata e attiva"
+     ],
+     "c": 2,
+     "s": "La cromatina poco condensata è accessibile agli enzimi e viene trascritta; quella molto condensata non lo è."
+    },
+    {
+     "d": "Che cosa distingue l'eterocromatina facoltativa da quella costitutiva?",
+     "o": [
+      "È localizzata a livello del centromero",
+      "È formata da sequenze molto ripetute",
+      "È inattivata soltanto in alcune fasi",
+      "È compattata in ogni momento del ciclo"
+     ],
+     "c": 2,
+     "s": "La facoltativa può alternare stati attivi e inattivi. La costitutiva è sempre compattata, come nelle sequenze altamente ripetute del centromero."
+    },
+    {
+     "d": "Perché il cromosoma viene rappresentato di solito con due bastoncelli uniti?",
+     "o": [
+      "I due omologhi si sono appaiati e sono rimasti uniti",
+      "Il centromero ha separato i geni materni da quelli paterni",
+      "Il DNA si è duplicato e le due copie sono rimaste unite",
+      "La cromatina si è divisa in una parte attiva e una inattiva"
+     ],
+     "c": 2,
+     "s": "I due bastoncelli sono i cromatidi fratelli, prodotti in interfase. Nella cellula che non si prepara a dividersi i 46 segmenti sono singoli."
+    },
+    {
+     "d": "Quale funzione svolgono le coesine nel cromosoma metafasico?",
+     "o": [
+      "Neutralizzano le cariche negative presenti sul DNA",
+      "Proteggono con un cappuccio le due estremità del cromosoma",
+      "Agganciano il cromosoma ai microtubuli del fuso",
+      "Tengono uniti i cromatidi fratelli fino alla separazione"
+     ],
+     "c": 3,
+     "s": "Le coesine sono le proteine che legano i due cromatidi: quando vengono tagliate, i cromatidi si separano. L'aggancio ai microtubuli spetta al cinetocore."
+    },
+    {
+     "d": "Perché il centromero è formato da eterocromatina costitutiva?",
+     "o": [
+      "È DNA altamente ripetuto che non deve essere trascritto",
+      "È DNA che viene inattivato soltanto durante la fase S",
+      "È DNA ricco di geni che devono restare sempre accessibili",
+      "È DNA privo di proteine e perciò sempre compattato"
+     ],
+     "c": 0,
+     "s": "Le sequenze ripetute del centromero non portano informazioni specifiche: non dovendo essere trascritte, restano sempre condensate."
+    },
+    {
+     "d": "Che cos'è il cinetocore?",
+     "o": [
+      "Il cappuccio alle estremità del cromosoma",
+      "La regione che tiene uniti i due cromosomi omologhi",
+      "Il sito di aggancio del cromosoma ai microtubuli",
+      "L'organello da cui partono le fibre del fuso"
+     ],
+     "c": 2,
+     "s": "Si trova sul centromero e permette ai microtubuli e alle proteine motrici di legarsi al cromosoma. Le fibre partono invece dai centrosomi."
+    },
+    {
+     "d": "Che cosa sono i telomeri?",
+     "o": [
+      "Proteine che agganciano i microtubuli",
+      "Sequenze ripetute nella regione centrale del cromosoma",
+      "Proteine che uniscono i cromatidi fratelli",
+      "Sequenze ripetute alle estremità del cromosoma"
+     ],
+     "c": 3,
+     "s": "I telomeri formano un cappuccio alle estremità dei cromosomi. Le sequenze ripetute nella regione centrale appartengono invece al centromero."
+    },
+    {
+     "d": "Come vengono indicate le due braccia in cui il centromero divide il cromosoma?",
+     "o": [
+      "q il braccio lungo, p il braccio corto",
+      "p il braccio lungo, q il braccio corto",
+      "M il braccio lungo, S il braccio corto",
+      "n il braccio lungo, 2n il braccio corto"
+     ],
+     "c": 0,
+     "s": "Per convenzione la lettera q indica il braccio lungo e la lettera p quello corto. Le altre sigle si riferiscono alla ploidia o alle fasi del ciclo."
+    },
+    {
+     "d": "Quale evento caratterizza la fase S del ciclo cellulare?",
+     "o": [
+      "La divisione della cellula in due cellule figlie identiche",
+      "La duplicazione del DNA, con formazione dei cromatidi fratelli",
+      "La crescita della cellula, con attivazione della trascrizione",
+      "La sintesi delle strutture da ripartire tra le cellule figlie"
+     ],
+     "c": 1,
+     "s": "In fase S ciascuno dei 46 cromosomi viene duplicato in due cromatidi. Le altre descrizioni corrispondono a G1, G2 e fase M."
+    },
+    {
+     "d": "Che cosa accade a una cellula in fase G2?",
+     "o": [
+      "Continua a crescere e sintetizza le strutture da ripartire",
+      "Esce dal ciclo ed entra in uno stato di quiescenza",
+      "Duplica il DNA e produce i cromatidi fratelli da ripartire",
+      "Condensa la cromatina e forma il fuso mitotico"
+     ],
+     "c": 0,
+     "s": "G2 segue la duplicazione e prepara la divisione, completando la crescita. La condensazione della cromatina comincia in profase."
+    },
+    {
+     "d": "Quale affermazione sulla fase G0 è corretta?",
+     "o": [
+      "È l'intervallo tra la mitosi e la fase S in cui si attiva la trascrizione",
+      "È uno stato di quiescenza da cui nessuna cellula può rientrare nel ciclo",
+      "È uno stato di quiescenza da cui alcune cellule possono rientrare nel ciclo",
+      "È l'intervallo tra la fase S e la mitosi in cui la cellula continua a crescere"
+     ],
+     "c": 2,
+     "s": "Le cellule già differenziate in genere non rientrano, mentre altre possono farlo in seguito a stimoli specifici. Gli intervalli di crescita sono G1 e G2."
+    },
+    {
+     "d": "Quali cellule vanno incontro a mitosi e quali a meiosi?",
+     "o": [
+      "Alla mitosi soltanto le cellule somatiche, alla meiosi anche i precursori germinali",
+      "Alla mitosi soltanto le cellule germinali, alla meiosi le cellule somatiche",
+      "Alla mitosi somatiche e precursori germinali, alla meiosi le cellule germinali",
+      "Alla mitosi i gameti e le cellule somatiche, alla meiosi i precursori germinali"
+     ],
+     "c": 2,
+     "s": "Anche i precursori germinali si dividono per mitosi, perché la loro riserva deve rinnovarsi. La meiosi serve esclusivamente a produrre i gameti."
+    },
+    {
+     "d": "Perché la mitosi produce due cellule geneticamente identiche alla cellula madre?",
+     "o": [
+      "Il DNA non si raddoppia e la cellula si divide una volta sola",
+      "Il DNA si raddoppia una volta e la cellula si divide due volte",
+      "Il DNA si raddoppia una volta e la cellula si divide una volta",
+      "Il DNA si raddoppia due volte e la cellula si divide una volta"
+     ],
+     "c": 2,
+     "s": "Ogni cellula figlia riceve un cromatide di ciascun cromosoma, cioè una copia completa dell'informazione. Una duplicazione seguita da due divisioni è invece tipica della meiosi."
+    },
+    {
+     "d": "A che cosa serve la condensazione dei cromosomi durante la mitosi?",
+     "o": [
+      "A favorire lo scambio di DNA tra gli omologhi",
+      "A rendere i geni accessibili alla trascrizione",
+      "A duplicare il DNA prima della separazione",
+      "A ripartire il DNA in modo ordinato e preciso"
+     ],
+     "c": 3,
+     "s": "Quarantasei filamenti lunghissimi e dispersi non potrebbero essere divisi con precisione. La condensazione rende anzi i geni inaccessibili, perciò al termine il DNA si rilassa."
+    },
+    {
+     "d": "Che cosa succederebbe se, al termine della mitosi, i cromosomi non si decondensassero?",
+     "o": [
+      "Il fuso resterebbe attivo e i cromosomi tornerebbero sul piano equatoriale",
+      "L'involucro resterebbe frammentato e il DNA passerebbe nel citoplasma",
+      "I geni resterebbero inaccessibili e le cellule figlie non potrebbero differenziarsi",
+      "I cromatidi resterebbero uniti e le cellule figlie avrebbero un doppio corredo"
+     ],
+     "c": 2,
+     "s": "Il DNA molto condensato non può essere trascritto: per esprimere i propri geni e lavorare, le cellule figlie hanno bisogno che torni rilassato."
+    },
+    {
+     "d": "Che differenza c'è tra centrioli e centrosoma?",
+     "o": [
+      "Il centriolo comprende due centrosomi e il materiale che li circonda",
+      "Il centrosoma comprende due centrioli e il materiale che li circonda",
+      "Il centrosoma è nel nucleo, i centrioli si trovano nel citoplasma",
+      "Il centrosoma lega i cromosomi, i centrioli legano la membrana"
+     ],
+     "c": 1,
+     "s": "I centrioli sono due piccoli cilindri di microtubuli ad angolo retto; insieme al materiale pericentriolare formano il centrosoma, organello citoplasmatico."
+    },
+    {
+     "d": "Quale funzione svolge il centrosoma nella cellula in divisione?",
+     "o": [
+      "Organizza i microtubuli e dà origine al fuso mitotico",
+      "Degrada le coesine e separa i cromatidi fratelli",
+      "Compatta la cromatina e forma i cromosomi",
+      "Contrae la membrana plasmatica e divide il citoplasma"
+     ],
+     "c": 0,
+     "s": "Il centrosoma è il centro di organizzazione dei microtubuli (MTOC): i due centrosomi, ai poli opposti, sono i punti di partenza del fuso."
+    },
+    {
+     "d": "Qual è la successione corretta delle fasi della mitosi?",
+     "o": [
+      "Prometafase, profase, metafase, telofase, anafase",
+      "Profase, prometafase, anafase, metafase, telofase",
+      "Profase, prometafase, metafase, anafase, telofase",
+      "Profase, metafase, prometafase, anafase, telofase"
+     ],
+     "c": 2,
+     "s": "Il DNA si condensa, l'involucro si frammenta, i cromosomi si allineano, i cromatidi si separano e infine si riformano i nuclei. Segue la citocinesi."
+    },
+    {
+     "d": "Quali eventi avvengono in parallelo durante la profase?",
+     "o": [
+      "Allineamento dei cromosomi e controllo dell'assemblaggio del fuso",
+      "Condensazione della cromatina e inizio della formazione del fuso",
+      "Separazione dei cromatidi e accorciamento dei microtubuli",
+      "Frammentazione dell'involucro e aggancio delle fibre ai cinetocori"
+     ],
+     "c": 1,
+     "s": "In profase il primo evento riguarda il nucleo, ancora integro, il secondo il citoplasma. Gli altri eventi appartengono a prometafase, metafase e anafase."
+    },
+    {
+     "d": "Con quale meccanismo le Cdk promuovono la condensazione dei cromosomi in profase?",
+     "o": [
+      "Fosforilando le lamine nucleari",
+      "Fosforilando le MAPs",
+      "Degradando le coesine",
+      "Fosforilando le condensine"
+     ],
+     "c": 3,
+     "s": "Le condensine fosforilate compattano la cromatina. La fosforilazione delle MAPs fa invece migrare i centrosomi, quella delle lamine frammenta l'involucro nucleare."
+    },
+    {
+     "d": "Quale effetto ha la fosforilazione delle MAPs da parte delle Cdk?",
+     "o": [
+      "La migrazione dei centrosomi ai poli opposti",
+      "La compattazione della cromatina in cromosomi",
+      "La separazione dei cromatidi fratelli",
+      "La frammentazione dell'involucro nucleare"
+     ],
+     "c": 0,
+     "s": "In profase i due centrosomi, già duplicati, si allontanano grazie a questo meccanismo e cominciano a irradiare i microtubuli del fuso."
+    },
+    {
+     "d": "Come si frammenta l'involucro nucleare in prometafase?",
+     "o": [
+      "Le lamine vengono fosforilate e si depolimerizzano",
+      "Le lamine vengono defosforilate e ripolimerizzano",
+      "Le condensine vengono fosforilate e si compattano",
+      "Le coesine vengono degradate da proteasi specifiche"
+     ],
+     "c": 0,
+     "s": "Le Cdk fosforilano le lamine, che perdono la loro struttura polimerica. In telofase avviene il processo inverso e l'involucro si riforma."
+    },
+    {
+     "d": "Perché è indispensabile che l'involucro nucleare si frammenti prima della separazione dei cromosomi?",
+     "o": [
+      "Gli enzimi della duplicazione devono uscire dal nucleo della cellula",
+      "Le condensine sono nel citoplasma e devono compattare la cromatina",
+      "I microtubuli partono dal citoplasma e devono raggiungere i cromosomi",
+      "I centrioli si trovano nel nucleo e devono passare nel citoplasma"
+     ],
+     "c": 2,
+     "s": "Il fuso nasce dai centrosomi, che sono citoplasmatici: con l'involucro integro le fibre non potrebbero agganciare e tirare i cromosomi."
+    },
+    {
+     "d": "In quale direzione crescono i microtubuli del fuso?",
+     "o": [
+      "Dall'estremità +, al centrosoma, verso l'estremità −",
+      "Dall'estremità −, al centrosoma, verso l'estremità +",
+      "Dal centro della cellula verso entrambi i centrosomi",
+      "Dall'estremità −, al cinetocore, verso il centrosoma"
+     ],
+     "c": 1,
+     "s": "La nucleazione, cioè la nascita del microtubulo, avviene all'estremità − ancorata al centrosoma; l'allungamento procede all'estremità +."
+    },
+    {
+     "d": "Quale caratteristica distingue le fibre del cinetocore dalle altre fibre del fuso?",
+     "o": [
+      "Sono le uniche a sovrapporsi al centro della cellula",
+      "Sono le uniche ad avere origine dai centrosomi",
+      "Sono le uniche a raggiungere il cortex cellulare",
+      "Sono le uniche a prendere contatto con i cromosomi"
+     ],
+     "c": 3,
+     "s": "Costituiscono l'80% del fuso e tirano i cromosomi verso i poli. Tutte le fibre partono dai centrosomi, ma astrali e interpolari non toccano i cromosomi."
+    },
+    {
+     "d": "Quale funzione hanno le fibre astrali del fuso mitotico?",
+     "o": [
+      "Collegano i cromatidi fratelli e li tengono uniti in metafase",
+      "Collegano i centrosomi al cortex e tirano i poli verso l'esterno",
+      "Collegano i due centrosomi e spingono i poli lontano tra loro",
+      "Collegano i centrosomi ai cinetocori e tirano i cromosomi ai poli"
+     ],
+     "c": 1,
+     "s": "Le astrali raggiungono la regione a ridosso della membrana e, tirando i poli, trascinano il fuso. La spinta tra i poli spetta alle interpolari."
+    },
+    {
+     "d": "In che modo le fibre interpolari contribuiscono alla separazione del materiale genetico?",
+     "o": [
+      "Si legano al cortex cellulare e tirano i poli verso l'esterno",
+      "Si legano ai cinetocori e tirano i cromosomi verso i poli opposti",
+      "Si contraggono sotto la membrana e dividono il citoplasma",
+      "Si sovrappongono al centro e spingono i due poli lontano tra loro"
+     ],
+     "c": 3,
+     "s": "Partono dai due centrosomi e allungano il fuso distanziando i cromosomi. Sono le fibre del cinetocore a esercitare la trazione diretta sui cromosomi."
+    },
+    {
+     "d": "Che cos'è la piastra metafasica?",
+     "o": [
+      "L'anello di actina e miosina posto sotto la membrana",
+      "Il complesso proteico che unisce i cromosomi omologhi",
+      "L'insieme dei microtubuli che si irradiano da un centrosoma",
+      "L'insieme dei cromosomi allineati sul piano equatoriale"
+     ],
+     "c": 3,
+     "s": "In metafase i 46 cromosomi, al massimo della condensazione, si dispongono sul piano equatoriale, in modo dinamico e non in una fila perfetta."
+    },
+    {
+     "d": "Quali condizioni vengono verificate dal checkpoint mitotico alla fine della metafase?",
+     "o": [
+      "Allineamento dei cromosomi e corretto assemblaggio del fuso",
+      "Ricostituzione dei nuclei e corretta posizione del solco",
+      "Duplicazione del DNA e corretta crescita degli organelli",
+      "Degradazione delle coesine e arrivo dei cromosomi ai poli"
+     ],
+     "c": 0,
+     "s": "È l'ultimo momento utile prima della separazione dei cromatidi. La duplicazione di DNA e organelli è già avvenuta prima dell'ingresso in mitosi."
+    },
+    {
+     "d": "Quale conseguenza avrebbe la separazione dei cromatidi se un cromosoma non fosse agganciato correttamente al fuso?",
+     "o": [
+      "Le cellule figlie avrebbero un corredo aploide ma completo",
+      "Le cellule figlie avrebbero un numero errato di cromosomi",
+      "Le cellule figlie avrebbero cromosomi ricombinanti",
+      "Le cellule figlie avrebbero due nuclei ciascuna"
+     ],
+     "c": 1,
+     "s": "Il cromosoma non agganciato non verrebbe ripartito in modo corretto, con possibili mutazioni: per questo il checkpoint agisce prima dell'anafase."
+    },
+    {
+     "d": "Quale evento determina l'inizio dell'anafase mitotica?",
+     "o": [
+      "La contrazione dell'anello formato da actina e miosina",
+      "La fosforilazione delle lamine che formano l'involucro",
+      "L'appaiamento dei cromosomi omologhi sulla piastra",
+      "La degradazione delle coesine che uniscono i cromatidi"
+     ],
+     "c": 3,
+     "s": "Tagliate le coesine, i cromatidi fratelli si separano e ciascuno diventa un cromosoma indipendente, che migra verso un polo."
+    },
+    {
+     "d": "Perché in anafase i cromosomi si spostano verso i poli?",
+     "o": [
+      "I microtubuli legati ai cinetocori si allungano molto",
+      "L'anello contrattile li spinge verso l'esterno",
+      "Le fibre interpolari si legano ai centromeri",
+      "I microtubuli legati ai cinetocori si accorciano"
+     ],
+     "c": 3,
+     "s": "I cinetocori restano uniti alle fibre, che si accorciano per un movimento di proteine e trascinano i cromosomi. Le interpolari allungano il fuso senza toccarli."
+    },
+    {
+     "d": "In che modo l'APC provoca la separazione dei cromatidi fratelli?",
+     "o": [
+      "Fa degradare la separasi e libera la securina",
+      "Fosforila la securina e attiva le condensine",
+      "Fosforila le coesine e attiva la ciclina B",
+      "Fa degradare la securina e libera la separasi"
+     ],
+     "c": 3,
+     "s": "La securina teneva bloccata la separasi: una volta degradata, la separasi si libera e taglia le coesine."
+    },
+    {
+     "d": "Quale attività enzimatica permette all'APC di destinare le proteine bersaglio al proteasoma?",
+     "o": [
+      "L'attività E3 ligasi, che lega catene di ubiquitina",
+      "L'attività motrice, che accorcia i microtubuli",
+      "L'attività chinasica, che aggiunge gruppi fosfato alle lamine",
+      "L'attività proteasica, che taglia le coesine"
+     ],
+     "c": 0,
+     "s": "Le proteine marcate con ubiquitina vengono riconosciute e degradate dal proteasoma. Il taglio delle coesine è opera della separasi."
+    },
+    {
+     "d": "Che cosa comporta la degradazione della ciclina B promossa dall'APC?",
+     "o": [
+      "La stabilizzazione delle coesine tra i cromatidi",
+      "L'attivazione della securina a cui era associata",
+      "La fosforilazione delle lamine dell'involucro",
+      "L'inattivazione della Cdk1 a cui era associata"
+     ],
+     "c": 3,
+     "s": "La Cdk1 è una chinasi che dipende dalla ciclina B: senza la ciclina si inattiva."
+    },
+    {
+     "d": "Quali eventi caratterizzano la telofase?",
+     "o": [
+      "Si riformano due involucri nucleari e i cromosomi si decondensano",
+      "Si accorciano i microtubuli e si separano i cromatidi",
+      "Si frammenta l'involucro nucleare e i cromosomi si condensano",
+      "Si allineano i cromosomi e si attiva il complesso APC"
+     ],
+     "c": 0,
+     "s": "La cellula torna a una condizione simile all'interfase: le lamine defosforilate ricostituiscono l'involucro attorno a ciascun gruppo di cromosomi."
+    },
+    {
+     "d": "Da che cosa è costituito l'anello contrattile che opera nella citocinesi?",
+     "o": [
+      "Microtubuli e proteine motrici del fuso",
+      "Coesine e condensine fosforilate",
+      "Microfilamenti di actina e miosina II",
+      "Lamine e proteine istoniche"
+     ],
+     "c": 2,
+     "s": "Actina e miosina II si contraggono sul cortex, restringendo l'anello fino a separare le due cellule. I microtubuli formano invece il fuso."
+    },
+    {
+     "d": "Perché il solco di scissione è centrale e perpendicolare all'asse del fuso?",
+     "o": [
+      "Per passare tra i due nuclei e dividere equamente il citoplasma",
+      "Per separare gli omologhi e tenere uniti i cromatidi fratelli",
+      "Per allineare i cromosomi e tenerli lontani dalla membrana",
+      "Per passare tra i due centrioli e dividere equamente i microtubuli"
+     ],
+     "c": 0,
+     "s": "La posizione perpendicolare assicura un nucleo a ogni cellula, quella centrale una ripartizione equa di citoplasma e organelli."
+    },
+    {
+     "d": "Perché il gene è definito unità ereditaria fondamentale?",
+     "o": [
+      "È la parte di DNA che si trova soltanto nelle cellule germinali",
+      "È la sequenza che separa tra loro le regioni codificanti del DNA",
+      "È ciò che passa dalla cellula madre alle figlie e a un nuovo individuo",
+      "È la più piccola struttura del cromosoma che sia visibile al microscopio"
+     ],
+     "c": 2,
+     "s": "Il gene viene trasmesso nelle divisioni cellulari e, attraverso i gameti, alla generazione successiva. Le regioni che separano i geni sono le sequenze spaziatrici."
+    },
+    {
+     "d": "Che cosa indica il termine locus genico?",
+     "o": [
+      "La forma alternativa di un gene su un cromosoma",
+      "La proteina prodotta da un gene di un cromosoma",
+      "La posizione occupata da un gene su un cromosoma",
+      "La sequenza non codificante che si trova tra due geni"
+     ],
+     "c": 2,
+     "s": "Ogni gene ha una posizione precisa e la mappa dei loci si deve al Progetto Genoma Umano. La forma alternativa del gene è invece l'allele."
+    },
+    {
+     "d": "Quale quota del genoma umano è occupata dai geni e quale dalle sequenze che codificano per proteine?",
+     "o": [
+      "Circa il 25% dai geni, meno del 2% dalle sequenze codificanti",
+      "Circa il 46% dai geni, meno del 23% dalle sequenze codificanti",
+      "Circa il 2% dai geni, meno del 25% dalle sequenze codificanti",
+      "Circa l'80% dai geni, meno del 25% dalle sequenze codificanti"
+     ],
+     "c": 0,
+     "s": "Il gene comprende anche altre parti, come il promotore: per questo le sequenze che codificano effettivamente per proteine sono molte meno."
+    },
+    {
+     "d": "Che cosa separa tra loro i geni disposti lungo un cromosoma?",
+     "o": [
+      "Sequenze ripetute dette telomeri",
+      "Regioni di contatto chiamate chiasmi",
+      "Sequenze spaziatrici non codificanti",
+      "Proteine istoniche dette nucleosomi"
+     ],
+     "c": 2,
+     "s": "I geni sono in successione lineare ma non adiacenti: tra l'uno e l'altro si trovano sequenze non codificanti."
+    },
+    {
+     "d": "In che modo i geni controllano i caratteri di un individuo?",
+     "o": [
+      "Attraverso gli istoni a cui si legano",
+      "Attraverso il numero di cromosomi",
+      "Attraverso la posizione del centromero",
+      "Attraverso le proteine che codificano"
+     ],
+     "c": 3,
+     "s": "Le proteine sono gli effettori della cellula: svolgendo una funzione, determinano un carattere, che può essere anche l'attività di un enzima."
+    },
+    {
+     "d": "Che cos'è il fenotipo?",
+     "o": [
+      "L'insieme dei cromosomi cellulari",
+      "La variante di un gene",
+      "Il carattere che si manifesta",
+      "La posizione di un gene"
+     ],
+     "c": 2,
+     "s": "Il fenotipo è il risultato visibile o funzionale dell'azione dei geni. Le altre definizioni corrispondono a cariotipo, locus e allele."
+    },
+    {
+     "d": "Che cos'è un allele?",
+     "o": [
+      "Una posizione precisa occupata su un cromosoma",
+      "Una coppia di cromosomi omologhi",
+      "Una copia identica di un cromosoma",
+      "Una forma alternativa di uno stesso gene"
+     ],
+     "c": 3,
+     "s": "Per ogni gene un individuo ha due varianti, una materna e una paterna, identiche o leggermente diverse; se differiscono, una può predominare."
+    },
+    {
+     "d": "Perché è una semplificazione parlare di un unico «gene del colore degli occhi»?",
+     "o": [
+      "Il carattere dipende dal cromosoma sessuale, che varia tra maschio e femmina",
+      "Il carattere dipende da un solo gene, che però cambia posizione sul cromosoma",
+      "Il carattere dipende soltanto dal gene materno, che prevale su quello paterno",
+      "Il carattere dipende da più geni, che codificano per gli enzimi dei pigmenti"
+     ],
+     "c": 3,
+     "s": "Più geni concorrono alla deposizione dei pigmenti: l'esempio con un solo gene serve soltanto a rendere più semplice la spiegazione."
+    },
+    {
+     "d": "Che cos'è il cariotipo?",
+     "o": [
+      "L'insieme dei geni attivi di una cellula somatica",
+      "L'insieme dei cromosomi di una cellula somatica",
+      "L'insieme dei loci presenti su un cromosoma",
+      "L'insieme degli alleli presenti in un gamete"
+     ],
+     "c": 1,
+     "s": "Il cariotipo mostra i 46 cromosomi riordinati in coppie. Non permette di vedere i singoli geni o le loro varianti."
+    },
+    {
+     "d": "Perché per ottenere il cariotipo le cellule vengono bloccate in metafase?",
+     "o": [
+      "In questa fase i cromosomi omologhi sono appaiati in forma di tetradi",
+      "In questa fase i cromosomi sono al massimo della condensazione",
+      "In questa fase i cromosomi sono formati da un solo cromatide",
+      "In questa fase il DNA si sta duplicando ed è più visibile"
+     ],
+     "c": 1,
+     "s": "Solo i cromosomi ben condensati sono distinguibili e fotografabili. L'appaiamento in tetradi avviene invece nella meiosi."
+    },
+    {
+     "d": "Quale effetto ha la colchicina nella preparazione del cariotipo?",
+     "o": [
+      "Stimola la mitosi e fa condensare i cromosomi",
+      "Colora i cromosomi e ne evidenzia il bandeggio",
+      "Blocca il fuso mitotico e arresta la cellula in metafase",
+      "Degrada le coesine e fa separare tra loro i cromatidi fratelli"
+     ],
+     "c": 2,
+     "s": "Senza fuso i cromatidi non possono essere tirati ai poli e la cellula si ferma nel momento utile. L'ingresso in mitosi è indotto da altri agenti chimici."
+    },
+    {
+     "d": "In base a quali caratteristiche si riconoscono i cromosomi omologhi in un cariotipo?",
+     "o": [
+      "Numero di geni, tipo di bandeggio e origine materna o paterna",
+      "Struttura, dimensione, sequenza e tipo di alleli presenti",
+      "Posizione nel nucleo, dimensione e numero di cromatidi",
+      "Struttura, dimensione, bandeggio e posizione del centromero"
+     ],
+     "c": 3,
+     "s": "Gli omologhi contengono gli stessi loci e per questo hanno aspetto uguale. Le differenze tra alleli, anche di un solo nucleotide, al microscopio non si vedono."
+    },
+    {
+     "d": "Come sono suddivise le 23 coppie di cromosomi umani?",
+     "o": [
+      "23 coppie di autosomi, comprese la coppia XX e la XY",
+      "21 coppie di autosomi e due di cromosomi sessuali",
+      "22 coppie di autosomi e una di cromosomi sessuali",
+      "22 coppie di cromosomi sessuali e una di autosomi"
+     ],
+     "c": 2,
+     "s": "Le coppie dalla 1 alla 22 sono autosomi; la ventitreesima è formata dai cromosomi sessuali, XX nella femmina e XY nel maschio."
+    },
+    {
+     "d": "Che cosa si intende per cellula diploide?",
+     "o": [
+      "Una cellula con coppie di cromosomi omologhi",
+      "Una cellula con cromosomi formati da due cromatidi",
+      "Una cellula con un solo cromosoma per ogni coppia",
+      "Una cellula con due nuclei nello stesso citoplasma"
+     ],
+     "c": 0,
+     "s": "La diploidia (2n, 46 nell'uomo) dipende dalla presenza delle coppie di omologhi e non dal numero di cromatidi di ciascun cromosoma."
+    },
+    {
+     "d": "Quali cellule umane sono aploidi?",
+     "o": [
+      "I precursori germinali",
+      "Gli oociti primari",
+      "Le cellule somatiche",
+      "I gameti maturi"
+     ],
+     "c": 3,
+     "s": "I gameti hanno un solo rappresentante per ogni coppia (n = 23). Cellule somatiche, precursori germinali e oociti primari sono diploidi."
+    },
+    {
+     "d": "Quale definizione descrive correttamente la meiosi?",
+     "o": [
+      "Una sola divisione dopo due duplicazioni successive del DNA",
+      "Due divisioni successive dopo una sola duplicazione del DNA",
+      "Due divisioni successive, ciascuna preceduta da duplicazione",
+      "Una sola divisione dopo una sola duplicazione del DNA"
+     ],
+     "c": 1,
+     "s": "Da un nucleo diploide si ottengono così gameti aploidi. Una duplicazione seguita da una divisione è invece la mitosi."
+    },
+    {
+     "d": "Perché meiosi e gametogenesi non sono sinonimi?",
+     "o": [
+      "La gametogenesi comprende anche il differenziamento del gamete",
+      "La meiosi comprende anche il differenziamento del gamete",
+      "La gametogenesi comprende anche la fecondazione del gamete",
+      "La meiosi riguarda anche tutte le cellule somatiche dell'organismo"
+     ],
+     "c": 0,
+     "s": "La meiosi è la divisione cellulare; la gametogenesi include anche le trasformazioni che portano al gamete maturo, come da spermatidio a spermatozoo."
+    },
+    {
+     "d": "Perché la prima divisione meiotica è detta riduzionale?",
+     "o": [
+      "Si separano i cromatidi e il corredo resta aploide",
+      "Si separano gli omologhi e il corredo passa da 2n a n",
+      "Si separano i cromatidi e il corredo passa da 2n a n",
+      "Si separano gli omologhi e il corredo resta diploide"
+     ],
+     "c": 1,
+     "s": "Ogni cellula riceve un solo cromosoma per ciascuna coppia, ancora bicromatidico. La separazione dei cromatidi avviene nella seconda divisione, equazionale."
+    },
+    {
+     "d": "Una cellula al termine della meiosi I contiene 23 cromosomi e 46 cromatidi. Perché è considerata aploide?",
+     "o": [
+      "Non contiene più coppie di omologhi, da cui dipende la ploidia",
+      "Contiene cromosomi ricombinanti, che valgono la metà degli altri",
+      "Contiene metà del citoplasma, da cui dipende il numero n",
+      "Non contiene più cromatidi fratelli, da cui dipende la ploidia"
+     ],
+     "c": 0,
+     "s": "I due cromatidi di ciascun cromosoma sono copie, non una coppia di omologhi. Per lo stesso motivo la meiosi II non modifica la ploidia."
+    },
+    {
+     "d": "Che cosa si intende per tetrade o bivalente?",
+     "o": [
+      "Quattro cellule aploidi prodotte al termine della meiosi",
+      "Quattro omologhi appaiati, formati in tutto da otto cromatidi",
+      "Due cromatidi fratelli uniti a livello del loro centromero",
+      "Due omologhi appaiati, formati in tutto da quattro cromatidi"
+     ],
+     "c": 3,
+     "s": "I due nomi indicano la stessa struttura: bivalente perché gli omologhi sono due, tetrade perché i cromatidi sono quattro."
+    },
+    {
+     "d": "Quale struttura mantiene a contatto i cromosomi omologhi durante l'appaiamento?",
+     "o": [
+      "Il materiale pericentriolare",
+      "L'anello contrattile",
+      "Il complesso APC",
+      "Il complesso sinaptonemale"
+     ],
+     "c": 3,
+     "s": "Il complesso sinaptonemale si forma quando comincia la sinapsi e scompare nel diplotene. L'APC agisce invece nella separazione dei cromatidi."
+    },
+    {
+     "d": "Che cos'è il chiasma?",
+     "o": [
+      "Il punto in cui si uniscono i due cromatidi fratelli",
+      "Il punto in cui si restringe la membrana cellulare",
+      "Il punto in cui i microtubuli del fuso si legano al cromosoma",
+      "Il punto in cui si intersecano due cromatidi non fratelli"
+     ],
+     "c": 3,
+     "s": "Nel chiasma il materiale materno e quello paterno entrano in contatto in regioni omologhe, condizione necessaria per il crossing over."
+    },
+    {
+     "d": "In che cosa consiste il crossing over?",
+     "o": [
+      "Nella separazione casuale dei cromosomi omologhi",
+      "Nello scambio di tratti di DNA tra cromosomi omologhi",
+      "Nello scambio di tratti di DNA tra cromatidi fratelli",
+      "Nella perdita di tratti di DNA dai cromosomi omologhi"
+     ],
+     "c": 1,
+     "s": "Due cromatidi non fratelli si rompono, si scambiano tratti corrispondenti e si ricongiungono. Tra fratelli lo scambio non produrrebbe nuove combinazioni."
+    },
+    {
+     "d": "Che cosa può cambiare in un cromatide dopo il crossing over?",
+     "o": [
+      "L'allele presente in un locus, non il locus",
+      "La posizione del centromero, non i geni",
+      "Il numero dei geni, non il loro ordine",
+      "Il locus di un gene, non l'allele presente"
+     ],
+     "c": 0,
+     "s": "Lo scambio avviene tra regioni corrispondenti: nella stessa posizione c'è ancora lo stesso gene, ma può trovarsi in una variante diversa."
+    },
+    {
+     "d": "Dopo un crossing over tra due omologhi, come sono i quattro cromatidi della tetrade?",
+     "o": [
+      "Quattro ricombinanti e nessuno parentale",
+      "Uno parentale e tre ricombinanti",
+      "Due parentali e due ricombinanti",
+      "Tre parentali e uno ricombinante"
+     ],
+     "c": 2,
+     "s": "Lo scambio coinvolge due cromatidi non fratelli, che diventano ricombinanti; gli altri due restano identici a quelli ereditati."
+    },
+    {
+     "d": "In quale stadio della profase I avviene il crossing over?",
+     "o": [
+      "Diacinesi",
+      "Leptotene",
+      "Pachitene",
+      "Zigotene"
+     ],
+     "c": 2,
+     "s": "Nel pachitene la sinapsi è completa. Nel leptotene i cromosomi cominciano a condensarsi, nello zigotene ad appaiarsi; nella diacinesi l'involucro si frammenta."
+    },
+    {
+     "d": "Che cosa accade nel diplotene della profase I?",
+     "o": [
+      "Il complesso sinaptonemale scompare e il chiasma diventa visibile",
+      "I cromosomi duplicati cominciano a condensarsi nel nucleo",
+      "L'involucro nucleare si frammenta e il nucleolo si disperde",
+      "Il complesso sinaptonemale si forma e comincia l'appaiamento degli omologhi"
+     ],
+     "c": 0,
+     "s": "Il diplotene segue il pachitene. Le altre descrizioni corrispondono a zigotene, diacinesi e leptotene."
+    },
+    {
+     "d": "Che cosa si allinea sulla piastra equatoriale in metafase I?",
+     "o": [
+      "46 tetradi",
+      "23 cromosomi singoli",
+      "23 tetradi",
+      "46 cromosomi singoli"
+     ],
+     "c": 2,
+     "s": "In metafase I gli omologhi sono appaiati. I 46 cromosomi singoli si allineano in mitosi, i 23 cromosomi in metafase II."
+    },
+    {
+     "d": "Perché dopo la meiosi I è necessaria una seconda divisione?",
+     "o": [
+      "Ogni cellula deve ancora duplicare il DNA prima di formare un gamete",
+      "Ogni cellula è ancora diploide e contiene coppie di cromosomi omologhi",
+      "Ogni cromosoma deve ancora appaiarsi al proprio omologo sulla piastra",
+      "Ogni cromosoma è ancora in due copie e darebbe una doppia dose genica"
+     ],
+     "c": 3,
+     "s": "La meiosi II separa i cromatidi fratelli, così ogni gamete riceve una sola copia di ciascun cromosoma. La cellula è però già aploide."
+    },
+    {
+     "d": "Quale affermazione sulla meiosi II è corretta?",
+     "o": [
+      "Separa gli omologhi e dimezza il numero di cromosomi",
+      "Separa gli omologhi e produce cellule diploidi",
+      "Separa i cromatidi fratelli dopo una nuova fase S",
+      "Separa i cromatidi fratelli e non modifica la ploidia"
+     ],
+     "c": 3,
+     "s": "È detta equazionale: da cellule n con cromosomi bicromatidici si ottengono cellule n con cromosomi monocromatidici, senza nuova duplicazione."
+    },
+    {
+     "d": "Che cosa si intende per separazione casuale degli omologhi?",
+     "o": [
+      "Tutti i cromosomi materni si dispongono dallo stesso lato",
+      "I siti di scambio tra gli omologhi cambiano a ogni meiosi",
+      "Ogni cromatide si separa dal proprio fratello in un momento differente",
+      "Ogni tetrade si orienta sulla piastra indipendentemente dalle altre"
+     ],
+     "c": 3,
+     "s": "Il cromosoma materno di ciascuna coppia ha identiche probabilità di trovarsi da un lato o dall'altro. La variabilità dei siti di scambio riguarda il crossing over."
+    },
+    {
+     "d": "Un omologo porta gli alleli a, b, c e l'altro A, B, C. Se il crossing over scambia solo il locus C, quali cromosomi si trovano nei quattro gameti?",
+     "o": [
+      "abc, abc, ABC, ABC",
+      "abc, abC, ABc, ABC",
+      "abC, abC, ABc, ABc",
+      "aBc, AbC, abc, ABC"
+     ],
+     "c": 1,
+     "s": "Due gameti ricevono i cromosomi parentali (abc, ABC) e due i ricombinanti (abC, ABc). Senza crossing over si avrebbero soltanto abc e ABC."
+    },
+    {
+     "d": "Quali sono le tre cause per cui le cellule prodotte dalla meiosi differiscono dalla cellula madre?",
+     "o": [
+      "Aploidia, doppia duplicazione del DNA, non disgiunzione",
+      "Diploidia, divisione ineguale del citoplasma, fecondazione",
+      "Aploidia, separazione casuale degli omologhi, crossing over",
+      "Diploidia, separazione casuale dei fratelli, crossing over"
+     ],
+     "c": 2,
+     "s": "L'aploidia le distingue dalla madre; gli altri due eventi sono casuali, cambiano a ogni meiosi e rendono le cellule diverse anche tra loro."
+    },
+    {
+     "d": "Quale confronto tra i prodotti di mitosi e meiosi è corretto?",
+     "o": [
+      "Mitosi: 2 cellule aploidi identiche; meiosi: 4 cellule diploidi diverse",
+      "Mitosi: 4 cellule diploidi identiche; meiosi: 2 cellule aploidi diverse",
+      "Mitosi: 2 cellule diploidi diverse; meiosi: 4 cellule aploidi identiche",
+      "Mitosi: 2 cellule diploidi identiche; meiosi: 4 cellule aploidi diverse"
+     ],
+     "c": 3,
+     "s": "Entrambe seguono una sola replicazione, ma la meiosi comporta appaiamento degli omologhi, crossing over e una seconda divisione."
+    },
+    {
+     "d": "Quali prodotti si ottengono da uno spermatocita primario al termine della spermatogenesi?",
+     "o": [
+      "Due spermatozoi equivalenti",
+      "Quattro spermatozoi equivalenti",
+      "Uno spermatozoo e tre globuli polari",
+      "Due spermatozoi e due globuli polari"
+     ],
+     "c": 1,
+     "s": "Dallo spermatocita primario si formano due spermatociti secondari, poi quattro spermatidi che si differenziano. I globuli polari sono propri dell'oogenesi."
+    },
+    {
+     "d": "Perché l'oogenesi produce una sola cellula uovo da ogni oocita primario?",
+     "o": [
+      "La divisione è ineguale e quasi tutti i cromosomi restano a una cellula",
+      "La meiosi I non avviene e le cellule prodotte restano diploidi",
+      "La meiosi II non avviene e le cellule prodotte sono soltanto due",
+      "La divisione è ineguale e quasi tutto il citoplasma resta a una cellula"
+     ],
+     "c": 3,
+     "s": "Il corredo cromosomico si ripartisce regolarmente, ma le altre cellule sono piccoli globuli polari, che non partecipano alla fecondazione."
+    },
+    {
+     "d": "Qual è la differenza tra spermatogonio e spermatocita primario?",
+     "o": [
+      "Lo spermatogonio deriva dalla meiosi I, lo spermatocita primario dalla meiosi II",
+      "Lo spermatogonio entra in meiosi, lo spermatocita primario si divide per mitosi",
+      "Lo spermatogonio è aploide, lo spermatocita primario è diploide e non si divide",
+      "Lo spermatogonio si divide per mitosi, lo spermatocita primario entra in meiosi"
+     ],
+     "c": 3,
+     "s": "Entrambi sono diploidi. Lo spermatogonio dà origine per mitosi allo spermatocita primario; dalla prima divisione meiotica nascono gli spermatociti secondari."
+    },
+    {
+     "d": "Quale cellula entra in meiosi II nel corso dell'oogenesi?",
+     "o": [
+      "L'oocita primario",
+      "L'ootide",
+      "L'oogonio",
+      "L'oocita secondario"
+     ],
+     "c": 3,
+     "s": "L'oocita primario compie la meiosi I e dà l'oocita secondario, che compie la II. L'oogonio si divide per mitosi e l'ootide è già un prodotto della meiosi."
+    },
+    {
+     "d": "In che cosa differiscono i tempi di spermatogenesi e oogenesi?",
+     "o": [
+      "La prima si conclude con la fecondazione, la seconda con l'ovulazione",
+      "La prima è ciclica con due blocchi, la seconda è continua per tutta la vita",
+      "La prima è continua per tutta la vita, la seconda è ciclica con due blocchi",
+      "La prima comincia prima della nascita, la seconda comincia alla pubertà"
+     ],
+     "c": 2,
+     "s": "Gli spermatogoni proliferano anche nell'adulto. Gli oogoni proliferano solo nel feto e la meiosi femminile si arresta in diplotene e poi in metafase II."
+    },
+    {
+     "d": "In quale stadio restano bloccati gli oociti primari fino alla pubertà?",
+     "o": [
+      "Pachitene della profase I",
+      "Metafase della meiosi I",
+      "Metafase della meiosi II",
+      "Diplotene della profase I"
+     ],
+     "c": 3,
+     "s": "Il primo blocco avviene prima della nascita. Il secondo, in metafase II, riguarda invece l'oocita secondario."
+    },
+    {
+     "d": "Quando si completa la meiosi II nella donna?",
+     "o": [
+      "Dopo l'ingresso dello spermatozoo nell'oocita",
+      "Prima della nascita, durante la vita fetale",
+      "All'inizio della pubertà, ogni 28 giorni",
+      "Nelle 36 ore che precedono ogni ovulazione"
+     ],
+     "c": 0,
+     "s": "L'oocita secondario è fermo in metafase II e riprende solo se fecondato. Nelle 36 ore prima dell'ovulazione si completa invece la meiosi I."
+    },
+    {
+     "d": "Che cosa avviene, sotto stimolo di progesterone e LH, nelle 36 ore prima dell'ovulazione?",
+     "o": [
+      "Si completa la meiosi II, con il secondo globulo polare",
+      "Inizia la proliferazione degli oogoni per mitosi",
+      "Inizia la meiosi I, con l'appaiamento degli omologhi",
+      "Si completa la meiosi I, con il primo globulo polare"
+     ],
+     "c": 3,
+     "s": "L'oocita secondario che ne deriva inizia la meiosi II e si blocca in metafase II. La proliferazione degli oogoni avviene solo nella vita fetale."
+    },
+    {
+     "d": "Che cosa accade agli oogoni durante la vita fetale?",
+     "o": [
+      "Completano la meiosi II, poi accumulano sostanze nel citoplasma",
+      "Proliferano fino a circa 1700, poi restano tutti fino alla pubertà",
+      "Completano la meiosi I, poi si bloccano fino all'ovulazione",
+      "Proliferano fino a circa 7 milioni, poi la maggior parte muore"
+     ],
+     "c": 3,
+     "s": "I circa 1700 oogoni del secondo mese diventano circa 7 milioni verso il quinto. Quelli che sopravvivono diventano oociti primari."
+    },
+    {
+     "d": "Quale funzione ha l'acrosoma dello spermatozoo?",
+     "o": [
+      "Contiene il DNA compattato in una forma idrodinamica",
+      "Costituisce la parte flessibile che consente il movimento",
+      "Fornisce l'energia necessaria al movimento di tutto il flagello",
+      "Fornisce gli enzimi litici per penetrare nella cellula uovo"
+     ],
+     "c": 3,
+     "s": "L'acrosoma, simile a un grosso lisosoma, si trova in punta alla testa. L'energia dipende dai mitocondri del tratto intermedio, il DNA è nel nucleo."
+    },
+    {
+     "d": "Che cosa contiene il tratto intermedio dello spermatozoo?",
+     "o": [
+      "I mitocondri, disposti a spirale",
+      "I centrosomi, ai poli opposti",
+      "Gli enzimi litici, in un lisosoma",
+      "Il nucleo, di forma ovale"
+     ],
+     "c": 0,
+     "s": "Il tratto intermedio corrisponde al collo. Nucleo e acrosoma, con i suoi enzimi, si trovano nella testa."
+    },
+    {
+     "d": "Quale particolarità presenta il DNA nel nucleo dello spermatozoo?",
+     "o": [
+      "È compattato con proteine diverse dagli istoni",
+      "È duplicato e formato da due cromatidi fratelli",
+      "È compattato con istoni in forma sferica",
+      "È privo di proteine e perciò rilassato"
+     ],
+     "c": 0,
+     "s": "Questa compattazione dà al nucleo una forma ovale e idrodinamica, adatta a raggiungere la cellula uovo."
+    },
+    {
+     "d": "Qual è il risultato della fecondazione dal punto di vista cromosomico?",
+     "o": [
+      "La fusione di due nuclei diploidi ristabilisce l'aploidia",
+      "La fusione di due nuclei aploidi ristabilisce la diploidia",
+      "La fusione di due nuclei diploidi raddoppia il corredo",
+      "La fusione di due nuclei aploidi mantiene l'aploidia"
+     ],
+     "c": 1,
+     "s": "Dai 23 cromosomi di ciascun gamete si formano i 46 dello zigote: 23 coppie con un omologo materno e uno paterno."
+    },
+    {
+     "d": "Che cosa accadrebbe al numero di cromosomi se i gameti non fossero aploidi?",
+     "o": [
+      "Diventerebbe variabile in ogni cellula",
+      "Raddoppierebbe a ogni generazione",
+      "Si dimezzerebbe a ogni generazione",
+      "Resterebbe uguale in ogni generazione"
+     ],
+     "c": 1,
+     "s": "La fecondazione somma i due corredi: la riduzione operata dalla meiosi mantiene costante il numero di cromosomi della specie."
+    },
+    {
+     "d": "Quale successione di strutture attraversa lo spermatozoo per entrare nell'ovocita?",
+     "o": [
+      "Zona pellucida, corona radiata, membrana plasmatica",
+      "Corona radiata, zona pellucida, membrana plasmatica",
+      "Corona radiata, membrana plasmatica, zona pellucida",
+      "Membrana plasmatica, zona pellucida, corona radiata"
+     ],
+     "c": 1,
+     "s": "La corona radiata è l'involucro più esterno; superata la zona pellucida, lo spermatozoo raggiunge la membrana dell'ovocita secondario."
+    },
+    {
+     "d": "Quale evento impedisce che più spermatozoi penetrino nello stesso uovo?",
+     "o": [
+      "Il riconoscimento tra lo spermatozoo e la cellula uovo della stessa specie",
+      "La fusione dei due nuclei aploidi in un nucleo diploide",
+      "La formazione di una barriera con ispessimento della membrana",
+      "L'attivazione del metabolismo nel citoplasma dell'uovo"
+     ],
+     "c": 2,
+     "s": "La barriera si forma dopo l'ingresso del primo spermatozoo. Il riconoscimento serve invece a evitare fecondazioni tra specie diverse."
+    },
+    {
+     "d": "Che cosa provoca l'ingresso dello spermatozoo nell'oocita secondario fermo in metafase II?",
+     "o": [
+      "La ripresa della meiosi, con separazione dei cromatidi fratelli",
+      "La ripresa della meiosi, con separazione dei cromosomi omologhi",
+      "L'inizio di una mitosi, con formazione di quattro cellule uovo",
+      "L'inizio di una mitosi, con duplicazione del DNA dell'oocita"
+     ],
+     "c": 0,
+     "s": "Solo a questo punto si formano l'uovo maturo, con 23 cromosomi singoli, e il secondo globulo polare; poi i due nuclei si fondono."
+    },
+    {
+     "d": "Perché il DNA mitocondriale di un individuo è di origine materna?",
+     "o": [
+      "Il DNA mitocondriale paterno si trova nell'acrosoma",
+      "I mitocondri paterni si fondono con quelli materni",
+      "Dello spermatozoo entra nell'uovo soltanto la testa",
+      "Lo spermatozoo maturo non possiede mitocondri"
+     ],
+     "c": 2,
+     "s": "I mitocondri dello spermatozoo sono nel tratto intermedio, che non partecipa alla formazione dello zigote: quelli dello zigote provengono dall'oocita."
+    },
+    {
+     "d": "Che cosa si intende per segmentazione?",
+     "o": [
+      "Le prime divisioni meiotiche dello zigote",
+      "La formazione dei tre foglietti embrionali",
+      "Le prime divisioni mitotiche dello zigote",
+      "L'impianto della blastocisti nell'endometrio"
+     ],
+     "c": 2,
+     "s": "La segmentazione produce i blastomeri e porta alla morula, circa quattro giorni dopo la fecondazione. I tre foglietti si formano con la gastrulazione."
+    },
+    {
+     "d": "Quale destino hanno la massa cellulare interna e il trofoblasto della blastocisti?",
+     "o": [
+      "La prima forma l'endometrio, il secondo la cavità amniotica",
+      "La prima forma la parte fetale della placenta, il secondo l'embrione",
+      "La prima forma la zona pellucida, il secondo il sacco vitellino",
+      "La prima forma l'embrione, il secondo la parte fetale della placenta"
+     ],
+     "c": 3,
+     "s": "La blastocisti si forma intorno al quinto giorno: il trofoblasto ne costituisce lo strato esterno, la massa interna darà foglietti e tessuti."
+    },
+    {
+     "d": "In quale stadio e in quale periodo l'embrione si impianta nell'endometrio?",
+     "o": [
+      "Come morula, al quarto giorno",
+      "Come blastocisti, al sesto-settimo giorno",
+      "Come disco trilaminare, alla seconda settimana",
+      "Come zigote, al primo giorno"
+     ],
+     "c": 1,
+     "s": "La morula procede verso l'utero e diventa blastocisti intorno al giorno 5; l'impianto avviene poco dopo."
+    },
+    {
+     "d": "Da che cosa è formato il disco bilaminare nella seconda settimana di sviluppo?",
+     "o": [
+      "Trofoblasto e allantoide",
+      "Endoderma e mesoderma",
+      "Epiblasto e ipoblasto",
+      "Ectoderma e mesoderma"
+     ],
+     "c": 2,
+     "s": "La massa cellulare interna si differenzia in questi due strati. Ectoderma, mesoderma ed endoderma compaiono con la gastrulazione."
+    },
+    {
+     "d": "Che cosa avviene durante la gastrulazione?",
+     "o": [
+      "Il disco embrionale diventa trilaminare",
+      "La blastocisti si impianta nell'endometrio",
+      "Lo zigote si divide in due blastomeri",
+      "La morula diventa una blastocisti"
+     ],
+     "c": 0,
+     "s": "Si formano i tre foglietti: endoderma, mesoderma ed ectoderma. Il sacco vitellino forma inoltre l'allantoide, una tasca vascolarizzata."
+    },
+    {
+     "d": "Che cosa si intende per non disgiunzione meiotica?",
+     "o": [
+      "La mancata separazione di omologhi o di cromatidi fratelli",
+      "La mancata duplicazione di uno o più cromosomi durante la fase S",
+      "Il mancato appaiamento tra spermatozoo e cellula uovo",
+      "Il mancato scambio di tratti di DNA tra gli omologhi"
+     ],
+     "c": 0,
+     "s": "Riguarda gli omologhi in meiosi I e i cromatidi fratelli in meiosi II. La divisione prosegue e produce gameti con cromosomi in eccesso o in difetto."
+    },
+    {
+     "d": "Quale risultato ha la non disgiunzione di una coppia di omologhi in meiosi I?",
+     "o": [
+      "Quattro gameti alterati: tutti con un cromosoma in più",
+      "Tre gameti normali e uno con un cromosoma in meno",
+      "Due gameti normali, uno con n + 1 e uno con n − 1",
+      "Quattro gameti alterati: due con n + 1 e due con n − 1"
+     ],
+     "c": 3,
+     "s": "Una cellula riceve entrambi gli omologhi e l'altra nessuno: l'errore si trasmette a tutti i gameti."
+    },
+    {
+     "d": "Perché la meiosi II non può correggere una non disgiunzione avvenuta in meiosi I?",
+     "o": [
+      "Separa gli omologhi e non i cromatidi fratelli",
+      "Avviene soltanto nelle cellule con corredo normale",
+      "È preceduta da una nuova duplicazione del DNA",
+      "Separa i cromatidi fratelli e non gli omologhi"
+     ],
+     "c": 3,
+     "s": "I due omologhi finiti nella stessa cellula vi restano: ciascuno divide i propri cromatidi e ogni gamete riceve comunque due cromosomi."
+    },
+    {
+     "d": "Se la non disgiunzione avviene in una sola delle due cellule in meiosi II, quali gameti si ottengono?",
+     "o": [
+      "Tre normali e uno con un cromosoma in più",
+      "Due con n + 1 e due con n − 1, nessuno normale",
+      "Due normali, uno con n + 1 e uno con n − 1",
+      "Uno normale e tre con un cromosoma in meno"
+     ],
+     "c": 2,
+     "s": "La cellula che si divide regolarmente dà due gameti normali; nell'altra un gamete riceve entrambi i cromatidi e l'altro nessuno."
+    },
+    {
+     "d": "Che cosa si intende per aneuploidia?",
+     "o": [
+      "Un corredo completo formato da coppie di omologhi",
+      "Un numero di cromosomi che è multiplo esatto dell'assetto aploide",
+      "Un numero di cromosomi non multiplo esatto dell'assetto aploide",
+      "Un corredo con un solo rappresentante per ogni coppia"
+     ],
+     "c": 2,
+     "s": "Nell'uomo sono aneuploidi, per esempio, 45 e 47 cromosomi. I numeri 23 e 46 corrispondono invece a condizioni euploidi."
+    },
+    {
+     "d": "Un gamete con 24 cromosomi si unisce a un gamete normale. Quale condizione presenta lo zigote?",
+     "o": [
+      "Una euploidia, con 46 cromosomi",
+      "Una trisomia, con 45 cromosomi",
+      "Una trisomia, con 47 cromosomi",
+      "Una monosomia, con 45 cromosomi"
+     ],
+     "c": 2,
+     "s": "24 + 23 = 47: un cromosoma è presente in tre copie, come nella trisomia 21."
+    },
+    {
+     "d": "Quale gamete, unendosi a un gamete normale, dà origine a una monosomia?",
+     "o": [
+      "Un gamete con 23 cromosomi",
+      "Un gamete con 24 cromosomi",
+      "Un gamete con 22 cromosomi",
+      "Un gamete con 46 cromosomi"
+     ],
+     "c": 2,
+     "s": "22 + 23 = 45: di un cromosoma resta una sola copia. Con 24 cromosomi si avrebbe invece una trisomia."
+    }
+   ]
   }
  ]
 }
