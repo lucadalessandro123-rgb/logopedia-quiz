@@ -5133,6 +5133,72 @@
      ],
      "c": 3,
      "s": "I punti scendono, quindi r è negativo; sono sparsi, quindi non può essere −1, che richiede tutti i punti sulla retta. Il valore 0 indicherebbe assenza di direzione."
+    },
+    {
+     "d": "In quali condizioni dei dati, tra due variabili quantitative, conviene usare Spearman al posto di Pearson?",
+     "o": [
+      "Con punti ben allineati e distribuzioni simmetriche",
+      "Con variabili nominali o tabelle di contingenza 2 × 2",
+      "Con valori anomali o distribuzioni asimmetriche",
+      "Con una relazione a U o con punti disposti a cerchio"
+     ],
+     "c": 2,
+     "s": "Spearman usa i ranghi, quindi un valore molto lontano conta soltanto per la sua posizione. Pearson usa i valori misurati e risente molto di pochi punti estremi."
+    },
+    {
+     "d": "Qual è la differenza tra ciò che usano e misurano i coefficienti di Pearson e di Spearman?",
+     "o": [
+      "Pearson usa i valori e misura l’allineamento a una retta, Spearman usa i ranghi e misura se le variabili salgono o scendono insieme",
+      "Pearson usa le frequenze e misura l’associazione tra categorie, Spearman usa i valori e misura la distanza dei soggetti dalla media",
+      "Pearson usa i ranghi e misura se le variabili salgono o scendono insieme, Spearman usa i valori e misura l’allineamento a una retta",
+      "Pearson usa i valori e misura la pendenza della retta, Spearman usa i ranghi e misura quale delle due variabili è causa dell’altra"
+     ],
+     "c": 0,
+     "s": "Per questo una curva sempre crescente dà un ρ molto alto e un r più basso: le variabili salgono insieme, ma non lungo una retta."
+    },
+    {
+     "d": "Come si interpretano i tre casi possibili di un odds ratio: maggiore di 1, uguale a 1 e minore di 1?",
+     "o": [
+      "Correlazione positiva, correlazione massima, correlazione negativa tra le variabili",
+      "Possibile fattore di rischio, associazione massima, possibile fattore protettivo",
+      "Possibile fattore protettivo, nessuna associazione, possibile fattore di rischio",
+      "Possibile fattore di rischio, nessuna associazione, possibile fattore protettivo"
+     ],
+     "c": 3,
+     "s": "Se l’odds è uguale nei due gruppi il rapporto vale 1 e il fattore non è associato alla malattia. Sopra 1 il fattore è associato a più casi, sotto 1 a meno casi."
+    },
+    {
+     "d": "Il confronto tra due valori si può esprimere come differenza, rapporto o differenza percentuale. Quale di queste misure conserva l’unità dei dati?",
+     "o": [
+      "Il rapporto, perché divide due valori espressi nella stessa unità",
+      "La differenza, perché sottrae due valori espressi nella stessa unità",
+      "Il rapporto, perché dice quante volte un valore contiene l’altro",
+      "La differenza percentuale, perché moltiplica il risultato per cento"
+     ],
+     "c": 1,
+     "s": "Sottraendo due medie in parole al minuto si ottengono ancora parole al minuto. Nel rapporto e nella differenza percentuale si divide per il riferimento e l’unità si cancella."
+    },
+    {
+     "d": "Due variabili qualitative vanno insieme e due variabili quantitative vanno insieme. Con quali termini si indicano le due situazioni?",
+     "o": [
+      "Dipendenza per le qualitative, interdipendenza per le quantitative",
+      "Correlazione per le qualitative, associazione per le quantitative",
+      "Associazione per le qualitative, correlazione per le quantitative",
+      "Regressione per le qualitative, correlazione per le quantitative"
+     ],
+     "c": 2,
+     "s": "L’idea è la stessa, cioè due variabili in relazione tra loro: cambia il nome in base alla natura dei dati."
+    },
+    {
+     "d": "In una tabella di contingenza, quali informazioni danno le distribuzioni marginali?",
+     "o": [
+      "Come si distribuisce ogni variabile da sola, senza considerare l’altra",
+      "Come cambia l’odds di una variabile al variare delle categorie dell’altra",
+      "Come si distribuisce una variabile dentro ogni categoria dell’altra",
+      "Come si distribuiscono le combinazioni di categorie sul totale generale"
+     ],
+     "c": 0,
+     "s": "Le marginali sono i totali di riga e di colonna, scritti ai margini della tabella. Per vedere una variabile dentro le categorie dell’altra servono le distribuzioni condizionate."
     }
    ]
   }
