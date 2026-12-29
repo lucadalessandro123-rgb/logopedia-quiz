@@ -5201,6 +5201,1002 @@
      "s": "Le marginali sono i totali di riga e di colonna, scritti ai margini della tabella. Per vedere una variabile dentro le categorie dell’altra servono le distribuzioni condizionate."
     }
    ]
+  },
+  {
+   "n": 6,
+   "titolo": "Probabilità, precisione e accuratezza di un test",
+   "domande": [
+    {
+     "d": "In statistica, che cosa esprime la probabilità di un evento?",
+     "o": [
+      "Una misura dell’errore sistematico, con un numero tra −1 e 1",
+      "Una misura dell’incertezza, con un numero compreso tra 0 e 1",
+      "Una misura della concordanza, con un numero tra 0 e 100",
+      "Una misura della variabilità, con un numero maggiore di 1"
+     ],
+     "c": 1,
+     "s": "La probabilità è un numero tra 0 e 1 associato all’incertezza del verificarsi di un evento. Concordanza ed errori riguardano invece la validità di un test."
+    },
+    {
+     "d": "Da quali due elementi è costituito un test diagnostico, anche in logopedia?",
+     "o": [
+      "Da un campione e dalla popolazione da cui è estratto",
+      "Da una diagnosi e dalla terapia che ne consegue",
+      "Da un gold standard e dal cut-off che lo definisce",
+      "Da uno strumento e dal valutatore che lo utilizza"
+     ],
+     "c": 3,
+     "s": "Strumento (ad esempio un questionario) e valutatore formano insieme il test, che serve a stabilire se il disturbo è presente o no."
+    },
+    {
+     "d": "In quali due componenti distinte si scompone la validità di un test?",
+     "o": [
+      "Probabilità e incertezza",
+      "Ripetibilità e casualità",
+      "Precisione e accuratezza",
+      "Sensibilità e prevalenza"
+     ],
+     "c": 2,
+     "s": "La validità dice quanto ci si può fidare del test e comprende precisione (stessa risposta) e accuratezza (risposta giusta), misurate con indici distinti."
+    },
+    {
+     "d": "Che cosa si intende per esperimento casuale?",
+     "o": [
+      "Una prova il cui risultato è noto prima di eseguirla",
+      "Una prova il cui risultato non è definito a priori",
+      "Una prova in cui gli esiti possibili sono infiniti",
+      "Una prova ripetuta sempre dallo stesso operatore"
+     ],
+     "c": 1,
+     "s": "Prima di eseguire la prova non si conosce il risultato, come accade nel lancio di una moneta."
+    },
+    {
+     "d": "Che cosa indica lo spazio campionario S di un esperimento casuale?",
+     "o": [
+      "L’insieme dei soli esiti favorevoli",
+      "L’insieme di tutti gli esiti possibili",
+      "Il numero di prove da eseguire",
+      "La probabilità dell’evento certo"
+     ],
+     "c": 1,
+     "s": "Lo spazio campionario raccoglie tutti gli eventi elementari. Gli esiti favorevoli ne sono soltanto una parte."
+    },
+    {
+     "d": "Qual è la differenza tra evento elementare ed evento composto?",
+     "o": [
+      "L’elementare ha probabilità 1, il composto ha probabilità minore di 1",
+      "L’elementare è definito a priori, il composto si conosce solo dopo la prova",
+      "L’elementare è un singolo esito, il composto unisce più esiti",
+      "L’elementare si verifica sempre, il composto si verifica raramente"
+     ],
+     "c": 2,
+     "s": "Lo spazio campionario è formato dai singoli esiti, detti eventi elementari; combinandone più di uno si ottiene un evento composto."
+    },
+    {
+     "d": "Nel lancio di due monete gli esiti possibili sono TT, TC, CT e CC. Qual è la probabilità dell’evento «esattamente una testa»?",
+     "o": [
+      "1/3 = 0,33",
+      "3/4 = 0,75",
+      "2/4 = 0,50",
+      "1/4 = 0,25"
+     ],
+     "c": 2,
+     "s": "Gli esiti favorevoli sono TC e CT, cioè 2 su 4. Il valore 0,75 corrisponde invece ad «almeno una testa»."
+    },
+    {
+     "d": "Che cosa si intende per evento certo e quale probabilità ha?",
+     "o": [
+      "Un evento molto frequente, con probabilità di 0,95",
+      "Un evento che si verifica sempre, con probabilità 1",
+      "Un evento noto al ricercatore, con probabilità 0,50",
+      "Un evento già osservato in passato, con probabilità 0"
+     ],
+     "c": 1,
+     "s": "L’evento certo si verifica in ogni caso, quindi ha il valore massimo possibile, 1. Un esempio è «esce testa oppure croce»."
+    },
+    {
+     "d": "Con quale simbolo si indica l’evento impossibile e quale probabilità ha?",
+     "o": [
+      "Con ∅, e la sua probabilità è 0",
+      "Con Ω, e la sua probabilità è 0",
+      "Con ∅, e la sua probabilità è 1",
+      "Con ∩, e la sua probabilità è −1"
+     ],
+     "c": 0,
+     "s": "L’evento impossibile corrisponde all’insieme vuoto ∅ e non si verifica mai, quindi P(∅) = 0. Il simbolo Ω indica invece l’evento certo."
+    },
+    {
+     "d": "Che cos’è l’evento complementare di un evento A?",
+     "o": [
+      "L’evento che ha la stessa probabilità di A",
+      "L’evento che si verifica subito dopo A",
+      "L’evento che si verifica quando A non si verifica",
+      "L’evento che si verifica insieme ad A in ogni prova"
+     ],
+     "c": 2,
+     "s": "Il complementare, detto «non A» o «A negato», comprende tutto ciò che resta togliendo A dallo spazio campionario."
+    },
+    {
+     "d": "La probabilità di un evento A è 0,35. Quanto vale la probabilità dell’evento «non A»?",
+     "o": [
+      "1,35, cioè 1 + 0,35",
+      "0,35, perché è uguale a P(A)",
+      "−0,35, perché si cambia il segno",
+      "0,65, cioè 1 − 0,35"
+     ],
+     "c": 3,
+     "s": "Si applica P(non A) = 1 − P(A). Una probabilità non può essere negativa né superiore a 1."
+    },
+    {
+     "d": "Nella notazione degli insiemi, che cosa significa la lettera A con una linea sopra, cioè A soprassegnato?",
+     "o": [
+      "L’evento A negato",
+      "La media dell’evento A",
+      "L’unione di A con S",
+      "L’evento A certo"
+     ],
+     "c": 0,
+     "s": "In insiemistica la linea sopra la lettera indica la negazione. La stessa linea sopra la x indica invece la media."
+    },
+    {
+     "d": "Quando due eventi si dicono incompatibili, o mutuamente esclusivi?",
+     "o": [
+      "Quando hanno la stessa probabilità e si verificano sempre insieme",
+      "Quando non hanno elementi in comune e non possono verificarsi insieme",
+      "Quando il verificarsi dell’uno non cambia la probabilità dell’altro",
+      "Quando la loro unione comprende tutti gli esiti dello spazio campionario"
+     ],
+     "c": 1,
+     "s": "Gli eventi incompatibili hanno intersezione vuota. Se il verificarsi dell’uno non cambia la probabilità dell’altro si parla invece di indipendenza."
+    },
+    {
+     "d": "In un esame con voti da 18 a 30, che relazione c’è tra gli eventi «almeno 24» e «al più 24»?",
+     "o": [
+      "Sono incompatibili, perché la loro unione è l’evento certo",
+      "Sono compatibili, perché il voto 24 appartiene a entrambi",
+      "Sono impossibili, perché nessun voto li soddisfa insieme",
+      "Sono incompatibili, perché uno riguarda i voti alti e l’altro i bassi"
+     ],
+     "c": 1,
+     "s": "«Almeno 24» comprende il 24 e «al più 24» anche, quindi l’intersezione non è vuota e i due eventi sono compatibili."
+    },
+    {
+     "d": "Come si calcola la probabilità secondo la definizione classica?",
+     "o": [
+      "Numero di volte in cui l’evento è accaduto diviso le prove eseguite",
+      "Casi possibili diviso casi favorevoli, se tutti ugualmente probabili",
+      "Casi favorevoli diviso casi possibili, se tutti ugualmente probabili",
+      "Grado di fiducia di una persona coerente in base a ciò che conosce"
+     ],
+     "c": 2,
+     "s": "La definizione classica è un rapporto tra casi e richiede che siano tutti ugualmente probabili, come le facce di un dado."
+    },
+    {
+     "d": "Che cos’è la probabilità secondo la definizione frequentista?",
+     "o": [
+      "Il rapporto tra casi favorevoli e possibili, calcolato prima di eseguire le prove",
+      "La frequenza assoluta dell’evento in una sola prova eseguita con attenzione",
+      "Il grado di fiducia di una persona coerente, aggiornato dopo ciascuna prova",
+      "La frequenza relativa dell’evento in molte prove ripetute nelle stesse condizioni"
+     ],
+     "c": 3,
+     "s": "Si osserva quante volte l’evento accade sul totale delle prove: è una probabilità ricavata dai dati."
+    },
+    {
+     "d": "Si stima la probabilità dei colori in un sacchetto estraendo molte volte una pallina. Perché occorre rimetterla dentro dopo ogni estrazione?",
+     "o": [
+      "Perché altrimenti cambierebbero lo spazio campionario e le condizioni della prova",
+      "Perché altrimenti la probabilità diventerebbe soggettiva e non più misurabile",
+      "Perché altrimenti gli eventi diventerebbero incompatibili e non sommabili",
+      "Perché altrimenti il totale delle probabilità diventerebbe maggiore di uno"
+     ],
+     "c": 0,
+     "s": "La definizione frequentista richiede prove ripetute nelle stesse condizioni. Senza reinserimento il contenuto del sacchetto cambia a ogni prova."
+    },
+    {
+     "d": "Un logopedista afferma: «Secondo me c’è l’80% di probabilità che il bambino migliori». Quale definizione di probabilità usa?",
+     "o": [
+      "Frequentista, perché esprime una percentuale",
+      "Soggettiva, perché esprime un grado di fiducia",
+      "Classica, perché esprime un rapporto tra casi",
+      "Marginale, perché ignora le altre variabili"
+     ],
+     "c": 1,
+     "s": "La definizione soggettiva è il grado di fiducia di una persona coerente, in base a ciò che sa. La percentuale, da sola, non la rende frequentista."
+    },
+    {
+     "d": "Per quale motivo sono stati introdotti gli assiomi della probabilità?",
+     "o": [
+      "Per sostituire la definizione soggettiva con quella classica",
+      "Per distinguere gli eventi elementari da quelli composti",
+      "Per fissare le regole comuni alle tre definizioni di probabilità",
+      "Per calcolare le probabilità anche quando mancano i dati"
+     ],
+     "c": 2,
+     "s": "Esistendo tre definizioni, servivano elementi comuni a tutte; altrimenti la probabilità cambierebbe a seconda di chi la definisce."
+    },
+    {
+     "d": "Che cosa stabilisce l’assioma di non negatività?",
+     "o": [
+      "Che ogni probabilità è strettamente minore di zero",
+      "Che ogni probabilità è maggiore o uguale a zero",
+      "Che la somma di due probabilità non è mai zero",
+      "Che ogni evento negato ha probabilità uguale a zero"
+     ],
+     "c": 1,
+     "s": "La regola si scrive P(A) ≥ 0: un valore negativo indica quindi un errore di calcolo."
+    },
+    {
+     "d": "L’assioma di normalizzazione afferma che P(S) = 1. Quale conseguenza ne deriva?",
+     "o": [
+      "Due probabilità non possono essere uguali",
+      "Una probabilità non può superare il 100%",
+      "Una probabilità non può essere pari a zero",
+      "Due eventi non possono essere compatibili"
+     ],
+     "c": 1,
+     "s": "S comprende tutti gli esiti, quindi uno di essi accade di sicuro. Il valore massimo possibile è 1, cioè il 100%."
+    },
+    {
+     "d": "A quale condizione vale la formula P(A ∪ B) = P(A) + P(B)?",
+     "o": [
+      "A e B devono essere incompatibili",
+      "A e B devono essere indipendenti",
+      "A e B devono avere uguale probabilità",
+      "A e B devono essere complementari"
+     ],
+     "c": 0,
+     "s": "È l’assioma di additività. Se gli eventi hanno elementi in comune bisogna sottrarre l’intersezione, altrimenti la si conta due volte."
+    },
+    {
+     "d": "Nel linguaggio degli insiemi, come si traducono le parole «o» ed «e» tra due eventi?",
+     "o": [
+      "«o» con l’intersezione ∩, «e» con l’unione ∪",
+      "«o» con l’unione ∪, «e» con l’intersezione ∩",
+      "«o» con la barra |, «e» con l’unione ∪",
+      "«o» con l’insieme vuoto ∅, «e» con la barra |"
+     ],
+     "c": 1,
+     "s": "L’unione indica che si verifica almeno uno dei due eventi, l’intersezione che si verificano insieme. La barra indica il condizionamento."
+    },
+    {
+     "d": "Che cosa misura la probabilità congiunta di due eventi F e D?",
+     "o": [
+      "La probabilità di F senza tenere conto di D",
+      "La probabilità che F e D si verifichino insieme",
+      "La probabilità che si verifichi F oppure D",
+      "La probabilità di D sapendo che F si è verificato"
+     ],
+     "c": 1,
+     "s": "La congiunta riguarda l’intersezione F ∩ D. «Oppure» indica l’unione, «sapendo che» la condizionata, «senza tenere conto» la marginale."
+    },
+    {
+     "d": "In una tabella a doppia entrata, come si ottiene la probabilità congiunta di due caratteristiche?",
+     "o": [
+      "Una cella interna diviso il totale generale",
+      "Una cella interna diviso il totale di riga",
+      "Un totale di riga diviso il totale generale",
+      "Un totale di colonna diviso una cella interna"
+     ],
+     "c": 0,
+     "s": "Si sceglie tra tutti i soggetti, quindi al denominatore va il totale generale. Dividendo per un totale di riga si ottiene invece una condizionata."
+    },
+    {
+     "d": "Su 200 bambini, 50 hanno la caratteristica A, 40 hanno la caratteristica B e 10 le hanno entrambe. Qual è la probabilità di avere A oppure B?",
+     "o": [
+      "90/200 = 0,45",
+      "10/200 = 0,05",
+      "80/200 = 0,40",
+      "100/200 = 0,50"
+     ],
+     "c": 2,
+     "s": "Si applica la legge della somma: 50 + 40 − 10 = 80 su 200. Il valore 0,45 si ottiene dimenticando di sottrarre chi ha entrambe."
+    },
+    {
+     "d": "Nella legge della somma, perché si sottrae la probabilità dell’intersezione?",
+     "o": [
+      "Perché chi appartiene a entrambi gli eventi va escluso dal risultato",
+      "Perché chi appartiene a entrambi gli eventi è stato contato due volte",
+      "Perché l’intersezione tra due eventi compatibili è sempre vuota",
+      "Perché la probabilità dell’unione deve risultare minore di P(A)"
+     ],
+     "c": 1,
+     "s": "Sommando P(A) e P(B) l’intersezione compare due volte: togliendola una volta la si conta correttamente. I soggetti in comune restano quindi inclusi."
+    },
+    {
+     "d": "A quale operazione tra eventi si riferisce il fatto che siano compatibili o incompatibili, e a quale il fatto che siano indipendenti o no?",
+     "o": [
+      "Il primo all’unione, il secondo all’intersezione",
+      "Il primo all’intersezione, il secondo all’unione",
+      "Il primo al condizionamento, il secondo alla negazione",
+      "Il primo alla negazione, il secondo all’unione"
+     ],
+     "c": 0,
+     "s": "La compatibilità decide quale formula usare per la «o», l’indipendenza decide quale formula usare per la «e»."
+    },
+    {
+     "d": "Che cos’è la probabilità marginale?",
+     "o": [
+      "La probabilità che le due variabili coincidano",
+      "La probabilità di una variabile ignorando l’altra",
+      "La probabilità di una variabile fissando l’altra",
+      "La probabilità più piccola presente nella tabella"
+     ],
+     "c": 1,
+     "s": "Si calcola con i totali di riga o di colonna, che stanno ai margini della tabella, divisi per il totale generale."
+    },
+    {
+     "d": "Come si legge la scrittura P(D | F)?",
+     "o": [
+      "Probabilità di F sapendo che si è verificato D",
+      "Probabilità che si verifichino insieme D e F",
+      "Probabilità che si verifichi D oppure F",
+      "Probabilità di D sapendo che si è verificato F"
+     ],
+     "c": 3,
+     "s": "La barra verticale si legge «dato», «condizionato a», «sapendo che»: ciò che la segue è l’evento già verificato."
+    },
+    {
+     "d": "Che cosa cambia nel calcolo quando si passa da una probabilità congiunta a una condizionata?",
+     "o": [
+      "Il numeratore, che diventa il totale generale dei soggetti",
+      "Il segno, che diventa negativo per l’evento complementare",
+      "Il numeratore, che diventa la somma dei due totali di riga",
+      "Il denominatore, che diventa il totale del gruppo noto"
+     ],
+     "c": 3,
+     "s": "Se si sa che F si è verificato, si considerano solo i soggetti con F. Il numeratore, cioè chi ha entrambe le caratteristiche, resta lo stesso."
+    },
+    {
+     "d": "Su 300 bambini, 60 hanno familiarità e 15 di questi hanno anche il disturbo. Quanto vale la probabilità del disturbo sapendo che c’è familiarità?",
+     "o": [
+      "15/300 = 0,05",
+      "15/75 = 0,20",
+      "60/300 = 0,20",
+      "15/60 = 0,25"
+     ],
+     "c": 3,
+     "s": "Si guarda solo il gruppo con familiarità, quindi al denominatore va 60. Dividendo per 300 si otterrebbe la probabilità congiunta."
+    },
+    {
+     "d": "Perché in generale P(D | F) è diversa da P(F | D)?",
+     "o": [
+      "Perché la prima vale solo se gli eventi sono incompatibili",
+      "Perché cambia il gruppo rispetto al quale si calcola",
+      "Perché cambia il numero di soggetti con D e F insieme",
+      "Perché la prima è una probabilità e la seconda un odds"
+     ],
+     "c": 1,
+     "s": "Il numeratore è lo stesso, ma nel primo caso si divide per chi ha F e nel secondo per chi ha D: l’ordine conta."
+    },
+    {
+     "d": "Quale formula esprime la regola del prodotto per la probabilità congiunta di F e D?",
+     "o": [
+      "P(F ∩ D) = P(D) · P(D | F)",
+      "P(F ∩ D) = P(F) · P(F | D)",
+      "P(F ∩ D) = P(F) + P(D | F)",
+      "P(F ∩ D) = P(F) · P(D | F)"
+     ],
+     "c": 3,
+     "s": "Se il primo fattore è P(F), la condizionata deve essere quella dell’altro evento dato F. In alternativa si può usare P(D) · P(F | D)."
+    },
+    {
+     "d": "Quando due eventi si dicono indipendenti?",
+     "o": [
+      "Quando il verificarsi dell’uno esclude che si verifichi anche l’altro",
+      "Quando la somma delle loro probabilità è esattamente uguale a uno",
+      "Quando il verificarsi dell’uno non cambia la probabilità dell’altro",
+      "Quando il verificarsi dell’uno rende certo il verificarsi dell’altro"
+     ],
+     "c": 2,
+     "s": "Nell’indipendenza P(D | F) = P(D). Se uno esclude l’altro, invece, gli eventi sono incompatibili."
+    },
+    {
+     "d": "Come diventa la regola del prodotto se gli eventi F e D sono indipendenti?",
+     "o": [
+      "P(F ∩ D) = 1 − P(F) · P(D)",
+      "P(F ∩ D) = P(F) ÷ P(D)",
+      "P(F ∩ D) = P(F) + P(D)",
+      "P(F ∩ D) = P(F) · P(D)"
+     ],
+     "c": 3,
+     "s": "Con l’indipendenza P(D | F) coincide con P(D), quindi si moltiplicano direttamente le due probabilità semplici."
+    },
+    {
+     "d": "Come si verifica, a partire dai dati, se due eventi F e D sono indipendenti?",
+     "o": [
+      "Si controlla che P(F ∩ D) sia zero",
+      "Si controlla che P(F ∪ D) sia uno",
+      "Si confronta P(F) con P(non F)",
+      "Si confronta P(D | F) con P(D)"
+     ],
+     "c": 3,
+     "s": "Se la probabilità condizionata è uguale a quella non condizionata gli eventi sono indipendenti. Un’intersezione nulla indica invece incompatibilità."
+    },
+    {
+     "d": "Perché due eventi incompatibili non sono indipendenti?",
+     "o": [
+      "Perché sapere che uno è accaduto dice che è accaduto anche l’altro",
+      "Perché la loro intersezione comprende tutti gli esiti possibili",
+      "Perché la probabilità della loro unione non si può mai calcolare",
+      "Perché sapere che uno è accaduto dice che l’altro non è accaduto"
+     ],
+     "c": 3,
+     "s": "Il verificarsi dell’uno porta a zero la probabilità dell’altro, quindi la modifica: sono eventi dipendenti."
+    },
+    {
+     "d": "Quanti sono gli esiti possibili nel lancio di 5 monete?",
+     "o": [
+      "2⁵ = 32",
+      "2 · 5 = 10",
+      "2 + 5 = 7",
+      "5² = 25"
+     ],
+     "c": 0,
+     "s": "Ogni lancio ha due possibilità, quindi gli esiti sono 2 elevato al numero dei lanci: 2⁵ = 32."
+    },
+    {
+     "d": "Qual è il modo più rapido per calcolare la probabilità di ottenere «almeno una testa» in più lanci?",
+     "o": [
+      "Sommare a 1 la probabilità di avere soltanto croci",
+      "Sottrarre a 1 la probabilità di non avere nessuna testa",
+      "Moltiplicare per il numero di lanci la probabilità di una testa",
+      "Dividere per 2 la probabilità di avere soltanto teste"
+     ],
+     "c": 1,
+     "s": "Il complementare di «almeno una testa» è «nessuna testa», cioè un solo esito formato da tutte croci: basta calcolare 1 meno la sua probabilità."
+    },
+    {
+     "d": "Che cosa permette di calcolare il teorema della probabilità totale?",
+     "o": [
+      "La probabilità che due valutatori concordino oltre il caso",
+      "La probabilità che il test sia positivo quando il soggetto è malato",
+      "La probabilità di una causa dopo avere osservato il suo effetto",
+      "La probabilità di un evento sommando tutte le strade che vi portano"
+     ],
+     "c": 3,
+     "s": "Si moltiplica lungo ciascuna strada e si sommano i risultati. Risalire alla causa dopo l’osservazione è invece compito del teorema di Bayes."
+    },
+    {
+     "d": "In un servizio il 50% dei bambini ha il disturbo A e il 50% il disturbo B. Ha difficoltà di lettura il 40% dei bambini con A e il 20% di quelli con B. Qual è la probabilità di difficoltà di lettura nel servizio?",
+     "o": [
+      "0,20 + 0,10 = 0,30",
+      "0,20 − 0,10 = 0,10",
+      "0,40 + 0,20 = 0,60",
+      "0,40 · 0,20 = 0,08"
+     ],
+     "c": 0,
+     "s": "Le due strade valgono 0,50 · 0,40 = 0,20 e 0,50 · 0,20 = 0,10; la loro somma è 0,30."
+    },
+    {
+     "d": "Qual è lo scopo del teorema di Bayes?",
+     "o": [
+      "Ricavare P(D | L) conoscendo P(L | D)",
+      "Ricavare P(D ∪ L) conoscendo P(D ∩ L)",
+      "Ricavare P(L) sommando tutte le strade",
+      "Ricavare P(non D) conoscendo soltanto P(D)"
+     ],
+     "c": 0,
+     "s": "Il teorema rovescia una probabilità condizionata: dall’effetto dato il disturbo si passa al disturbo dato l’effetto osservato."
+    },
+    {
+     "d": "Quale formula corrisponde al teorema di Bayes per la probabilità di D dato L?",
+     "o": [
+      "P(D) · P(L | D) ÷ P(L)",
+      "P(D) + P(L | D) − P(L)",
+      "P(D) · P(D | L) ÷ P(L)",
+      "P(L) · P(L | D) ÷ P(D)"
+     ],
+     "c": 0,
+     "s": "Al numeratore c’è la strada che passa da D, al denominatore la probabilità complessiva di L, che somma tutte le strade."
+    },
+    {
+     "d": "Nel teorema di Bayes, che cosa rappresenta la probabilità a priori?",
+     "o": [
+      "La probabilità di osservare i dati se il disturbo è presente",
+      "Ciò che si sa sul disturbo prima di osservare i dati",
+      "La probabilità complessiva di osservare quei dati",
+      "Ciò che si sa sul disturbo dopo aver osservato i dati"
+     ],
+     "c": 1,
+     "s": "È la conoscenza iniziale, ad esempio la prevalenza del disturbo. Dopo l’osservazione si ottiene la probabilità a posteriori."
+    },
+    {
+     "d": "Nel teorema di Bayes, come si chiama la probabilità dei dati osservati sapendo che il disturbo è presente?",
+     "o": [
+      "Probabilità a posteriori",
+      "Probabilità a priori",
+      "Costante del teorema",
+      "Verosimiglianza"
+     ],
+     "c": 3,
+     "s": "La verosimiglianza P(L | D) è la conoscenza ricavata dai dati. La costante è invece il denominatore P(L)."
+    },
+    {
+     "d": "Che cos’è la probabilità a posteriori nel teorema di Bayes?",
+     "o": [
+      "La frequenza dell’osservazione in tutta la popolazione",
+      "La differenza tra probabilità attesa e osservata",
+      "La conoscenza sul disturbo ricavata dai registri generali",
+      "La conoscenza sul disturbo aggiornata dopo l’osservazione"
+     ],
+     "c": 3,
+     "s": "È P(D | L): unisce ciò che si sapeva prima con l’informazione portata dai dati."
+    },
+    {
+     "d": "Su 100 bambini, 18 con il disturbo A e 6 con il disturbo B hanno difficoltà di lettura; gli altri non ne hanno. Sapendo che un bambino ha difficoltà di lettura, qual è la probabilità che abbia A?",
+     "o": [
+      "18/100 = 0,18",
+      "18/24 = 0,75",
+      "24/100 = 0,24",
+      "6/24 = 0,25"
+     ],
+     "c": 1,
+     "s": "L’informazione restringe il gruppo ai 24 bambini con difficoltà di lettura, dei quali 18 hanno A. Dividere per 100 significherebbe ignorare l’informazione."
+    },
+    {
+     "d": "Che cosa si intende per accuratezza di una misura?",
+     "o": [
+      "La vicinanza al valore vero",
+      "L’assenza di variabilità casuale",
+      "La facilità di ripetere la misura",
+      "La vicinanza delle misure tra loro"
+     ],
+     "c": 0,
+     "s": "C’è accuratezza quando la media delle misure corrisponde al valore vero. La vicinanza delle misure tra loro è invece la precisione."
+    },
+    {
+     "d": "Che cosa si intende per precisione di una misura?",
+     "o": [
+      "La corrispondenza con il gold standard",
+      "La vicinanza delle osservazioni tra loro",
+      "La vicinanza della media al valore vero",
+      "La capacità di riconoscere tutti i malati"
+     ],
+     "c": 1,
+     "s": "La precisione è la concordanza tra misure ripetute, anche se tutte lontane dal valore vero."
+    },
+    {
+     "d": "Su un bersaglio i colpi sono tutti raggruppati, ma lontani dal centro. Come si descrive questa situazione?",
+     "o": [
+      "Sia precisa sia accurata",
+      "Accurata ma non precisa",
+      "Precisa ma non accurata",
+      "Né precisa né accurata"
+     ],
+     "c": 2,
+     "s": "I colpi vicini tra loro indicano precisione; il loro centro diverso da quello del bersaglio indica mancanza di accuratezza."
+    },
+    {
+     "d": "Che cos’è l’errore sistematico?",
+     "o": [
+      "Un errore che dipende dalla variabilità dei soggetti misurati",
+      "Un errore che scompare aumentando il numero delle misure",
+      "Un errore che si ripete allo stesso modo in tutte le misure",
+      "Un errore che cambia da una misura all’altra senza una regola"
+     ],
+     "c": 2,
+     "s": "Una bilancia mal tarata aggiunge la stessa quantità a tutti, quindi anche la media è spostata: l’errore sistematico rende inaccurati."
+    },
+    {
+     "d": "Da che cosa dipende l’errore casuale e quale proprietà riduce?",
+     "o": [
+      "Dipende dal cut-off e riduce la sensibilità",
+      "Dipende dalla taratura e riduce l’accuratezza",
+      "Dipende dalla prevalenza e riduce la specificità",
+      "Dipende dalla variabilità e riduce la precisione"
+     ],
+     "c": 3,
+     "s": "Maggiore è la variabilità, maggiore è l’errore casuale e più le misure risultano sparse. La taratura sbagliata provoca invece un errore sistematico."
+    },
+    {
+     "d": "Perché in genere è più importante essere accurati che precisi?",
+     "o": [
+      "Perché la precisione non si può misurare con alcun indice statistico",
+      "Perché l’errore sistematico è di solito piccolo rispetto a quello casuale",
+      "Perché l’errore casuale è di solito piccolo rispetto a quello sistematico",
+      "Perché una misura accurata è necessariamente anche una misura precisa"
+     ],
+     "c": 2,
+     "s": "L’inaccuratezza deriva dall’errore sistematico, che in genere pesa di più. Accuratezza e precisione restano proprietà separate."
+    },
+    {
+     "d": "In che cosa consiste la ripetibilità di una misura?",
+     "o": [
+      "Nel dare un risultato uguale al gold standard",
+      "Nel dare lo stesso risultato cambiando operatore",
+      "Nel dare un risultato diverso a ogni misura",
+      "Nel dare lo stesso risultato nelle stesse condizioni"
+     ],
+     "c": 3,
+     "s": "Le condizioni restano invariate: stesso operatore, stesso strumento, stessa registrazione, a breve distanza. Se cambia qualcosa si parla di riproducibilità."
+    },
+    {
+     "d": "Due logopedisti diversi valutano la stessa registrazione per controllare se ottengono lo stesso risultato. Quale proprietà si sta studiando?",
+     "o": [
+      "La prevalenza",
+      "La ripetibilità",
+      "L’accuratezza",
+      "La riproducibilità"
+     ],
+     "c": 3,
+     "s": "La misura viene ripetuta cambiando qualcosa, in questo caso l’operatore. Nella ripetibilità l’operatore sarebbe lo stesso."
+    },
+    {
+     "d": "Con quali strumenti si misura la precisione di giudizi espressi in categorie, come sì e no?",
+     "o": [
+      "Con il valore predittivo positivo e quello negativo",
+      "Con la sensibilità e la specificità del test",
+      "Con la deviazione standard e il coefficiente di variazione",
+      "Con la percentuale di accordo e il k di Cohen"
+     ],
+     "c": 3,
+     "s": "Per i giudizi a categorie si misura la concordanza. Deviazione standard e coefficiente di variazione servono per le misure quantitative."
+    },
+    {
+     "d": "Come si calcola l’accordo osservato (Po) tra due valutatori in una tabella a doppia entrata?",
+     "o": [
+      "Somma della diagonale principale diviso il totale",
+      "Prodotto dei totali di riga e colonna diviso il totale",
+      "Somma dei casi discordi diviso il totale dei casi",
+      "Differenza tra i due totali di riga diviso il totale"
+     ],
+     "c": 0,
+     "s": "Sulla diagonale principale si trovano i casi in cui i due valutatori danno la stessa risposta."
+    },
+    {
+     "d": "Perché l’accordo osservato non basta a valutare la concordanza tra due valutatori?",
+     "o": [
+      "Perché richiede di conoscere il gold standard",
+      "Perché una parte dell’accordo è un errore sistematico",
+      "Perché una parte dell’accordo è dovuta al caso",
+      "Perché non tiene conto dei casi in cui dicono «no»"
+     ],
+     "c": 2,
+     "s": "Anche rispondendo a caso i valutatori sarebbero talvolta d’accordo: per questo l’accordo va depurato con il k di Cohen."
+    },
+    {
+     "d": "Quale ipotesi si fa sui due valutatori per calcolare l’accordo atteso per caso (Pe)?",
+     "o": [
+      "Che decidano in modo indipendente",
+      "Che siano d’accordo in ogni caso",
+      "Che siano entrambi molto esperti",
+      "Che conoscano la diagnosi corretta"
+     ],
+     "c": 0,
+     "s": "Con l’indipendenza la probabilità che diano la stessa risposta è il prodotto delle loro probabilità, calcolato per i «sì» e per i «no» e poi sommato."
+    },
+    {
+     "d": "Il valutatore A dice «sì» nel 50% dei casi e il valutatore B nel 40%. Quanto vale l’accordo atteso per caso?",
+     "o": [
+      "0,20 + 0,30 = 0,50",
+      "0,50 · 0,60 = 0,30",
+      "0,50 · 0,40 = 0,20",
+      "0,50 + 0,40 = 0,90"
+     ],
+     "c": 0,
+     "s": "Si sommano l’accordo sui «sì», 0,50 · 0,40 = 0,20, e quello sui «no», 0,50 · 0,60 = 0,30. Fermarsi al primo prodotto è l’errore più comune."
+    },
+    {
+     "d": "Come si calcola il valore atteso di una cella in caso di indipendenza?",
+     "o": [
+      "Totale di riga per totale di colonna, diviso il totale generale",
+      "Totale di riga più totale di colonna, diviso il totale generale",
+      "Valore osservato meno il totale di riga, diviso il totale di colonna",
+      "Valore osservato per il totale generale, diviso il totale di riga"
+     ],
+     "c": 0,
+     "s": "I valori attesi sono quelli che si avrebbero se i due giudizi fossero indipendenti e si confrontano con quelli osservati."
+    },
+    {
+     "d": "Che cosa misura il k di Cohen?",
+     "o": [
+      "La concordanza tra il test e il gold standard",
+      "La probabilità di malattia dopo un test positivo",
+      "La percentuale di malati individuati dal test",
+      "La concordanza tra valutatori depurata dal caso"
+     ],
+     "c": 3,
+     "s": "Il k indica quale parte dell’accordo possibile oltre il caso è stata raggiunta. Il confronto con il gold standard riguarda invece l’accuratezza."
+    },
+    {
+     "d": "Qual è la formula del k di Cohen?",
+     "o": [
+      "(Po − Pe) ÷ (Po + Pe)",
+      "(Po + Pe) ÷ (1 + Pe)",
+      "(Po − Pe) ÷ (1 − Pe)",
+      "(Pe − Po) ÷ (1 − Po)"
+     ],
+     "c": 2,
+     "s": "Al numeratore c’è l’accordo ottenuto oltre il caso, al denominatore il massimo accordo ottenibile oltre il caso."
+    },
+    {
+     "d": "Due valutatori hanno un accordo osservato di 0,80 e un accordo atteso per caso di 0,50. Quanto vale il k di Cohen e come si interpreta?",
+     "o": [
+      "0,30, accordo discreto",
+      "0,40, accordo discreto",
+      "0,60, accordo moderato",
+      "0,80, accordo buono"
+     ],
+     "c": 2,
+     "s": "k = (0,80 − 0,50) ÷ (1 − 0,50) = 0,30 ÷ 0,50 = 0,60. Il valore cade nell’intervallo 0,41–0,60, cioè accordo moderato."
+    },
+    {
+     "d": "Che cosa indica un valore negativo del k di Cohen?",
+     "o": [
+      "Un accordo uguale a quello dovuto al caso",
+      "Un accordo peggiore di quello dovuto al caso",
+      "Un errore di calcolo, perché k parte da zero",
+      "Un disaccordo in tutte le risposte date"
+     ],
+     "c": 1,
+     "s": "Il numeratore Po − Pe è negativo quando l’accordo osservato è inferiore a quello atteso. Se i due sono uguali k vale zero."
+    },
+    {
+     "d": "Due valutatori concordano nel 92% dei casi, ma il k di Cohen è basso. Quale situazione spiega questo risultato?",
+     "o": [
+      "I valutatori hanno usato due strumenti differenti",
+      "I valutatori hanno esaminato troppi soggetti",
+      "Quasi tutti i soggetti rientrano nella stessa categoria",
+      "I soggetti sono divisi a metà tra le due categorie"
+     ],
+     "c": 2,
+     "s": "Se quasi tutti i giudizi sono uguali, l’accordo atteso per caso è già altissimo e resta poco da guadagnare oltre il caso."
+    },
+    {
+     "d": "Che cos’è il gold standard nella valutazione di un test?",
+     "o": [
+      "Il test più rapido e meno costoso",
+      "Il punteggio soglia per i positivi",
+      "L’esame di riferimento più affidabile",
+      "Il valore più alto di sensibilità"
+     ],
+     "c": 2,
+     "s": "Il risultato del test viene confrontato con quello del gold standard, ad esempio la valutazione logopedica completa, per misurarne l’accuratezza."
+    },
+    {
+     "d": "Che cos’è un falso negativo?",
+     "o": [
+      "Un sano che il test dichiara positivo",
+      "Un malato che il test dichiara positivo",
+      "Un sano che il test dichiara negativo",
+      "Un malato che il test dichiara negativo"
+     ],
+     "c": 3,
+     "s": "La seconda parola indica la risposta del test, la prima dice che il test sbaglia: il soggetto è malato ma sfugge."
+    },
+    {
+     "d": "Che cosa misura la sensibilità di un test?",
+     "o": [
+      "La probabilità di test negativo nei sani",
+      "La probabilità di essere sani nei negativi",
+      "La probabilità di test positivo nei malati",
+      "La probabilità di malattia nei positivi"
+     ],
+     "c": 2,
+     "s": "La sensibilità è P(test + | malato): si guardano solo i malati. La malattia nei positivi è invece il valore predittivo positivo."
+    },
+    {
+     "d": "Con quale formula si calcola la specificità di un test?",
+     "o": [
+      "VN ÷ (VN + FP)",
+      "VN ÷ (VN + FN)",
+      "VP ÷ (VP + FP)",
+      "VP ÷ (VP + FN)"
+     ],
+     "c": 0,
+     "s": "Il denominatore comprende tutti i sani, cioè veri negativi e falsi positivi. Con VN + FN si ottiene il valore predittivo negativo."
+    },
+    {
+     "d": "Un test è positivo in 45 malati su 50 e in 20 sani su 100. Quanto valgono sensibilità e specificità?",
+     "o": [
+      "Sensibilità 0,90 e specificità 0,80",
+      "Sensibilità 0,90 e specificità 0,20",
+      "Sensibilità 0,69 e specificità 0,80",
+      "Sensibilità 0,80 e specificità 0,90"
+     ],
+     "c": 0,
+     "s": "Sensibilità = 45/50 = 0,90. I sani negativi sono 80 su 100, quindi specificità = 0,80; 0,20 è la quota di falsi positivi."
+    },
+    {
+     "d": "Che cos’è il cut-off di un test?",
+     "o": [
+      "Il punteggio massimo che un soggetto può raggiungere",
+      "Il punteggio soglia che separa positivi e negativi al test",
+      "Il punto in cui la prevalenza diventa pari al 50%",
+      "Il punteggio medio ottenuto da tutti i soggetti sani"
+     ],
+     "c": 1,
+     "s": "Sopra il cut-off si è considerati positivi al test, sotto negativi. Questo non garantisce che i positivi siano tutti malati."
+    },
+    {
+     "d": "Perché, nella maggior parte dei test, compaiono sia falsi positivi sia falsi negativi?",
+     "o": [
+      "Perché le distribuzioni dei punteggi di sani e malati si sovrappongono",
+      "Perché il cut-off viene scelto prima di conoscere la prevalenza",
+      "Perché le distribuzioni dei punteggi di sani e malati sono separate",
+      "Perché i malati ottengono punteggi più bassi rispetto ai sani"
+     ],
+     "c": 0,
+     "s": "Alcuni sani superano la soglia e alcuni malati restano sotto. Se le due curve fossero separate si avrebbe il test ideale."
+    },
+    {
+     "d": "Se il punteggio alto indica malattia, che cosa succede abbassando il cut-off?",
+     "o": [
+      "Aumenta la sensibilità e diminuisce la specificità",
+      "Aumentano insieme la sensibilità e la specificità",
+      "Aumenta la specificità e diminuisce la sensibilità",
+      "Diminuiscono insieme la sensibilità e la specificità"
+     ],
+     "c": 0,
+     "s": "Più soggetti risultano positivi: sfuggono meno malati (meno falsi negativi), ma aumentano i sani allarmati per errore (più falsi positivi)."
+    },
+    {
+     "d": "Perché si può decidere di usare un cut-off diverso da quello che riduce al minimo gli errori totali?",
+     "o": [
+      "Perché il cut-off ottimale non si può mai individuare",
+      "Perché contano anche motivi clinici, sanitari ed economici",
+      "Perché la soglia non influisce su falsi positivi e negativi",
+      "Perché ogni spostamento migliora entrambi gli indici"
+     ],
+     "c": 1,
+     "s": "A seconda dello scopo può servire un test più sensibile o più specifico, e i test hanno un costo."
+    },
+    {
+     "d": "Quale test è più adatto a escludere una malattia, e quale risultato deve dare?",
+     "o": [
+      "Un test molto sensibile, con risultato positivo",
+      "Un test molto specifico, con risultato positivo",
+      "Un test molto specifico, con risultato negativo",
+      "Un test molto sensibile, con risultato negativo"
+     ],
+     "c": 3,
+     "s": "Un test molto sensibile trova quasi tutti i malati, quindi chi è negativo quasi certamente è sano. Per confermare serve un test specifico positivo."
+    },
+    {
+     "d": "In che cosa consiste la strategia dei test in serie?",
+     "o": [
+      "Lo stesso test ripetuto a tutti da due valutatori differenti",
+      "Prima un test specifico a tutti, poi uno sensibile ai negativi",
+      "Prima un test sensibile a tutti, poi uno specifico ai positivi",
+      "Due test eseguiti insieme su tutti, scegliendo il più rapido"
+     ],
+     "c": 2,
+     "s": "Il primo test esclude i negativi, il secondo conferma la diagnosi nei positivi, come nel passaggio dall’ecografia all’amniocentesi."
+    },
+    {
+     "d": "A quale domanda risponde il valore predittivo positivo?",
+     "o": [
+      "Se si è malati, qual è la probabilità di un test positivo?",
+      "Se il test è negativo, qual è la probabilità di essere sani?",
+      "Se il test è positivo, qual è la probabilità di essere malati?",
+      "Se si è sani, qual è la probabilità di un test negativo?"
+     ],
+     "c": 2,
+     "s": "Il VPP è P(malato | test +): si parte dal risultato del test. Partendo dal malato si ottiene invece la sensibilità."
+    },
+    {
+     "d": "Con quale formula si calcola il valore predittivo negativo quando la prevalenza del campione è quella della popolazione?",
+     "o": [
+      "VN ÷ (VN + FN)",
+      "FN ÷ (FN + VN)",
+      "VN ÷ (VN + FP)",
+      "VP ÷ (VP + FP)"
+     ],
+     "c": 0,
+     "s": "Il denominatore è il totale dei negativi al test. Con VN + FP si avrebbe la specificità, che considera tutti i sani."
+    },
+    {
+     "d": "Che cos’è la prevalenza di una malattia?",
+     "o": [
+      "La probabilità che il test classifichi bene i soggetti",
+      "La probabilità di ammalarsi dopo un test negativo",
+      "La probabilità di avere un test positivo tra i malati",
+      "La probabilità di avere la malattia nella popolazione"
+     ],
+     "c": 3,
+     "s": "Indica la quota di malati e nel teorema di Bayes corrisponde alla probabilità a priori."
+    },
+    {
+     "d": "Quando bisogna calcolare il valore predittivo positivo con la formula che contiene la prevalenza?",
+     "o": [
+      "Quando la prevalenza del campione è diversa da quella della popolazione",
+      "Quando il numero dei positivi è maggiore di quello dei negativi",
+      "Quando la prevalenza del campione è uguale a quella della popolazione",
+      "Quando la sensibilità del test è diversa dalla specificità del test"
+     ],
+     "c": 0,
+     "s": "La formula semplice VP ÷ (VP + FP) è corretta solo se il campione rispecchia la prevalenza reale della popolazione."
+    },
+    {
+     "d": "Nella formula VPP = Se · p ÷ [Se · p + (1 − Sp) · (1 − p)], che cosa rappresenta il termine (1 − Sp) · (1 − p)?",
+     "o": [
+      "La quota di veri positivi",
+      "La quota di veri negativi",
+      "La quota di falsi negativi",
+      "La quota di falsi positivi"
+     ],
+     "c": 3,
+     "s": "1 − p è la quota di sani e 1 − Sp la parte di sani che risulta positiva per errore. Se · p rappresenta invece i veri positivi."
+    },
+    {
+     "d": "Un test ha sensibilità 0,90 e specificità 0,90. Quanto vale il valore predittivo positivo se la prevalenza è 0,10?",
+     "o": [
+      "0,09 ÷ (0,09 + 0,01) = 0,90",
+      "0,01 ÷ (0,01 + 0,09) = 0,10",
+      "0,09 ÷ (0,09 + 0,09) = 0,50",
+      "0,81 ÷ (0,81 + 0,09) = 0,90"
+     ],
+     "c": 2,
+     "s": "Veri positivi: 0,90 · 0,10 = 0,09. Falsi positivi: 0,10 · 0,90 = 0,09. Quindi solo metà dei positivi è davvero malata."
+    },
+    {
+     "d": "Lo stesso test viene usato in una popolazione con prevalenza molto più bassa. Che cosa accade ai valori predittivi?",
+     "o": [
+      "Il VPP diminuisce e il VPN aumenta",
+      "Il VPP e il VPN aumentano entrambi",
+      "Il VPP e il VPN restano invariati",
+      "Il VPP aumenta e il VPN diminuisce"
+     ],
+     "c": 0,
+     "s": "Con pochi malati i falsi positivi pesano di più, quindi un positivo è meno affidabile, mentre un negativo è molto rassicurante."
+    },
+    {
+     "d": "Quali grandezze si trovano sugli assi della curva ROC?",
+     "o": [
+      "1 − specificità in orizzontale, sensibilità in verticale",
+      "1 − sensibilità in orizzontale, specificità in verticale",
+      "Specificità in orizzontale, prevalenza in verticale",
+      "Sensibilità in orizzontale, 1 − specificità in verticale"
+     ],
+     "c": 0,
+     "s": "Ogni punto della curva corrisponde a una soglia: in orizzontale i falsi positivi, in verticale i malati riconosciuti."
+    },
+    {
+     "d": "Come si costruisce la curva ROC di un test?",
+     "o": [
+      "Si calcola il k per ogni coppia di valutatori e si uniscono i punti",
+      "Si calcolano Se e 1 − Sp per ogni soglia e si uniscono i punti",
+      "Si calcola la frequenza di ogni punteggio e si uniscono i punti",
+      "Si calcolano VPP e VPN per ogni prevalenza e si uniscono i punti"
+     ],
+     "c": 1,
+     "s": "Variando il cut-off si ottengono nuove tabelle, quindi nuovi valori di sensibilità e specificità, uno per ciascun punto."
+    },
+    {
+     "d": "In quale punto del grafico ROC si colloca il test ideale?",
+     "o": [
+      "Nell’angolo in alto a destra",
+      "Al centro della diagonale",
+      "Nell’angolo in alto a sinistra",
+      "Nell’angolo in basso a destra"
+     ],
+     "c": 2,
+     "s": "Con sensibilità 1 e specificità 1 si ha y = 1 e x = 1 − 1 = 0, cioè l’angolo in alto a sinistra."
+    },
+    {
+     "d": "Che cosa significa se la curva ROC di un test coincide con la diagonale?",
+     "o": [
+      "Che il test è sensibile, ma non abbastanza specifico",
+      "Che il test è perfetto e non commette alcun errore",
+      "Che il test è inutile, come il lancio di una moneta",
+      "Che il test è stato applicato a troppe popolazioni"
+     ],
+     "c": 2,
+     "s": "Sulla diagonale il test non distingue sani e malati meglio del caso. Più la curva se ne allontana verso l’alto a sinistra, più è accurato."
+    },
+    {
+     "d": "Che cosa rappresenta l’AUC (area sotto la curva ROC) e quali valori assumono un test perfetto e uno inutile?",
+     "o": [
+      "L’accuratezza: 0,5 se perfetto, 0 se inutile",
+      "L’accuratezza: 1 se perfetto, 0,5 se inutile",
+      "La precisione: 1 se perfetto, 0 se inutile",
+      "La prevalenza: 1 se perfetto, 0,5 se inutile"
+     ],
+     "c": 1,
+     "s": "L’AUC riassume l’accuratezza in un solo numero. Il test perfetto occupa tutto il quadrato (area 1), la diagonale ne lascia metà (0,5)."
+    }
+   ]
   }
  ]
 }
