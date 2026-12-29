@@ -6651,6 +6651,237 @@
      ],
      "c": 2,
      "s": "22 + 23 = 45: di un cromosoma resta una sola copia. Con 24 cromosomi si avrebbe invece una trisomia."
+    },
+    {
+     "d": "Come procede la condensazione dei cromosomi nel corso della mitosi?",
+     "o": [
+      "Inizia in metafase e raggiunge il massimo in telofase",
+      "Inizia in prometafase e raggiunge il massimo in anafase",
+      "Inizia in profase e raggiunge il massimo in metafase",
+      "Inizia in fase S e raggiunge il massimo durante la profase"
+     ],
+     "c": 2,
+     "s": "È un processo progressivo: in profase i cromatidi cominciano a distinguersi, in prometafase la condensazione prosegue e in metafase è massima."
+    },
+    {
+     "d": "Un cromosoma in profase appare formato da due cromatidi. Da quale momento del ciclo i due cromatidi sono presenti?",
+     "o": [
+      "Dalla fase S, in cui il DNA è stato duplicato",
+      "Dalla profase, in cui la cromatina si condensa",
+      "Dalla metafase, in cui i cromosomi si allineano",
+      "Dalla fase G1, in cui la cellula ha ripreso a crescere"
+     ],
+     "c": 0,
+     "s": "La duplicazione li produce in fase S; la condensazione li rende soltanto distinguibili, senza crearli."
+    },
+    {
+     "d": "Che cosa accade alla cellula durante la fase G1 del ciclo cellulare?",
+     "o": [
+      "Cresce e attiva la trascrizione e la sintesi proteica",
+      "Duplica il DNA e forma i cromatidi fratelli uniti",
+      "Si divide in due cellule figlie identiche tra loro",
+      "Condensa la cromatina e fa migrare i centrosomi"
+     ],
+     "c": 0,
+     "s": "G1 è il primo intervallo di crescita e precede la duplicazione del DNA, che avviene in fase S."
+    },
+    {
+     "d": "Quanti segmenti di DNA contiene il nucleo di una cellula umana somatica e in quali cellule questo numero è diverso?",
+     "o": [
+      "92 segmenti; il numero è diverso nelle cellule in fase G0",
+      "46 segmenti; il numero è diverso nei precursori germinali",
+      "23 segmenti; il numero è diverso nelle cellule somatiche",
+      "46 segmenti; il numero è diverso nei gameti"
+     ],
+     "c": 3,
+     "s": "I 46 segmenti sono presenti nelle cellule somatiche e nei precursori germinali. I gameti, aploidi, ne hanno 23."
+    },
+    {
+     "d": "Perché le fibre del cinetocore, da sole, non basterebbero a separare il materiale genetico?",
+     "o": [
+      "Raggiungono il cortex, ma non toccano i centromeri",
+      "Tengono uniti i cromatidi, ma non raggiungono i poli",
+      "Allontanano i due poli, ma non spostano i cromosomi",
+      "Spostano i cromosomi, ma non allontanano i due poli"
+     ],
+     "c": 3,
+     "s": "Ad allontanare i poli sono le altre due: le astrali li tirano dall'esterno, le interpolari li spingono dall'interno."
+    },
+    {
+     "d": "Che cosa significa che i 46 cromosomi non contengono tutti gli stessi geni?",
+     "o": [
+      "I geni sono diversi tra i due cromatidi fratelli",
+      "I geni sono ripartiti tra le 23 coppie di cromosomi",
+      "I geni sono diversi da una cellula somatica all'altra",
+      "I geni sono presenti soltanto sui 22 autosomi"
+     ],
+     "c": 1,
+     "s": "Ogni gene ha una posizione precisa su una determinata coppia: quello dell'insulina, per esempio, si trova sul cromosoma 11."
+    },
+    {
+     "d": "Perché un individuo può produrre due varianti leggermente differenti della stessa proteina?",
+     "o": [
+      "Possiede due geni diversi sullo stesso cromosoma",
+      "Possiede due alleli del gene, uno su ciascun omologo",
+      "Possiede due copie identiche di ogni cromosoma",
+      "Possiede due loci del gene, uno su ciascun cromatide"
+     ],
+     "c": 1,
+     "s": "Le due varianti alleliche, una materna e una paterna, possono differire. È il caso dell'insulina, il cui gene è presente su entrambi i cromosomi 11."
+    },
+    {
+     "d": "Durante la preparazione del cariotipo, perché le cellule prelevate vengono stimolate a entrare in mitosi?",
+     "o": [
+      "Altrimenti gli omologhi resterebbero appaiati",
+      "Altrimenti il fuso mitotico non si bloccherebbe",
+      "Altrimenti il DNA verrebbe duplicato due volte",
+      "Altrimenti i cromosomi non si condenserebbero"
+     ],
+     "c": 3,
+     "s": "Fuori dalla divisione la cromatina è dispersa e i cromosomi non si distinguono. Il blocco del fuso, con la colchicina, è il passaggio successivo."
+    },
+    {
+     "d": "Perché la meiosi è considerata il meccanismo dell'ereditarietà?",
+     "o": [
+      "Mantiene identica l'informazione tra genitori e figli",
+      "Produce tutte le cellule somatiche del nuovo individuo",
+      "Produce le uniche cellule che partecipano alla fecondazione",
+      "Rinnova la riserva dei precursori delle cellule germinali"
+     ],
+     "c": 2,
+     "s": "Solo i gameti danno origine a un nuovo individuo: attraverso di essi i geni passano da una generazione alla successiva."
+    },
+    {
+     "d": "Perché i cromosomi omologhi possono appaiarsi in profase I?",
+     "o": [
+      "I loro centromeri sono uniti dalle coesine",
+      "I loro cromatidi si sono già separati",
+      "I loro alleli sono necessariamente identici",
+      "Il loro DNA è quasi interamente uguale"
+     ],
+     "c": 3,
+     "s": "Gli omologhi sono fatti di sequenze omologhe e differiscono solo in alcune piccole sequenze, le varianti alleliche."
+    },
+    {
+     "d": "Qual è la successione corretta degli stadi della profase I?",
+     "o": [
+      "Diacinesi, leptotene, zigotene, pachitene, diplotene",
+      "Leptotene, zigotene, pachitene, diplotene, diacinesi",
+      "Leptotene, pachitene, zigotene, diplotene, diacinesi",
+      "Zigotene, leptotene, pachitene, diacinesi, diplotene"
+     ],
+     "c": 1,
+     "s": "I cromosomi si condensano, si appaiano, compiono il crossing over, mostrano i chiasmi e infine si preparano alla metafase."
+    },
+    {
+     "d": "Quali eventi si verificano nello zigotene e nella diacinesi della profase I?",
+     "o": [
+      "Zigotene: si frammenta l'involucro; diacinesi: inizia la sinapsi",
+      "Zigotene: si separano gli omologhi; diacinesi: si riforma l'involucro",
+      "Zigotene: inizia la sinapsi; diacinesi: si frammenta l'involucro",
+      "Zigotene: avviene il crossing over; diacinesi: inizia la condensazione"
+     ],
+     "c": 2,
+     "s": "Nello zigotene comincia l'appaiamento degli omologhi e si forma il complesso sinaptonemale; nella diacinesi il bivalente è pronto per la metafase."
+    },
+    {
+     "d": "Tra quali cromosomi può avvenire il crossing over nella meiosi umana?",
+     "o": [
+      "Tra gli autosomi omologhi e, in alcune regioni, tra X e Y",
+      "Tra i soli cromosomi sessuali, nelle regioni di omologia",
+      "Tra autosomi di coppie diverse e, in alcune regioni, tra X e Y",
+      "Tra gli autosomi omologhi, ma in nessun caso tra X e Y"
+     ],
+     "c": 0,
+     "s": "Lo scambio richiede regioni omologhe: interessa le 22 coppie di autosomi e alcune regioni comuni ai cromosomi sessuali."
+    },
+    {
+     "d": "Qual è il significato biologico del crossing over?",
+     "o": [
+      "Corregge gli errori di separazione dei cromosomi omologhi",
+      "Riduce il numero di cromosomi da diploide ad aploide nei gameti",
+      "Assicura che i quattro gameti siano identici alla cellula madre",
+      "Ricombina il materiale dei genitori e crea variabilità genetica"
+     ],
+     "c": 3,
+     "s": "Lo scambio produce nuovi assortimenti di geni: il figlio può ricevere combinazioni di alleli assenti sui cromosomi del genitore."
+    },
+    {
+     "d": "Quale cromosoma sessuale contengono le cellule prodotte dalla meiosi I nel maschio e nella femmina?",
+     "o": [
+      "X oppure Y nel maschio, X nella femmina",
+      "X nel maschio, X oppure Y nella femmina",
+      "X e Y insieme nel maschio, X nella femmina",
+      "Y nel maschio, X oppure Y nella femmina"
+     ],
+     "c": 0,
+     "s": "Gli omologhi si separano, quindi ogni cellula ha un solo cromosoma sessuale oltre ai 22 autosomi. Le cellule femminili hanno soltanto cromosomi X."
+    },
+    {
+     "d": "Dove avvengono la spermatogenesi e l'oogenesi?",
+     "o": [
+      "Nelle gonadi: la prima nel testicolo, la seconda nell'ovaio",
+      "La prima nel testicolo, la seconda nella zona pellucida",
+      "La prima nel testicolo, la seconda nell'endometrio uterino",
+      "Nelle gonadi: la prima nell'ovaio, la seconda nel testicolo"
+     ],
+     "c": 0,
+     "s": "Il testicolo e l'ovaio sono le gonadi, in cui si formano i gameti maturi. L'endometrio è invece la sede dell'impianto della blastocisti."
+    },
+    {
+     "d": "Che cosa sono i globuli polari?",
+     "o": [
+      "Piccole cellule prodotte dall'oogenesi che non vengono fecondate",
+      "Organelli dell'oocita che bloccano l'ingresso degli spermatozoi",
+      "Piccole cellule prodotte dalla segmentazione dello zigote",
+      "Organelli dello spermatozoo che contengono gli enzimi litici"
+     ],
+     "c": 0,
+     "s": "Ricevono il corredo cromosomico ma pochissimo citoplasma. Possono essere fino a tre, anche se il primo in genere non si divide."
+    },
+    {
+     "d": "Quale struttura consente il movimento dello spermatozoo?",
+     "o": [
+      "Il nucleo, con la sua forma ovale e idrodinamica",
+      "Il flagello, con una parte rigida e una flessibile",
+      "L'acrosoma, con gli enzimi contenuti nella testa",
+      "Il fuso, con le fibre astrali e quelle interpolari"
+     ],
+     "c": 1,
+     "s": "La parte rigida del flagello fa da motore, quella flessibile è la coda. L'acrosoma serve invece a penetrare nella cellula uovo."
+    },
+    {
+     "d": "Quale sequenza di eventi descrive la fecondazione?",
+     "o": [
+      "Riconoscimento, penetrazione, unione dei nuclei, attivazione dell'uovo",
+      "Riconoscimento, unione dei nuclei, penetrazione, attivazione dell'uovo",
+      "Penetrazione, riconoscimento, attivazione dell'uovo, unione dei nuclei",
+      "Attivazione dell'uovo, riconoscimento, unione dei nuclei, penetrazione"
+     ],
+     "c": 0,
+     "s": "L'ultimo evento, l'attivazione del metabolismo dell'uovo, segna l'inizio dello sviluppo e delle divisioni cellulari."
+    },
+    {
+     "d": "Perché gli errori nelle prime divisioni mitotiche dello zigote sono particolarmente importanti?",
+     "o": [
+      "Possono causare patologie, perché da quelle cellule deriva l'organismo",
+      "Possono impedire il crossing over, perché avvengono durante la profase I",
+      "Possono ridurre il corredo ad aploide, perché separano i cromosomi omologhi",
+      "Possono modificare i gameti dei genitori, perché avvengono prima della fecondazione"
+     ],
+     "c": 0,
+     "s": "Dallo zigote, una sola cellula, deve formarsi un intero organismo: un errore iniziale può quindi avere conseguenze sullo sviluppo."
+    },
+    {
+     "d": "In quale rapporto stanno la non disgiunzione meiotica e la trisomia 21?",
+     "o": [
+      "La mancata duplicazione della coppia 21 può dare un gamete privo del cromosoma 21",
+      "La mancata separazione della coppia 21 può dare un gamete con due cromosomi 21",
+      "Lo scambio di tratti nella coppia 21 può dare un gamete con un cromosoma 21 più lungo",
+      "La separazione regolare della coppia 21 può dare un gamete con due cromosomi 21"
+     ],
+     "c": 1,
+     "s": "Se quel gamete ne incontra uno normale, lo zigote ha tre cromosomi 21 e 47 cromosomi in totale. La non disgiunzione può causare varie sindromi genetiche."
     }
    ]
   }
