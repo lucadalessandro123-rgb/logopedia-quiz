@@ -6884,6 +6884,1497 @@
      "s": "Se quel gamete ne incontra uno normale, lo zigote ha tre cromosomi 21 e 47 cromosomi in totale. La non disgiunzione può causare varie sindromi genetiche."
     }
    ]
+  },
+  {
+   "n": 6,
+   "titolo": "Dalla meiosi alle leggi di Mendel",
+   "domande": [
+    {
+     "d": "Che cosa studia la genetica in ambito biomedico, oltre alla trasmissione dei caratteri ereditari?",
+     "o": [
+      "Le patologie dovute ad alterazioni del DNA",
+      "Le patologie dovute ad agenti infettivi",
+      "Le cellule che hanno perso il proprio nucleo",
+      "Le proteine prive di un gene corrispondente"
+     ],
+     "c": 0,
+     "s": "La genetica è la scienza dell'ereditarietà, ma in ambito biomedico comprende anche le patologie genetiche, cioè tutte quelle causate da alterazioni del DNA."
+    },
+    {
+     "d": "Quale condizione rende ereditabile una patologia genetica?",
+     "o": [
+      "L'alterazione insorge durante la vita adulta",
+      "L'alterazione riguarda i gameti",
+      "L'alterazione colpisce una proteina già formata",
+      "L'alterazione riguarda le cellule somatiche"
+     ],
+     "c": 1,
+     "s": "Dai gameti nasceranno altri individui: solo se l'alterazione è presente in essi può essere trasmessa alla progenie."
+    },
+    {
+     "d": "Come va considerata una mutazione che insorge in un fibroblasto della pelle, cioè in una cellula somatica?",
+     "o": [
+      "Genetica e trasmissibile a tutta la progenie",
+      "Non genetica, perché assente nei gameti",
+      "Non genetica, ma trasmissibile ai figli",
+      "Genetica, ma confinata a quell'individuo"
+     ],
+     "c": 3,
+     "s": "La mutazione riguarda il DNA, quindi è genetica; non toccando i gameti, però, non può essere tramandata."
+    },
+    {
+     "d": "Perché la distinzione tra patologie genetiche ereditarie e non ereditarie interessa il logopedista?",
+     "o": [
+      "Tutti i disturbi del linguaggio vengono ereditati attraverso i gameti materni",
+      "I disturbi del linguaggio dipendono dal numero di geni posseduti",
+      "Molte sordità e molti disturbi del linguaggio hanno una componente genetica",
+      "Le sordità derivano da mutazioni delle cellule somatiche della pelle"
+     ],
+     "c": 2,
+     "s": "Molte forme di sordità e molti disturbi del linguaggio hanno una forte componente genetica, che a volte è ereditaria e a volte no."
+    },
+    {
+     "d": "Quale definizione descrive correttamente il gene?",
+     "o": [
+      "Un frammento di DNA che codifica per una proteina o per un RNA",
+      "Una proteina che trasporta l'informazione da un cromosoma all'altro",
+      "Un tratto visibile dell'organismo che passa dai genitori ai figli",
+      "Una coppia di cromosomi che porta gli stessi caratteri ereditari"
+     ],
+     "c": 0,
+     "s": "Il gene è l'unità fisica e funzionale di base dell'ereditarietà. Il tratto visibile è invece il carattere, che dal gene dipende."
+    },
+    {
+     "d": "In che senso il gene è un'unità 'fisica' dell'ereditarietà?",
+     "o": [
+      "È la manifestazione visibile di un carattere, con forma e colore propri",
+      "È una sequenza concreta dei cromosomi, con promotore e porzione codificante",
+      "È un messaggio espresso dalla cellula e tramandato alla progenie",
+      "È una proteina strutturale dei cromosomi, con peso e dimensioni propri"
+     ],
+     "c": 1,
+     "s": "Il gene è fisico perché corrisponde a una sequenza presente nei cromosomi; il fatto di esprimere e tramandare un messaggio lo rende invece un'unità funzionale."
+    },
+    {
+     "d": "Per quale motivo il gene è definito anche unità 'funzionale'?",
+     "o": [
+      "Perché è formato da due cromatidi fratelli",
+      "Perché occupa sempre lo stesso cromosoma",
+      "Perché ha dimensioni uguali in ogni locus",
+      "Perché esprime e tramanda un messaggio"
+     ],
+     "c": 3,
+     "s": "L'aggettivo 'funzionale' si riferisce al ruolo del gene, cioè esprimere e tramandare un messaggio; 'fisica' si riferisce invece alla sequenza che lo costituisce."
+    },
+    {
+     "d": "Secondo il Progetto Genoma Umano, quanti geni possiede l'essere umano?",
+     "o": [
+      "Tra 20.000 e 25.000",
+      "Tra 2.000 e 2.500",
+      "Tra 46.000 e 50.000",
+      "Tra 200.000 e 250.000"
+     ],
+     "c": 0,
+     "s": "I geni umani sono tra 20.000 e 25.000, hanno dimensioni variabili e sono distribuiti in 23 coppie di cromosomi."
+    },
+    {
+     "d": "Che cosa si intende per locus genico?",
+     "o": [
+      "La porzione del gene che viene tradotta in proteina",
+      "La forma alternativa assunta da un gene sull'omologo",
+      "La coppia di alleli posseduta da un individuo diploide",
+      "La posizione precisa occupata da un gene sul cromosoma"
+     ],
+     "c": 3,
+     "s": "Il locus è la posizione del gene sul cromosoma. La forma alternativa del gene è l'allele, mentre la coppia di alleli è il genotipo."
+    },
+    {
+     "d": "Perché il gene è chiamato anche 'fattore mendeliano'?",
+     "o": [
+      "Perché Mendel osservò al microscopio i fattori durante la meiosi",
+      "Perché Mendel parlava di fattori, senza sapere che si trovano nei cromosomi",
+      "Perché Mendel scoprì che i fattori sono frammenti della doppia elica del DNA",
+      "Perché Mendel usò il termine gene per indicare i fattori dominanti"
+     ],
+     "c": 1,
+     "s": "Mendel chiamò 'fattori' le unità ereditarie; solo in seguito si comprese che erano strutture presenti nei cromosomi."
+    },
+    {
+     "d": "Che cosa caratterizza due cromosomi omologhi di un individuo diploide?",
+     "o": [
+      "Hanno geni diversi nello stesso ordine, uno è paterno e uno materno",
+      "Hanno le stesse sequenze di basi, sono copie prodotte dalla duplicazione",
+      "Hanno gli stessi geni nello stesso ordine, uno è paterno e uno materno",
+      "Hanno gli stessi geni in ordine inverso, sono entrambi paterni o materni"
+     ],
+     "c": 2,
+     "s": "Gli omologhi portano gli stessi loci nello stesso ordine e provengono uno da ciascun genitore; le copie dei geni possono però non essere identiche."
+    },
+    {
+     "d": "Che cosa sono gli alleli?",
+     "o": [
+      "Copie identiche di un gene presenti sui due cromatidi fratelli",
+      "Forme dello stesso gene con piccolissime differenze nella sequenza di basi",
+      "Geni diversi posti in posizioni vicine sullo stesso cromosoma",
+      "Porzioni non codificanti che separano un gene dal successivo"
+     ],
+     "c": 1,
+     "s": "Gli alleli sono varianti di uno stesso gene, che differiscono per piccole variazioni della sequenza di basi del DNA."
+    },
+    {
+     "d": "Nella popolazione un gene può avere molte varianti alleliche. Quante ne può possedere al massimo un individuo diploide, e perché?",
+     "o": [
+      "Due, perché possiede due cromosomi omologhi",
+      "Quattro, perché possiede quattro cromatidi",
+      "Una, perché ogni gene occupa un solo locus",
+      "Ventitré, perché possiede ventitré coppie di cromosomi"
+     ],
+     "c": 0,
+     "s": "Ogni omologo porta una copia del gene: gli omologhi sono due, quindi due sono al massimo le varianti presenti in un individuo."
+    },
+    {
+     "d": "Quale condizione deve essere soddisfatta perché due geni siano alleli tra loro?",
+     "o": [
+      "Devono controllare caratteri diversi dello stesso organo",
+      "Devono occupare lo stesso locus sui due omologhi",
+      "Devono avere la stessa identica sequenza di nucleotidi",
+      "Devono trovarsi in loci vicini dello stesso cromosoma"
+     ],
+     "c": 1,
+     "s": "Sono alleli solo le forme di uno stesso gene, quindi poste nello stesso locus; geni di loci diversi non sono alleli fra loro."
+    },
+    {
+     "d": "Quale effetto avrebbe la presenza di un'unica variante per ciascun gene nella popolazione?",
+     "o": [
+      "Gli individui perderebbero uno dei due omologhi",
+      "I gameti avrebbero un numero doppio di cromosomi",
+      "I caratteri patologici sarebbero sempre dominanti",
+      "Gli individui sarebbero molto più simili tra loro"
+     ],
+     "c": 3,
+     "s": "Sono le piccole differenze tra gli alleli a contribuire alle caratteristiche uniche di ogni persona."
+    },
+    {
+     "d": "Allele e mutazione sono entrambi sequenze geniche con una differenza. Che cosa permette di distinguerli?",
+     "o": [
+      "La conseguenza sul prodotto del gene",
+      "L'origine materna o paterna della sequenza",
+      "La posizione del gene sul cromosoma",
+      "Il numero di cromosomi della cellula"
+     ],
+     "c": 0,
+     "s": "Dal punto di vista strutturale sono uguali: ciò che cambia è se il prodotto resta funzionante oppure no."
+    },
+    {
+     "d": "Che cosa accade alla proteina nel caso di una variante allelica diffusa?",
+     "o": [
+      "Funziona solo se l'individuo è omozigote recessivo",
+      "Non funziona più, perché il trascritto è alterato",
+      "Non viene prodotta, perché il gene è mascherato",
+      "Funziona, anche se può manifestarsi in modo diverso"
+     ],
+     "c": 3,
+     "s": "La variante allelica non altera il messaggio: la proteina è funzionale e la sua diversità aumenta la variabilità."
+    },
+    {
+     "d": "Quali conseguenze ha una variante mutante, cioè una mutazione?",
+     "o": [
+      "Mantiene la proteina funzionante e aumenta la variabilità fisiologica",
+      "Raddoppia il numero di alleli del gene presenti in ciascun gamete",
+      "Altera trascritto e proteina, con effetti su equilibrio e omeostasi",
+      "Modifica il locus del gene, spostandolo sull'altro cromosoma omologo"
+     ],
+     "c": 2,
+     "s": "Nella mutazione il trascritto e soprattutto la proteina sono alterati: la proteina non funziona più e possono comparire patologie."
+    },
+    {
+     "d": "Quali regole segue l'ereditarietà dei caratteri patologici?",
+     "o": [
+      "Quelle valide per le sole cellule somatiche",
+      "Le stesse dei caratteri fisiologici",
+      "Quelle valide per i soli caratteri recessivi",
+      "Regole opposte a quelle dei caratteri fisiologici"
+     ],
+     "c": 1,
+     "s": "Qualsiasi gene può essere alterato, quindi un messaggio alterato si eredita come uno normale; se è alterato un solo locus, valgono i concetti di omozigosi ed eterozigosi."
+    },
+    {
+     "d": "Che cosa indica il genotipo di un individuo per un determinato locus?",
+     "o": [
+      "La combinazione dei due alleli presenti in quel locus",
+      "La posizione che quel gene occupa sul cromosoma",
+      "L'aspetto visibile che deriva dall'azione di quel gene",
+      "Il numero di varianti di quel gene nella popolazione"
+     ],
+     "c": 0,
+     "s": "Il genotipo è la costituzione genetica dell'organismo; l'aspetto visibile che ne deriva è invece il fenotipo."
+    },
+    {
+     "d": "Quando un individuo è detto omozigote per un locus?",
+     "o": [
+      "Quando i due alleli di quel locus sono differenti",
+      "Quando i due alleli di quel locus sono uguali",
+      "Quando possiede un solo cromosoma con quel locus",
+      "Quando il carattere di quel locus non si manifesta"
+     ],
+     "c": 1,
+     "s": "L'omozigosi è la presenza di due alleli uguali nello stesso locus, dominanti o recessivi che siano."
+    },
+    {
+     "d": "Che cosa distingue i due alleli di un locus in un individuo eterozigote?",
+     "o": [
+      "Il carattere controllato",
+      "La posizione sul cromosoma",
+      "La sequenza di nucleotidi",
+      "Il numero di copie nel gamete"
+     ],
+     "c": 2,
+     "s": "Nell'eterozigote i due alleli occupano lo stesso locus e riguardano lo stesso carattere, ma hanno una diversa sequenza di nucleotidi."
+    },
+    {
+     "d": "Perché non è corretto dire che un individuo è 'eterozigote' senza specificare il locus?",
+     "o": [
+      "Perché l'eterozigosi si riconosce dal fenotipo e non dal genotipo",
+      "Perché può essere eterozigote per un carattere e omozigote per un altro",
+      "Perché l'eterozigosi riguarda i gameti e non l'individuo che li produce",
+      "Perché tutti gli individui diploidi sono eterozigoti per ogni carattere"
+     ],
+     "c": 1,
+     "s": "Omozigote ed eterozigote sono termini che hanno senso solo in riferimento a un determinato locus genico."
+    },
+    {
+     "d": "Quale relazione lega fenotipo e genotipo?",
+     "o": [
+      "Il fenotipo è la manifestazione del genotipo",
+      "Il genotipo è la parte visibile del fenotipo",
+      "Il fenotipo è la sequenza di basi del genotipo",
+      "Il genotipo è la metà del fenotipo portata dal gamete"
+     ],
+     "c": 0,
+     "s": "Il genotipo è la coppia di alleli, il fenotipo è ciò che si manifesta per effetto di quegli alleli."
+    },
+    {
+     "d": "In quali condizioni si manifesta un allele dominante?",
+     "o": [
+      "In eterozigosi, ma non in omozigosi",
+      "In omozigosi, ma non in eterozigosi",
+      "Nei gameti, ma non negli zigoti",
+      "Sia in omozigosi sia in eterozigosi"
+     ],
+     "c": 3,
+     "s": "L'allele dominante prevale sull'altro: basta quindi una sola copia perché si manifesti."
+    },
+    {
+     "d": "Che cosa accade a un allele recessivo in un individuo eterozigote?",
+     "o": [
+      "È presente, ma è mascherato dal dominante",
+      "È presente e prevale sull'allele dominante",
+      "È trasformato in una copia del dominante",
+      "È assente, perché eliminato dal dominante"
+     ],
+     "c": 0,
+     "s": "L'allele recessivo resta nel genotipo dell'eterozigote, ma si manifesta soltanto quando è in omozigosi."
+    },
+    {
+     "d": "Quale criterio permette di stabilire che l'allele A è dominante su a?",
+     "o": [
+      "Il fenotipo di Aa è indistinguibile da quello di aa",
+      "Il fenotipo di AA è indistinguibile da quello di aa",
+      "Il fenotipo di Aa è intermedio tra quelli di AA e aa",
+      "Il fenotipo di Aa è indistinguibile da quello di AA"
+     ],
+     "c": 3,
+     "s": "Se l'eterozigote ha lo stesso aspetto dell'omozigote AA, significa che A maschera completamente a."
+    },
+    {
+     "d": "Se A è dominante su a, a quanti genotipi possono corrispondere il fenotipo dominante e quello recessivo?",
+     "o": [
+      "Uno per il dominante e due per il recessivo",
+      "Due per il dominante e uno per il recessivo",
+      "Due per il dominante e due per il recessivo",
+      "Uno per il dominante e uno per il recessivo"
+     ],
+     "c": 1,
+     "s": "Il fenotipo dominante si osserva sia in AA sia in Aa, mentre quello recessivo compare solo in aa."
+    },
+    {
+     "d": "Mendel riteneva che esistesse sempre una forma dominante. Da che cosa dipende in realtà la prevalenza di un allele?",
+     "o": [
+      "Dal numero di individui che lo possiedono nella popolazione",
+      "Dall'origine materna o paterna del cromosoma che lo porta",
+      "Da una base molecolare, legata a proteine ed espressione genica",
+      "Dalla posizione del cromosoma sull'equatore in metafase I"
+     ],
+     "c": 2,
+     "s": "Anche nell'uomo la dominanza non è una regola generale: va ricercata nelle proteine, nella sintesi proteica e nell'espressione genica."
+    },
+    {
+     "d": "Di che cosa si occupano le estensioni della genetica mendeliana?",
+     "o": [
+      "Dei casi in cui non c'è una forma sempre dominante",
+      "Dei caratteri studiati da Mendel nelle linee pure",
+      "Delle cellule in cui la mitosi sostituisce la meiosi",
+      "Dei casi in cui il rapporto della F2 è vicino a 3:1"
+     ],
+     "c": 0,
+     "s": "Le estensioni trattano le situazioni in cui la dominanza ipotizzata da Mendel non è valida."
+    },
+    {
+     "d": "Secondo la convenzione più usata, come si indicano i due alleli di un gene?",
+     "o": [
+      "Con la stessa lettera, minuscola per il dominante e maiuscola per il recessivo",
+      "Con due lettere diverse, la prima per il dominante e la seconda per il recessivo",
+      "Con due numeri, il maggiore per il dominante e il minore per il recessivo",
+      "Con la stessa lettera, maiuscola per il dominante e minuscola per il recessivo"
+     ],
+     "c": 3,
+     "s": "Qualsiasi simbolo è valido se distingue le due forme, ma per convenzione si usa una sola lettera, maiuscola o minuscola."
+    },
+    {
+     "d": "Da che cosa si ricava di solito la lettera usata per indicare un gene, come Y per il colore del seme?",
+     "o": [
+      "Dal nome inglese del carattere dominante",
+      "Dalla posizione del gene sul cromosoma",
+      "Dal nome inglese del carattere recessivo",
+      "Dal nome latino della pianta studiata"
+     ],
+     "c": 0,
+     "s": "Y deriva da 'yellow', perché il giallo domina sul verde."
+    },
+    {
+     "d": "Quale differenza c'è tra la distinzione dominante/recessivo e la distinzione normale/alterato?",
+     "o": [
+      "La prima è patologica, la seconda è fisiologica",
+      "La prima è fisiologica, la seconda è patologica",
+      "La prima riguarda i gameti, la seconda gli zigoti",
+      "La prima riguarda l'RNA, la seconda le proteine"
+     ],
+     "c": 1,
+     "s": "Dominante e recessivo sono varianti funzionanti; un allele alterato porta invece una mutazione."
+    },
+    {
+     "d": "[Da esame] In che cosa consiste la meiosi?",
+     "o": [
+      "In un'unica divisione cellulare preceduta da una sola duplicazione del DNA",
+      "In due divisioni successive, ognuna preceduta da una duplicazione del DNA",
+      "In due divisioni successive dopo un'unica duplicazione del DNA",
+      "In un'unica divisione cellulare preceduta da due duplicazioni del DNA"
+     ],
+     "c": 2,
+     "s": "Il DNA si duplica una sola volta e la cellula si divide due volte: per questo i gameti sono aploidi."
+    },
+    {
+     "d": "[Da esame] Da quali cellule parte la meiosi e quali cellule produce?",
+     "o": [
+      "Da cellule germinali aploidi, e produce gameti diploidi",
+      "Da cellule somatiche aploidi, e produce gameti aploidi",
+      "Da cellule somatiche diploidi, e produce cellule diploidi",
+      "Da cellule germinali diploidi, e produce gameti aploidi"
+     ],
+     "c": 3,
+     "s": "Anche le cellule progenitrici della meiosi sono diploidi; la formazione dei gameti è detta gametogenesi."
+    },
+    {
+     "d": "[Da esame] Qual è il risultato della prima e della seconda divisione meiotica?",
+     "o": [
+      "La prima separa i cromatidi, la seconda riduce il numero di cromosomi",
+      "La prima riduce il numero di cromosomi, la seconda separa i cromatidi",
+      "La prima duplica il DNA, la seconda appaia i cromosomi omologhi",
+      "La prima ristabilisce la diploidia, la seconda ricombina gli omologhi"
+     ],
+     "c": 1,
+     "s": "Con la prima divisione si passa da diploide ad aploide, perché si separano gli omologhi; con la seconda si separano i cromatidi fratelli."
+    },
+    {
+     "d": "[Da esame] Quali cellule si ottengono dalla spermatogenesi e dall'ovogenesi?",
+     "o": [
+      "Quattro spermatozoi; un ovocita maturo e globuli polari",
+      "Due spermatozoi; due ovociti maturi e un globulo polare",
+      "Uno spermatozoo e globuli polari; quattro ovociti maturi",
+      "Quattro spermatozoi; quattro ovociti maturi tutti funzionanti"
+     ],
+     "c": 0,
+     "s": "Nell'ovogenesi un solo ovocita giunge a maturazione, mentre i globuli polari degenerano."
+    },
+    {
+     "d": "Quale effetto ha la fecondazione sul corredo cromosomico?",
+     "o": [
+      "Mantiene l'aploidia unendo due cellule germinali",
+      "Dimezza i cromosomi separando le coppie di omologhi",
+      "Ristabilisce la diploidia unendo due gameti aploidi",
+      "Raddoppia il DNA prima della divisione dei cromatidi"
+     ],
+     "c": 2,
+     "s": "L'unione di due gameti aploidi forma uno zigote diploide, geneticamente diverso dai genitori."
+    },
+    {
+     "d": "[Da esame] Che cosa avviene nella profase I della meiosi?",
+     "o": [
+      "Gli omologhi si appaiano nel complesso sinaptonemale e ricombinano",
+      "Le coppie di omologhi si dispongono lungo la piastra equatoriale",
+      "Le coesine delle braccia e del centromero vengono rimosse insieme",
+      "I cromatidi fratelli si separano e migrano verso i poli opposti"
+     ],
+     "c": 0,
+     "s": "La profase I è la fase più lunga, divisa in cinque sottofasi: grazie alla ricombinazione i gameti saranno diversi tra loro."
+    },
+    {
+     "d": "[Da esame] Quale differenza c'è tra la metafase I della meiosi e la metafase della mitosi?",
+     "o": [
+      "In metafase I si allineano singoli cromosomi, nella mitosi coppie di omologhi",
+      "In metafase I si allineano singoli cromatidi, nella mitosi coppie di cromatidi",
+      "In metafase I si allineano coppie di omologhi, nella mitosi singoli cromosomi",
+      "In metafase I si allineano cromosomi aploidi, nella mitosi cromosomi ricombinati"
+     ],
+     "c": 2,
+     "s": "Poiché in meiosi I si allineano le coppie, a separarsi sono gli omologhi e non i cromatidi fratelli."
+    },
+    {
+     "d": "[Da esame] Che cosa sono le coesine?",
+     "o": [
+      "Proteine che legano i cromatidi fratelli",
+      "Proteine che appaiano i due omologhi",
+      "Punti in cui due cromatidi si incrociano",
+      "Enzimi che duplicano il DNA prima della meiosi"
+     ],
+     "c": 0,
+     "s": "Le coesine tengono uniti i cromatidi fratelli; l'appaiamento degli omologhi avviene invece con il complesso sinaptonemale."
+    },
+    {
+     "d": "[Da esame] Che cosa accade alle coesine all'inizio dell'anafase I?",
+     "o": [
+      "Vengono rimosse al centromero e restano intatte sulle braccia",
+      "Vengono rimosse sia sulle braccia sia al centromero",
+      "Vengono rimosse sulle braccia e restano intatte al centromero",
+      "Restano intatte sia sulle braccia sia al centromero"
+     ],
+     "c": 2,
+     "s": "La rimozione sulle braccia permette agli omologhi di allontanarsi, mentre quelle centromeriche tengono uniti i cromatidi fratelli."
+    },
+    {
+     "d": "[Da esame] Come si comportano le coesine nella mitosi, a differenza della meiosi I?",
+     "o": [
+      "Sono rimosse sulle sole braccia in anafase",
+      "Sono rimosse tutte entro la fine della metafase",
+      "Sono rimosse al centromero durante la profase",
+      "Restano intatte fino alla divisione successiva"
+     ],
+     "c": 1,
+     "s": "Nella mitosi la rimozione completa delle coesine libera i cromatidi fratelli, che migrano ai poli opposti."
+    },
+    {
+     "d": "[Da esame] Che cosa succederebbe se in anafase I venissero rimosse anche le coesine del centromero?",
+     "o": [
+      "I cromosomi omologhi resterebbero appaiati fino alla seconda divisione",
+      "Il DNA verrebbe duplicato di nuovo prima della seconda divisione",
+      "I cromatidi fratelli si separerebbero già nella prima divisione",
+      "I cromatidi fratelli migrerebbero insieme verso lo stesso polo"
+     ],
+     "c": 2,
+     "s": "I cromatidi non arriverebbero uniti alla meiosi II, che serve proprio a separarli."
+    },
+    {
+     "d": "[Da esame] Perché la meiosi II è considerata simile alla mitosi?",
+     "o": [
+      "Perché in entrambe si separano i cromosomi omologhi",
+      "Perché entrambe sono precedute dal crossing over",
+      "Perché entrambe producono cellule figlie diploidi",
+      "Perché in entrambe si separano i cromatidi fratelli"
+     ],
+     "c": 3,
+     "s": "In tutte e due sull'equatore si dispongono singoli cromosomi e si separano i cromatidi fratelli."
+    },
+    {
+     "d": "[Da esame] Quali eventi mancano nella meiosi II rispetto a quanto avviene prima e durante la meiosi I?",
+     "o": [
+      "La duplicazione del DNA e l'appaiamento degli omologhi",
+      "L'allineamento sull'equatore e la separazione dei cromatidi",
+      "La rimozione delle coesine e la divisione della cellula",
+      "La formazione di cellule figlie aploidi e non identiche"
+     ],
+     "c": 0,
+     "s": "La meiosi II non è preceduta da una nuova duplicazione e i cromosomi non si appaiano con l'omologo."
+    },
+    {
+     "d": "[Da esame] Meiosi II e mitosi separano entrambe i cromatidi fratelli: perché il loro risultato è diverso?",
+     "o": [
+      "Le cellule di partenza hanno duplicato il DNA una volta in più",
+      "Nella meiosi II si allineano sull'equatore le coppie di omologhi",
+      "Le cellule di partenza hanno già perso un omologo e sono ricombinate",
+      "Nella meiosi II le coesine del centromero non vengono rimosse"
+     ],
+     "c": 2,
+     "s": "A cambiare è il punto di partenza: la meiosi II inizia da cellule con un solo omologo per coppia e cromatidi ricombinati."
+    },
+    {
+     "d": "[Da esame] Come sono le cellule ottenute alla fine della meiosi I?",
+     "o": [
+      "Diploidi, con i cromatidi già separati",
+      "Aploidi, con i cromatidi ancora uniti",
+      "Aploidi, con i cromatidi già separati",
+      "Diploidi, con i cromatidi ancora uniti"
+     ],
+     "c": 1,
+     "s": "In meiosi I si separano gli omologhi, quindi le cellule sono aploidi; i cromatidi restano legati fino alla meiosi II."
+    },
+    {
+     "d": "[Da esame] Quale confronto tra le cellule figlie della mitosi e quelle della meiosi II è corretto?",
+     "o": [
+      "Mitosi: identiche e aploidi; meiosi II: non identiche e diploidi",
+      "Mitosi: non identiche e aploidi; meiosi II: identiche e diploidi",
+      "Mitosi: non identiche e diploidi; meiosi II: identiche e aploidi",
+      "Mitosi: identiche e diploidi; meiosi II: non identiche e aploidi"
+     ],
+     "c": 3,
+     "s": "La mitosi conserva il corredo cromosomico, mentre la meiosi lo dimezza e, grazie alla ricombinazione, produce cellule diverse."
+    },
+    {
+     "d": "In quale processo gli errori di segregazione dei cromosomi sono più probabili?",
+     "o": [
+      "Nella mitosi, più che nella meiosi",
+      "Nella meiosi, più che nella mitosi",
+      "Nella fecondazione, più che nella meiosi",
+      "In ugual misura nella meiosi e nella mitosi"
+     ],
+     "c": 1,
+     "s": "La probabilità di errore nella segregazione è maggiore nella meiosi."
+    },
+    {
+     "d": "Che cosa si intende per cellula aneuploide?",
+     "o": [
+      "Una cellula con due alleli diversi per un locus",
+      "Una cellula con un solo cromosoma per coppia",
+      "Una cellula con un numero errato di cromosomi",
+      "Una cellula con cromatidi ricombinati tra loro"
+     ],
+     "c": 2,
+     "s": "L'aneuploidia deriva dagli errori di segregazione e può portare a condizioni come la sindrome di Down; la cellula con un cromosoma per coppia è invece aploide."
+    },
+    {
+     "d": "Che cosa avviene nella non-disgiunzione in meiosi I?",
+     "o": [
+      "Gli omologhi di una coppia si scambiano dei tratti",
+      "Gli omologhi di una coppia finiscono nella stessa cellula",
+      "I cromatidi di un cromosoma si separano in anticipo",
+      "I cromosomi di due coppie si orientano in modo indipendente"
+     ],
+     "c": 1,
+     "s": "Gli omologhi non si separano: una cellula li riceve entrambi, mentre l'altra resta senza quel cromosoma."
+    },
+    {
+     "d": "Se la non-disgiunzione avviene in meiosi I e la meiosi II è regolare, come sono i quattro gameti?",
+     "o": [
+      "Uno ha un cromosoma in più e tre sono normali",
+      "Due sono normali e due hanno un cromosoma soprannumerario",
+      "Tutti e quattro hanno un cromosoma soprannumerario",
+      "Due hanno un cromosoma in più e a due quel cromosoma manca"
+     ],
+     "c": 3,
+     "s": "L'errore è già avvenuto in meiosi I, quindi tutti e quattro i gameti sono anomali: due in eccesso e due in difetto."
+    },
+    {
+     "d": "Un gamete nato da una non-disgiunzione si unisce a uno spermatozoo normale. Quante copie del cromosoma coinvolto può avere lo zigote?",
+     "o": [
+      "Tre copie oppure una sola",
+      "Quattro copie oppure due",
+      "Tre copie oppure nessuna",
+      "Due copie oppure nessuna"
+     ],
+     "c": 0,
+     "s": "Al gamete con due copie o con nessuna si aggiunge la copia portata dallo spermatozoo normale: 2 + 1 = 3 oppure 0 + 1 = 1."
+    },
+    {
+     "d": "Quali sono i tre eventi da cui nasce la variabilità genetica tra gli individui?",
+     "o": [
+      "Crossing over, duplicazione del DNA e mitosi",
+      "Assortimento indipendente, dominanza e autoimpollinazione",
+      "Fecondazione, non-disgiunzione e rimozione delle coesine",
+      "Crossing over, assortimento indipendente e fecondazione"
+     ],
+     "c": 3,
+     "s": "I primi due rendono diversi i gameti, la fecondazione unisce poi due gameti tra milioni di possibilità."
+    },
+    {
+     "d": "In che cosa consiste il crossing over?",
+     "o": [
+      "Nella disposizione casuale degli omologhi in metafase I",
+      "Nello scambio di tratti tra cromatidi di omologhi appaiati",
+      "Nello scambio di tratti tra cromosomi di coppie diverse",
+      "Nella separazione dei cromatidi fratelli in meiosi II"
+     ],
+     "c": 1,
+     "s": "Lo scambio produce cromatidi ricombinanti, diversi dai cromosomi dei genitori, e quindi nuovi assortimenti genici."
+    },
+    {
+     "d": "Dove può avvenire il crossing over lungo il cromosoma?",
+     "o": [
+      "In un punto qualsiasi, anche in più punti insieme",
+      "Nei soli punti in cui i due alleli sono uguali",
+      "In un solo punto per volta, alle estremità",
+      "In un punto fisso, vicino al centromero"
+     ],
+     "c": 0,
+     "s": "Poiché può avvenire ovunque e in più punti contemporaneamente, le variazioni possibili sono moltissime."
+    },
+    {
+     "d": "Che cosa indicano i termini 'bivalente' e 'tetrade'?",
+     "o": [
+      "Le quattro combinazioni di gameti prodotte da un doppio eterozigote",
+      "Le quattro cellule aploidi prodotte al termine della meiosi II",
+      "I due cromatidi fratelli uniti al centromero, con due centromeri",
+      "I due omologhi replicati e appaiati, con quattro cromatidi in tutto"
+     ],
+     "c": 3,
+     "s": "Bivalente e tetrade sono sinonimi: il primo termine richiama i due omologhi, il secondo i quattro cromatidi."
+    },
+    {
+     "d": "Che cos'è il chiasma?",
+     "o": [
+      "La posizione occupata da un gene sul cromosoma",
+      "Il punto in cui si legano i cromatidi fratelli",
+      "Il punto in cui due cromatidi si incrociano",
+      "La proteina che tiene appaiati gli omologhi"
+     ],
+     "c": 2,
+     "s": "Il chiasma è il punto di incrocio tra cromatidi durante il crossing over; i cromatidi fratelli sono invece uniti al centromero dalle coesine."
+    },
+    {
+     "d": "Perché un singolo evento di crossing over rende ricombinante il 50% dei gameti di una meiosi?",
+     "o": [
+      "Perché metà dei gameti degenera dopo la seconda divisione",
+      "Perché allo scambio partecipano due cromatidi su quattro",
+      "Perché gli omologhi si separano in metà delle cellule",
+      "Perché allo scambio partecipa una sola coppia di alleli"
+     ],
+     "c": 1,
+     "s": "Gli altri due cromatidi restano invariati, e ciascuno dei quattro è destinato a un gamete diverso."
+    },
+    {
+     "d": "Un omologo porta gli alleli A e B, l'altro gli alleli a e b. Dopo un crossing over tra i due loci, quali cromatidi sono ricombinanti?",
+     "o": [
+      "Ab e ab",
+      "AB e ab",
+      "Ab e aB",
+      "AB e aB"
+     ],
+     "c": 2,
+     "s": "AB e ab sono le combinazioni di partenza; lo scambio produce le combinazioni nuove Ab e aB."
+    },
+    {
+     "d": "Che cosa si può dire dell'individuo che nasce da un gamete ricombinante?",
+     "o": [
+      "È aploide per i loci coinvolti nella ricombinazione",
+      "È identico al genitore che ha prodotto il gamete",
+      "È omozigote per i loci coinvolti nella ricombinazione",
+      "È sicuramente diverso dal genitore che ha prodotto il gamete"
+     ],
+     "c": 3,
+     "s": "Il gamete ricombinante porta una combinazione di alleli che non esisteva nei cromosomi del genitore."
+    },
+    {
+     "d": "Come si orienta ciascuna coppia di omologhi durante la metafase I?",
+     "o": [
+      "In modo casuale per la prima coppia, e poi obbligato per le altre",
+      "Nello stesso verso delle altre, con i cromosomi paterni allo stesso polo",
+      "In modo indipendente dalle altre coppie e dall'origine parentale",
+      "In verso opposto alla coppia vicina, per alternare le origini parentali"
+     ],
+     "c": 2,
+     "s": "L'orientamento non tiene conto delle altre coppie né dell'origine materna o paterna: per questo gli alleli di geni diversi segregano in modo indipendente."
+    },
+    {
+     "d": "Una cellula ha due coppie di omologhi e in metafase I i due cromosomi paterni sono rivolti allo stesso polo. Che cosa ricevono le due cellule figlie?",
+     "o": [
+      "Una tutti i cromosomi paterni, l'altra tutti i materni",
+      "Una quattro cromosomi, l'altra nessun cromosoma",
+      "Ciascuna un cromosoma paterno e uno materno",
+      "Ciascuna due cromosomi paterni e due materni"
+     ],
+     "c": 0,
+     "s": "Se una delle due coppie fosse orientata al contrario, ogni cellula riceverebbe invece un cromosoma paterno e uno materno."
+    },
+    {
+     "d": "Che cosa cambia nei gameti al variare dell'orientamento delle coppie di omologhi in metafase I?",
+     "o": [
+      "Sia il numero di cromosomi sia il contenuto dei loci",
+      "La posizione dei geni, ma non il contenuto dei loci",
+      "Il numero di cromosomi, ma non il contenuto dei loci",
+      "Il contenuto dei loci, ma non il numero di cromosomi"
+     ],
+     "c": 3,
+     "s": "Ogni gamete riceve comunque un cromosoma per coppia: a cambiare sono le combinazioni di alleli."
+    },
+    {
+     "d": "Un genitore ha genotipo LlGg, con i due geni su cromosomi diversi. Se in una singola meiosi, senza crossing over, L si assortisce con G, quali gameti si ottengono?",
+     "o": [
+      "Lg e lG",
+      "LG, Lg, lG e lg",
+      "LG e lg",
+      "LG e Lg"
+     ],
+     "c": 2,
+     "s": "Una meiosi segue un solo orientamento: se L va con G, l va con g. I quattro tipi si ottengono considerando anche l'altro orientamento."
+    },
+    {
+     "d": "Le combinazioni di cromosomi nei gameti sono 2 elevato a n, dove n è il numero di coppie. Perché la base è 2?",
+     "o": [
+      "Perché ogni cromosoma ha due cromatidi",
+      "Perché la fecondazione unisce due gameti",
+      "Perché la meiosi comprende due divisioni",
+      "Perché ogni coppia può distribuirsi in due modi"
+     ],
+     "c": 3,
+     "s": "Ogni coppia in più raddoppia le possibilità: con 2 coppie le combinazioni sono 4."
+    },
+    {
+     "d": "Quanti gameti differenti può produrre l'uomo, con 23 coppie di cromosomi, per il solo assortimento indipendente?",
+     "o": [
+      "Circa 46 milioni",
+      "Più di 8 mila",
+      "Più di 8 milioni",
+      "Circa 23 mila"
+     ],
+     "c": 2,
+     "s": "Il valore è 2 elevato alla 23, cioè 8.388.608 combinazioni."
+    },
+    {
+     "d": "In che modo la fecondazione aumenta ulteriormente la variabilità genetica?",
+     "o": [
+      "Duplica i cromosomi ricombinati dello spermatozoo",
+      "Orienta in modo indipendente gli omologhi dello zigote",
+      "Scambia tratti di DNA tra i cromosomi dei due gameti",
+      "Unisce due gameti, ciascuno scelto tra milioni di possibilità"
+     ],
+     "c": 3,
+     "s": "Uno degli oltre 8 milioni di gameti possibili ne incontra uno tra altrettanti dell'altro sesso: per questo c'è eterogeneità già in una stessa famiglia."
+    },
+    {
+     "d": "Che cosa dimostrò Mendel studiando i vegetali?",
+     "o": [
+      "Che i caratteri dipendono dalla doppia elica del DNA, detta fattore genico",
+      "Che i caratteri si mescolano in modo irreversibile nella progenie",
+      "Che i caratteri dipendono da unità ereditarie, dette fattori determinanti",
+      "Che i caratteri compaiono per mutazione a ogni nuova generazione"
+     ],
+     "c": 2,
+     "s": "I fattori determinanti di Mendel furono chiamati geni solo nel 1909, e la struttura del DNA fu scoperta molto dopo i suoi studi."
+    },
+    {
+     "d": "Quale fu l'intuizione più importante di Mendel sui fattori ereditari?",
+     "o": [
+      "Che sono formati da DNA e proteine",
+      "Che sono presenti in un'unica forma",
+      "Che si trovano nelle cellule somatiche",
+      "Che sono portati dalle cellule germinali"
+     ],
+     "c": 3,
+     "s": "Ricavandola dagli incroci, Mendel descrisse di fatto la meiosi, processo allora sconosciuto."
+    },
+    {
+     "d": "Quale rapporto c'è tra genetica classica e genetica moderna?",
+     "o": [
+      "La classica amplia la moderna con lo studio del DNA",
+      "La classica e la moderna si basano su postulati opposti",
+      "La moderna amplia la classica ed è più vicina alla realtà",
+      "La moderna precede la classica e ne contiene i postulati"
+     ],
+     "c": 2,
+     "s": "La genetica classica, o mendeliana, si fonda sui postulati di Mendel; da essa è nata quella moderna, o post-mendeliana."
+    },
+    {
+     "d": "Quali caratteristiche rendevano Pisum sativum un organismo modello ideale?",
+     "o": [
+      "Autoimpollinazione, incrocio facile e rapido tempo di generazione",
+      "Impollinazione solo incrociata, crescita lenta e fiori molto grandi",
+      "Corredo aploide, incrocio facile e lungo tempo di generazione",
+      "Assenza di varianti, crescita facile e pochi semi per pianta"
+     ],
+     "c": 0,
+     "s": "La pianta di pisello è inoltre facile da crescere e da maneggiare: tutto ciò consente un approccio sperimentale rigoroso."
+    },
+    {
+     "d": "Che cosa si intende per linea pura (o ceppo puro)?",
+     "o": [
+      "Piante che, incrociate tra loro, danno due caratteri nel rapporto 3:1",
+      "Piante che mostrano il carattere dominante ma portano quello recessivo",
+      "Piante che, incrociate tra loro, danno sempre lo stesso carattere",
+      "Piante che derivano dall'incrocio di due ceppi con caratteri diversi"
+     ],
+     "c": 2,
+     "s": "Da piante di linea pura a seme giallo, per esempio, si ottengono solo semi gialli."
+    },
+    {
+     "d": "Perché per Mendel era essenziale partire da linee pure?",
+     "o": [
+      "Per avere fin dall'inizio individui eterozigoti per ogni carattere",
+      "Per essere certo che un carattere nuovo derivasse dall'incrocio",
+      "Per ottenere piante capaci di autoimpollinarsi più in fretta",
+      "Per evitare che la progenie mostrasse il carattere dominante"
+     ],
+     "c": 1,
+     "s": "Con linee pure un carattere che compare nella progenie non può essere stato nascosto in uno dei genitori."
+    },
+    {
+     "d": "Come erano fatte le sette caratteristiche del pisello scelte da Mendel e come le esaminò?",
+     "o": [
+      "Visibili, con molte forme, ed esaminate tutte insieme",
+      "Non visibili, con molte forme, ed esaminate una per volta",
+      "Visibili, con due sole forme, ed esaminate una per volta",
+      "Non visibili, con due sole forme, ed esaminate a coppie"
+     ],
+     "c": 2,
+     "s": "Ogni carattere, come l'altezza dello stelo o il colore del seme, aveva due sole forme alternative."
+    },
+    {
+     "d": "Quale gruppo comprende soltanto caratteri del pisello studiati da Mendel?",
+     "o": [
+      "Colore del seme, numero dei semi, lunghezza della radice",
+      "Altezza dello stelo, forma del seme, posizione del fiore",
+      "Colore del baccello, profumo del fiore, forma della foglia",
+      "Altezza dello stelo, forma della foglia, numero dei fiori"
+     ],
+     "c": 1,
+     "s": "I sette caratteri sono: altezza dello stelo, forma e colore del seme, forma e colore del baccello, posizione e colore del fiore."
+    },
+    {
+     "d": "A che cosa corrispondono, secondo le conoscenze attuali, le due forme alternative di ogni carattere studiato da Mendel?",
+     "o": [
+      "A due geni di loci diversi",
+      "A due mutazioni di uno stesso gamete",
+      "A due cromatidi di uno stesso cromosoma",
+      "A due alleli di uno stesso locus"
+     ],
+     "c": 3,
+     "s": "L'altezza dello stelo, per esempio, dipende da geni che codificano per proteine che la regolano."
+    },
+    {
+     "d": "Nell'incrocio manuale tra due linee di pisello, perché si toglievano gli stami dal fiore della prima linea?",
+     "o": [
+      "Per prelevare i gameti femminili maturi",
+      "Per impedire al fiore di autoimpollinarsi",
+      "Per eliminare l'ovario prima dell'incrocio",
+      "Per rendere più rapida la crescita dei semi"
+     ],
+     "c": 1,
+     "s": "Gli stami venivano tolti prima che producessero polline, così l'unica fecondazione possibile era quella con l'altra linea."
+    },
+    {
+     "d": "Dopo la rimozione degli stami, quali organi restavano nel fiore e che cosa contenevano?",
+     "o": [
+      "Ovario e stami, sede di entrambi i gameti",
+      "Pistillo e antere, sede dei gameti maschili",
+      "Pistillo e ovario, sede dei gameti femminili",
+      "Antere e polline, sede dei gameti maschili"
+     ],
+     "c": 2,
+     "s": "Restavano solo gli organi femminili: il fiore poteva quindi ricevere il polline, ma non produrlo."
+    },
+    {
+     "d": "Che cosa si prelevava dal fiore della seconda linea pura per eseguire l'incrocio?",
+     "o": [
+      "L'ovario con i gameti femminili",
+      "I semi già fecondati del baccello",
+      "Il pistillo del fiore immaturo",
+      "Il polline delle antere mature"
+     ],
+     "c": 3,
+     "s": "Il polline contiene i gameti maschili e veniva portato sul pistillo del primo fiore."
+    },
+    {
+     "d": "Quando un incrocio è definito monoibrido?",
+     "o": [
+      "Quando una sola delle due piante è di linea pura",
+      "Quando le piante differiscono per due caratteri",
+      "Quando le piante differiscono per un solo carattere",
+      "Quando si ottiene una sola pianta nella progenie"
+     ],
+     "c": 2,
+     "s": "Nel caso del pisello le piante differiscono per un carattere e sono uguali per gli altri sei."
+    },
+    {
+     "d": "Perché le piante della F1 non sono una linea pura?",
+     "o": [
+      "Perché derivano da autoimpollinazione della F2",
+      "Perché mostrano entrambe le forme del carattere",
+      "Perché possiedono un solo allele per ogni gene",
+      "Perché derivano da due linee parentali diverse"
+     ],
+     "c": 3,
+     "s": "La F1 è la progenie dell'incrocio tra due linee pure con forme alternative dello stesso carattere."
+    },
+    {
+     "d": "Come si ottiene la seconda generazione filiale (F2)?",
+     "o": [
+      "Incrociando di nuovo i due parentali",
+      "Incrociando la F1 con una linea pura",
+      "Per autoimpollinazione della F1",
+      "Per autoimpollinazione della P"
+     ],
+     "c": 2,
+     "s": "Lasciar autoimpollinare la F1 equivale a incrociare tra loro due individui F1."
+    },
+    {
+     "d": "Che aspetto aveva la F1 negli incroci monoibridi di Mendel?",
+     "o": [
+      "Era eterogenea e mostrava le due forme in parti uguali",
+      "Era omogenea e mostrava una sola delle forme parentali",
+      "Era eterogenea e mostrava le due forme nel rapporto 3:1",
+      "Era omogenea e mostrava una forma intermedia tra le due"
+     ],
+     "c": 1,
+     "s": "Tutta la F1 mostrava la stessa forma: per esempio, sempre viola nell'incrocio tra piante a fiori viola e a fiori bianchi."
+    },
+    {
+     "d": "Che cosa osservò Mendel nella F2 di un incrocio monoibrido?",
+     "o": [
+      "La forma scomparsa in F1 non ricompariva in nessuna pianta",
+      "La forma scomparsa in F1 ricompariva in metà della progenie",
+      "La forma scomparsa in F1 ricompariva in tre quarti della progenie",
+      "La forma scomparsa in F1 ricompariva in un quarto della progenie"
+     ],
+     "c": 3,
+     "s": "Tre quarti delle piante avevano il carattere visto in F1 e un quarto quello dell'altro parentale: è il rapporto 3:1."
+    },
+    {
+     "d": "Perché i risultati degli incroci si esprimono in proporzioni e non in numeri assoluti?",
+     "o": [
+      "Perché le proporzioni eliminano i caratteri recessivi",
+      "Perché il numero di piante cambia a ogni semina",
+      "Perché ogni pianta produce un solo tipo di seme",
+      "Perché i semi rugosi non possono essere contati"
+     ],
+     "c": 1,
+     "s": "Il totale delle piante ottenute varia da una semina all'altra, mentre il rapporto tra le forme resta confrontabile."
+    },
+    {
+     "d": "In una F2 Mendel contò 5474 semi lisci e 1850 rugosi, cioè 2,96:1. Come va interpretato questo risultato?",
+     "o": [
+      "È un valore vicino a 1:2:1, cioè il rapporto genotipico",
+      "È un valore che smentisce il 3:1, valido per altri caratteri",
+      "È un valore dovuto a una mutazione comparsa nella F1",
+      "È un valore vicino al 3:1 atteso, che non risulta mai esatto"
+     ],
+     "c": 3,
+     "s": "Per tutti e sette i caratteri i conteggi reali si avvicinano al 3:1: i rapporti osservati vanno da 2,82:1 a 3,15:1."
+    },
+    {
+     "d": "[Da esame] Qual è il significato del principio della dominanza (prima legge di Mendel)?",
+     "o": [
+      "I due alleli di un gene si separano durante la formazione dei gameti",
+      "Gli ibridi F1 di due linee pure manifestano uno solo dei tratti parentali",
+      "Gli ibridi F1 di due linee pure manifestano entrambi i tratti parentali",
+      "Gli alleli di geni diversi si distribuiscono in modo indipendente"
+     ],
+     "c": 1,
+     "s": "Le altre affermazioni vere riguardano la segregazione e l'assortimento indipendente; la dominanza descrive ciò che si osserva nella F1."
+    },
+    {
+     "d": "Quali altri nomi ha la legge della dominanza?",
+     "o": [
+      "Legge della segregazione degli alleli o della separazione dei cromosomi omologhi",
+      "Legge dell'assortimento indipendente o della ricombinazione dei caratteri",
+      "Legge dell'uniformità della prima generazione ibrida o dell'omogeneità del fenotipo",
+      "Legge della variabilità della seconda generazione o del rapporto fenotipico"
+     ],
+     "c": 2,
+     "s": "I nomi sottolineano lo stesso concetto: nella F1 tutti gli individui hanno lo stesso fenotipo."
+    },
+    {
+     "d": "[Da esame] Perché tutta la F1 di un incrocio tra due linee pure ha il fenotipo dominante?",
+     "o": [
+      "Perché riceve entrambi gli alleli dal parentale dominante",
+      "Perché l'allele recessivo si perde durante la meiosi",
+      "Perché è omozigote e l'allele recessivo è assente",
+      "Perché è eterozigote e l'allele recessivo è mascherato"
+     ],
+     "c": 3,
+     "s": "Ogni pianta F1 riceve un allele da ciascuna linea pura: quello recessivo c'è, ma non si manifesta."
+    },
+    {
+     "d": "Osservando F1 e F2, come si riconosce il carattere recessivo?",
+     "o": [
+      "Scompare in F1 e ricompare in F2",
+      "Scompare in F1 e non ricompare in F2",
+      "Si manifesta in F1 e scompare in F2",
+      "Si manifesta in tutta la F1 e la F2"
+     ],
+     "c": 0,
+     "s": "Il carattere che si manifesta in F1 è invece quello dominante."
+    },
+    {
+     "d": "[Da esame] Che cosa afferma il principio della segregazione (seconda legge di Mendel)?",
+     "o": [
+      "Gli alleli di due geni diversi si separano senza influenzarsi a vicenda",
+      "Le due copie di un gene si separano e ogni gamete ne riceve una sola",
+      "Le due copie di un gene restano unite e ogni gamete le riceve entrambe",
+      "L'allele dominante passa ai gameti e quello recessivo resta nella cellula"
+     ],
+     "c": 1,
+     "s": "Di conseguenza metà dei gameti contiene un allele e metà contiene l'altro."
+    },
+    {
+     "d": "Che cosa dedusse Mendel dal fatto che il carattere recessivo ricompare identico nella F2?",
+     "o": [
+      "Che il suo fattore non era perduto né mescolato, ma nascosto",
+      "Che il suo fattore era stato eliminato e poi riacquistato",
+      "Che il suo fattore era nato da una mutazione nella F1",
+      "Che il suo fattore si era fuso con quello dominante nella F1"
+     ],
+     "c": 0,
+     "s": "Ne concluse che i caratteri dipendono da fattori discreti, i geni, presenti in due forme, gli alleli."
+    },
+    {
+     "d": "Perché Mendel poté dare valore di legge alla sua osservazione sulla F2?",
+     "o": [
+      "Perché il rapporto 3:1 era esatto in ogni conteggio",
+      "Perché il rapporto 3:1 si osservava già nella F1",
+      "Perché aveva visto al microscopio la separazione degli alleli",
+      "Perché il rapporto 3:1 si ripeteva per ogni caratteristica"
+     ],
+     "c": 3,
+     "s": "La ripetibilità del risultato per tutti i caratteri studiati lo rese una legge generale."
+    },
+    {
+     "d": "[Da esame] In quale processo avviene la segregazione degli alleli, e perché?",
+     "o": [
+      "Nella meiosi, perché gli alleli si trovano sui due omologhi che si separano",
+      "Nella fecondazione, perché gli alleli dei due gameti si uniscono nello zigote",
+      "Nella profase I, perché gli alleli vengono scambiati tra i cromatidi",
+      "Nella mitosi, perché gli alleli si trovano sui due cromatidi che si separano"
+     ],
+     "c": 0,
+     "s": "I due alleli di un gene stanno ciascuno su un omologo: separandosi gli omologhi, si separano anche gli alleli."
+    },
+    {
+     "d": "Dall'incrocio di due piante eterozigoti Ss (S = liscio, dominante), perché solo un quarto dei semi è rugoso?",
+     "o": [
+      "Perché un solo allele s su quattro si separa in meiosi",
+      "Perché un solo gamete su quattro contiene l'allele s",
+      "Perché una sola combinazione su quattro riunisce due alleli s",
+      "Perché una sola pianta su quattro produce gameti s"
+     ],
+     "c": 2,
+     "s": "Metà dei gameti di ciascuna pianta porta s: unendosi a caso, la combinazione ss si forma una volta su quattro (1/2 x 1/2)."
+    },
+    {
+     "d": "Perché nella F2 di un incrocio monoibrido il rapporto fenotipico è diverso da quello genotipico?",
+     "o": [
+      "Perché gli eterozigoti hanno un fenotipo intermedio tra i due parentali",
+      "Perché il fenotipo dominante riunisce omozigoti dominanti ed eterozigoti",
+      "Perché gli omozigoti dominanti non compaiono nella seconda generazione",
+      "Perché il fenotipo recessivo riunisce omozigoti recessivi ed eterozigoti"
+     ],
+     "c": 1,
+     "s": "Le classi genotipiche 1 e 2 hanno lo stesso aspetto, quindi 1:2:1 diventa 3:1."
+    },
+    {
+     "d": "Nella F2 di un incrocio monoibrido, a quali classi corrisponde nell'ordine il rapporto genotipico 1:2:1?",
+     "o": [
+      "Fenotipi dominanti, fenotipi intermedi, fenotipi recessivi",
+      "Eterozigoti, omozigoti dominanti, omozigoti recessivi",
+      "Omozigoti dominanti, omozigoti recessivi, eterozigoti",
+      "Omozigoti dominanti, eterozigoti, omozigoti recessivi"
+     ],
+     "c": 3,
+     "s": "Si hanno il 25% di omozigoti dominanti, il 50% di eterozigoti e il 25% di omozigoti recessivi."
+    },
+    {
+     "d": "A quali percentuali corrisponde il rapporto fenotipico 3:1?",
+     "o": [
+      "25% dominanti e 75% recessivi",
+      "75% dominanti e 25% recessivi",
+      "67% dominanti e 33% recessivi",
+      "30% dominanti e 10% recessivi"
+     ],
+     "c": 1,
+     "s": "Su quattro individui tre hanno il fenotipo dominante e uno quello recessivo."
+    },
+    {
+     "d": "A che cosa serve il quadrato di Punnett?",
+     "o": [
+      "A prevedere le combinazioni alleliche di un incrocio",
+      "A individuare i punti in cui avviene il crossing over",
+      "A sequenziare i due alleli presenti in un locus",
+      "A contare i cromosomi contenuti in un gamete"
+     ],
+     "c": 0,
+     "s": "Il quadrato mette in relazione i gameti dei due individui e mostra i possibili genotipi della progenie."
+    },
+    {
+     "d": "Che cosa rappresenta ciascuna casella del quadrato di Punnett?",
+     "o": [
+      "Un individuo parentale, con il proprio genotipo",
+      "Una coppia di omologhi, allineata in metafase I",
+      "Un gamete aploide, nato dalla meiosi di un genitore",
+      "Uno zigote diploide, nato dall'unione di due gameti"
+     ],
+     "c": 3,
+     "s": "Ogni casella simula una fecondazione; i gameti aploidi si trovano invece sui lati del quadrato."
+    },
+    {
+     "d": "Come si costruiscono i lati di un quadrato di Punnett?",
+     "o": [
+      "Con i genotipi della F1 su un lato e quelli della F2 sull'altro",
+      "Con i gameti femminili su un lato e quelli maschili sull'altro",
+      "Con i gameti dominanti su un lato e quelli recessivi sull'altro",
+      "Con i genotipi dei genitori su un lato e i fenotipi sull'altro"
+     ],
+     "c": 1,
+     "s": "Prima si scrivono i genotipi dei due individui, poi se ne ricavano i gameti, che vanno disposti sui due lati."
+    },
+    {
+     "d": "Quale progenie si ottiene dall'incrocio AA x aa?",
+     "o": [
+      "100% Aa, di fenotipo dominante",
+      "50% Aa e 50% aa, con due fenotipi",
+      "25% AA, 50% Aa e 25% aa, nel rapporto 3:1",
+      "100% AA, di fenotipo dominante"
+     ],
+     "c": 0,
+     "s": "Ogni genitore produce un solo tipo di gamete, A oppure a, quindi è possibile una sola combinazione."
+    },
+    {
+     "d": "A che cosa serve il test cross (o reincrocio)?",
+     "o": [
+      "A ottenere una linea pura a partire da due individui della F1",
+      "A verificare se due geni si trovano sullo stesso cromosoma",
+      "A stabilire se un individuo di fenotipo dominante è omozigote o eterozigote",
+      "A stabilire se un individuo di fenotipo recessivo è omozigote o eterozigote"
+     ],
+     "c": 2,
+     "s": "Il fenotipo dominante può corrispondere a due genotipi: il test cross li distingue analizzando la progenie, senza sequenziare il DNA."
+    },
+    {
+     "d": "Con quale individuo si incrocia, nel test cross, quello di genotipo ignoto?",
+     "o": [
+      "Con un omozigote recessivo",
+      "Con un doppio eterozigote",
+      "Con un eterozigote della F1",
+      "Con un omozigote dominante"
+     ],
+     "c": 0,
+     "s": "L'omozigote recessivo è riconoscibile con certezza dal fenotipo, perché il carattere recessivo si manifesta solo in omozigosi."
+    },
+    {
+     "d": "In un test cross la progenie è tutta di fenotipo dominante. Che cosa se ne ricava sull'individuo in esame?",
+     "o": [
+      "È eterozigote",
+      "È omozigote dominante",
+      "È un ricombinante",
+      "È omozigote recessivo"
+     ],
+     "c": 1,
+     "s": "Se produce solo gameti con l'allele dominante, tutti i figli sono eterozigoti e mostrano il fenotipo dominante."
+    },
+    {
+     "d": "In un test cross metà della progenie è dominante e metà è recessiva. Come si spiega?",
+     "o": [
+      "L'individuo in esame è di linea pura e produce due tipi di gameti",
+      "L'individuo in esame è omozigote dominante e produce un solo tipo di gamete",
+      "L'individuo in esame è omozigote recessivo e produce un solo tipo di gamete",
+      "L'individuo in esame è eterozigote e produce due tipi di gameti"
+     ],
+     "c": 3,
+     "s": "L'eterozigote Pp dà gameti P e p; uniti ai gameti p dell'altro genitore, danno metà Pp e metà pp."
+    },
+    {
+     "d": "Perché nel test cross si usa un individuo pp e non un individuo PP?",
+     "o": [
+      "Perché i gameti p non mascherano l'allele ricevuto dall'altro genitore",
+      "Perché i gameti P non possono unirsi ai gameti dell'individuo in esame",
+      "Perché i gameti p prevalgono sull'allele ricevuto dall'altro genitore",
+      "Perché l'individuo PP non si distingue da quello recessivo"
+     ],
+     "c": 0,
+     "s": "Con PP tutti i figli avrebbero fenotipo dominante e l'incrocio non darebbe alcuna informazione."
+    },
+    {
+     "d": "Si incrociano due linee pure, una a semi gialli (GG) e una a semi verdi (gg). Quali percentuali di semi verdi si ottengono in F1 e in F2?",
+     "o": [
+      "50% in F1 e 75% in F2",
+      "25% in F1 e 25% in F2",
+      "0% in F1 e 25% in F2",
+      "0% in F1 e 50% in F2"
+     ],
+     "c": 2,
+     "s": "La F1 è tutta Gg, quindi gialla; in F2, da Gg x Gg, solo il genotipo gg dà semi verdi."
+    },
+    {
+     "d": "Quale percentuale di semi lisci si ottiene incrociando piante a semi lisci eterozigoti (Ll) con piante a semi rugosi (ll)?",
+     "o": [
+      "50%",
+      "100%",
+      "25%",
+      "75%"
+     ],
+     "c": 0,
+     "s": "I gameti L e l si uniscono ai gameti l dell'altra pianta: metà della progenie è Ll, liscia, e metà è ll, rugosa."
+    },
+    {
+     "d": "Perché incrociando due piante a semi gialli, una Gg e una GG (G = giallo, dominante), non si ottengono semi verdi?",
+     "o": [
+      "Perché l'allele g viene eliminato durante la meiosi",
+      "Perché la pianta Gg non può produrre gameti g",
+      "Perché i semi verdi richiedono un genotipo Gg",
+      "Perché la pianta GG non può fornire un allele g"
+     ],
+     "c": 3,
+     "s": "Per avere un seme verde (gg) servirebbe un allele g da entrambi i genitori; qui la progenie è metà GG e metà Gg, tutta gialla."
+    },
+    {
+     "d": "Una pianta a fiore rosso (R, dominante) incrociata con una a fiore bianco (rr) genera una pianta a fiore bianco. Qual è il genotipo della pianta rossa?",
+     "o": [
+      "Rr, perché ha trasmesso un allele r alla figlia bianca",
+      "RR, perché ha trasmesso un allele R alla figlia bianca",
+      "rr, perché ha trasmesso un allele r alla figlia bianca",
+      "RR oppure Rr, perché il fenotipo non permette di stabilirlo"
+     ],
+     "c": 0,
+     "s": "La figlia bianca è rr e ha ricevuto un allele r da ciascun genitore; dall'incrocio Rr x rr la probabilità di fiori bianchi è del 50%."
+    },
+    {
+     "d": "Che cosa caratterizza un incrocio diibrido?",
+     "o": [
+      "Le piante differiscono per tutti i sette caratteri del pisello",
+      "Le piante differiscono per due caratteri e sono uguali per gli altri",
+      "Le piante sono uguali per due caratteri e differiscono per gli altri",
+      "Le piante differiscono per un carattere e sono uguali per gli altri"
+     ],
+     "c": 1,
+     "s": "Nel caso del pisello gli altri caratteri, uguali nelle due piante, sono cinque; i due loci studiati sono su cromosomi diversi."
+    },
+    {
+     "d": "Nell'incrocio diibrido tra le linee pure SSYY e ssyy, quali gameti produce ciascun parentale?",
+     "o": [
+      "SSYY solo SY, ssyy solo sy",
+      "SSYY sia SY sia Sy, ssyy sia sY sia sy",
+      "SSYY solo SS, ssyy solo yy",
+      "SSYY solo SSYY, ssyy solo ssyy"
+     ],
+     "c": 0,
+     "s": "Ogni parentale è omozigote per entrambi i loci, quindi può dare un solo tipo di gamete, con un allele per gene."
+    },
+    {
+     "d": "[Da esame] Un gamete SY contiene due lettere: perché è comunque aploide?",
+     "o": [
+      "Perché S e Y sono alleli dello stesso gene, entrambi dominanti",
+      "Perché S e Y si trovano sui due omologhi della stessa coppia",
+      "Perché S e Y vengono espressi soltanto dopo la fecondazione",
+      "Perché S e Y sono geni diversi, ciascuno con un solo allele"
+     ],
+     "c": 3,
+     "s": "Il gamete ha sempre un solo allele per gene; sarebbe diploide se contenesse due S e due Y."
+    },
+    {
+     "d": "Qual è il risultato della F1 nell'incrocio diibrido SSYY x ssyy (S = liscio, Y = giallo, dominanti)?",
+     "o": [
+      "Tutti SS YY, a semi lisci e gialli",
+      "Tutti Ss Yy, a semi rugosi e verdi",
+      "Tutti Ss Yy, a semi lisci e gialli",
+      "Metà a semi lisci e gialli, metà a semi rugosi e verdi"
+     ],
+     "c": 2,
+     "s": "L'unica unione possibile è tra i gameti SY e sy: come nel monoibrido, tutta la F1 ha fenotipo dominante."
+    },
+    {
+     "d": "Che cosa significa che un individuo Ss Yy è un 'doppio eterozigote'?",
+     "o": [
+      "Che possiede il doppio dei cromosomi di un eterozigote",
+      "Che è eterozigote per entrambi i loci considerati",
+      "Che è eterozigote per un locus e omozigote per l'altro",
+      "Che ha due alleli uguali in ciascuno dei due loci"
+     ],
+     "c": 1,
+     "s": "Il genotipo si descrive locus per locus: l'individuo è eterozigote per S ed eterozigote per Y."
+    },
+    {
+     "d": "In un incrocio triibrido, con tre loci su cromosomi differenti, che cosa contiene ogni gamete?",
+     "o": [
+      "Un allele per ciascuno dei tre loci",
+      "Un allele per uno solo dei tre loci",
+      "Due alleli per ciascuno dei tre loci",
+      "Tre alleli per ciascuno dei tre loci"
+     ],
+     "c": 0,
+     "s": "La regola è la stessa degli altri incroci: il gamete ha sempre un rappresentante di ciascun locus."
+    },
+    {
+     "d": "[Da esame] Quale procedimento permette di ricavare le specie gametiche di un individuo eterozigote per due geni?",
+     "o": [
+      "Considerare insieme i due alleli di ogni gene e scriverli nel gamete",
+      "Procedere un gene alla volta e scegliere le combinazioni dominanti",
+      "Procedere un gene alla volta e scrivere tutte le combinazioni",
+      "Scrivere soltanto le combinazioni presenti nei due parentali"
+     ],
+     "c": 2,
+     "s": "Il gamete riceve uno dei due alleli del primo gene e, in ciascun caso, uno dei due del secondo: le combinazioni non si scelgono, si scrivono tutte."
+    },
+    {
+     "d": "[Da esame] Quali specie gametiche produce un individuo Ss Yy, con i due geni su cromosomi diversi?",
+     "o": [
+      "SY e sy",
+      "SY, Sy, sY, sy",
+      "Ss, Yy",
+      "SS, ss, YY, yy"
+     ],
+     "c": 1,
+     "s": "Il gamete riceve S oppure s e, in ciascuno dei due casi, Y oppure y: si ottengono quattro combinazioni."
+    },
+    {
+     "d": "[Da esame] Perché un individuo Ss Yy produce gameti di tipi diversi, mentre un individuo SSYY ne produce uno solo?",
+     "o": [
+      "Perché ha i due geni sullo stesso cromosoma, che si ricombina sempre",
+      "Perché ha subito due meiosi successive, una per ciascuno dei due loci",
+      "Perché ha un numero maggiore di cromosomi da distribuire nei gameti",
+      "Perché ha alleli differenti nei due loci, che segregano in modi diversi"
+     ],
+     "c": 3,
+     "s": "Nell'omozigote per entrambi i loci ogni segregazione dà lo stesso risultato; nel doppio eterozigote il gamete dipende da come segregano i cromosomi."
+    },
+    {
+     "d": "Perché il quadrato di Punnett della F2 di un incrocio diibrido ha 16 caselle?",
+     "o": [
+      "Perché ciascun parentale produce otto tipi di gameti",
+      "Perché ciascun individuo F1 produce quattro tipi di gameti",
+      "Perché ciascun individuo F1 possiede sedici cromosomi",
+      "Perché i fenotipi possibili nella F2 sono sedici"
+     ],
+     "c": 1,
+     "s": "Quattro gameti su un lato e quattro sull'altro danno 4 x 4 = 16 combinazioni."
+    },
+    {
+     "d": "Nella F2 di un incrocio diibrido, perché ogni casella del quadrato di Punnett ha probabilità 1/16?",
+     "o": [
+      "Perché ogni gamete ha probabilità 1/4",
+      "Perché ogni allele ha probabilità 1/16",
+      "Perché ogni fenotipo ha probabilità 1/16",
+      "Perché ogni gamete ha probabilità 1/8"
+     ],
+     "c": 0,
+     "s": "La casella unisce un gamete di ciascun genitore: 1/4 x 1/4 = 1/16."
+    },
+    {
+     "d": "Quale genotipo si ottiene dall'unione dei gameti SY e Sy?",
+     "o": [
+      "Ss YY, eterozigote per S e omozigote per Y",
+      "Ss Yy, eterozigote per entrambi i loci",
+      "SS YY, omozigote dominante per entrambi i loci",
+      "SS Yy, omozigote per S ed eterozigote per Y"
+     ],
+     "c": 3,
+     "s": "Entrambi i gameti portano S, mentre per il secondo gene uno porta Y e l'altro y."
+    },
+    {
+     "d": "Quale rapporto fenotipico si osserva nella F2 di un incrocio diibrido?",
+     "o": [
+      "8:4:3:1",
+      "9:4:2:1",
+      "9:3:3:1",
+      "4:4:4:4"
+     ],
+     "c": 2,
+     "s": "Su 16 combinazioni, 9 hanno i due caratteri dominanti, 3 e 3 un dominante e un recessivo, 1 i due recessivi."
+    },
+    {
+     "d": "Nella F2 dell'incrocio tra piante a semi lisci e gialli (SSYY) e a semi rugosi e verdi (ssyy), quali fenotipi sono ricombinanti?",
+     "o": [
+      "Liscio e verde, rugoso e giallo",
+      "Liscio e verde, rugoso e verde",
+      "Liscio e giallo, rugoso e giallo",
+      "Liscio e giallo, rugoso e verde"
+     ],
+     "c": 0,
+     "s": "Sono ricombinanti le combinazioni assenti nei parentali: uniscono un carattere dominante e uno recessivo."
+    },
+    {
+     "d": "Che cosa dimostra la comparsa di fenotipi ricombinanti nella F2 di un incrocio diibrido?",
+     "o": [
+      "Che i due caratteri dipendono da un solo gene",
+      "Che i due caratteri hanno la stessa dominanza",
+      "Che i due caratteri non si ereditano in blocco",
+      "Che i due caratteri sono sullo stesso cromosoma"
+     ],
+     "c": 2,
+     "s": "Se forma e colore del seme fossero ereditati insieme, si osserverebbero solo le combinazioni dei parentali."
+    },
+    {
+     "d": "Con S (liscio) dominante su s e Y (giallo) dominante su y, quali genotipi danno semi lisci e verdi?",
+     "o": [
+      "SS yy e Ss yy",
+      "SS Yy e Ss Yy",
+      "Ss yy e ss yy",
+      "ss YY e ss Yy"
+     ],
+     "c": 0,
+     "s": "Per il verde serve yy, mentre per il liscio basta un allele S: su 16 combinazioni si hanno 1 SS yy e 2 Ss yy."
+    },
+    {
+     "d": "[Da esame] Che cosa afferma il principio dell'assortimento indipendente (terza legge di Mendel)?",
+     "o": [
+      "Gli alleli di uno stesso gene si separano e finiscono in gameti diversi",
+      "Gli alleli di un gene si separano indipendentemente da quelli di un altro",
+      "Gli alleli dominanti di due geni passano insieme nello stesso gamete",
+      "Gli ibridi della prima generazione hanno tutti lo stesso fenotipo"
+     ],
+     "c": 1,
+     "s": "La separazione dei due alleli di uno stesso gene è invece la segregazione, mentre l'uniformità della F1 riguarda la dominanza."
+    },
+    {
+     "d": "Due geni S e Y sono su cromosomi diversi. Un gamete di un individuo Ss Yy ha ricevuto S: quale allele del secondo gene riceverà?",
+     "o": [
+      "Y o y, con la stessa probabilità",
+      "y, perché compensa l'allele dominante",
+      "Y nel 75% dei casi, y nel 25%",
+      "Y, perché entrambi sono dominanti"
+     ],
+     "c": 0,
+     "s": "I cromosomi si orientano in metafase I senza influenzarsi, quindi la presenza di S non condiziona il secondo gene."
+    },
+    {
+     "d": "Con quale frequenza si formano i quattro tipi di gameti di un individuo Ss Yy, se i geni sono su cromosomi diversi?",
+     "o": [
+      "3/4 i parentali, 1/4 i ricombinanti",
+      "9/16 i parentali, 3/16 i ricombinanti",
+      "1/4 ciascuno, parentali e ricombinanti",
+      "1/2 SY, 1/2 sy, nessun ricombinante"
+     ],
+     "c": 2,
+     "s": "SY e sy sono parentali, Sy e sY ricombinanti: secondo la terza legge tutte le combinazioni di gameti hanno uguale frequenza."
+    },
+    {
+     "d": "Nella F2 diibrida (9:3:3:1) i fenotipi parentali sono 10 su 16 e i ricombinanti 6 su 16, benché i gameti abbiano uguale frequenza. Perché?",
+     "o": [
+      "Perché la dominanza riunisce genotipi diversi nello stesso fenotipo",
+      "Perché i gameti ricombinanti si uniscono con minore facilità",
+      "Perché i geni considerati si trovano sullo stesso cromosoma",
+      "Perché una parte degli zigoti ricombinanti non si sviluppa"
+     ],
+     "c": 0,
+     "s": "L'uguale frequenza riguarda i gameti, non i fenotipi: per esempio, quattro genotipi diversi danno tutti semi lisci e gialli."
+    },
+    {
+     "d": "[Da esame] A quale condizione vale la legge dell'assortimento indipendente?",
+     "o": [
+      "I due geni devono trovarsi sullo stesso cromosoma",
+      "I due geni devono controllare lo stesso carattere",
+      "I due geni devono avere entrambi alleli dominanti",
+      "I due geni devono trovarsi su cromosomi differenti"
+     ],
+     "c": 3,
+     "s": "Solo cromosomi diversi si orientano in metafase I in modo indipendente gli uni dagli altri."
+    },
+    {
+     "d": "Che cosa accadrebbe a due geni posti sullo stesso cromosoma al momento della separazione?",
+     "o": [
+      "Segregherebbero dando il rapporto 9:3:3:1",
+      "Segregherebbero insieme nello stesso gamete",
+      "Segregherebbero in due gameti differenti",
+      "Segregherebbero con frequenza 1/4 ciascuno"
+     ],
+     "c": 1,
+     "s": "Trovandosi sullo stesso cromosoma non sarebbero loci indipendenti, e la terza legge non sarebbe applicabile."
+    }
+   ]
   }
  ]
 }
