@@ -8502,15 +8502,15 @@
      "s": "I genotipi della F2 sono sempre tre (25%, 50%, 25%). Nella dominanza completa due di essi hanno lo stesso fenotipo, in quella incompleta ogni genotipo ha un fenotipo proprio."
     },
     {
-     "d": "Incrociando melanzane di linea pura viola (PP) e bianca (pp) la F1 è tutta violetta. Quale rapporto fenotipico si ottiene incrociando tra loro le piante F1?",
+     "d": "Che cosa accade alla gonade primitiva dell'embrione quando il cromosoma Y manca, e perché?",
      "o": [
-      "1 viola : 2 violette : 1 bianca",
-      "2 viola : 1 violetta : 1 bianca",
-      "3 viola : 1 bianca, senza violette",
-      "1 viola : 1 violetta : 1 bianca"
+      "Diventa testicolo, perché due cromosomi X producono il TDF",
+      "Diventa ovario, perché il TDF non viene prodotto",
+      "Resta non orientata, perché manca il gene XIST",
+      "Diventa ovario, perché il TDF viene prodotto dall'X"
      ],
-     "c": 0,
-     "s": "Con la dominanza incompleta ogni genotipo ha il proprio fenotipo, quindi il rapporto fenotipico coincide con quello genotipico: 1 PP viola, 2 Pp violette, 1 pp bianca."
+     "c": 1,
+     "s": "Senza Y non c'è il gene SRY e quindi non c'è il TDF: lo sviluppo femminile procede in assenza del segnale. Con il TDF la gonade diventerebbe invece testicolo."
     },
     {
      "d": "Che cosa si intende per codominanza?",
@@ -8876,15 +8876,15 @@
      "s": "Ogni individuo ha sempre due alleli per gene, ma se i geni sono molti e ognuno ha più alleli nella popolazione le combinazioni diventano moltissime."
     },
     {
-     "d": "Nel modello a tre geni per il colore della pelle, che aspetto ha la F1 nata da un individuo aabbcc (molto chiaro) e uno AABBCC (molto scuro)?",
+     "d": "Quali regioni dell'X inattivato non vengono rivestite dall'RNA di XIST e restano attive?",
      "o": [
-      "Intermedio, con genotipo AaBbCc",
-      "Molto scuro, con genotipo AaBbCc",
-      "Variabile, con genotipi tutti diversi",
-      "Molto chiaro, con genotipo aabbcc"
+      "Le regioni dei centromeri",
+      "Le regioni che contengono XIST",
+      "Le regioni della porzione MSY",
+      "Le regioni pseudoautosomiche"
      ],
-     "c": 0,
-     "s": "I due genitori sono omozigoti per tutti e tre i geni, quindi la F1 è uniforme, AaBbCc, e di colore intermedio. La variabilità compare nella F2."
+     "c": 3,
+     "s": "L'RNA riveste quasi tutto il cromosoma, ma lascia scoperte le regioni pseudoautosomiche, che restano attive e possono fare crossing over. La regione MSY appartiene invece al cromosoma Y."
     },
     {
      "d": "Quanti tipi di gameti forma un individuo AaBbCc nel modello del colore della pelle, e con quale frequenza ciascuno?",
@@ -9005,7 +9005,7 @@
       "La sostanza H si lega allo zucchero e il fenotipo è A"
      ],
      "c": 0,
-     "s": "Con entrambi gli alleli di H mutati la sostanza H non viene prodotta: l'enzima può esserci, ma non ha substrato. Il fenotipo è 0 a prescindere dal genotipo per I."
+     "s": "Con entrambi gli alleli di H mutati la sostanza H non viene prodotta: l'enzima può esserci, ma non ha su che cosa agire. Il fenotipo è 0 a prescindere dal genotipo per I."
     },
     {
      "d": "Nel fenotipo Bombay, quale gene è epistatico e quale ipostatico?",
