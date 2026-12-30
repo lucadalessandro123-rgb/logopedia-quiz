@@ -6406,6 +6406,991 @@
      "s": "L’AUC misura l’accuratezza: vale 1 per il test perfetto e 0,5 per quello inutile, quindi più è vicina a 1 migliore è il test."
     }
    ]
+  },
+  {
+   "n": 7,
+   "titolo": "Distribuzioni di probabilità, curva normale e Bernoulli",
+   "domande": [
+    {
+     "d": "Che cosa si intende per distribuzione teorica di probabilità?",
+     "o": [
+      "Una tabella che riporta le frequenze osservate in un campione estratto",
+      "Un grafico a rettangoli che riassume i dati raccolti su una popolazione",
+      "Un indice numerico che misura la dispersione dei dati attorno al centro",
+      "Un modello matematico che associa una probabilità ai valori possibili"
+     ],
+     "c": 3,
+     "s": "È teorica perché deriva da una regola matematica e non dal conteggio dei dati. Tabelle e istogrammi descrivono invece dati osservati."
+    },
+    {
+     "d": "In un esperimento ripetuto molte volte nelle stesse condizioni, che cosa accade alla frequenza relativa di un evento quando il numero delle prove cresce?",
+     "o": [
+      "Diventa identica alla probabilità dopo poche prove",
+      "Tende ad avvicinarsi alla probabilità teorica",
+      "Tende ad avvicinarsi al valore uno in ogni caso",
+      "Si allontana gradualmente dalla probabilità teorica"
+     ],
+     "c": 1,
+     "s": "La probabilità frequentista è proprio il valore verso cui tende la frequenza relativa con moltissime prove. L’uguaglianza esatta non è garantita."
+    },
+    {
+     "d": "Da un sacchetto si estrae una pallina 1000 volte, rimettendola sempre dentro, e 320 volte è rossa. Qual è la stima della probabilità di estrarre una pallina rossa?",
+     "o": [
+      "0,32",
+      "0,68",
+      "3,20",
+      "0,03"
+     ],
+     "c": 0,
+     "s": "La stima è la frequenza relativa: 320 ÷ 1000 = 0,32. Il valore 0,68 è la frequenza delle palline non rosse."
+    },
+    {
+     "d": "Quando la distribuzione di frequenza di un carattere diventa una distribuzione di probabilità?",
+     "o": [
+      "Quando si passa dal descrivere la popolazione al campionare per inferire",
+      "Quando si passa dal campionare la popolazione al descriverla per intero",
+      "Quando si passa da un carattere continuo a uno suddiviso in classi",
+      "Quando si passa da poche classi larghe a molte classi più strette"
+     ],
+     "c": 0,
+     "s": "Finché si descrive si parla di frequenze; estraendo a caso per trarre conclusioni sulla popolazione, le stesse proporzioni diventano probabilità."
+    },
+    {
+     "d": "Perché per una variabile continua non si può ragionare come per il conteggio delle palline di tre colori?",
+     "o": [
+      "Perché può assumere infiniti valori all’interno di un intervallo",
+      "Perché le estrazioni non avvengono mai in modo casuale",
+      "Perché la somma delle sue probabilità può superare uno",
+      "Perché i suoi valori possono essere soltanto numeri interi"
+     ],
+     "c": 0,
+     "s": "Tra due valori ne esistono sempre infiniti altri, quindi non è possibile contarli uno per uno come nelle variabili discrete."
+    },
+    {
+     "d": "Che cos’è il poligono di frequenza?",
+     "o": [
+      "La curva liscia che descrive il modello teorico",
+      "La linea spezzata che unisce le frequenze delle classi",
+      "La retta che divide la distribuzione in due metà",
+      "La serie di rettangoli affiancati, uno per ogni classe"
+     ],
+     "c": 1,
+     "s": "Il poligono si ottiene dai dati osservati raggruppati in classi. I rettangoli affiancati formano invece l’istogramma."
+    },
+    {
+     "d": "Nel poligono di frequenza di una variabile quantitativa continua, a che cosa corrisponde approssimativamente l’area compresa tra due valori?",
+     "o": [
+      "Alla deviazione standard dei valori che si trovano in quell’intervallo",
+      "Alla probabilità di estrarre un soggetto con un valore in quell’intervallo",
+      "Alla differenza tra la media e la mediana dei soggetti in quell’intervallo",
+      "Al numero di classi in cui sono suddivisi i valori di quell’intervallo"
+     ],
+     "c": 1,
+     "s": "L’area totale vale 1 e ogni sua porzione è una parte di 1, cioè una probabilità."
+    },
+    {
+     "d": "Nel poligono di frequenza dei pesi di un gruppo di neonati, l’area tra 3 e 3,5 kg è il 30% dell’area totale. Che cosa si può concludere?",
+     "o": [
+      "Un neonato estratto a caso pesa tra 3 e 3,5 kg con probabilità circa 0,30",
+      "Il 30% dei neonati ha un peso inferiore al valore minimo di 3 kg",
+      "Un neonato estratto a caso pesa esattamente 3 kg con probabilità circa 0,30",
+      "Il peso medio dei neonati supera di circa il 30% il valore di 3 kg"
+     ],
+     "c": 0,
+     "s": "L’area relativa a un intervallo è la probabilità di quell’intervallo, non di un singolo valore."
+    },
+    {
+     "d": "Perché la probabilità letta sul poligono di frequenza è solo approssimata?",
+     "o": [
+      "Perché il poligono ha un’area totale che è inferiore a uno",
+      "Perché il poligono è una rappresentazione grezza dei dati osservati",
+      "Perché il poligono considera soltanto i valori più vicini alla media",
+      "Perché il poligono si può disegnare solo per variabili discrete"
+     ],
+     "c": 1,
+     "s": "La probabilità teorica è descritta da una curva continua e liscia, mentre il poligono è una linea spezzata ricavata dai dati."
+    },
+    {
+     "d": "In un istogramma, che cosa succede all’ampiezza delle classi se si aumenta il loro numero a parità di dati?",
+     "o": [
+      "Diminuisce, fino a tendere a zero",
+      "Aumenta, fino a coprire tutto l’asse",
+      "Resta uguale, ma si riduce l’area totale",
+      "Resta uguale, ma cambia la media"
+     ],
+     "c": 0,
+     "s": "Lo stesso spazio viene diviso in più parti, quindi ogni parte è più stretta. L’area totale rimane 1."
+    },
+    {
+     "d": "Che cos’è la funzione di densità di frequenza?",
+     "o": [
+      "La linea spezzata che si ottiene unendo i valori osservati in poche classi",
+      "La curva liscia a cui si arriva quando l’ampiezza delle classi tende a zero",
+      "La somma delle frequenze di tutte le classi in cui sono divisi i dati",
+      "Il rapporto tra il numero delle classi e il numero totale dei soggetti"
+     ],
+     "c": 1,
+     "s": "Al limite, il poligono di frequenza si sovrappone a una linea continua, che descrive la distribuzione teorica della variabile."
+    },
+    {
+     "d": "Quale differenza c’è tra il poligono di frequenza e la curva liscia che gli si sovrappone?",
+     "o": [
+      "Il poligono misura la variabilità, la curva misura la tendenza centrale",
+      "Il poligono riguarda variabili discrete, la curva variabili qualitative",
+      "Il poligono viene dai dati osservati, la curva è un modello teorico",
+      "Il poligono è un modello teorico, la curva viene dai dati osservati"
+     ],
+     "c": 2,
+     "s": "Le due linee si somigliano, ma il poligono descrive ciò che è stato osservato, mentre la curva è una descrizione teorica."
+    },
+    {
+     "d": "Che cos’è una variabile aleatoria, o casuale?",
+     "o": [
+      "Una variabile che raccoglie soltanto le misure errate di un esperimento",
+      "Una variabile che assume valori numerici, ciascuno con una certa probabilità",
+      "Una variabile che descrive a parole gli esiti già osservati in un campione",
+      "Una variabile che assume lo stesso valore in tutte le prove ripetute"
+     ],
+     "c": 1,
+     "s": "La variabile aleatoria associa un numero agli esiti di un esperimento casuale, e a ogni modalità è legata una probabilità."
+    },
+    {
+     "d": "Che cosa distingue la variabile statistica dalla variabile aleatoria?",
+     "o": [
+      "La statistica è solo teorica, l’aleatoria deriva dai dati raccolti",
+      "La statistica è sempre continua, l’aleatoria sempre discreta",
+      "La statistica riguarda i campioni, l’aleatoria le popolazioni",
+      "La statistica è già osservata, l’aleatoria non lo è ancora"
+     ],
+     "c": 3,
+     "s": "Della variabile aleatoria si conoscono solo i valori possibili e le loro probabilità; quella statistica è fatta di dati effettivamente raccolti."
+    },
+    {
+     "d": "Quando una variabile aleatoria si dice discreta?",
+     "o": [
+      "Quando le sue realizzazioni hanno tutte la stessa probabilità",
+      "Quando l’insieme delle sue realizzazioni è un intervallo reale",
+      "Quando l’insieme delle sue realizzazioni è finito o numerabile",
+      "Quando la sua legge di probabilità è una curva simmetrica"
+     ],
+     "c": 2,
+     "s": "I valori di una variabile discreta si possono contare, come 0, 1, 2, 3. Se i valori riempiono un intervallo, la variabile è continua."
+    },
+    {
+     "d": "Quando una variabile aleatoria si dice continua?",
+     "o": [
+      "Quando può assumere valori diversi a ogni ripetizione dell’esperimento",
+      "Quando può assumere qualunque valore in un intervallo della retta reale",
+      "Quando può assumere un numero finito di valori, ciascuno numerabile",
+      "Quando può assumere soltanto due valori, indicati con zero e con uno"
+     ],
+     "c": 1,
+     "s": "L’insieme delle realizzazioni è un intervallo, quindi comprende infiniti valori intermedi."
+    },
+    {
+     "d": "Come si chiama la legge di probabilità di una variabile aleatoria discreta?",
+     "o": [
+      "Punteggio standardizzato, z",
+      "Deviazione standard, σ",
+      "Funzione di probabilità, p(x)",
+      "Funzione di densità, f(x)"
+     ],
+     "c": 2,
+     "s": "La funzione di probabilità assegna una probabilità a ogni singolo valore. La funzione di densità si usa per le variabili continue."
+    },
+    {
+     "d": "Come si chiama la legge che descrive una variabile aleatoria continua?",
+     "o": [
+      "Funzione di probabilità dei valori, p(x)",
+      "Funzione di frequenza osservata, n(x)",
+      "Funzione di densità di probabilità, f(x)",
+      "Funzione di standardizzazione, z(x)"
+     ],
+     "c": 2,
+     "s": "Per le variabili continue la probabilità è data dall’area sotto f(x), mentre p(x) si riferisce alle variabili discrete."
+    },
+    {
+     "d": "Quale gruppo comprende soltanto distribuzioni di variabili aleatorie discrete?",
+     "o": [
+      "Bernoulli, binomiale e Poisson",
+      "Binomiale, Poisson e t di Student",
+      "Normale, t di Student e chi-quadrato",
+      "Bernoulli, normale e chi-quadrato"
+     ],
+     "c": 0,
+     "s": "Normale, t di Student e chi-quadrato sono distribuzioni di variabili continue."
+    },
+    {
+     "d": "Una variabile discreta assume i valori 0, 1 e 2. Se p(0) = 0,2 e p(1) = 0,5, quanto vale p(2)?",
+     "o": [
+      "1,0",
+      "0,3",
+      "0,1",
+      "0,7"
+     ],
+     "c": 1,
+     "s": "La somma di tutte le probabilità deve essere 1, quindi p(2) = 1 − 0,2 − 0,5 = 0,3."
+    },
+    {
+     "d": "Perché la somma delle probabilità di tutti i valori di una variabile discreta è uguale a 1?",
+     "o": [
+      "Perché ciascuno dei valori possibili ha la stessa probabilità",
+      "Perché il valore più probabile ha una probabilità pari a uno",
+      "Perché uno dei valori possibili deve necessariamente verificarsi",
+      "Perché i valori possibili si possono verificare tutti insieme"
+     ],
+     "c": 2,
+     "s": "Il totale corrisponde al 100% dei casi. I singoli valori possono avere probabilità diverse tra loro."
+    },
+    {
+     "d": "Si lanciano due monete e X è il numero di volte in cui esce testa. Perché X = 1 è più probabile di X = 2?",
+     "o": [
+      "Perché si ottiene con due esiti, anziché con uno solo",
+      "Perché il secondo lancio dipende dal risultato del primo",
+      "Perché testa ha meno probabilità di uscire rispetto a croce",
+      "Perché si trova al centro tra i valori possibili"
+     ],
+     "c": 0,
+     "s": "Una sola testa si ottiene con TC e con CT (2 esiti su 4), due teste soltanto con TT (1 esito su 4)."
+    },
+    {
+     "d": "In una variabile aleatoria continua, quanto vale la probabilità di un singolo valore esatto?",
+     "o": [
+      "Uno, perché quel valore è sempre possibile",
+      "Zero, perché i valori possibili sono infiniti",
+      "Un mezzo, perché la curva è divisa a metà",
+      "Quanto l’altezza della curva in quel punto"
+     ],
+     "c": 1,
+     "s": "Sopra un singolo punto non c’è area, quindi la probabilità è nulla. L’altezza della curva è una densità, non una probabilità."
+    },
+    {
+     "d": "Come si ottiene la probabilità che una variabile continua sia compresa tra a e b?",
+     "o": [
+      "Come altezza di f(x) nel punto b",
+      "Come somma di f(a) e di f(b)",
+      "Come area sotto f(x) tra a e b",
+      "Come distanza tra a e b sull’asse x"
+     ],
+     "c": 2,
+     "s": "L’area compresa tra i due estremi, rapportata all’area totale pari a 1, è la probabilità dell’intervallo."
+    },
+    {
+     "d": "Quanto vale l’area totale sotto una funzione di densità di probabilità?",
+     "o": [
+      "Vale 0,5, cioè il 50%",
+      "Vale 1, cioè il 100%",
+      "Dipende dalla deviazione standard",
+      "Dipende dalla media"
+     ],
+     "c": 1,
+     "s": "L’area comprende tutti i valori possibili, quindi corrisponde alla certezza, qualunque siano i parametri della curva."
+    },
+    {
+     "d": "[Da esame] Dovendo descrivere una curva normale, che cosa si deve indicare sull’asse delle ascisse (X)?",
+     "o": [
+      "I possibili valori della variabile casuale",
+      "Le probabilità dei singoli valori",
+      "Le frequenze osservate nel campione",
+      "I valori della funzione di densità"
+     ],
+     "c": 0,
+     "s": "La descrizione della curva parte dagli assi: sull’asse X stanno i possibili valori della variabile, mentre la densità si legge sull’asse Y."
+    },
+    {
+     "d": "[Da esame] Dovendo disegnare una curva normale, che cosa si deve indicare sull’asse delle ordinate (Y)?",
+     "o": [
+      "I possibili valori assunti dalla variabile casuale",
+      "Le deviazioni standard calcolate dalla media",
+      "I valori della funzione di densità di probabilità",
+      "Le probabilità associate ai singoli valori di x"
+     ],
+     "c": 2,
+     "s": "L’asse Y non riporta probabilità, perché nelle variabili continue la probabilità è un’area e non un’altezza."
+    },
+    {
+     "d": "Che cosa rappresenta un singolo punto della curva normale?",
+     "o": [
+      "Una frequenza osservata",
+      "Una deviazione dalla media",
+      "Una probabilità dell’evento",
+      "Una densità di probabilità"
+     ],
+     "c": 3,
+     "s": "L’altezza della curva indica quanto i valori sono fitti in quella zona. Per avere una probabilità occorre considerare un’area."
+    },
+    {
+     "d": "Come si comportano le code della curva normale allontanandosi dal centro?",
+     "o": [
+      "Risalgono gradualmente dopo i due punti di flesso",
+      "Si avvicinano all’asse orizzontale senza toccarlo",
+      "Toccano l’asse orizzontale a tre deviazioni standard",
+      "Restano parallele all’asse orizzontale a quota fissa"
+     ],
+     "c": 1,
+     "s": "La distribuzione teorica si estende all’infinito: la probabilità nelle code diventa sempre più piccola, ma la curva non si annulla."
+    },
+    {
+     "d": "Da quali due parametri dipende la forma e la posizione di una curva normale?",
+     "o": [
+      "Dalla media μ e dalla deviazione standard σ",
+      "Dal valore minimo e dal valore massimo di x",
+      "Dalla probabilità p e dal suo complemento q",
+      "Dalla mediana e dal numero delle osservazioni"
+     ],
+     "c": 0,
+     "s": "Fissati μ e σ, la curva è individuata in modo unico. p e q riguardano invece la distribuzione di Bernoulli."
+    },
+    {
+     "d": "Nella notazione x ~ N(μ, σ²), che cosa rappresentano i due valori tra parentesi?",
+     "o": [
+      "La media e la varianza",
+      "La media e la mediana",
+      "La varianza e la media",
+      "La media e la deviazione standard"
+     ],
+     "c": 0,
+     "s": "Il primo parametro è sempre la media. Il quadrato indica che il secondo è la varianza; scrivendo σ si avrebbe la deviazione standard."
+    },
+    {
+     "d": "In quale punto del grafico si individua la media di una curva normale?",
+     "o": [
+      "Nel primo punto di flesso da sinistra",
+      "Sotto il picco, al centro della curva",
+      "A metà tra il picco e la coda destra",
+      "Dove la curva raggiunge l’asse orizzontale"
+     ],
+     "c": 1,
+     "s": "La curva è simmetrica e il valore in corrispondenza del picco è la media."
+    },
+    {
+     "d": "Che cosa sono i punti di flesso di una curva?",
+     "o": [
+      "I punti in cui la curva cambia concavità",
+      "I punti in cui la curva incontra l’asse X",
+      "I punti in cui la curva ha pendenza nulla",
+      "I punti in cui la curva raggiunge il massimo"
+     ],
+     "c": 0,
+     "s": "In un punto di flesso si passa da un tratto convesso (∪) a uno concavo (∩) o viceversa."
+    },
+    {
+     "d": "Come si presenta la concavità della curva normale procedendo da sinistra a destra?",
+     "o": [
+      "Convessa, poi concava al centro, poi di nuovo convessa",
+      "Concava, poi convessa al centro, poi di nuovo concava",
+      "Concava fino al picco, poi convessa per tutta la discesa",
+      "Convessa fino al picco, poi concava per tutta la discesa"
+     ],
+     "c": 0,
+     "s": "La curvatura cambia due volte, in corrispondenza dei due punti di flesso; il tratto centrale ha forma di ∩."
+    },
+    {
+     "d": "In una curva normale, a che cosa corrisponde graficamente la deviazione standard σ?",
+     "o": [
+      "Alla distanza tra i due punti di flesso",
+      "Alla distanza tra la media e la fine della coda",
+      "All’altezza della curva in corrispondenza della media",
+      "Alla distanza tra la media e un punto di flesso"
+     ],
+     "c": 3,
+     "s": "I punti di flesso si trovano in μ − σ e μ + σ. La distanza tra i due flessi è quindi il doppio, cioè 2σ."
+    },
+    {
+     "d": "Una curva normale ha media 50 e un punto di flesso in corrispondenza di 56. Quanto vale la deviazione standard?",
+     "o": [
+      "3",
+      "6",
+      "56",
+      "12"
+     ],
+     "c": 1,
+     "s": "La deviazione standard è la distanza tra media e punto di flesso: 56 − 50 = 6. Il valore 12 è la distanza tra i due flessi."
+    },
+    {
+     "d": "Che cosa succede a una curva normale se aumenta la media μ, mentre σ resta uguale?",
+     "o": [
+      "Si sposta a sinistra senza cambiare forma",
+      "Si alza e si restringe restando al suo posto",
+      "Si sposta a destra senza cambiare forma",
+      "Si abbassa e si allarga restando al suo posto"
+     ],
+     "c": 2,
+     "s": "La media controlla la posizione della distribuzione sull’asse X; la forma dipende invece da σ."
+    },
+    {
+     "d": "Che cosa succede a una curva normale se aumenta la deviazione standard σ, mentre μ resta uguale?",
+     "o": [
+      "Il picco si abbassa e la curva si allarga",
+      "Il picco si alza e la curva si restringe",
+      "Il picco si sposta verso i valori minori",
+      "Il picco si sposta verso i valori maggiori"
+     ],
+     "c": 0,
+     "s": "Aumentando σ i punti di flesso si allontanano dalla media, i valori sono più dispersi e le code più ampie."
+    },
+    {
+     "d": "Perché una curva normale che si allarga deve anche abbassarsi?",
+     "o": [
+      "Perché le code devono toccare l’asse orizzontale",
+      "Perché la media deve restare uguale a 0",
+      "Perché i punti di flesso devono restare fissi",
+      "Perché l’area totale deve restare uguale a 1"
+     ],
+     "c": 3,
+     "s": "Se la stessa area occupa più spazio in larghezza, deve averne meno in altezza."
+    },
+    {
+     "d": "Quale relazione lega media, mediana e moda in una distribuzione normale?",
+     "o": [
+      "La media è maggiore di mediana e moda",
+      "Coincidono tutte e tre nello stesso valore",
+      "Sono distanti tra loro una deviazione standard",
+      "La moda è maggiore di media e mediana"
+     ],
+     "c": 1,
+     "s": "La coincidenza deriva dalla perfetta simmetria della curva rispetto al centro."
+    },
+    {
+     "d": "In una distribuzione normale con media 120, qual è la probabilità di ottenere un valore maggiore di 120?",
+     "o": [
+      "0,5",
+      "1",
+      "0,682",
+      "0"
+     ],
+     "c": 0,
+     "s": "La media divide la curva simmetrica in due metà uguali, ciascuna con il 50% dell’area. L’intervallo va da 120 a più infinito."
+    },
+    {
+     "d": "Che cosa si intende per errore accidentale di misura?",
+     "o": [
+      "L’errore dovuto alla scelta di un campione non casuale",
+      "L’errore dovuto a una sola causa nota e correggibile",
+      "L’errore dovuto a uno strumento tarato in modo scorretto",
+      "L’errore dovuto a cause indipendenti e non individuabili"
+     ],
+     "c": 3,
+     "s": "Deriva da molte piccole cause casuali. Per questo gli errori si distribuiscono in modo simile alla curva normale."
+    },
+    {
+     "d": "Come si calcola l’errore di una singola misurazione nella curva degli errori accidentali?",
+     "o": [
+      "Come prodotto tra la misura e la media",
+      "Come scarto tra la misura e la media",
+      "Come somma tra la misura e la media",
+      "Come rapporto tra la misura e la media"
+     ],
+     "c": 1,
+     "s": "Lo scarto è una differenza: è positivo se la misura supera la media e negativo se è inferiore."
+    },
+    {
+     "d": "Nella curva degli errori accidentali, quanto vale in media l’errore?",
+     "o": [
+      "Zero, perché errori positivi e negativi si compensano",
+      "Quanto la media delle misure, perché ne sono una parte",
+      "Quanto σ, perché gli errori dipendono dalla variabilità",
+      "Uno, perché gli errori formano una distribuzione normale"
+     ],
+     "c": 0,
+     "s": "Gli errori mediamente si annullano, quindi la loro distribuzione è centrata sullo zero."
+    },
+    {
+     "d": "Nella curva degli errori accidentali, come varia la probabilità di un errore al crescere della sua grandezza?",
+     "o": [
+      "Diminuisce per gli errori positivi e aumenta per i negativi",
+      "Aumenta, sia per errori positivi sia per errori negativi",
+      "Resta costante, sia per errori positivi sia per errori negativi",
+      "Diminuisce, sia per errori positivi sia per errori negativi"
+     ],
+     "c": 3,
+     "s": "Gli errori grandi si trovano nelle code, dove l’area è piccola. Errori opposti della stessa grandezza sono ugualmente probabili."
+    },
+    {
+     "d": "Quale tipo di fenomeno tende a distribuirsi in modo approssimativamente normale?",
+     "o": [
+      "Quello che ammette soltanto due esiti, successo e insuccesso",
+      "Quello influenzato da molti piccoli fattori casuali indipendenti",
+      "Quello in cui ogni valore possibile ha la stessa probabilità",
+      "Quello influenzato da un unico fattore principale e costante"
+     ],
+     "c": 1,
+     "s": "È il motivo per cui la normale descrive gli errori di misura e molti fenomeni naturali e biologici."
+    },
+    {
+     "d": "Perché si parla di «doppia infinità» di curve normali?",
+     "o": [
+      "Perché sia μ sia σ possono assumere infiniti valori",
+      "Perché ogni curva contiene infiniti valori su due assi",
+      "Perché la curva si estende all’infinito in due direzioni",
+      "Perché i punti di flesso sono due per infinite curve"
+     ],
+     "c": 0,
+     "s": "A ogni coppia di valori di μ e σ corrisponde una diversa curva normale."
+    },
+    {
+     "d": "Quali parametri ha la curva normale standardizzata?",
+     "o": [
+      "Media 0 e deviazione standard 0,5",
+      "Media 0 e deviazione standard 1",
+      "Media 1 e deviazione standard 0",
+      "Media 1 e deviazione standard 1"
+     ],
+     "c": 1,
+     "s": "È la curva di riferimento a cui si possono ricondurre tutte le altre normali."
+    },
+    {
+     "d": "Che cosa misura la curtosi di una distribuzione?",
+     "o": [
+      "La posizione del centro della curva lungo l’asse orizzontale",
+      "La differenza tra la parte destra e la parte sinistra della curva",
+      "La distanza media dei singoli valori dal centro della curva",
+      "L’appiattimento della curva, in particolare nella zona centrale"
+     ],
+     "c": 3,
+     "s": "La curtosi descrive quanto la curva è appuntita o schiacciata. Il confronto tra destra e sinistra riguarda invece la simmetria."
+    },
+    {
+     "d": "A quali distribuzioni si può applicare il concetto di curtosi?",
+     "o": [
+      "Alle sole distribuzioni di variabili discrete",
+      "A tutte le distribuzioni, tranne la normale",
+      "Alla sola distribuzione normale standardizzata",
+      "A tutte le funzioni di densità di probabilità"
+     ],
+     "c": 3,
+     "s": "La curtosi non è limitata alla normale, che serve come termine di paragone."
+    },
+    {
+     "d": "Come si definisce una distribuzione con un picco più accentuato di quello della normale?",
+     "o": [
+      "Platicurtica, o iponormale",
+      "Mesocurtica, o normale",
+      "Standardizzata, o ridotta",
+      "Leptocurtica, o ipernormale"
+     ],
+     "c": 3,
+     "s": "Nella leptocurtica i valori centrali sono più frequenti; nella platicurtica il picco è invece più schiacciato."
+    },
+    {
+     "d": "Quale caratteristica ha una distribuzione platicurtica, o iponormale?",
+     "o": [
+      "Una minore frequenza dei valori centrali",
+      "Una media diversa dalla mediana",
+      "La stessa curtosi della curva normale",
+      "Una maggiore frequenza dei valori centrali"
+     ],
+     "c": 0,
+     "s": "Il picco è più schiacciato rispetto alla normale perché i valori centrali sono meno frequenti."
+    },
+    {
+     "d": "La distribuzione t di Student è simile alla normale, ma ha code più spesse. Come si classifica per la curtosi?",
+     "o": [
+      "Platicurtica",
+      "Leptocurtica",
+      "Asimmetrica",
+      "Mesocurtica"
+     ],
+     "c": 1,
+     "s": "Le code più spesse indicano che i valori lontani dal centro sono più probabili che nella normale: è la caratteristica delle distribuzioni leptocurtiche."
+    },
+    {
+     "d": "[Da esame] Una curva normale è più bassa e più larga di un’altra curva normale. Qual è la sua curtosi?",
+     "o": [
+      "Iponormale, perché la sua varianza è maggiore",
+      "Platicurtica, perché il suo picco è più basso",
+      "Mesocurtica, perché resta una curva normale",
+      "Leptocurtica, perché le sue code sono più larghe"
+     ],
+     "c": 2,
+     "s": "È cambiata soltanto la deviazione standard: tutte le curve normali sono mesocurtiche, qualunque sia σ."
+    },
+    {
+     "d": "[Da esame] Quale differenza c’è tra deviazione standard e curtosi?",
+     "o": [
+      "La prima descrive l’area della curva, la seconda la posizione della media",
+      "La prima descrive la dispersione, la seconda la forma rispetto alla normale",
+      "La prima descrive la posizione del centro, la seconda la simmetria dei lati",
+      "La prima descrive la forma rispetto alla normale, la seconda la dispersione"
+     ],
+     "c": 1,
+     "s": "Cambiando σ si modifica quanto i dati sono sparsi attorno alla media, non la natura della distribuzione."
+    },
+    {
+     "d": "In una distribuzione normale, quale percentuale di valori si trova tra μ − σ e μ + σ?",
+     "o": [
+      "95,4%",
+      "50,0%",
+      "68,2%",
+      "99,7%"
+     ],
+     "c": 2,
+     "s": "È l’area compresa tra i due punti di flesso. Il 95,4% corrisponde a due deviazioni standard e il 99,7% a tre."
+    },
+    {
+     "d": "In una distribuzione normale, quale intervallo contiene circa il 95,4% dei valori?",
+     "o": [
+      "Da μ − σ a μ + σ",
+      "Da μ a μ + 2σ",
+      "Da μ − 2σ a μ + 2σ",
+      "Da μ − 3σ a μ + 3σ"
+     ],
+     "c": 2,
+     "s": "L’intervallo si estende di due deviazioni standard su entrambi i lati della media."
+    },
+    {
+     "d": "Una variabile normale ha media 100 e deviazione standard 10. Tra quali valori si trova circa il 99,7% delle osservazioni?",
+     "o": [
+      "Tra 90 e 110",
+      "Tra 97 e 103",
+      "Tra 80 e 120",
+      "Tra 70 e 130"
+     ],
+     "c": 3,
+     "s": "Il 99,7% corrisponde a tre deviazioni standard: 100 − 30 = 70 e 100 + 30 = 130."
+    },
+    {
+     "d": "Per un gruppo di adulti si riportano peso medio 70 kg e deviazione standard 30 kg, con distribuzione normale. Che cosa suggerisce la regola delle tre deviazioni standard?",
+     "o": [
+      "I dati sono plausibili, perché il 99,7% pesa più di 70 kg",
+      "I dati non sono plausibili, perché σ dovrebbe essere uguale a 1",
+      "I dati non sono plausibili, perché si otterrebbero pesi negativi",
+      "I dati sono plausibili, perché la media è maggiore di σ"
+     ],
+     "c": 2,
+     "s": "L’estremo inferiore sarebbe 70 − 3 · 30 = −20 kg, valore impossibile: σ è troppo grande rispetto alla media."
+    },
+    {
+     "d": "Quali indici conviene usare al posto di media e deviazione standard se la distribuzione è asimmetrica?",
+     "o": [
+      "La moda e la varianza",
+      "La varianza e il range",
+      "Il punteggio z e la media",
+      "La mediana e i quartili"
+     ],
+     "c": 3,
+     "s": "Media e deviazione standard descrivono bene distribuzioni approssimativamente simmetriche."
+    },
+    {
+     "d": "Che cosa permette di fare la standardizzazione?",
+     "o": [
+      "Trasformare qualunque campione piccolo in uno molto più numeroso",
+      "Trasformare qualunque distribuzione asimmetrica in una simmetrica",
+      "Ricondurre qualunque curva normale a quella con media 0 e σ pari a 1",
+      "Ricondurre qualunque variabile continua a una con due soli valori"
+     ],
+     "c": 2,
+     "s": "Così basta una sola tavola delle aree per calcolare le probabilità di tutte le distribuzioni normali."
+    },
+    {
+     "d": "Con quale formula si standardizza un valore x?",
+     "o": [
+      "z = (x − σ) ÷ μ",
+      "z = (x + μ) ÷ σ",
+      "z = (x − μ) ÷ σ",
+      "z = (x · σ) + μ"
+     ],
+     "c": 2,
+     "s": "Prima si sottrae la media, poi si divide per la deviazione standard. L’ultima forma ricorda la trasformazione inversa."
+    },
+    {
+     "d": "Che cosa indica il punteggio z di un valore?",
+     "o": [
+      "Quale altezza ha la curva in quel punto",
+      "Quale percentuale di soggetti ha lo stesso valore",
+      "A quante unità di misura dalla mediana si trova",
+      "A quante deviazioni standard dalla media si trova"
+     ],
+     "c": 3,
+     "s": "Dividendo la distanza dalla media per σ, la distanza si esprime in numero di deviazioni standard."
+    },
+    {
+     "d": "Nella standardizzazione, quale effetto ha la sottrazione della media?",
+     "o": [
+      "Riduce l’area totale sotto la curva",
+      "Trasforma le aree in percentuali",
+      "Sposta il centro della curva sullo zero",
+      "Rende la deviazione standard uguale a uno"
+     ],
+     "c": 2,
+     "s": "Il valore uguale alla media diventa μ − μ = 0. È la divisione per σ a portare la deviazione standard a 1."
+    },
+    {
+     "d": "Una variabile normale ha media 100 e deviazione standard 8. Qual è il punteggio z del valore 88?",
+     "o": [
+      "1,5",
+      "−12",
+      "−0,12",
+      "−1,5"
+     ],
+     "c": 3,
+     "s": "(88 − 100) ÷ 8 = −12 ÷ 8 = −1,5. Il segno negativo indica un valore sotto la media."
+    },
+    {
+     "d": "Che cosa accade alle probabilità degli intervalli quando si standardizza una variabile normale?",
+     "o": [
+      "Restano uguali, perché cambia solo la scala di misura",
+      "Diminuiscono, perché si divide per la deviazione standard",
+      "Aumentano, perché la media viene portata a zero",
+      "Diventano tutte uguali, perché la varianza vale uno"
+     ],
+     "c": 0,
+     "s": "L’area di un intervallo prima e dopo la trasformazione è la stessa: per questo si può usare la tavola."
+    },
+    {
+     "d": "Nella tavola delle aree nella coda superiore della normale standardizzata, che cosa indica ogni numero interno?",
+     "o": [
+      "L’area a sinistra del valore z",
+      "L’area tra la media e il valore z",
+      "L’altezza della curva nel valore z",
+      "L’area a destra del valore z"
+     ],
+     "c": 3,
+     "s": "Il numero è la probabilità di ottenere un valore maggiore di z."
+    },
+    {
+     "d": "Come si cerca z = 1,27 nella tavola della normale standardizzata?",
+     "o": [
+      "Riga 1,0 e colonna 0,27",
+      "Riga 1,7 e colonna 0,02",
+      "Riga 1,2 e colonna 0,07",
+      "Riga 0,07 e colonna 1,20"
+     ],
+     "c": 2,
+     "s": "Si scompone z: la prima colonna della tavola riporta il numero con il primo decimale, la prima riga i centesimi."
+    },
+    {
+     "d": "Qual è l’ordine corretto per trovare la probabilità che una variabile normale superi un certo valore x?",
+     "o": [
+      "Calcolare l’area, cercare x, dividere per la media",
+      "Leggere l’area, calcolare la media, cercare z",
+      "Calcolare z, cercarlo nella tavola, leggere l’area",
+      "Cercare x nella tavola, leggere l’area, calcolare z"
+     ],
+     "c": 2,
+     "s": "La tavola riguarda la normale standardizzata, quindi il valore originale va prima trasformato in z."
+    },
+    {
+     "d": "Nella tavola, l’area a destra di z = 1,50 è 0,067. Quanto vale l’area a sinistra di z = −1,50?",
+     "o": [
+      "0,433",
+      "−0,067",
+      "0,933",
+      "0,067"
+     ],
+     "c": 3,
+     "s": "Per la simmetria della curva, le due code hanno la stessa area. Per questo non serve una tavola dei valori negativi."
+    },
+    {
+     "d": "Quale area lascia alla propria destra il valore z = 1,645?",
+     "o": [
+      "L’1%",
+      "Il 2,5%",
+      "Il 5%",
+      "Lo 0,5%"
+     ],
+     "c": 2,
+     "s": "È uno dei valori da conoscere bene: z = 1,96 lascia invece a destra il 2,5%, 2,33 l’1% e 2,58 lo 0,5%."
+    },
+    {
+     "d": "Quale valore di z lascia alla propria destra il 2,5% dell’area?",
+     "o": [
+      "1,96",
+      "2,33",
+      "1,645",
+      "2,58"
+     ],
+     "c": 0,
+     "s": "Il valore 1,645 lascia a destra il 5%, 2,33 l’1% e 2,58 lo 0,5%."
+    },
+    {
+     "d": "Si cerca il valore z che lascia a destra un’area di 0,050, ma nella tavola compaiono solo 0,051 (z = 1,64) e 0,049 (z = 1,65). Come si procede?",
+     "o": [
+      "Si sottraggono le due aree da uno",
+      "Si fa la media dei due valori di z",
+      "Si sceglie il valore di z più grande",
+      "Si sommano i due valori di z"
+     ],
+     "c": 1,
+     "s": "0,050 è a metà tra le due aree, quindi anche z è a metà tra 1,64 e 1,65, cioè 1,645."
+    },
+    {
+     "d": "Due valori standardizzati sono entrambi positivi. Come si trova, con le aree a destra, la probabilità dell’intervallo tra loro?",
+     "o": [
+      "Si sommano le due aree e si toglie da uno",
+      "Si sommano le due aree tra loro",
+      "Si moltiplicano le due aree tra loro",
+      "Si sottrae l’area minore dalla maggiore"
+     ],
+     "c": 3,
+     "s": "L’area a destra del valore più grande è contenuta nell’altra, quindi va tolta per isolare la fascia intermedia."
+    },
+    {
+     "d": "Una variabile normale ha media 50 e deviazione standard 10. L’area a destra di z = 1 è 0,159 e quella a destra di z = 2 è 0,023. Qual è la probabilità di un valore tra 60 e 70?",
+     "o": [
+      "0,864",
+      "0,818",
+      "0,182",
+      "0,136"
+     ],
+     "c": 3,
+     "s": "60 corrisponde a z = 1 e 70 a z = 2. I segni sono uguali, quindi 0,159 − 0,023 = 0,136."
+    },
+    {
+     "d": "Un intervallo va da un z negativo a un z positivo e si conoscono le aree delle due code esterne. Come si ottiene la sua probabilità?",
+     "o": [
+      "Si sommano le code e si toglie il risultato da uno",
+      "Si sottrae da uno soltanto la coda di destra",
+      "Si sottrae la coda minore dalla coda maggiore",
+      "Si sommano le code e si usa direttamente il risultato"
+     ],
+     "c": 0,
+     "s": "La somma delle code è l’area fuori dall’intervallo. Tolta dall’area totale, resta la parte centrale."
+    },
+    {
+     "d": "Una variabile normale ha media 50 e deviazione standard 10. L’area a sinistra di z = −1 è 0,159 e quella a destra di z = 2 è 0,023. Qual è la probabilità di un valore tra 40 e 70?",
+     "o": [
+      "0,841",
+      "0,136",
+      "0,182",
+      "0,818"
+     ],
+     "c": 3,
+     "s": "L’intervallo attraversa la media: 1 − (0,159 + 0,023) = 0,818. Il valore 0,182 è l’area fuori dall’intervallo."
+    },
+    {
+     "d": "Che cos’è il 95° percentile di una distribuzione?",
+     "o": [
+      "Il valore che ha il 95% dell’area alla sua sinistra",
+      "Il valore che ha il 95% dell’area alla sua destra",
+      "Il valore osservato nel 95% dei soggetti",
+      "Il valore che si trova a 95 unità dalla media"
+     ],
+     "c": 0,
+     "s": "A destra del 95° percentile resta il 5% dell’area."
+    },
+    {
+     "d": "Con quale formula si torna dal punteggio z alla scala originale dei dati?",
+     "o": [
+      "x = (z + σ) · μ",
+      "x = (z − μ) ÷ σ",
+      "x = z · μ + σ",
+      "x = z · σ + μ"
+     ],
+     "c": 3,
+     "s": "È la trasformazione inversa: moltiplicando per σ si ottiene la distanza dalla media, poi si somma la media."
+    },
+    {
+     "d": "Una variabile normale ha media 100 e deviazione standard 10. Sapendo che z = 1,645 lascia a destra il 5% dell’area, qual è il 95° percentile?",
+     "o": [
+      "101,645",
+      "105,00",
+      "116,45",
+      "83,55"
+     ],
+     "c": 2,
+     "s": "x = 1,645 · 10 + 100 = 116,45. Il valore 83,55 si otterrebbe con z negativo e corrisponde al 5° percentile."
+    },
+    {
+     "d": "Che cosa caratterizza un esperimento bernoulliano?",
+     "o": [
+      "Ammette un solo esito, noto prima della prova",
+      "Ammette infiniti esiti in un intervallo continuo",
+      "Ammette due soli esiti, successo e insuccesso",
+      "Ammette tre o più esiti con uguale probabilità"
+     ],
+     "c": 2,
+     "s": "La variabile assume il valore 1 in caso di successo e 0 in caso di insuccesso, quindi è discreta."
+    },
+    {
+     "d": "Se p è la probabilità di successo in una distribuzione di Bernoulli, come si calcola la probabilità di insuccesso q?",
+     "o": [
+      "q = 1 − p",
+      "q = 1 ÷ p",
+      "q = p · p",
+      "q = p − 1"
+     ],
+     "c": 0,
+     "s": "Gli esiti possibili sono solo due, quindi le loro probabilità insieme fanno 1."
+    },
+    {
+     "d": "In uno studio su una malattia, si pone x = 1 se la malattia è presente e x = 0 se è assente. Che cosa indica il «successo» nella distribuzione di Bernoulli?",
+     "o": [
+      "La presenza della malattia",
+      "La correttezza della diagnosi",
+      "La guarigione del paziente",
+      "L’assenza della malattia"
+     ],
+     "c": 0,
+     "s": "Al successo corrisponde il valore 1, cioè l’esito di interesse, anche quando non è un evento favorevole."
+    },
+    {
+     "d": "A che cosa è uguale la media di una distribuzione di Bernoulli?",
+     "o": [
+      "Alla radice quadrata di P",
+      "Alla probabilità di successo P",
+      "Al numero totale dei successi K",
+      "Alla probabilità di insuccesso Q"
+     ],
+     "c": 1,
+     "s": "Sommando tutti gli 0 e gli 1 e dividendo per N si ottiene K ÷ N, cioè la proporzione di successi."
+    },
+    {
+     "d": "Con quale formula si calcola la deviazione standard di una distribuzione di Bernoulli?",
+     "o": [
+      "P ÷ (1 − P)",
+      "P · (1 − P)",
+      "√[P · (1 − P)]",
+      "√[P + (1 − P)]"
+     ],
+     "c": 2,
+     "s": "Il prodotto P · (1 − P) è la varianza; la deviazione standard ne è la radice quadrata."
+    },
+    {
+     "d": "In una distribuzione di Bernoulli P = 0,2. Quanto vale la deviazione standard?",
+     "o": [
+      "0,8",
+      "0,16",
+      "0,2",
+      "0,4"
+     ],
+     "c": 3,
+     "s": "√(0,2 · 0,8) = √0,16 = 0,4. Il valore 0,16 è la varianza."
+    },
+    {
+     "d": "Quanto vale la deviazione standard di una distribuzione di Bernoulli quando P = 0 oppure P = 1?",
+     "o": [
+      "Uno, perché tutti i soggetti hanno lo stesso valore",
+      "Un mezzo, perché i due esiti sono equiprobabili",
+      "Zero, perché tutti i soggetti hanno lo stesso valore",
+      "Zero, perché metà dei soggetti ha valore uno"
+     ],
+     "c": 2,
+     "s": "Se tutti sono uguali non esiste variabilità, quindi la deviazione standard è nulla agli estremi."
+    },
+    {
+     "d": "Per quale valore di P la deviazione standard di una distribuzione di Bernoulli è massima, e quanto vale?",
+     "o": [
+      "Per P = 0,5, e vale 0,25",
+      "Per P = 1, e vale 1",
+      "Per P = 0, e vale 0,5",
+      "Per P = 0,5, e vale 0,5"
+     ],
+     "c": 3,
+     "s": "Con P = 0,5 si ha √(0,5 · 0,5) = 0,5. Il valore 0,25 è la varianza."
+    },
+    {
+     "d": "In una popolazione con soli valori 0 e 1, perché la variabilità è massima quando metà dei soggetti ha valore 1?",
+     "o": [
+      "Perché la media dei valori raggiunge il suo massimo possibile",
+      "Perché è più difficile prevedere il valore di un soggetto estratto",
+      "Perché è più facile prevedere il valore di un soggetto estratto",
+      "Perché il numero totale dei soggetti è diviso per due"
+     ],
+     "c": 1,
+     "s": "I due gruppi sono ugualmente rappresentati e l’eterogeneità è massima. Quando quasi tutti sono uguali, la previsione è facile."
+    }
+   ]
   }
  ]
 }
