@@ -6195,6 +6195,215 @@
      ],
      "c": 1,
      "s": "L’AUC riassume l’accuratezza in un solo numero. Il test perfetto occupa tutto il quadrato (area 1), la diagonale ne lascia metà (0,5)."
+    },
+    {
+     "d": "Qual è la probabilità che un soggetto non abbia un disturbo D sapendo che ha familiarità F, se P(D | F) = 0,20?",
+     "o": [
+      "Non è calcolabile, perché manca il totale generale",
+      "0,04, cioè il prodotto della probabilità per sé stessa",
+      "0,20, perché le due probabilità sono sempre uguali",
+      "0,80, cioè il complementare nello stesso gruppo"
+     ],
+     "c": 3,
+     "s": "Dentro lo stesso gruppo F ogni soggetto ha D oppure non lo ha, quindi P(D | F) + P(non D | F) = 1."
+    },
+    {
+     "d": "Due disturbi, D1 e D2, dividono tutti i pazienti di un servizio. Quale formula dà la probabilità totale di un sintomo L?",
+     "o": [
+      "P(L | D1) + P(L | D2) − P(D1) · P(D2)",
+      "[P(D1) + P(L | D1)] · [P(D2) + P(L | D2)]",
+      "P(D1) · P(L | D1) + P(D2) · P(L | D2)",
+      "P(D1) · P(D1 | L) + P(D2) · P(D2 | L)"
+     ],
+     "c": 2,
+     "s": "Per ogni gruppo si moltiplica la sua probabilità per quella di L in quel gruppo, poi si sommano le strade, che sono incompatibili."
+    },
+    {
+     "d": "Nel teorema di Bayes per P(D | L), che cosa rappresenta il denominatore P(L), chiamato costante?",
+     "o": [
+      "La probabilità del disturbo D prima di avere osservato L",
+      "La probabilità del disturbo D dopo avere osservato L",
+      "La probabilità complessiva di osservare L in tutti i gruppi",
+      "La probabilità di osservare L soltanto in chi ha il disturbo D"
+     ],
+     "c": 2,
+     "s": "P(L) si trova con il teorema della probabilità totale. L osservato solo in chi ha D è invece la verosimiglianza."
+    },
+    {
+     "d": "Un sintomo è molto più frequente nel disturbo A che nel disturbo B. Se un paziente ha quel sintomo, come cambia la probabilità di A secondo Bayes?",
+     "o": [
+      "Quella a posteriori diventa minore di quella a priori",
+      "Quella a posteriori diventa maggiore di quella a priori",
+      "Quella a posteriori resta sempre uguale a quella a priori",
+      "Quella a posteriori diventa 1, perché il sintomo è certo"
+     ],
+     "c": 1,
+     "s": "Bayes aggiorna la conoscenza con i dati: un sintomo più tipico di A aumenta la probabilità di A, senza renderla una certezza."
+    },
+    {
+     "d": "Applicando il teorema di Bayes a un test diagnostico, a che cosa corrispondono la prevalenza e il valore predittivo positivo?",
+     "o": [
+      "Alla verosimiglianza e alla costante del teorema",
+      "Alla costante del teorema e alla verosimiglianza",
+      "Alla probabilità a posteriori e a quella a priori",
+      "Alla probabilità a priori e a quella a posteriori"
+     ],
+     "c": 3,
+     "s": "La prevalenza è ciò che si sa prima del test; il VPP è la probabilità di malattia aggiornata dopo un risultato positivo."
+    },
+    {
+     "d": "Quali indici si usano per misurare la precisione di misure quantitative ripetute?",
+     "o": [
+      "Sensibilità e specificità del test",
+      "Valore predittivo positivo e negativo",
+      "Deviazione standard e coefficiente di variazione",
+      "Percentuale di accordo e k di Cohen"
+     ],
+     "c": 2,
+     "s": "Più questi indici di variabilità sono piccoli, più le misure sono vicine tra loro. Accordo e k di Cohen servono per i giudizi a categorie."
+    },
+    {
+     "d": "Una bilancia segna 2 kg in più a ogni persona. Che cosa succede alla media se si aumenta il numero delle persone pesate?",
+     "o": [
+      "Resta spostata di 2 kg, perché l’errore è sistematico",
+      "Si avvicina al valore vero, perché l’errore si compensa",
+      "Si allontana sempre di più, perché gli errori si sommano",
+      "Resta corretta, perché l’errore riguarda i singoli pesi"
+     ],
+     "c": 0,
+     "s": "L’errore si ripete uguale in ogni misura e si trasferisce per intero nella media. La misura rimane quindi inaccurata."
+    },
+    {
+     "d": "Quale valore assume il k di Cohen quando l’accordo osservato è uguale a quello atteso per caso?",
+     "o": [
+      "0,50, perché metà accordo è casuale",
+      "−1, perché i valutatori discordano",
+      "1, perché i due accordi coincidono",
+      "0, perché non c’è accordo oltre il caso"
+     ],
+     "c": 3,
+     "s": "Il numeratore Po − Pe diventa zero, quindi k = 0. Il valore 1 si ottiene solo con un accordo osservato perfetto."
+    },
+    {
+     "d": "Che cos’è un falso positivo?",
+     "o": [
+      "Un sano che il test dichiara positivo",
+      "Un malato che il test dichiara negativo",
+      "Un malato che il test dichiara positivo",
+      "Un sano che il test dichiara negativo"
+     ],
+     "c": 0,
+     "s": "Il test risponde «positivo» ma sbaglia, perché il soggetto è sano: è un falso allarme. Il malato non riconosciuto è un falso negativo."
+    },
+    {
+     "d": "Con quale formula si calcola la sensibilità di un test?",
+     "o": [
+      "VN ÷ (VN + FP)",
+      "VP ÷ (VP + FN)",
+      "VP ÷ (VP + FP)",
+      "FN ÷ (VP + FN)"
+     ],
+     "c": 1,
+     "s": "VP + FN sono tutti i malati, trovati e sfuggiti. Con VP + FP, cioè tutti i positivi, si ottiene invece il valore predittivo positivo."
+    },
+    {
+     "d": "Su quale gruppo di soggetti si calcolano sensibilità e valore predittivo positivo?",
+     "o": [
+      "La sensibilità sui sani, il VPP sui negativi al test",
+      "La sensibilità sui malati, il VPP sui positivi al test",
+      "La sensibilità su tutti i soggetti, il VPP sui malati",
+      "La sensibilità sui positivi al test, il VPP sui malati"
+     ],
+     "c": 1,
+     "s": "Il numeratore è lo stesso, i veri positivi, ma cambia il denominatore: malati per la sensibilità, positivi al test per il VPP."
+    },
+    {
+     "d": "Come si presentano le distribuzioni dei punteggi di sani e malati in un test ideale?",
+     "o": [
+      "Parzialmente sovrapposte, con il cut-off al loro incrocio",
+      "Completamente sovrapposte, con lo stesso punteggio medio",
+      "Completamente separate, senza falsi positivi né falsi negativi",
+      "Parzialmente sovrapposte, con errori in parti uguali"
+     ],
+     "c": 2,
+     "s": "Se le due curve non si sovrappongono, una soglia posta tra loro classifica correttamente tutti i soggetti."
+    },
+    {
+     "d": "In un grafico con le distribuzioni dei punteggi di sani e malati, perché il cut-off viene posto dove le due curve si incrociano?",
+     "o": [
+      "Perché lì è minimo il totale di falsi positivi e falsi negativi",
+      "Perché lì la sensibilità del test raggiunge il valore massimo",
+      "Perché lì sono uguali a zero i falsi positivi e i falsi negativi",
+      "Perché lì la specificità del test raggiunge il valore massimo"
+     ],
+     "c": 0,
+     "s": "È il punto con meno errori nel complesso, ma non con zero errori. Spostando la soglia un tipo di errore diminuisce e l’altro aumenta."
+    },
+    {
+     "d": "Quale test è più adatto a confermare una malattia prima della presa in carico?",
+     "o": [
+      "Un test molto sensibile, perché dà molti falsi positivi",
+      "Un test molto specifico, perché dà pochi falsi positivi",
+      "Un test molto sensibile, perché dà pochi falsi negativi",
+      "Un test molto rapido, perché si può ripetere più volte"
+     ],
+     "c": 1,
+     "s": "Con una specificità alta i falsi allarmi sono rari, quindi un risultato positivo indica quasi certamente la malattia."
+    },
+    {
+     "d": "In uno studio con la stessa prevalenza della popolazione, un test dà 60 veri positivi, 20 falsi positivi e 40 falsi negativi. Quanto vale il valore predittivo positivo?",
+     "o": [
+      "20/80 = 0,25",
+      "60/100 = 0,60",
+      "60/120 = 0,50",
+      "60/80 = 0,75"
+     ],
+     "c": 3,
+     "s": "Al denominatore vanno tutti i positivi al test, 60 + 20 = 80. Dividendo per 60 + 40 = 100 si ottiene invece la sensibilità."
+    },
+    {
+     "d": "Perché un buon test può avere un valore predittivo positivo basso quando la malattia è rara?",
+     "o": [
+      "Perché i malati sono pochi e producono numerosi falsi negativi",
+      "Perché i sani sono molti e producono numerosi falsi positivi",
+      "Perché la specificità del test si riduce insieme alla prevalenza",
+      "Perché la sensibilità del test si riduce insieme alla prevalenza"
+     ],
+     "c": 1,
+     "s": "Anche una piccola quota di errori su moltissimi sani dà più falsi positivi che veri positivi. Sensibilità e specificità restano invariate."
+    },
+    {
+     "d": "Un punto della curva ROC ha ascissa 0,25 e ordinata 0,70. Quanto valgono sensibilità e specificità per quella soglia?",
+     "o": [
+      "Sensibilità 0,70 e specificità 0,75",
+      "Sensibilità 0,70 e specificità 0,25",
+      "Sensibilità 0,75 e specificità 0,70",
+      "Sensibilità 0,25 e specificità 0,70"
+     ],
+     "c": 0,
+     "s": "L’ordinata è la sensibilità, 0,70. L’ascissa è 1 − specificità, quindi la specificità è 1 − 0,25 = 0,75."
+    },
+    {
+     "d": "Se un punteggio alto indica malattia, come ci si sposta sulla curva ROC aumentando il cut-off?",
+     "o": [
+      "Verso il basso e a sinistra",
+      "Verso l’alto e a destra",
+      "Verso l’alto e a sinistra",
+      "Verso il basso e a destra"
+     ],
+     "c": 0,
+     "s": "Con una soglia più alta la sensibilità diminuisce, quindi si scende, e la specificità aumenta, quindi 1 − specificità si riduce e ci si sposta a sinistra."
+    },
+    {
+     "d": "Due test hanno AUC pari a 0,90 e 0,65. Quale confronto è corretto?",
+     "o": [
+      "Il secondo è più accurato, perché la sua AUC è più vicina a 0,5",
+      "Sono ugualmente accurati, perché entrambi superano 0,5",
+      "Il primo è più accurato, perché la sua AUC è più vicina a 1",
+      "Il primo è più accurato, perché la malattia è più diffusa"
+     ],
+     "c": 2,
+     "s": "L’AUC misura l’accuratezza: vale 1 per il test perfetto e 0,5 per quello inutile, quindi più è vicina a 1 migliore è il test."
     }
    ]
   }
