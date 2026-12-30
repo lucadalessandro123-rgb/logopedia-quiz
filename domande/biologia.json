@@ -9369,6 +9369,325 @@
      ],
      "c": 2,
      "s": "L'inattivazione casuale crea cellule con il gene normale e cellule con quello mutato. Generalmente, ma non sempre, viene silenziato proprio l'X con la mutazione."
+    },
+    {
+     "d": "Quando un'epistasi si definisce dominante?",
+     "o": [
+      "Quando il mascheramento avviene in omozigosi, ma non in eterozigosi",
+      "Quando il gene mascherato possiede due alleli dominanti identici",
+      "Quando a mascherare è l'allele dominante dello stesso gene mascherato",
+      "Quando il mascheramento avviene sia in omozigosi sia in eterozigosi"
+     ],
+     "c": 3,
+     "s": "Nell'epistasi dominante basta un solo allele del gene epistatico per coprire l'altro gene; in quella recessiva servono due copie, come nei casi ee del cane e hh dell'uomo."
+    },
+    {
+     "d": "Quale differenza c'è tra i caratteri poligenici e l'epistasi, visto che entrambi coinvolgono più geni?",
+     "o": [
+      "Nei poligenici i geni sono alleli, nell'epistasi sono indipendenti",
+      "Nei poligenici i geni collaborano, nell'epistasi uno nasconde l'altro",
+      "Nei poligenici un gene nasconde l'altro, nell'epistasi essi collaborano",
+      "Nei poligenici il carattere è uno, nell'epistasi i caratteri sono molti"
+     ],
+     "c": 1,
+     "s": "In entrambi i casi il carattere è uno solo e i geni sono diversi, ma nei caratteri poligenici i loro effetti concorrono allo stesso fenotipo, mentre nell'epistasi uno copre l'altro."
+    },
+    {
+     "d": "Oltre ad AB0 e Rh, quali sono altri sistemi di gruppi sanguigni?",
+     "o": [
+      "MSY, Lewis e Bombay",
+      "MN, Lewis e Secretore",
+      "MN, XIC e Secretore",
+      "Sox, Lewis e XIST"
+     ],
+     "c": 1,
+     "s": "I sistemi di gruppi sanguigni sono più di 15; AB0 e Rh sono i più noti. MSY, XIC, Sox e XIST riguardano invece i cromosomi sessuali e i geni a essi collegati."
+    },
+    {
+     "d": "Nella bocca di leone, perché il fiore dell'omozigote recessivo rr è bianco?",
+     "o": [
+      "Perché l'enzima presente è la metà di quello normale",
+      "Perché il pigmento si forma ma non viene depositato",
+      "Perché manca l'enzima e il pigmento non si forma",
+      "Perché l'enzima presente produce un pigmento bianco"
+     ],
+     "c": 2,
+     "s": "L'allele r non fa produrre nulla: senza enzima non c'è pigmento, e il bianco è proprio l'assenza di colore. Con metà enzima, invece, il fiore è rosa."
+    },
+    {
+     "d": "Nel modello a tre geni per il colore della pelle, che aspetto ha la F1 nata da un individuo molto chiaro (aabbcc) e uno molto scuro (AABBCC)?",
+     "o": [
+      "Intermedio, con genotipo AaBbCc",
+      "Molto chiaro, con genotipo aabbcc",
+      "Variabile, con genotipi diversi",
+      "Molto scuro, con genotipo AaBbCc"
+     ],
+     "c": 0,
+     "s": "I genitori sono omozigoti per tutti e tre i geni, quindi ogni figlio riceve un allele minuscolo e uno maiuscolo per gene. L'intera gamma di sfumature compare solo nella F2."
+    },
+    {
+     "d": "Che cosa accade se un individuo di gruppo B riceve sangue con l'antigene A?",
+     "o": [
+      "I suoi anticorpi anti-B reagiscono e rigettano il sangue ricevuto",
+      "I suoi enzimi trasformano l'antigene A ricevuto in antigene B",
+      "I suoi globuli rossi acquistano l'antigene A e diventano AB",
+      "I suoi anticorpi anti-A reagiscono e rigettano il sangue ricevuto"
+     ],
+     "c": 3,
+     "s": "Il gruppo B non possiede l'antigene A e lo riconosce come estraneo: nel suo siero ci sono anticorpi anti-A. Il gruppo AB, privo di anticorpi, può invece ricevere da chiunque."
+    },
+    {
+     "d": "Perché nel test di agglutinazione gli eritrociti di gruppo 0 non vengono aggregati da nessun siero?",
+     "o": [
+      "Perché sono privi degli antigeni A e B",
+      "Perché sono privi degli anticorpi anti-A",
+      "Perché sono privi della sostanza H",
+      "Perché sono privi del fattore Rh"
+     ],
+     "c": 0,
+     "s": "Gli anticorpi anti-A e anti-B aggregano gli eritrociti solo se trovano il loro antigene. Gli eritrociti 0 non lo hanno, pur possedendo la sostanza H."
+    },
+    {
+     "d": "Una glicoproteina del sistema AB0 ha una parte proteica e una glucidica. Da che cosa dipendono?",
+     "o": [
+      "La proteina dal gene H, l'aggiunta dello zucchero dal locus I",
+      "La proteina dal gene H, l'aggiunta dello zucchero dal locus L",
+      "La proteina dal locus I, l'aggiunta dello zucchero dal gene H",
+      "Entrambe dal locus I, che codifica per la glicoproteina intera"
+     ],
+     "c": 0,
+     "s": "Il gene H produce la proteina di partenza, la sostanza H; gli alleli Iᴬ e Iᴮ producono gli enzimi che vi attaccano lo zucchero. Il locus L riguarda invece il sistema MN."
+    },
+    {
+     "d": "Quale genotipo per il locus I può avere un individuo con fenotipo Bombay?",
+     "o": [
+      "Soltanto Iᴬ Iᴮ, con i due enzimi",
+      "Uno qualsiasi dei sei possibili",
+      "Uno qualsiasi, a eccezione di ii",
+      "Soltanto ii, come lo 0 comune"
+     ],
+     "c": 1,
+     "s": "Il fenotipo Bombay dipende dal genotipo hh: senza la sostanza H il gruppo risulta 0 a prescindere dal locus I. È invece lo 0 comune a essere sempre ii."
+    },
+    {
+     "d": "Perché, nel fenotipo Bombay, è più corretto definire l'allele di H “mutato” anziché “recessivo”?",
+     "o": [
+      "Perché il gene H è codominante rispetto al locus I del sistema AB0",
+      "Perché l'allele h si manifesta anche quando è in eterozigosi",
+      "Perché l'allele h non viene ereditato, ma si forma nel globulo rosso",
+      "Perché la condizione hh nasce da un'alterazione ed è patologica"
+     ],
+     "c": 3,
+     "s": "L'assenza della sostanza H non è una normale variante: dipende dalla mutazione di entrambi gli alleli e provoca incompatibilità con il sangue di tutti gli altri individui."
+    },
+    {
+     "d": "Da che cosa deriva il nome del fenotipo Bombay?",
+     "o": [
+      "Dallo studioso che per primo ne descrisse gli anticorpi anti-H",
+      "Dalla città dell'India in cui fu osservato per la prima volta",
+      "Dalla razza di cane in cui fu studiata l'epistasi recessiva",
+      "Dalla sostanza che manca sulla membrana dei globuli rossi"
+     ],
+     "c": 1,
+     "s": "Il fenotipo fu osservato per la prima volta a Bombay, in India, dove sembra più frequente che altrove."
+    },
+    {
+     "d": "Nell'anemia falciforme, da che cosa dipende direttamente l'anemia?",
+     "o": [
+      "I globuli rossi a falce perdono la sostanza H",
+      "I globuli rossi a falce producono anticorpi anti-H",
+      "I globuli rossi a falce trasportano male l'ossigeno",
+      "I globuli rossi a falce attraversano ogni capillare"
+     ],
+     "c": 2,
+     "s": "La forma a falce agisce per due vie: riduce il trasporto di ossigeno, causando l'anemia, e fa bloccare i globuli nei vasi, causando i problemi circolatori."
+    },
+    {
+     "d": "Perché Mendel non poté osservare fenomeni come la codominanza o l'epistasi?",
+     "o": [
+      "Perché non riguardavano i caratteri della pianta che studiava",
+      "Perché le sue leggi si applicano soltanto agli animali",
+      "Perché non aveva contato i semi della seconda generazione",
+      "Perché aveva incrociato piante che non erano di linea pura"
+     ],
+     "c": 0,
+     "s": "Mendel lavorò su un solo organismo e su sette caratteri, tutti a dominanza completa e su cromosomi diversi. Gli altri fenomeni emersero studiando altre piante, gli animali e l'uomo."
+    },
+    {
+     "d": "Come viene considerato Morgan nella storia della genetica?",
+     "o": [
+      "Il primo studioso a formulare la legge della segregazione",
+      "Il primo studioso a descrivere il fenotipo Bombay in India",
+      "Lo scopritore dell'inattivazione del cromosoma X femminile",
+      "Il fondatore della genetica moderna, cioè post-mendeliana"
+     ],
+     "c": 3,
+     "s": "Per i suoi studi sui geni associati al sesso Morgan vinse il premio Nobel. L'inattivazione dell'X è una scoperta più recente, legata a Mary Lyon."
+    },
+    {
+     "d": "Perché i risultati ottenuti da Morgan in Drosophila sono validi anche per l'uomo?",
+     "o": [
+      "Perché anche in Drosophila il sesso dipende dalla ploidia",
+      "Perché anche in Drosophila la femmina è WZ e il maschio è ZZ",
+      "Perché anche in Drosophila la femmina è XX e il maschio è XY",
+      "Perché anche in Drosophila le coppie di autosomi sono ventidue"
+     ],
+     "c": 2,
+     "s": "Il moscerino e l'uomo condividono lo schema di determinazione del sesso con X e Y. WZ e ZZ sono tipici degli uccelli, la ploidia di api e formiche."
+    },
+    {
+     "d": "In alcuni vertebrati il sesso non dipende da cromosomi sessuali. Da che cosa è determinato?",
+     "o": [
+      "Da geni posti sui centromeri",
+      "Dal numero di cromosomi X",
+      "Da geni posti sugli autosomi",
+      "Dal numero di corpi di Barr"
+     ],
+     "c": 2,
+     "s": "Il meccanismo di determinazione del sesso varia con la specie: oltre a XY, WZ e ploidia esistono vertebrati in cui decidono geni autosomici."
+    },
+    {
+     "d": "Perché i cromosomi X e Y hanno un bandeggio diverso?",
+     "o": [
+      "Perché contengono sequenze geniche differenti",
+      "Perché soltanto uno dei due ha i telomeri",
+      "Perché provengono da due genitori differenti",
+      "Perché soltanto uno dei due ha il centromero"
+     ],
+     "c": 0,
+     "s": "Entrambi hanno il centromero, ma il contenuto genico è diverso: circa 1100 geni nell'X e circa 70 nell'Y."
+    },
+    {
+     "d": "Che cosa contiene la porzione non omologa dei cromosomi X e Y?",
+     "o": [
+      "I tratti che restano identici tra X e Y",
+      "I tratti in cui avviene il crossing over",
+      "I geni per il differenziamento sessuale",
+      "I geni per gli antigeni del sistema AB0"
+     ],
+     "c": 2,
+     "s": "La porzione non omologa distingue i due cromosomi e contiene i geni specifici per il differenziamento sessuale. Il crossing over avviene invece nella porzione omologa, ai telomeri."
+    },
+    {
+     "d": "Quanto misura il cromosoma Y umano?",
+     "o": [
+      "55 megabasi",
+      "47 megabasi",
+      "70 megabasi",
+      "17 megabasi"
+     ],
+     "c": 0,
+     "s": "Il cromosoma Y misura 55 megabasi ed è il più piccolo dei due cromosomi sessuali; 70 è invece il numero approssimativo dei suoi geni."
+    },
+    {
+     "d": "Quali sequenze comprende la regione MSY del cromosoma Y?",
+     "o": [
+      "Sequenze identiche a quelle dell'X, disposte in prossimità dei telomeri",
+      "Sequenze trasposte o degenerate dell'X e sequenze autosomiche duplicate",
+      "Sequenze trasposte o degenerate del cromosoma 9 e sequenze del locus I",
+      "Sequenze del gene XIST e sequenze che ne regolano la trascrizione"
+     ],
+     "c": 1,
+     "s": "La regione MSY è la parte esclusiva dell'Y, anche se alcune sue sequenze derivano dall'X e altre dagli autosomi."
+    },
+    {
+     "d": "Nella regione MSY, che cosa distingue i tratti eucromatinici da quelli eterocromatinici?",
+     "o": [
+      "Sono meno condensati e hanno geni che vengono trascritti soltanto nell'ovario",
+      "Sono più condensati e contengono le regioni che si scambiano con l'X",
+      "Sono più condensati e hanno geni trascritti nell'embrione e nei testicoli",
+      "Sono meno condensati e hanno geni trascritti nell'embrione e nei testicoli"
+     ],
+     "c": 3,
+     "s": "L'eucromatina è meno condensata, quindi accessibile alla trascrizione; l'eterocromatina è più condensata."
+    },
+    {
+     "d": "Su quale cromosoma si trovano i geni Sox, regolati da geni del cromosoma Y?",
+     "o": [
+      "Sul cromosoma 9",
+      "Sul cromosoma Y",
+      "Sul cromosoma X",
+      "Sul cromosoma 17"
+     ],
+     "c": 3,
+     "s": "I geni Sox sono geni autosomici posti sul cromosoma 17. Il cromosoma 9 ospita invece il locus I del sistema AB0."
+    },
+    {
+     "d": "In che cosa differisce l'espressione dei geni autosomici da quella dei geni dell'X nella femmina?",
+     "o": [
+      "Degli autosomi si esprime la copia materna, dell'X quella paterna",
+      "Degli autosomi non si esprime alcuna copia, se l'X è condensato",
+      "Degli autosomi si esprimono entrambe le copie, dell'X soltanto una",
+      "Degli autosomi si esprime una sola copia, dell'X invece entrambe"
+     ],
+     "c": 2,
+     "s": "Per l'X la compensazione di dose lascia attiva una sola copia, sufficiente come nel maschio. Per gli autosomi è normale che si esprimano entrambe."
+    },
+    {
+     "d": "Chi ipotizzò nel 1961 l'inattivazione del cromosoma X?",
+     "o": [
+      "Mary Lyon, insieme a Thomas Hunt Morgan",
+      "Thomas Hunt Morgan, studiando Drosophila",
+      "Mary Lyon, insieme a Lillian Russell",
+      "Mendel, studiando i semi del pisello"
+     ],
+     "c": 2,
+     "s": "Da Mary Lyon deriva il termine lyonizzazione. Si tratta di una scoperta più recente di quelle di Morgan sui geni associati al sesso."
+    },
+    {
+     "d": "Che cosa indica la sigla XIC?",
+     "o": [
+      "L'enzima che deacetila gli istoni del cromosoma X",
+      "L'RNA non codificante che riveste il cromosoma X",
+      "La regione dell'Y in cui si trova il gene SRY",
+      "La regione dell'X in cui si trova il gene XIST"
+     ],
+     "c": 3,
+     "s": "XIC sta per X Inactivation Center, il centro di inattivazione dell'X: contiene XIST, il gene che comanda il processo. La regione dell'Y con SRY è invece la MSY."
+    },
+    {
+     "d": "Qual è l'ordine corretto degli eventi nell'inattivazione dell'X?",
+     "o": [
+      "Condensazione, arrivo degli enzimi, rivestimento, trascrizione di XIST",
+      "Trascrizione di XIST, rivestimento, arrivo degli enzimi, condensazione",
+      "Rivestimento, condensazione, trascrizione di XIST, arrivo degli enzimi",
+      "Arrivo degli enzimi, trascrizione di XIST, condensazione, rivestimento"
+     ],
+     "c": 1,
+     "s": "L'RNA di XIST riveste il cromosoma e fa da segnale per deacetilasi e metilasi; queste modificano gli istoni e la cromatina si condensa in corpo di Barr."
+    },
+    {
+     "d": "Perché il mantello a chiazze del gatto calico richiede una femmina eterozigote?",
+     "o": [
+      "Perché servono due X con alleli diversi, uno arancione e uno nero",
+      "Perché serve un cromosoma Y che inattivi l'allele nero del pelo",
+      "Perché servono due X con lo stesso allele, entrambi attivi nel pelo",
+      "Perché serve un gene che impedisca la deposizione del pigmento"
+     ],
+     "c": 0,
+     "s": "Il gene per il colore è sull'X. Con due alleli diversi, l'inattivazione casuale crea cellule che esprimono l'arancione e cellule che esprimono il nero."
+    },
+    {
+     "d": "Che tipo di patologia è il favismo?",
+     "o": [
+      "Legata all'X e dominante",
+      "Autosomica e recessiva",
+      "Legata all'Y e dominante",
+      "Legata all'X e recessiva"
+     ],
+     "c": 3,
+     "s": "Il gene responsabile si trova sull'X. Essendo recessiva, la malattia si manifesta nel maschio con l'unico X mutato, mentre nella femmina eterozigote dipende dalle cellule che esprimono il gene mutato."
+    },
+    {
+     "d": "Nella femmina eterozigote per il favismo, quale X viene generalmente silenziato?",
+     "o": [
+      "Quello di origine paterna, in tutte le cellule",
+      "Quello di origine materna, in tutte le cellule",
+      "Quello senza la mutazione, anche se non sempre",
+      "Quello con la mutazione, anche se non sempre"
+     ],
+     "c": 3,
+     "s": "È una sorta di protezione: se diventa corpo di Barr l'X mutato, la cellula esprime il gene normale. Poiché ciò non avviene sempre, la gravità può variare."
     }
    ]
   }
