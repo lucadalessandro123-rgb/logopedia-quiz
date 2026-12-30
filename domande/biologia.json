@@ -8375,6 +8375,1002 @@
      "s": "Trovandosi sullo stesso cromosoma non sarebbero loci indipendenti, e la terza legge non sarebbe applicabile."
     }
    ]
+  },
+  {
+   "n": 7,
+   "titolo": "Le estensioni della genetica mendeliana e i caratteri associati al sesso",
+   "domande": [
+    {
+     "d": "In genetica, come viene considerato il cromosoma rispetto alla visione strutturale della biologia cellulare?",
+     "o": [
+      "Come una coppia di alleli ereditati dallo stesso genitore",
+      "Come una molecola di DNA che si duplica prima della mitosi",
+      "Come un insieme di istoni che regolano la condensazione",
+      "Come una successione lineare di geni, le unità ereditarie"
+     ],
+     "c": 3,
+     "s": "La genetica non guarda al cromosoma come molecola che si duplica, ma come insieme ordinato di geni, cioè di fattori ereditari trasmessi con la mitosi e con la fecondazione."
+    },
+    {
+     "d": "Perché, per capire come si manifesta un carattere, bisogna chiedersi che cosa produce il gene?",
+     "o": [
+      "Perché l'effettore molecolare è la proteina codificata dal gene",
+      "Perché il fenotipo dipende dalla posizione del gene sul cromosoma",
+      "Perché ogni gene produce un solo carattere in tutti gli organismi",
+      "Perché l'allele recessivo non viene espresso quando è in eterozigosi"
+     ],
+     "c": 0,
+     "s": "Il fenotipo risulta dall'azione della proteina codificata, effettore di tutti i processi biologici. L'allele recessivo, invece, nell'eterozigote si esprime, ma è mascherato."
+    },
+    {
+     "d": "Perché il quadrato di Punnett non permette di dire che, su quattro figli di due eterozigoti, uno sarà certamente omozigote recessivo?",
+     "o": [
+      "Perché nell'uomo i due alleli di un gene non si separano nei gameti",
+      "Perché i gameti con l'allele recessivo sono meno frequenti degli altri",
+      "Perché le percentuali sono probabilità riferite a ogni singolo individuo",
+      "Perché il rapporto genotipico cambia a seconda del sesso dei genitori"
+     ],
+     "c": 2,
+     "s": "Ogni individuo nato dall'incrocio ha il 25% di probabilità di essere omozigote recessivo. La precisazione conta soprattutto nell'uomo, dove da un incrocio non nascono sempre quattro figli."
+    },
+    {
+     "d": "Quale rapporto c'è tra le estensioni della genetica mendeliana e i principi di Mendel?",
+     "o": [
+      "Li confermano, perché ogni carattere segue la dominanza completa",
+      "Li ampliano senza smentirli, perché erano corretti ma parziali",
+      "Li sostituiscono, perché valevano soltanto per il pisello",
+      "Li correggono, perché i conteggi di Mendel erano poco attendibili"
+     ],
+     "c": 1,
+     "s": "Le osservazioni di Mendel erano corrette, ma riguardavano un solo organismo e sette caratteri: lo studio di altre piante, degli animali e dell'uomo ha rivelato ulteriori fenomeni."
+    },
+    {
+     "d": "Perché le estensioni del concetto di dominanza riguardano solo l'individuo eterozigote?",
+     "o": [
+      "Perché negli omozigoti il carattere non si manifesta nel fenotipo",
+      "Perché negli omozigoti il gene si trova su un solo cromosoma",
+      "Perché soltanto l'eterozigote trascrive entrambe le copie del gene",
+      "Perché solo con due alleli diversi conta il rapporto che c'è tra loro"
+     ],
+     "c": 3,
+     "s": "Se i due alleli sono uguali il carattere si manifesta e basta; se sono diversi, il risultato dipende dal loro rapporto: dominanza completa, dominanza incompleta o codominanza."
+    },
+    {
+     "d": "Nella dominanza completa, quale differenza molecolare c'è di solito tra l'allele dominante e quello recessivo?",
+     "o": [
+      "Il dominante viene trascritto nell'eterozigote, mentre il recessivo resta silente",
+      "Il dominante codifica per una proteina attiva, il recessivo per la forma inattiva",
+      "Il dominante fa produrre molto enzima, mentre il recessivo non ne produce affatto",
+      "Il dominante e il recessivo codificano per due proteine diverse, entrambe attive"
+     ],
+     "c": 1,
+     "s": "Nella dominanza completa la differenza è di qualità: proteina attiva contro forma inattiva. La differenza di quantità di enzima caratterizza invece la dominanza incompleta."
+    },
+    {
+     "d": "Nella dominanza completa, perché il fenotipo dell'eterozigote è uguale a quello dell'omozigote dominante?",
+     "o": [
+      "Perché delle due proteine presenti funziona solo quella attiva",
+      "Perché le due proteine si uniscono in un prodotto intermedio",
+      "Perché l'eterozigote produce il doppio della proteina normale",
+      "Perché l'allele recessivo dell'eterozigote non viene trascritto"
+     ],
+     "c": 0,
+     "s": "L'eterozigote possiede sia la proteina attiva sia quella inattiva, ma a svolgere la funzione è solo la prima: per questo il suo fenotipo coincide con quello dell'omozigote dominante."
+    },
+    {
+     "d": "Che cosa si intende per dominanza incompleta (o intermedia, o parziale)?",
+     "o": [
+      "L'eterozigote ha lo stesso fenotipo dell'omozigote dominante",
+      "L'eterozigote ha un fenotipo intermedio tra quelli dei due omozigoti",
+      "L'eterozigote manifesta insieme i fenotipi di entrambi gli omozigoti",
+      "L'eterozigote presenta un fenotipo che varia da un tessuto all'altro"
+     ],
+     "c": 1,
+     "s": "Nella dominanza incompleta il fenotipo dell'eterozigote sta a metà tra i due omozigoti, come il rosa tra il rosso e il bianco. Se si manifestassero entrambi si tratterebbe di codominanza."
+    },
+    {
+     "d": "Nella dominanza incompleta, che cosa distingue a livello molecolare i due alleli?",
+     "o": [
+      "Il tipo di enzima: ognuno dei due ne produce uno differente",
+      "La qualità dell'enzima: uno lo produce attivo, l'altro inattivo",
+      "La sede dell'enzima: uno agisce nel nucleo, l'altro in membrana",
+      "La quantità di enzima: uno ne fa produrre molto, l'altro nulla"
+     ],
+     "c": 3,
+     "s": "La differenza è quantitativa: l'allele dominante fa produrre l'enzima in abbondanza, quello recessivo non produce nulla. La differenza tra proteina attiva e inattiva è tipica della dominanza completa."
+    },
+    {
+     "d": "Nella bocca di leone, perché il fiore dell'eterozigote Rr è rosa e non rosso?",
+     "o": [
+      "Perché lavora un solo allele e l'enzima è la metà",
+      "Perché l'enzima prodotto dall'allele R è inattivo",
+      "Perché i due alleli producono due enzimi in competizione",
+      "Perché l'allele r produce un pigmento di colore bianco"
+     ],
+     "c": 0,
+     "s": "Con un solo allele attivo l'enzima è la metà rispetto all'omozigote dominante: non basta per il rosso, ma essendo presente impedisce che il fiore sia bianco."
+    },
+    {
+     "d": "Quanti fenotipi compaiono nella F2 di un incrocio con dominanza incompleta e quanti con dominanza completa?",
+     "o": [
+      "Tre in entrambi i casi, perché i genotipi della F2 sono tre",
+      "Due con la dominanza incompleta e tre con quella completa",
+      "Tre con la dominanza incompleta e due con quella completa",
+      "Due in entrambi i casi, perché gli alleli in gioco sono due"
+     ],
+     "c": 2,
+     "s": "I genotipi della F2 sono sempre tre (25%, 50%, 25%). Nella dominanza completa due di essi hanno lo stesso fenotipo, in quella incompleta ogni genotipo ha un fenotipo proprio."
+    },
+    {
+     "d": "Incrociando melanzane di linea pura viola (PP) e bianca (pp) la F1 è tutta violetta. Quale rapporto fenotipico si ottiene incrociando tra loro le piante F1?",
+     "o": [
+      "1 viola : 2 violette : 1 bianca",
+      "2 viola : 1 violetta : 1 bianca",
+      "3 viola : 1 bianca, senza violette",
+      "1 viola : 1 violetta : 1 bianca"
+     ],
+     "c": 0,
+     "s": "Con la dominanza incompleta ogni genotipo ha il proprio fenotipo, quindi il rapporto fenotipico coincide con quello genotipico: 1 PP viola, 2 Pp violette, 1 pp bianca."
+    },
+    {
+     "d": "Che cosa si intende per codominanza?",
+     "o": [
+      "La prevalenza di un allele sull'altro solo nell'eterozigote",
+      "La piena espressione di entrambi gli alleli nell'eterozigote",
+      "L'espressione ridotta di entrambi gli alleli nell'eterozigote",
+      "La collaborazione di due geni diversi a un unico carattere"
+     ],
+     "c": 1,
+     "s": "Il prefisso “co-” indica coesistenza: l'eterozigote mostra i fenotipi di entrambi gli omozigoti, per cui non si parla più di allele dominante e recessivo."
+    },
+    {
+     "d": "Nel sistema MN, per che cosa codifica il locus L?",
+     "o": [
+      "Per un enzima che trasferisce zuccheri sulla sostanza H",
+      "Per la beta-globina contenuta nei globuli rossi",
+      "Per una glicoproteina della membrana dei globuli rossi",
+      "Per un anticorpo presente nel siero dei globuli rossi"
+     ],
+     "c": 2,
+     "s": "Il locus L codifica per una glicoproteina, cioè una proteina con uno zucchero, posta sulla membrana dei globuli rossi. Il trasferimento di zuccheri riguarda invece il locus I del sistema AB0."
+    },
+    {
+     "d": "Che cosa si trova sui globuli rossi di un individuo eterozigote MN?",
+     "o": [
+      "Sia la glicoproteina M sia la glicoproteina N",
+      "Soltanto la glicoproteina M, in quantità ridotta",
+      "Nessuna delle due glicoproteine del sistema MN",
+      "Una sola glicoproteina, intermedia tra M e N"
+     ],
+     "c": 0,
+     "s": "L'eterozigote trascrive entrambi gli alleli e produce entrambe le glicoproteine, complete e funzionanti: è un caso di codominanza, non un fenotipo intermedio."
+    },
+    {
+     "d": "Quale differenza c'è, a livello dei prodotti genici, tra l'eterozigote nella codominanza e nella dominanza incompleta?",
+     "o": [
+      "Nella codominanza un prodotto è inattivo, nell'altra sono entrambi funzionanti",
+      "Nella codominanza il prodotto è uno solo, nell'altra ce ne sono due differenti",
+      "Nella codominanza i prodotti si mescolano, nell'altra restano ben distinguibili",
+      "Nella codominanza i prodotti sono due, nell'altra uno solo in quantità ridotta"
+     ],
+     "c": 3,
+     "s": "Nella codominanza ogni allele dà un prodotto proprio e funzionante; nella dominanza incompleta lavora un solo allele, quindi il prodotto è uno solo e in quantità dimezzata."
+    },
+    {
+     "d": "Dall'incrocio MN x MN, che cosa cambia rispetto ai risultati di Mendel?",
+     "o": [
+      "Il rapporto genotipico, che non è più 1:2:1 perché gli alleli si esprimono",
+      "Sia il rapporto genotipico sia quello fenotipico, che diventano 3:1",
+      "Il rapporto fenotipico, che non è più 3:1 perché i fenotipi sono tre",
+      "La segregazione degli alleli, che nei gameti MN non avviene più"
+     ],
+     "c": 2,
+     "s": "Il rapporto genotipico resta 1:2:1 come previsto da Mendel. Cambiano i fenotipi, perché l'eterozigote ne ha uno proprio, distinto da quello dei due omozigoti."
+    },
+    {
+     "d": "[Da esame] Che cosa si intende per allelia multipla?",
+     "o": [
+      "La presenza in un individuo di più di due alleli per un locus",
+      "La presenza in un individuo di più caratteri dovuti a un gene",
+      "La presenza in una popolazione di più di due alleli per un locus",
+      "La presenza in una popolazione di più geni per un solo carattere"
+     ],
+     "c": 2,
+     "s": "L'allelia multipla si definisce a livello di popolazione: per un dato locus esistono più di due alleli. Il singolo individuo diploide ne possiede comunque al massimo due."
+    },
+    {
+     "d": "[Da esame] In un caso di allelia multipla, quanti alleli di quel gene può avere un individuo diploide, e perché?",
+     "o": [
+      "Al massimo tre, perché tre sono gli alleli del sistema AB0",
+      "Al massimo due, perché ha una sola coppia di ciascun cromosoma",
+      "Al massimo uno, perché i due alleli si separano nella meiosi",
+      "Tanti quanti ne esistono, perché li eredita dalla popolazione"
+     ],
+     "c": 1,
+     "s": "Ogni individuo diploide possiede una sola coppia di ciascun cromosoma, quindi un locus dal padre e uno dalla madre: gli alleli sono al massimo due, uguali o diversi."
+    },
+    {
+     "d": "[Da esame] Quale gene fornisce un esempio di allelia multipla?",
+     "o": [
+      "Il locus I, che nella popolazione ha tre alleli",
+      "Il gene della beta-globina, mutato nei globuli a falce",
+      "Il locus L, che nella popolazione ha due alleli",
+      "Il gene SRY, presente soltanto sul cromosoma Y"
+     ],
+     "c": 0,
+     "s": "Il locus I del sistema AB0 ha tre alleli (Iᴬ, Iᴮ, i), quindi più di due. Il locus L del sistema MN ne ha soltanto due e illustra la codominanza."
+    },
+    {
+     "d": "Quali relazioni di dominanza esistono tra i tre alleli del locus I?",
+     "o": [
+      "Iᴬ domina su Iᴮ, che a sua volta domina su i",
+      "Iᴬ, Iᴮ e i sono tutti codominanti tra loro",
+      "L'allele i domina su Iᴬ e Iᴮ, codominanti tra loro",
+      "Iᴬ e Iᴮ dominano su i e sono codominanti tra loro"
+     ],
+     "c": 3,
+     "s": "Sia Iᴬ sia Iᴮ forniscono un enzima e prevalgono su i, che non ne produce. Insieme si esprimono entrambi, dando il gruppo AB."
+    },
+    {
+     "d": "Quanti genotipi e quanti fenotipi si ottengono dai tre alleli del sistema AB0?",
+     "o": [
+      "Quattro genotipi e sei fenotipi",
+      "Sei genotipi e tre fenotipi",
+      "Sei genotipi e quattro fenotipi",
+      "Tre genotipi e quattro fenotipi"
+     ],
+     "c": 2,
+     "s": "Combinandosi a due a due, i tre alleli danno sei genotipi; poiché Iᴬ e Iᴮ dominano su i, i fenotipi sono quattro: A, B, AB e 0."
+    },
+    {
+     "d": "Se un gene ha due soli alleli nella popolazione, quanti genotipi sono possibili al massimo?",
+     "o": [
+      "Tre",
+      "Quattro",
+      "Due",
+      "Sei"
+     ],
+     "c": 0,
+     "s": "Con due alleli le combinazioni possibili sono due omozigoti e un eterozigote. Per arrivare a sei genotipi servono tre alleli, come nel sistema AB0."
+    },
+    {
+     "d": "Su quale cromosoma si trova il locus I del sistema AB0?",
+     "o": [
+      "Sul cromosoma 17",
+      "Sul cromosoma 9",
+      "Sul cromosoma X",
+      "Sul cromosoma Y"
+     ],
+     "c": 1,
+     "s": "Il locus I si trova sul cromosoma 9, un autosoma. Sul cromosoma 17 si trovano invece i geni Sox."
+    },
+    {
+     "d": "[Da esame] Qual è il genotipo di un individuo di gruppo sanguigno 0, scritto correttamente?",
+     "o": [
+      "Iᴬ Iᴮ, perché i due antigeni si annullano",
+      "i, con un solo allele perché manca l'antigene",
+      "Iᴬ i, perché l'allele Iᴬ resta mascherato da i",
+      "ii, con due alleli perché l'individuo è diploide"
+     ],
+     "c": 3,
+     "s": "Il genotipo indica se l'individuo è omozigote o eterozigote, quindi servono sempre due forme alleliche: rispondere soltanto “i” è un errore."
+    },
+    {
+     "d": "[Da esame] Che cosa si vuole sapere quando si chiede il genotipo di un individuo per un certo gene?",
+     "o": [
+      "Se è omozigote o eterozigote, indicando sempre due alleli",
+      "Quanti alleli esistono nella popolazione per quel gene",
+      "Quale carattere mostra, indicando l'aspetto visibile",
+      "Quale allele prevale, indicando soltanto quello dominante"
+     ],
+     "c": 0,
+     "s": "Il genotipo descrive la coppia di alleli posseduta. L'aspetto visibile è invece il fenotipo, cioè il modo in cui il genotipo si manifesta."
+    },
+    {
+     "d": "[Da esame] Come si indica correttamente il fenotipo di un individuo con genotipo Iᴬ Iᴮ?",
+     "o": [
+      "A, perché l'allele Iᴬ prevale sull'allele Iᴮ",
+      "A oppure B, a seconda del globulo rosso esaminato",
+      "AB, perché si manifestano entrambi gli alleli",
+      "0, perché i due antigeni si mascherano a vicenda"
+     ],
+     "c": 2,
+     "s": "Di solito il fenotipo è uno solo, ma nella codominanza è associato a entrambi gli alleli: si scrive AB, non “A” o “B”."
+    },
+    {
+     "d": "Perché una persona di gruppo A non può conoscere il proprio genotipo dal solo fenotipo?",
+     "o": [
+      "Perché può essere sia Iᴬ Iᴮ sia Iᴬ i",
+      "Perché può essere sia Iᴬ Iᴬ sia i i",
+      "Perché può essere sia Iᴬ Iᴮ sia i i",
+      "Perché può essere sia Iᴬ Iᴬ sia Iᴬ i"
+     ],
+     "c": 3,
+     "s": "L'allele Iᴬ domina su i, quindi omozigote ed eterozigote hanno lo stesso fenotipo A. Per distinguerli bisogna considerare i genitori e i possibili incroci."
+    },
+    {
+     "d": "Che cosa significa essere Rh positivo?",
+     "o": [
+      "Avere il fattore Rh sulla membrana dei globuli rossi",
+      "Avere nel siero gli anticorpi contro il fattore Rh",
+      "Avere un allele del locus I che codifica per l'Rh",
+      "Avere la sostanza H legata al proprio zucchero"
+     ],
+     "c": 0,
+     "s": "Rh positivo indica che il fattore è presente sulla membrana del globulo rosso, Rh negativo che è assente. È un sistema distinto da AB0, con genotipi e fenotipi propri."
+    },
+    {
+     "d": "Per che cosa codificano gli alleli Iᴬ e Iᴮ?",
+     "o": [
+      "Per due zuccheri che si legano alla stessa proteina",
+      "Per due anticorpi che riconoscono antigeni diversi",
+      "Per due proteine che fanno da precursore agli antigeni",
+      "Per due enzimi che trasferiscono zuccheri diversi"
+     ],
+     "c": 3,
+     "s": "Gli alleli del locus I non codificano per la glicoproteina, ma per l'enzima che la completa: ciascuno attacca uno zucchero diverso alla stessa proteina di partenza."
+    },
+    {
+     "d": "Perché l'individuo ii non possiede né l'antigene A né l'antigene B?",
+     "o": [
+      "Perché l'allele i non fa produrre nessuno dei due enzimi",
+      "Perché all'individuo ii manca la proteina di partenza",
+      "Perché l'allele i codifica per un enzima che li rimuove",
+      "Perché gli anticorpi del siero distruggono i due antigeni"
+     ],
+     "c": 0,
+     "s": "Senza gli enzimi A e B nessuno zucchero viene attaccato alla proteina di partenza, che però è presente. La mancanza della proteina di partenza caratterizza invece il fenotipo Bombay."
+    },
+    {
+     "d": "Come sono le glicoproteine sulla membrana dei globuli rossi di un individuo Iᴬ Iᴮ?",
+     "o": [
+      "Tutte di un tipo intermedio tra A e B",
+      "Tutte di tipo A, perché Iᴬ prevale",
+      "Per tre quarti A e per un quarto B",
+      "Metà di tipo A e metà di tipo B"
+     ],
+     "c": 3,
+     "s": "Sono presenti entrambi gli enzimi, che agiscono sulla stessa proteina di partenza: il 50% delle glicoproteine risulta di tipo A e il 50% di tipo B."
+    },
+    {
+     "d": "Quali anticorpi sono presenti nel siero di un individuo?",
+     "o": [
+      "Quelli contro gli antigeni che possiede",
+      "Quelli contro gli antigeni ricevuti dalla madre",
+      "Quelli contro gli antigeni che non possiede",
+      "Quelli contro gli antigeni ereditati dal padre"
+     ],
+     "c": 2,
+     "s": "L'organismo riconosce come estranei gli antigeni che non ha: per questo il gruppo A ha anticorpi anti-B e il gruppo B ha anticorpi anti-A."
+    },
+    {
+     "d": "Quali antigeni e quali anticorpi del sistema AB0 ha un individuo di gruppo 0?",
+     "o": [
+      "Antigeni A e B, anticorpi anti-A e anti-B",
+      "Nessun antigene, nessun anticorpo nel siero",
+      "Nessun antigene, anticorpi anti-A e anti-B",
+      "Antigeni A e B, nessun anticorpo nel siero"
+     ],
+     "c": 2,
+     "s": "Il gruppo 0 è privo di antigeni A e B e quindi li riconosce entrambi come estranei. La situazione opposta, con entrambi gli antigeni e nessun anticorpo, è quella del gruppo AB."
+    },
+    {
+     "d": "Che cos'è la reazione di agglutinazione?",
+     "o": [
+      "Il trasferimento di uno zucchero sulla proteina di membrana degli eritrociti",
+      "Il blocco degli eritrociti a forma di falce nei capillari di calibro minore",
+      "La formazione di anticorpi quando gli eritrociti perdono il loro antigene",
+      "L'aggregazione degli eritrociti quando gli anticorpi incontrano il loro antigene"
+     ],
+     "c": 3,
+     "s": "Quando gli anticorpi del siero incontrano l'antigene corrispondente, i globuli rossi si aggregano: questa reazione permette di riconoscere il gruppo sanguigno."
+    },
+    {
+     "d": "In un test di agglutinazione, un siero aggrega gli eritrociti A e AB, ma non quelli B e 0. Da quale gruppo proviene il siero?",
+     "o": [
+      "Dal gruppo AB",
+      "Dal gruppo 0",
+      "Dal gruppo B",
+      "Dal gruppo A"
+     ],
+     "c": 2,
+     "s": "Il siero contiene solo anticorpi anti-A, che sono quelli del gruppo B. Il siero 0 avrebbe agglutinato anche gli eritrociti B, il siero AB nessuno."
+    },
+    {
+     "d": "Perché l'individuo di gruppo AB può ricevere sangue da chiunque?",
+     "o": [
+      "Perché i suoi anticorpi riconoscono tutti gli antigeni",
+      "Perché i suoi globuli rossi non hanno la sostanza H",
+      "Perché i suoi globuli rossi sono privi di antigeni A e B",
+      "Perché il suo siero è privo di anticorpi anti-A e anti-B"
+     ],
+     "c": 3,
+     "s": "Possedendo entrambi gli antigeni, l'individuo AB non ha anticorpi contro nessuno dei due e quindi non rigetta il sangue ricevuto. Un individuo B, invece, rigetta quello con l'antigene A."
+    },
+    {
+     "d": "Che cosa si intende per pleiotropia?",
+     "o": [
+      "Un singolo gene che agisce su più caratteri",
+      "Più geni che agiscono su un unico carattere",
+      "Un gene che ha più alleli nella popolazione",
+      "Un gene che maschera l'effetto di un altro"
+     ],
+     "c": 0,
+     "s": "Nella pleiotropia un solo allele, dominante o recessivo, controlla più di un fenotipo. È la situazione opposta a quella dei caratteri poligenici."
+    },
+    {
+     "d": "Perché il gatto siamese è un esempio di pleiotropia?",
+     "o": [
+      "Perché le cellule del pelo esprimono alleli diversi a seconda dell'X attivo",
+      "Perché un gene ne maschera un altro impedendo la deposizione del pigmento",
+      "Perché più geni ne determinano insieme la sfumatura del pelo e degli occhi",
+      "Perché un solo allele ne determina pelo, strabismo, sordità e colore degli occhi"
+     ],
+     "c": 3,
+     "s": "Un unico allele, normalmente responsabile della pigmentazione, ha effetti su caratteri molto diversi. Il pigmento non depositato riguarda il cane, l'X attivo il gatto calico."
+    },
+    {
+     "d": "Quale alterazione genetica è alla base dell'anemia falciforme?",
+     "o": [
+      "La mutazione di più geni che sommano gli effetti",
+      "La mutazione del solo gene della beta-globina",
+      "La mutazione di entrambi gli alleli del gene H",
+      "La mutazione di un gene posto sul cromosoma X"
+     ],
+     "c": 1,
+     "s": "L'anemia falciforme dipende da un solo gene, quello della beta-globina, ma ha molte conseguenze: per questo il suo effetto è pleiotropico."
+    },
+    {
+     "d": "Nell'anemia falciforme, perché compaiono problemi circolatori in organi come il rene?",
+     "o": [
+      "Perché i globuli a falce vengono aggregati dagli anticorpi",
+      "Perché i globuli a falce sono privi di antigeni in membrana",
+      "Perché i globuli a falce trasportano troppo ossigeno",
+      "Perché i globuli a falce si bloccano nei vasi più piccoli"
+     ],
+     "c": 3,
+     "s": "Il globulo rosso normale attraversa anche i capillari più piccoli, quello a falce no: si blocca e compromette tutto ciò che dipende dalla rete capillare."
+    },
+    {
+     "d": "Quale gruppo di conseguenze deriva, oltre all'anemia, dalla mutazione che causa l'anemia falciforme?",
+     "o": [
+      "Sordità, strabismo, perdita del pigmento e alterato colore degli occhi",
+      "Insufficienza cardiaca e renale, infezioni respiratorie, milza ingrossata",
+      "Assenza di spermatozoi e mancato sviluppo della gonade primitiva",
+      "Anticorpi anti-H nel siero e incompatibilità con il sangue comune"
+     ],
+     "c": 1,
+     "s": "Tutte queste conseguenze nascono dalla forma a falce dei globuli rossi, che trasportano male l'ossigeno e si bloccano nei vasi. Pigmento, sordità e strabismo riguardano il gatto siamese."
+    },
+    {
+     "d": "Che cosa caratterizza un carattere poligenico?",
+     "o": [
+      "Un unico gene che nella popolazione ha più di due alleli",
+      "Un unico fenotipo che risulta dalla combinazione di più geni",
+      "Un unico fenotipo in cui un gene ne maschera un altro",
+      "Un unico gene che ha effetto su più fenotipi differenti"
+     ],
+     "c": 1,
+     "s": "Nei caratteri poligenici più geni collaborano allo stesso carattere, come nella statura. Il mascheramento di un gene da parte di un altro è invece l'epistasi."
+    },
+    {
+     "d": "Quale gruppo comprende soltanto caratteri poligenici?",
+     "o": [
+      "Favismo, anemia falciforme e fenotipo Bombay",
+      "Statura, colore della pelle e colore degli occhi",
+      "Colore del seme, forma del seme e colore del fiore",
+      "Gruppo AB0, gruppo MN e fattore Rh"
+     ],
+     "c": 1,
+     "s": "Statura, colore della pelle e degli occhi dipendono da più geni e mostrano una gradazione continua, mentre negli altri gruppi le classi sono nette."
+    },
+    {
+     "d": "Da che cosa dipende la gradazione continua dei caratteri poligenici?",
+     "o": [
+      "Dal numero di alleli che un singolo individuo possiede per ogni gene",
+      "Dal numero dei geni coinvolti e degli alleli che ognuno può avere",
+      "Dalla quantità di enzima prodotta da un singolo gene con due alleli",
+      "Dal numero dei cromosomi X attivi e da quello dei corpi di Barr"
+     ],
+     "c": 1,
+     "s": "Ogni individuo ha sempre due alleli per gene, ma se i geni sono molti e ognuno ha più alleli nella popolazione le combinazioni diventano moltissime."
+    },
+    {
+     "d": "Nel modello a tre geni per il colore della pelle, che aspetto ha la F1 nata da un individuo aabbcc (molto chiaro) e uno AABBCC (molto scuro)?",
+     "o": [
+      "Intermedio, con genotipo AaBbCc",
+      "Molto scuro, con genotipo AaBbCc",
+      "Variabile, con genotipi tutti diversi",
+      "Molto chiaro, con genotipo aabbcc"
+     ],
+     "c": 0,
+     "s": "I due genitori sono omozigoti per tutti e tre i geni, quindi la F1 è uniforme, AaBbCc, e di colore intermedio. La variabilità compare nella F2."
+    },
+    {
+     "d": "Quanti tipi di gameti forma un individuo AaBbCc nel modello del colore della pelle, e con quale frequenza ciascuno?",
+     "o": [
+      "Sei tipi, ciascuno con frequenza 1/6",
+      "Quattro tipi, ciascuno con frequenza 1/4",
+      "Otto tipi, ciascuno con frequenza 1/8",
+      "Tre tipi, ciascuno con frequenza 1/3"
+     ],
+     "c": 2,
+     "s": "Per ognuno dei tre geni il gamete riceve uno dei due alleli: le combinazioni sono otto, tutte ugualmente frequenti, e il loro incontro genera l'intera gamma della F2."
+    },
+    {
+     "d": "Che cosa si intende per epistasi?",
+     "o": [
+      "Un allele che maschera l'altro allele dello stesso gene",
+      "Un gene che maschera l'espressione di un gene non suo allele",
+      "Un gene che controlla numerosi caratteri tra loro diversi",
+      "Più geni che collaborano alla formazione di un carattere"
+     ],
+     "c": 1,
+     "s": "L'epistasi è un'interazione tra geni non allelici. Quando a prevalere è un allele sull'altro dello stesso gene si parla invece di dominanza."
+    },
+    {
+     "d": "Nell'epistasi, come si chiamano il gene che maschera e quello che viene mascherato?",
+     "o": [
+      "Dominante il primo, recessivo il secondo",
+      "Ipostatico il primo, epistatico il secondo",
+      "Pleiotropico il primo, poligenico il secondo",
+      "Epistatico il primo, ipostatico il secondo"
+     ],
+     "c": 3,
+     "s": "Epistatico è il gene che impone il proprio fenotipo, ipostatico quello il cui effetto non si vede. Dominante e recessivo sono termini riservati agli alleli di uno stesso gene."
+    },
+    {
+     "d": "In che modo il gene epistatico nasconde l'effetto del gene ipostatico?",
+     "o": [
+      "Legandosi al DNA dell'altro gene e bloccandone la trascrizione",
+      "Occupando sul cromosoma omologo il locus dell'altro gene",
+      "Provocando una mutazione nella sequenza dell'altro gene",
+      "Con l'effetto della propria espressione o mancata espressione"
+     ],
+     "c": 3,
+     "s": "Non c'è contatto fisico tra i due geni: a coprire il secondo è ciò che il primo produce o non produce. Il gene ipostatico può esprimersi, ma il suo fenotipo non si vede."
+    },
+    {
+     "d": "Perché due geni, per avere un rapporto di epistasi, devono essere correlati?",
+     "o": [
+      "Perché i loro prodotti devono partecipare allo stesso processo",
+      "Perché devono trovarsi l'uno accanto all'altro sul cromosoma",
+      "Perché devono essere ereditati entrambi dallo stesso genitore",
+      "Perché devono avere la medesima sequenza di basi del DNA"
+     ],
+     "c": 0,
+     "s": "I due geni sono indipendenti e possono stare anche su cromosomi differenti, ma i loro prodotti agiscono nello stesso processo: per esempio, uno dà il pigmento e l'altro lo deposita."
+    },
+    {
+     "d": "Quando un'epistasi si definisce recessiva?",
+     "o": [
+      "Quando il gene epistatico agisce solo in omozigosi",
+      "Quando il gene epistatico agisce anche in eterozigosi",
+      "Quando il gene ipostatico non viene mai trascritto",
+      "Quando il gene ipostatico è presente in omozigosi"
+     ],
+     "c": 0,
+     "s": "L'epistasi è recessiva se il mascheramento richiede l'omozigosi, come nei casi ee e hh; è dominante se avviene sia in omozigosi sia in eterozigosi."
+    },
+    {
+     "d": "Nel cane, quale funzione hanno i due geni che determinano il colore del pelo?",
+     "o": [
+      "B determina il nero, E determina il colore marrone",
+      "B determina il pigmento, E l'enzima che lo deposita",
+      "B attiva la trascrizione di E, E produce il pigmento",
+      "B deposita il pigmento, E ne determina il colore"
+     ],
+     "c": 1,
+     "s": "Il gene B stabilisce se il pigmento è nero (BB, Bb) o marrone (bb), mentre il gene E fornisce l'enzima che lo deposita nel pelo."
+    },
+    {
+     "d": "Un cane ha genotipo BBee. Di che colore è il suo pelo?",
+     "o": [
+      "Biondo, perché manca l'enzima che deposita il pigmento",
+      "Intermedio, perché il pigmento è depositato solo a metà",
+      "Nero, perché possiede due alleli B per il pigmento nero",
+      "Marrone, perché il genotipo ee modifica il pigmento nero"
+     ],
+     "c": 0,
+     "s": "Con ee il pelo è biondo qualunque sia il genotipo per B: il gene B è pronto a dare il pigmento nero, ma senza l'enzima di E esso non viene depositato."
+    },
+    {
+     "d": "Quale genotipo corrisponde a un cane dal pelo marrone?",
+     "o": [
+      "bbEe",
+      "BBEe",
+      "BbEe",
+      "bbee"
+     ],
+     "c": 0,
+     "s": "Per il marrone servono bb, che determina il pigmento marrone, e almeno un allele E, che permette di depositarlo. Con ee il pelo sarebbe biondo, con almeno un B sarebbe nero."
+    },
+    {
+     "d": "Nel sistema AB0, quale ruolo ha il gene H?",
+     "o": [
+      "Produce la sostanza H, precursore degli antigeni A e B",
+      "Produce il fattore Rh, posto sulla membrana dei globuli",
+      "Produce gli anticorpi diretti contro gli antigeni A e B",
+      "Produce l'enzima che attacca lo zucchero all'antigene A"
+     ],
+     "c": 0,
+     "s": "Il gene H fornisce la proteina di partenza, su cui gli enzimi del locus I attaccano lo zucchero. La sostanza H non va confusa con il fattore Rh."
+    },
+    {
+     "d": "Che cosa accade nell'individuo hh che possiede l'allele Iᴬ?",
+     "o": [
+      "Lo zucchero non ha dove legarsi e il fenotipo è 0",
+      "L'allele Iᴬ non viene ereditato e il fenotipo è AB",
+      "L'enzima A manca e il fenotipo è quello del gruppo B",
+      "La sostanza H si lega allo zucchero e il fenotipo è A"
+     ],
+     "c": 0,
+     "s": "Con entrambi gli alleli di H mutati la sostanza H non viene prodotta: l'enzima può esserci, ma non ha substrato. Il fenotipo è 0 a prescindere dal genotipo per I."
+    },
+    {
+     "d": "Nel fenotipo Bombay, quale gene è epistatico e quale ipostatico?",
+     "o": [
+      "L'allele i è epistatico, gli alleli Iᴬ e Iᴮ sono ipostatici",
+      "H mutato in omozigosi è epistatico, il locus I è ipostatico",
+      "Il fattore Rh è epistatico, il gene H mutato è ipostatico",
+      "Il locus I è epistatico, H mutato in omozigosi è ipostatico"
+     ],
+     "c": 1,
+     "s": "La mancanza della sostanza H nasconde l'effetto del locus I. Il rapporto tra i e gli alleli Iᴬ e Iᴮ è invece di dominanza, perché appartengono allo stesso gene."
+    },
+    {
+     "d": "Che cosa distingue un individuo di gruppo 0 comune da un individuo Bombay?",
+     "o": [
+      "Lo 0 comune è privo della sostanza H, il Bombay la possiede",
+      "Lo 0 comune può avere l'allele Iᴬ, il Bombay è sempre ii",
+      "Lo 0 comune possiede la sostanza H, il Bombay ne è privo",
+      "Lo 0 comune ha gli anticorpi anti-H, il Bombay ne è privo"
+     ],
+     "c": 2,
+     "s": "Il fenotipo appare identico, ma le cause sono diverse: lo 0 comune è ii e gli mancano gli enzimi A e B; il Bombay è hh, manca della sostanza H e può avere qualsiasi genotipo per I."
+    },
+    {
+     "d": "Perché un individuo Bombay può ricevere sangue soltanto da altri individui Bombay?",
+     "o": [
+      "Perché ha gli antigeni A e B, riconosciuti come estranei da tutti gli altri",
+      "Perché non ha anticorpi nel siero e non può difendersi dal sangue altrui",
+      "Perché i suoi enzimi A e B modificano i globuli rossi che gli vengono donati",
+      "Perché ha anticorpi contro la sostanza H, presente in tutti gli altri"
+     ],
+     "c": 3,
+     "s": "Non avendo la sostanza H, il Bombay la riconosce come estranea e sviluppa anticorpi anti-H. Anche il sangue 0 comune la contiene, quindi può essere incompatibile con la vita."
+    },
+    {
+     "d": "Che cosa rivela la modifica dei normali rapporti mendeliani in un incrocio?",
+     "o": [
+      "Che i due alleli del gene non si sono separati",
+      "Che i genitori appartengono a due linee pure",
+      "Che i geni coinvolti hanno subito una mutazione",
+      "Che i geni interagiscono tra loro e con l'ambiente"
+     ],
+     "c": 3,
+     "s": "La maggior parte dei caratteri dipende da geni che interagiscono tra loro e con l'ambiente: lo si riconosce proprio perché i rapporti attesi risultano modificati."
+    },
+    {
+     "d": "Che cosa si intende per geni concatenati (o in linkage)?",
+     "o": [
+      "Geni posti su cromosomi diversi, che agiscono insieme",
+      "Geni posti sui cromosomi sessuali, legati a un solo sesso",
+      "Geni posti su cromosomi omologhi, nella stessa posizione",
+      "Geni posti sullo stesso cromosoma, che viaggiano insieme"
+     ],
+     "c": 3,
+     "s": "I geni concatenati appartengono allo stesso gruppo di concatenazione e, trovandosi sullo stesso cromosoma, non rispettano la terza legge di Mendel."
+    },
+    {
+     "d": "Quale osservazione portò Morgan a postulare i geni associati al sesso?",
+     "o": [
+      "Nell'uomo alcune malattie del sangue erano più frequenti nelle femmine",
+      "In Drosophila alcuni caratteri degli occhi e delle ali erano legati al sesso",
+      "In Drosophila i maschi avevano un numero di cromosomi minore delle femmine",
+      "Nel pisello alcuni caratteri del seme erano legati al sesso della pianta"
+     ],
+     "c": 1,
+     "s": "Studiando il colore degli occhi e alcuni caratteri delle ali del moscerino, Morgan vide che dipendevano dal sesso. Mendel, invece, non aveva considerato il sesso della pianta."
+    },
+    {
+     "d": "Perché gli studi di Morgan furono una prova a favore della teoria cromosomica dell'ereditarietà?",
+     "o": [
+      "Perché smentirono le proporzioni ottenute da Mendel nei suoi incroci",
+      "Perché permisero di osservare al microscopio la separazione degli alleli",
+      "Perché collegarono il comportamento di un gene a quello di un cromosoma",
+      "Perché dimostrarono che un cromosoma può essere inattivato nella femmina"
+     ],
+     "c": 2,
+     "s": "Mettere in relazione la trasmissione di un gene con quella di un cromosoma sessuale mostrò che i geni si trovano sui cromosomi. Morgan è considerato il fondatore della genetica moderna."
+    },
+    {
+     "d": "Che cosa si intende per sesso eterogametico?",
+     "o": [
+      "Il sesso con due cromosomi sessuali diversi, che produce due tipi di gameti",
+      "Il sesso con un corredo cromosomico aploide, che non produce alcun gamete",
+      "Il sesso con due cromosomi sessuali uguali, che produce un tipo di gameti",
+      "Il sesso con un solo cromosoma sessuale, che produce gameti tutti uguali"
+     ],
+     "c": 0,
+     "s": "Nell'uomo è eterogametico il maschio (XY), che produce gameti con X e gameti con Y. La femmina (XX) è omogametica, perché tutti i suoi gameti portano X."
+    },
+    {
+     "d": "Perché nell'uomo è il gamete maschile a determinare il sesso del figlio?",
+     "o": [
+      "Perché contiene 23 autosomi, mentre l'altro ne contiene 22",
+      "Perché può portare X oppure Y, mentre l'altro porta sempre X",
+      "Perché contiene più geni sessuali del gamete femminile",
+      "Perché porta sempre Y, mentre l'altro può portare X oppure Y"
+     ],
+     "c": 1,
+     "s": "Ogni gamete riceve 22 autosomi e un cromosoma sessuale. Nella donna è sempre X, nell'uomo per metà X e per metà Y: è quest'ultimo a fare la differenza."
+    },
+    {
+     "d": "Come viene determinato il sesso negli uccelli?",
+     "o": [
+      "Il maschio è aploide, mentre la femmina è diploide",
+      "Il maschio è WZ ed eterogametico, la femmina è ZZ",
+      "La femmina è WZ ed eterogametica, il maschio è ZZ",
+      "La femmina è aploide, mentre il maschio è diploide"
+     ],
+     "c": 2,
+     "s": "Il meccanismo dipende dalla specie: negli uccelli il sesso eterogametico è quello femminile, al contrario dell'uomo. La differenza tra aploidi e diploidi riguarda api e formiche."
+    },
+    {
+     "d": "Nelle api e nelle formiche, da che cosa dipende il sesso?",
+     "o": [
+      "Dai cromosomi: i maschi sono XY, le femmine invece XX",
+      "Dai cromosomi: i maschi sono ZZ, le femmine invece WZ",
+      "Dalla ploidia: i maschi sono aploidi, le femmine diploidi",
+      "Dalla ploidia: i maschi sono diploidi, le femmine aploidi"
+     ],
+     "c": 2,
+     "s": "In questi insetti non conta un cromosoma specifico, ma il numero di corredi cromosomici: aploide nel maschio e diploide nella femmina."
+    },
+    {
+     "d": "Che cosa può avvenire nelle regioni pseudoautosomiche dei cromosomi X e Y?",
+     "o": [
+      "La trascrizione del gene SRY, come nel testicolo",
+      "Il crossing over, come tra due autosomi",
+      "L'inattivazione, come nel corpo di Barr",
+      "La condensazione, come avviene nei centromeri"
+     ],
+     "c": 1,
+     "s": "Le regioni pseudoautosomiche sono le porzioni omologhe di X e Y, poste ai telomeri: per questo lì i due cromosomi possono scambiarsi materiale."
+    },
+    {
+     "d": "Quale confronto tra i cromosomi X e Y dell'uomo è corretto?",
+     "o": [
+      "X e Y hanno la stessa dimensione, ma X ha 70 geni in più",
+      "Y è più grande e ha circa 1100 geni, X ne ha circa 70",
+      "X è più grande e ha circa 1100 geni, Y ne ha circa 70",
+      "X e Y hanno dimensione diversa, ma circa 1100 geni ciascuno"
+     ],
+     "c": 2,
+     "s": "I due cromosomi differiscono per struttura, dimensione e contenuto genico; anche il bandeggio è diverso, perché sono diverse le sequenze geniche."
+    },
+    {
+     "d": "Che cosa determina lo sviluppo in senso maschile o femminile nell'uomo?",
+     "o": [
+      "Il numero di autosomi ricevuti dal padre",
+      "La presenza o l'assenza del cromosoma Y",
+      "La presenza di uno oppure due cromosomi X",
+      "Il momento in cui viene inattivato l'X"
+     ],
+     "c": 1,
+     "s": "A decidere è l'Y, non il numero di X: se è presente lo sviluppo è maschile, se è assente è femminile."
+    },
+    {
+     "d": "Quale proteina è codificata dal gene SRY e quale effetto ha?",
+     "o": [
+      "La deacetilasi, che condensa il cromosoma Y nel maschio",
+      "Il TDF, che orienta la gonade primitiva a testicolo",
+      "La sostanza H, che avvia lo sviluppo del testicolo",
+      "Il TDF, che orienta la gonade primitiva a ovario"
+     ],
+     "c": 1,
+     "s": "SRY codifica per il TDF, il fattore di determinazione del testicolo. L'ovario si sviluppa invece quando il TDF manca."
+    },
+    {
+     "d": "In quale regione si trova il gene SRY?",
+     "o": [
+      "Nella regione dei geni Sox, sul cromosoma 17",
+      "Nella regione pseudoautosomica dei telomeri",
+      "Nella regione MSY, sul braccio corto dell'Y",
+      "Nella regione XIC, sul cromosoma X inattivo"
+     ],
+     "c": 2,
+     "s": "SRY si trova in Yp11.3, dentro la regione MSY, che è esclusiva dell'Y. Nella regione XIC si trova invece il gene XIST."
+    },
+    {
+     "d": "Che cosa mostrano gli individui XX in cui è presente il gene SRY?",
+     "o": [
+      "Che SRY orienta lo sviluppo maschile, ma non basta per gli spermatozoi",
+      "Che SRY consente la spermatogenesi, ma non lo sviluppo del testicolo",
+      "Che SRY non ha effetto se il cromosoma Y non è presente per intero",
+      "Che SRY provoca lo sviluppo femminile quando si trova insieme a due X"
+     ],
+     "c": 0,
+     "s": "Questi individui si sviluppavano come maschi, ma senza produrre spermatozoi: per la spermatogenesi servono altri geni portati dal cromosoma Y."
+    },
+    {
+     "d": "Perché nella femmina uno dei due cromosomi X viene inattivato?",
+     "o": [
+      "Per permettere il crossing over tra l'X materno e quello paterno",
+      "Per eliminare l'X che contiene il maggior numero di mutazioni",
+      "Per la compensazione di dose: basta una sola copia dei suoi geni",
+      "Per evitare che la gonade primitiva si trasformi in un testicolo"
+     ],
+     "c": 2,
+     "s": "Il maschio dimostra che una sola copia dell'X è sufficiente. Negli autosomi, invece, si esprimono entrambe le copie."
+    },
+    {
+     "d": "I due autosomi di una coppia hanno la stessa sequenza di geni. Perché la loro sequenza di basi può essere diversa?",
+     "o": [
+      "Perché possono contenere loci situati in ordine diverso",
+      "Perché uno dei due contiene la regione esclusiva MSY",
+      "Perché uno dei due viene condensato in eterocromatina",
+      "Perché possono portare alleli diversi degli stessi geni"
+     ],
+     "c": 3,
+     "s": "Gli alleli sono forme alternative dello stesso gene, con piccole differenze: i due omologhi hanno quindi gli stessi geni, ma non necessariamente le stesse basi."
+    },
+    {
+     "d": "Quanti corpi di Barr ci sono in una cellula con cariotipo 47,XXX?",
+     "o": [
+      "Uno",
+      "Tre",
+      "Due",
+      "Nessuno"
+     ],
+     "c": 2,
+     "s": "I corpi di Barr sono pari al numero di X meno uno: con tre X se ne inattivano due, perché ne resta sempre attivo uno solo."
+    },
+    {
+     "d": "A che cosa si riferisce il termine lyonizzazione?",
+     "o": [
+      "All'inattivazione di un cromosoma X",
+      "All'aggregazione dei globuli rossi",
+      "Alla separazione degli alleli nei gameti",
+      "Alla determinazione del testicolo"
+     ],
+     "c": 0,
+     "s": "Il termine deriva da Mary Lyon, che nel 1961 ipotizzò il processo con cui un X si condensa e diventa corpo di Barr."
+    },
+    {
+     "d": "In quale fase dello sviluppo avviene l'inattivazione dell'X?",
+     "o": [
+      "Nella gonade primitiva, dopo la comparsa del TDF",
+      "Nella blastocisti avanzata, al sedicesimo giorno",
+      "Nello zigote, al momento della fecondazione",
+      "Nella morula, subito dopo le prime divisioni"
+     ],
+     "c": 1,
+     "s": "L'inattivazione avviene al sedicesimo giorno dopo la fecondazione, quando la blastocisti è avanzata: prima si formano lo zigote e la morula."
+    },
+    {
+     "d": "Che cosa significa che l'inattivazione dell'X è casuale ma trasmessa alle cellule figlie?",
+     "o": [
+      "Tutte le cellule inattivano lo stesso X e le loro discendenti lo riattivano",
+      "Ogni cellula inattiva l'X paterno e le sue discendenti inattivano quello materno",
+      "Ogni cellula sceglie quale X inattivare e le sue discendenti scelgono di nuovo",
+      "Ogni cellula sceglie quale X inattivare e le sue discendenti mantengono la scelta"
+     ],
+     "c": 3,
+     "s": "La scelta tra X materno e paterno è indipendente in ogni cellula, ma una volta fatta si mantiene nelle mitosi: per questo si formano gruppi di cellule con lo stesso X attivo."
+    },
+    {
+     "d": "Perché il corpo di Barr è un esempio di eterocromatina facoltativa?",
+     "o": [
+      "Perché è formato da cromatina rilassata, facilmente raggiunta dai fattori",
+      "Perché la sua condensazione è permanente, come nella regione dei centromeri",
+      "Perché è presente soltanto nelle cellule con un corredo cromosomico alterato",
+      "Perché la sua condensazione non è permanente e viene rimossa nella gametogenesi"
+     ],
+     "c": 3,
+     "s": "L'eterocromatina costitutiva è sempre condensata, come nei centromeri; quella facoltativa solo in alcuni momenti. Nei gameti l'X deve infatti tornare attivo."
+    },
+    {
+     "d": "Quale cromosoma X trascrive il gene XIST?",
+     "o": [
+      "Quello che deve essere inattivato",
+      "Quello che deve restare attivo",
+      "Quello ereditato dalla madre",
+      "Entrambi, in uguale quantità"
+     ],
+     "c": 0,
+     "s": "XIST è presente su entrambi gli X, ma lo trascrive solo quello destinato all'inattivazione, che avvia così il proprio spegnimento."
+    },
+    {
+     "d": "Che tipo di RNA è prodotto dal gene XIST?",
+     "o": [
+      "Un RNA ribosomiale, prodotto in una sola copia",
+      "Un RNA messaggero, tradotto in una deacetilasi",
+      "Un RNA transfer, che si lega ai due cromosomi X",
+      "Un RNA lungo e regolatore, non tradotto in proteina"
+     ],
+     "c": 3,
+     "s": "XIST produce molte copie di un RNA lungo non codificante: ha molte basi, non viene tradotto e serve a rivestire il cromosoma X."
+    },
+    {
+     "d": "Perché, durante l'inattivazione indotta da XIST, l'altro cromosoma X resta attivo?",
+     "o": [
+      "Perché l'altro X è protetto dalle deacetilasi",
+      "Perché l'altro X è privo della sequenza di XIST",
+      "Perché l'altro X si trova in un nucleo differente",
+      "Perché l'RNA si lega solo all'X che lo ha prodotto"
+     ],
+     "c": 3,
+     "s": "L'RNA riveste fisicamente il cromosoma da cui è stato trascritto e non raggiunge l'altro. Il gene XIST è comunque presente su entrambi gli X."
+    },
+    {
+     "d": "Qual è il compito di deacetilasi e metilasi nell'inattivazione dell'X?",
+     "o": [
+      "Tagliano il DNA e favoriscono il crossing over",
+      "Rimuovono l'RNA dal cromosoma e lo rendono attivo",
+      "Modificano gli istoni e fanno condensare la cromatina",
+      "Trascrivono il gene XIST e ne moltiplicano le copie"
+     ],
+     "c": 2,
+     "s": "Richiamate dal rivestimento di RNA, agiscono sugli istoni, che regolano quanto è rilassata la cromatina: il cromosoma si condensa e diventa corpo di Barr."
+    },
+    {
+     "d": "Perché i geni del corpo di Barr non vengono trascritti?",
+     "o": [
+      "Perché la cromatina è rilassata e i fattori si staccano facilmente",
+      "Perché i geni restano coperti dagli anticorpi presenti nel nucleo",
+      "Perché i geni sono stati eliminati dal cromosoma durante la mitosi",
+      "Perché la cromatina è troppo compatta per i fattori di trascrizione"
+     ],
+     "c": 3,
+     "s": "L'attività di un gene dipende dallo stato di condensazione: nel corpo di Barr nessun fattore raggiunge i geni, mentre quelli molto trascritti si trovano nell'eucromatina."
+    },
+    {
+     "d": "Che cosa si intende per mosaicismo funzionale nella femmina?",
+     "o": [
+      "Un solo gene dell'X controlla caratteri diversi in ogni tessuto",
+      "Cellule diverse esprimono alleli di X diversi, materno o paterno",
+      "Tutte le cellule esprimono insieme l'X materno e quello paterno",
+      "Alcune cellule hanno un numero di cromosomi diverso dalle altre"
+     ],
+     "c": 1,
+     "s": "Poiché l'inattivazione è casuale, una femmina eterozigote per un gene dell'X mostra fenotipi diversi in zone diverse dello stesso tessuto."
+    },
+    {
+     "d": "Come si formano le chiazze arancioni e nere del gatto calico?",
+     "o": [
+      "Ogni chiazza deriva da cellule con lo stesso X attivo",
+      "Ogni chiazza deriva da un gene che ne maschera un altro",
+      "Ogni chiazza deriva da una diversa quantità di enzima",
+      "Ogni chiazza deriva da un numero diverso di geni attivi"
+     ],
+     "c": 0,
+     "s": "La femmina eterozigote ha l'allele arancione su un X e il nero sull'altro. Ogni cellula ne esprime uno solo e trasmette la scelta ai discendenti, che formano una chiazza."
+    },
+    {
+     "d": "Nel favismo, perché il maschio con l'X mutato è malato?",
+     "o": [
+      "Perché il gene mutato si trova sul cromosoma Y",
+      "Perché non possiede una seconda copia del gene",
+      "Perché eredita la mutazione da entrambi i genitori",
+      "Perché il cromosoma Y inattiva il suo unico X"
+     ],
+     "c": 1,
+     "s": "Il favismo è una patologia X-linked recessiva: avendo un solo X, il maschio non ha un allele normale che compensi quello mutato."
+    },
+    {
+     "d": "Da che cosa dipende la gravità del favismo in una femmina eterozigote?",
+     "o": [
+      "Dal numero di cromosomi X presenti nelle sue cellule",
+      "Dalla quantità di anticorpi presenti nel suo siero",
+      "Dal numero di cellule che esprimono il gene mutato",
+      "Dal genitore da cui ha ereditato il gene mutato"
+     ],
+     "c": 2,
+     "s": "L'inattivazione casuale crea cellule con il gene normale e cellule con quello mutato. Generalmente, ma non sempre, viene silenziato proprio l'X con la mutazione."
+    }
+   ]
   }
  ]
 }
