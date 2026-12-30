@@ -6254,10 +6254,10 @@
     {
      "d": "Quali indici si usano per misurare la precisione di misure quantitative ripetute?",
      "o": [
-      "Sensibilità e specificità del test",
-      "Valore predittivo positivo e negativo",
+      "Sensibilità e specificità rispetto al gold standard",
+      "Valore predittivo positivo e valore predittivo negativo",
       "Deviazione standard e coefficiente di variazione",
-      "Percentuale di accordo e k di Cohen"
+      "Percentuale di accordo osservato e k di Cohen"
      ],
      "c": 2,
      "s": "Più questi indici di variabilità sono piccoli, più le misure sono vicine tra loro. Accordo e k di Cohen servono per i giudizi a categorie."
