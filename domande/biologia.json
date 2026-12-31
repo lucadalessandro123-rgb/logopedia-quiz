@@ -9690,6 +9690,1838 @@
      "s": "È una sorta di protezione: se diventa corpo di Barr l'X mutato, la cellula esprime il gene normale. Poiché ciò non avviene sempre, la gravità può variare."
     }
    ]
+  },
+  {
+   "n": 8,
+   "titolo": "Geni associati e mutazioni",
+   "domande": [
+    {
+     "d": "Per quali geni vale la terza legge di Mendel, o dell'assortimento indipendente?",
+     "o": [
+      "Per i geni che si trovano su cromosomi diversi",
+      "Per i geni che si trovano sullo stesso cromosoma",
+      "Per i geni che si trovano nelle regioni pseudoautosomiche",
+      "Per i geni che appartengono allo stesso gruppo di linkage"
+     ],
+     "c": 0,
+     "s": "I geni su cromosomi diversi si distribuiscono nei gameti in modo indipendente. Quelli sullo stesso cromosoma, invece, tendono a essere trasmessi insieme."
+    },
+    {
+     "d": "Durante quale fase si separano le due varianti alleliche di un carattere, secondo la legge della segregazione?",
+     "o": [
+      "Durante la meiosi II",
+      "Durante la prima mitosi",
+      "Durante la meiosi I",
+      "Durante la fecondazione"
+     ],
+     "c": 2,
+     "s": "La seconda legge afferma che per ogni carattere esistono due varianti alleliche, che segregano nella meiosi I."
+    },
+    {
+     "d": "Perché Mendel otteneva fenotipi ricombinanti con frequenza quasi uguale tra loro?",
+     "o": [
+      "Perché i sette caratteri studiati erano vicini sullo stesso cromosoma",
+      "Perché il crossing over separava ogni volta i geni che aveva studiato",
+      "Perché aveva incrociato soltanto piante eterozigoti per un carattere",
+      "Perché i sette caratteri studiati si trovavano su cromosomi diversi"
+     ],
+     "c": 3,
+     "s": "Ogni cromosoma ha la stessa probabilità di finire nell'una o nell'altra cellula figlia, quindi geni su cromosomi diversi si combinano liberamente: sono geni indipendenti."
+    },
+    {
+     "d": "Che cosa sono i geni associati, o concatenati?",
+     "o": [
+      "Alleli dello stesso gene, che si separano sempre durante la prima divisione meiotica",
+      "Geni differenti sullo stesso cromosoma, che tendono a essere trasmessi insieme",
+      "Geni su cromosomi diversi, che contribuiscono insieme a un unico carattere fenotipico",
+      "Geni di cui uno maschera l'effetto dell'altro, senza però inibirne l'espressione"
+     ],
+     "c": 1,
+     "s": "Il linkage è la tendenza di geni differenti sullo stesso cromosoma a non assortire in modo indipendente. L'interazione in cui un gene maschera l'altro è invece l'epistasi."
+    },
+    {
+     "d": "Che cosa costituiscono, nel loro insieme, i geni situati sullo stesso cromosoma?",
+     "o": [
+      "Un gruppo di allelia multipla",
+      "Una regione pseudoautosomica",
+      "Un assetto cromosomico aploide",
+      "Un gruppo di concatenazione"
+     ],
+     "c": 3,
+     "s": "I geni di uno stesso cromosoma formano un gruppo di concatenazione, detto anche gruppo di linkage o di associazione."
+    },
+    {
+     "d": "Perché i geni associati tendono a finire nello stesso gamete?",
+     "o": [
+      "Perché nella meiosi i loro alleli si appaiano prima di quelli degli altri geni",
+      "Perché i loro prodotti proteici devono interagire tra loro nella stessa cellula",
+      "Perché nella meiosi si sposta l'intero cromosoma, con tutti i geni che porta",
+      "Perché il crossing over può avvenire soltanto tra geni di cromosomi diversi"
+     ],
+     "c": 2,
+     "s": "A muoversi durante la meiosi è il cromosoma, non il singolo gene: gli alleli presenti sullo stesso omologo viaggiano quindi insieme."
+    },
+    {
+     "d": "Quali caratteri osservarono Bateson e Punnett nei loro incroci?",
+     "o": [
+      "Il colore del fiore e la forma del polline",
+      "Il colore del seme e la forma del baccello",
+      "Il colore degli occhi e la forma delle ali",
+      "Il colore del mantello e la forma del pelo"
+     ],
+     "c": 0,
+     "s": "Incrociarono piante con fiore porpora e polline allungato con piante con fiore rosso e polline rotondo."
+    },
+    {
+     "d": "Quale risultato della F2 di Bateson e Punnett non era in accordo con le leggi di Mendel?",
+     "o": [
+      "I fenotipi ricombinanti erano molto più numerosi di quelli dei parentali",
+      "I fenotipi parentali erano troppo numerosi e i ricombinanti troppo pochi",
+      "I fenotipi ricombinanti erano assenti e comparivano soltanto i parentali",
+      "I quattro fenotipi comparivano tutti con la stessa identica frequenza"
+     ],
+     "c": 1,
+     "s": "I quattro fenotipi c'erano, ma non nel rapporto 9:3:3:1, perché i due geni sono sullo stesso cromosoma e tendono a restare insieme."
+    },
+    {
+     "d": "Come si presentava la F1 ottenuta da Bateson e Punnett incrociando i due omozigoti parentali?",
+     "o": [
+      "Tutta con fiore rosso e polline rotondo, al contrario del previsto",
+      "Tutta con fiore porpora e polline allungato, come previsto da Mendel",
+      "Per metà uguale a un parentale e per metà uguale all'altro parentale",
+      "Formata da quattro fenotipi diversi, distribuiti nel rapporto 9:3:3:1"
+     ],
+     "c": 1,
+     "s": "Gli individui F1 sono tutti eterozigoti e mostrano i due caratteri dominanti: l'anomalia compare soltanto nella F2."
+    },
+    {
+     "d": "Perché l'assortimento indipendente di tutti i caratteri appariva in contraddizione con la teoria cromosomica dell'ereditarietà?",
+     "o": [
+      "Perché i cromosomi sono molti e i geni pochi, quindi alcuni cromosomi sarebbero senza geni",
+      "Perché i cromosomi omologhi portano geni diversi, quindi non potrebbero mai segregare insieme",
+      "Perché i geni sono molti e i cromosomi pochi, quindi alcuni geni condividono un cromosoma",
+      "Perché i geni si trovano soltanto sugli autosomi, quindi il sesso non sarebbe ereditabile"
+     ],
+     "c": 2,
+     "s": "Se più geni stanno sullo stesso cromosoma, non possono assortire tutti in modo indipendente. La scoperta dei geni associati risolse la contraddizione."
+    },
+    {
+     "d": "Da quale evento derivano i pochi ricombinanti osservati quando due geni sono sullo stesso cromosoma?",
+     "o": [
+      "Dal crossing over avvenuto in un tratto esterno ai due geni",
+      "Dalla non disgiunzione dei due cromosomi omologhi nella meiosi I",
+      "Dalla mutazione spontanea di uno dei due geni durante la duplicazione",
+      "Dal crossing over avvenuto nel tratto compreso tra i due geni"
+     ],
+     "c": 3,
+     "s": "Lo scambio tra i due geni crea nuove combinazioni di alleli. Se cade in un altro tratto, invece, l'associazione tra i due geni non cambia."
+    },
+    {
+     "d": "Se tra due geni associati avviene un solo crossing over, quale quota dei gameti prodotti da quella meiosi è ricombinante?",
+     "o": [
+      "Il 50%, perché lo scambio coinvolge due dei quattro cromatidi",
+      "Il 100%, perché lo scambio coinvolge tutti e quattro i cromatidi",
+      "Il 25%, perché lo scambio coinvolge uno solo dei quattro cromatidi",
+      "Il 75%, perché lo scambio coinvolge tre dei quattro cromatidi"
+     ],
+     "c": 0,
+     "s": "Due cromatidi si scambiano il segmento e diventano ricombinanti, gli altri due restano invariati."
+    },
+    {
+     "d": "In che rapporto stanno linkage e crossing over?",
+     "o": [
+      "Hanno lo stesso effetto: entrambi aumentano il numero dei fenotipi parentali",
+      "Hanno effetti opposti: il primo rimescola i geni, il secondo li tiene insieme",
+      "Hanno effetti opposti: il primo tiene insieme i geni, il secondo li rimescola",
+      "Hanno lo stesso effetto: entrambi rendono i geni del tutto indipendenti"
+     ],
+     "c": 2,
+     "s": "Il linkage conserva le combinazioni parentali, mentre il crossing over ne crea di nuove."
+    },
+    {
+     "d": "Due geni mostrano il 50% di gameti ricombinanti. Perché dalla sola progenie non si può stabilire se siano su cromosomi diversi?",
+     "o": [
+      "Perché si ottiene il 50% anche se tra loro avviene un crossing over in ogni meiosi",
+      "Perché si ottiene il 50% anche se i due geni sono strettamente associati tra loro",
+      "Perché il 50% di ricombinanti è un valore che non si osserva mai in una progenie",
+      "Perché il 50% di ricombinanti dipende soltanto dalla dominanza dei due caratteri"
+     ],
+     "c": 0,
+     "s": "Geni molto distanti sullo stesso cromosoma e geni su cromosomi diversi danno lo stesso risultato: per valutare l'associazione serve un metodo matematico."
+    },
+    {
+     "d": "Come si calcola la frequenza di ricombinazione?",
+     "o": [
+      "Progenie parentale diviso progenie ricombinante, per 100",
+      "Progenie ricombinante diviso progenie parentale, per 100",
+      "Totale della progenie diviso progenie ricombinante, per 100",
+      "Progenie ricombinante diviso totale della progenie, per 100"
+     ],
+     "c": 3,
+     "s": "Al numeratore vanno i ricombinanti, al denominatore tutti gli individui, parentali compresi."
+    },
+    {
+     "d": "Che cosa misura la frequenza di ricombinazione tra due geni?",
+     "o": [
+      "Il loro grado di dominanza",
+      "Il loro grado di associazione",
+      "La loro frequenza di mutazione",
+      "La loro dimensione in paia di basi"
+     ],
+     "c": 1,
+     "s": "È un indice di quanta ricombinazione è avvenuta tra i due geni e si calcola sui fenotipi osservabili della progenie."
+    },
+    {
+     "d": "Due geni hanno una frequenza di ricombinazione di circa il 50%. Come si interpretano?",
+     "o": [
+      "Come geni non associati, situati su cromosomi diversi",
+      "Come geni associati in modo completo, mai separati",
+      "Come geni associati in modo incompleto e molto vicini",
+      "Come alleli dello stesso gene, situati nello stesso locus"
+     ],
+     "c": 0,
+     "s": "Un valore di circa 50% indica geni che si comportano come quelli studiati da Mendel, cioè indipendenti."
+    },
+    {
+     "d": "Due geni hanno una frequenza di ricombinazione compresa tra 0 e 50%. Che cosa significa?",
+     "o": [
+      "Sono su cromosomi diversi, ma a volte finiscono nello stesso gamete",
+      "Sono sullo stesso cromosoma e il crossing over non li separa mai",
+      "Sono sullo stesso cromosoma, ma il crossing over a volte li separa",
+      "Sono su cromosomi diversi e il crossing over li scambia tra loro"
+     ],
+     "c": 2,
+     "s": "È l'associazione incompleta, la situazione più frequente per i geni dello stesso cromosoma."
+    },
+    {
+     "d": "In un incrocio si ottengono 45 AB, 45 ab, 5 Ab e 5 aB, dove AB e ab sono i fenotipi parentali. Qual è la frequenza di ricombinazione?",
+     "o": [
+      "5%",
+      "10%",
+      "45%",
+      "90%"
+     ],
+     "c": 1,
+     "s": "I ricombinanti sono 5 + 5 = 10 su un totale di 100 individui, quindi 10 / 100 × 100 = 10%."
+    },
+    {
+     "d": "Che cosa caratterizza l'associazione completa tra due geni?",
+     "o": [
+      "Il crossing over li separa in ogni meiosi e si formano solo gameti ricombinanti",
+      "Il crossing over li separa a volte e si formano pochi gameti ricombinanti",
+      "Il crossing over non serve, perché i due geni sono su cromosomi differenti",
+      "Il crossing over non li separa mai e si formano solo gameti non ricombinanti"
+     ],
+     "c": 3,
+     "s": "I due geni sono così vicini da essere sempre trasmessi insieme. È un'eccezione, con frequenza di ricombinazione pari o vicinissima a 0."
+    },
+    {
+     "d": "Perché l'associazione incompleta è la norma per i geni dello stesso cromosoma?",
+     "o": [
+      "Perché due geni dello stesso cromosoma si sovrappongono almeno in parte",
+      "Perché in ogni meiosi il crossing over avviene tra tutti i geni presenti",
+      "Perché tra due geni c'è sempre un tratto in cui può avvenire lo scambio",
+      "Perché i cromosomi omologhi non si appaiano mai lungo tutta la lunghezza"
+     ],
+     "c": 2,
+     "s": "I geni non sono sovrapposti: anche se vicini, li divide un tratto, per quanto breve, in cui il crossing over può cadere."
+    },
+    {
+     "d": "Perché la frequenza dei ricombinanti non supera mai il 50%?",
+     "o": [
+      "Perché un crossing over coinvolge soltanto due dei quattro cromatidi",
+      "Perché un crossing over avviene al massimo in metà delle meiosi totali",
+      "Perché metà dei gameti ricombinanti non riesce a partecipare alla fecondazione",
+      "Perché metà dei cromosomi non possiede regioni omologhe con cui scambiare"
+     ],
+     "c": 0,
+     "s": "Ogni meiosi con crossing over dà metà gameti ricombinanti e metà no; anche se avvenisse in tutte le meiosi, il massimo sarebbe il 50%."
+    },
+    {
+     "d": "Se tra due geni avviene un crossing over nel 20% delle meiosi, quale percentuale di gameti ricombinanti ci si aspetta?",
+     "o": [
+      "20%",
+      "10%",
+      "40%",
+      "80%"
+     ],
+     "c": 1,
+     "s": "La percentuale dei ricombinanti è sempre la metà di quella delle meiosi in cui avviene il crossing over."
+    },
+    {
+     "d": "Che relazione c'è tra la distanza di due loci sullo stesso cromosoma e il crossing over?",
+     "o": [
+      "Quanto più sono vicini, tanto più è probabile il crossing over tra loro",
+      "La probabilità di crossing over è la stessa, qualunque sia la distanza",
+      "Il crossing over avviene tra loro soltanto se la distanza è minima",
+      "Quanto più sono distanti, tanto più è probabile il crossing over tra loro"
+     ],
+     "c": 3,
+     "s": "Tra due loci lontani ci sono più punti in cui lo scambio può cadere. A distanze piccole la probabilità è bassa, ma mai nulla."
+    },
+    {
+     "d": "Tre geni sono disposti nell'ordine A, B, C, con A e B vicini e C lontano. Tra quali geni il crossing over è più frequente?",
+     "o": [
+      "Tra A e B",
+      "Tra B e C",
+      "Tra A e C",
+      "Tra A e B come tra B e C"
+     ],
+     "c": 2,
+     "s": "La distanza maggiore è quella tra A e C, quindi lì i punti in cui può avvenire lo scambio sono più numerosi."
+    },
+    {
+     "d": "Che cosa esprime il centimorgan?",
+     "o": [
+      "La lunghezza di un cromosoma, misurata al microscopio in centimetri",
+      "La distanza tra due geni, ricavata dalla frequenza di ricombinazione",
+      "Il numero di paia di basi che separa due geni sullo stesso cromosoma",
+      "Il numero di crossing over che avviene in ogni singola cellula germinale"
+     ],
+     "c": 1,
+     "s": "È l'unità della distanza di mappa genica e prende il nome da Morgan. Non indica i centimetri né una misura fisica in paia di basi."
+    },
+    {
+     "d": "Due geni hanno una frequenza di ricombinazione del 7%. A quale distanza di mappa si trovano?",
+     "o": [
+      "7 centimorgan",
+      "14 centimorgan",
+      "3,5 centimorgan",
+      "93 centimorgan"
+     ],
+     "c": 0,
+     "s": "Il valore in centimorgan coincide con la frequenza di ricombinazione espressa in percentuale."
+    },
+    {
+     "d": "Su che cosa si basa la mappatura genetica?",
+     "o": [
+      "Sul sequenziamento di tutta l'informazione dei cromosomi",
+      "Sul conteggio dei cromosomi nell'analisi del cariotipo",
+      "Sul confronto delle bande chiare e scure tra gli omologhi",
+      "Sull'analisi del linkage, cioè sulla frequenza di ricombinazione"
+     ],
+     "c": 3,
+     "s": "Permette di stabilire se due geni sono sullo stesso cromosoma e a quale distanza approssimativa. Il sequenziamento è invece alla base della mappa fisica."
+    },
+    {
+     "d": "Che cosa fornisce la mappatura fisica di un gene?",
+     "o": [
+      "La sua distanza approssimativa da un altro gene, in centimorgan",
+      "La sua frequenza nella popolazione, espressa in percentuale",
+      "La sua posizione esatta e la sua dimensione, in paia di basi",
+      "La sua percentuale di ricombinazione con i geni del gruppo"
+     ],
+     "c": 2,
+     "s": "La mappa fisica dà una posizione reale. Una mappa completa si è ottenuta solo con il Progetto Genoma Umano."
+    },
+    {
+     "d": "Come si definisce la mappatura fisica che arriva alla precisione del singolo nucleotide?",
+     "o": [
+      "A bassa risoluzione",
+      "Di associazione",
+      "Di concatenazione",
+      "Ad alta risoluzione"
+     ],
+     "c": 3,
+     "s": "È a bassa risoluzione, invece, quella che colloca un gene su un cromosoma o in una sua regione."
+    },
+    {
+     "d": "Che cosa si intende per geni sintenici?",
+     "o": [
+      "Geni situati sullo stesso cromosoma",
+      "Geni situati su cromosomi differenti",
+      "Geni con la stessa frequenza allelica",
+      "Geni con lo stesso prodotto proteico"
+     ],
+     "c": 0,
+     "s": "Il termine indica la localizzazione sullo stesso cromosoma."
+    },
+    {
+     "d": "Qual è la definizione di mutazione?",
+     "o": [
+      "Un cambiamento comune, casuale e reversibile dell'RNA",
+      "Un cambiamento raro, casuale ed ereditabile del DNA",
+      "Un cambiamento raro, programmato e reversibile del DNA",
+      "Un cambiamento comune, programmato ed ereditabile delle proteine"
+     ],
+     "c": 1,
+     "s": "La mutazione altera l'informazione genetica in modo qualitativo o quantitativo ed è sempre a carico del DNA."
+    },
+    {
+     "d": "Che cosa significa che una mutazione è \"ereditabile\"?",
+     "o": [
+      "Che può essere trasmessa alla progenie, ma non lo è in ogni caso",
+      "Che viene trasmessa a tutta la progenie, in ogni caso e in ogni cellula",
+      "Che è stata ricevuta da uno dei genitori e non è insorta nell'individuo",
+      "Che si manifesta nel fenotipo dei figli, anche se non in quello dei genitori"
+     ],
+     "c": 0,
+     "s": "\"Ereditabile\" indica una possibilità: la trasmissione avviene solo se la mutazione colpisce una cellula germinale."
+    },
+    {
+     "d": "Quando l'alterazione causata da una mutazione si definisce quantitativa?",
+     "o": [
+      "Quando il prodotto del gene ha caratteristiche diverse",
+      "Quando la mutazione coinvolge moltissimi nucleotidi",
+      "Quando il prodotto del gene è troppo o troppo poco",
+      "Quando la mutazione compare in molti individui"
+     ],
+     "c": 2,
+     "s": "È invece qualitativa quando la quantità è normale, ma la proteina ha caratteristiche diverse e non svolge bene la sua funzione."
+    },
+    {
+     "d": "Perché le mutazioni sono importanti dal punto di vista evolutivo?",
+     "o": [
+      "Perché eliminano la variabilità e rendono uguali gli individui della specie",
+      "Perché sono la fonte primaria della variabilità su cui agisce la selezione",
+      "Perché compaiono in risposta all'ambiente, nella direzione utile alla specie",
+      "Perché impediscono la selezione naturale e conservano i caratteri esistenti"
+     ],
+     "c": 1,
+     "s": "Senza variabilità genetica una specie non potrebbe adattarsi ai cambiamenti ambientali e sarebbe destinata all'estinzione."
+    },
+    {
+     "d": "Come si chiama il gene normale, che dà un prodotto genico e un fenotipo normali?",
+     "o": [
+      "Epistatico",
+      "Ipomorfico",
+      "Polimorfico",
+      "Wild type"
+     ],
+     "c": 3,
+     "s": "Il gene wild type è il riferimento rispetto al quale si valuta l'effetto di una mutazione."
+    },
+    {
+     "d": "Se un gene mutato produce una proteina poco diversa da quella normale, che cosa occorre valutare?",
+     "o": [
+      "Se la proteina normale viene prodotta in un altro tessuto",
+      "Se la mutazione è comparsa per caso o per un agente esterno",
+      "Se la mutazione è presente in più dell'1% della popolazione",
+      "Se la funzione residua basta a evitare uno squilibrio"
+     ],
+     "c": 3,
+     "s": "Un prodotto poco diverso è parzialmente funzionale: l'effetto sul fenotipo dipende da quanta funzione è rimasta."
+    },
+    {
+     "d": "I raggi UV mutano il gene dell'insulina in un cheratinocita. Perché non ci sono conseguenze?",
+     "o": [
+      "Perché in quella cellula il gene dell'insulina non è presente",
+      "Perché in quella cellula il gene dell'insulina non viene espresso",
+      "Perché i raggi UV non sono in grado di modificare il DNA",
+      "Perché l'insulina mutata viene sostituita da un'altra proteina"
+     ],
+     "c": 1,
+     "s": "Il gene c'è, ma nella cellula della pelle non viene mai trascritto. In una cellula pancreatica la stessa mutazione avrebbe conseguenze."
+    },
+    {
+     "d": "In quale di questi casi una mutazione resta senza effetti visibili nel fenotipo?",
+     "o": [
+      "Quando la mutazione colpisce entrambi gli alleli di un gene",
+      "Quando la mutazione introduce uno stop all'interno del gene",
+      "Quando una seconda mutazione sopprime l'effetto della prima",
+      "Quando il prodotto del gene mutato è del tutto assente"
+     ],
+     "c": 2,
+     "s": "Gli altri casi senza effetti sono la proteina non indispensabile, il gene non espresso in quella cellula e la mutazione silente o neutra."
+    },
+    {
+     "d": "Dal punto di vista strutturale, che differenza c'è tra una variante allelica e una mutazione?",
+     "o": [
+      "Nessuna: entrambe possono essere la stessa variazione di sequenza",
+      "La variante è una sostituzione, la mutazione è una delezione",
+      "La variante riguarda l'RNA messaggero, la mutazione riguarda il DNA",
+      "La variante riguarda un nucleotide, la mutazione un cromosoma intero"
+     ],
+     "c": 0,
+     "s": "Le distinguono l'effetto e la frequenza, non il tipo di cambiamento della sequenza."
+    },
+    {
+     "d": "Quale soglia di frequenza nella popolazione separa una variante allelica da una mutazione?",
+     "o": [
+      "5%",
+      "10%",
+      "1%",
+      "50%"
+     ],
+     "c": 2,
+     "s": "Sopra l'1% si parla di variante allelica o polimorfica, sotto l'1% di mutazione."
+    },
+    {
+     "d": "Perché un allele mutante resta raro nella popolazione?",
+     "o": [
+      "Perché si trova soltanto nelle cellule somatiche dell'individuo malato",
+      "Perché compromette benessere e riproduzione e viene trasmesso meno",
+      "Perché ogni volta viene riparato dai controlli del ciclo cellulare",
+      "Perché è recessivo e quindi non può passare alla generazione successiva"
+     ],
+     "c": 1,
+     "s": "La frequenza è una conseguenza dell'effetto: chi porta la mutazione ha meno probabilità di avere prole."
+    },
+    {
+     "d": "Quando un gene si definisce polimorfico?",
+     "o": [
+      "Quando ha almeno due forme alleliche e la più rara è sotto l'1%",
+      "Quando controlla più caratteri fenotipici in uno stesso individuo",
+      "Quando ha una sola forma allelica, presente in tutta la popolazione",
+      "Quando ha almeno due forme alleliche e la più rara supera l'1%"
+     ],
+     "c": 3,
+     "s": "Se la forma più rara è sotto l'1% si parla di mutazione. Il gene che influenza più caratteri è invece pleiotropico."
+    },
+    {
+     "d": "Che cos'è uno SNP?",
+     "o": [
+      "Un polimorfismo dovuto al cambiamento di un singolo nucleotide",
+      "Un polimorfismo dovuto al numero di ripetizioni in tandem",
+      "Una mutazione dovuta alla perdita di un intero cromosoma",
+      "Una mutazione dovuta allo spostamento di un segmento di DNA"
+     ],
+     "c": 0,
+     "s": "SNP significa Single Nucleotide Polymorphism ed è il tipo più comune di polimorfismo."
+    },
+    {
+     "d": "Perché due persone possono rispondere in modo diverso allo stesso farmaco?",
+     "o": [
+      "Perché gli enzimi che lo metabolizzano sono prodotti solo da chi è malato",
+      "Perché gli enzimi che lo metabolizzano sono codificati da geni polimorfici",
+      "Perché il farmaco provoca mutazioni diverse nelle cellule delle due persone",
+      "Perché una delle due persone possiede un cromosoma in più rispetto all'altra"
+     ],
+     "c": 1,
+     "s": "I polimorfismi spiegano la diversità tra gli individui nell'ambito fisiologico; lo stesso vale, per esempio, per la caffeina."
+    },
+    {
+     "d": "Secondo quali tre criteri si classificano le mutazioni?",
+     "o": [
+      "Sede, dominanza e frequenza nella popolazione",
+      "Causa, gravità della malattia ed età di comparsa",
+      "Sede, causa e ampiezza del segmento coinvolto",
+      "Ampiezza, dominanza e sesso dell'individuo colpito"
+     ],
+     "c": 2,
+     "s": "I tre criteri danno rispettivamente: germinali o somatiche, spontanee o indotte, genomiche, cromosomiche o geniche."
+    },
+    {
+     "d": "[Da esame] Che cosa cambia in una mutazione genomica?",
+     "o": [
+      "Il numero dei cromosomi",
+      "La struttura dei cromosomi",
+      "Pochi nucleotidi di un gene",
+      "La regolazione di un singolo gene"
+     ],
+     "c": 0,
+     "s": "Le mutazioni genomiche comprendono, per esempio, trisomie e monosomie."
+    },
+    {
+     "d": "[Da esame] Che cosa cambia in una mutazione cromosomica?",
+     "o": [
+      "Il numero totale dei cromosomi della cellula",
+      "La sequenza di un codone di un singolo gene",
+      "La quantità di RNA prodotta dal cromosoma X",
+      "La struttura di uno o pochi cromosomi"
+     ],
+     "c": 3,
+     "s": "Il numero dei cromosomi resta normale, ma porzioni più o meno grandi vengono perse, duplicate, invertite o spostate."
+    },
+    {
+     "d": "[Da esame] Che cosa cambia in una mutazione genica, o puntiforme?",
+     "o": [
+      "Una o poche copie di un intero cromosoma",
+      "Uno o pochi nucleotidi di un singolo gene",
+      "Uno o pochi segmenti tra cromosomi non omologhi",
+      "L'intero assetto cromosomico della cellula"
+     ],
+     "c": 1,
+     "s": "È il livello di ampiezza minore, ma non per questo il meno grave."
+    },
+    {
+     "d": "Da che cosa dipende la gravità di una mutazione?",
+     "o": [
+      "Dall'ampiezza del segmento, più grave quanto più è lungo",
+      "Dalla causa, più grave quando la mutazione è spontanea",
+      "Dal cromosoma coinvolto, più grave quando è un autosoma",
+      "Dalla regione colpita e dal prodotto genico che ne deriva"
+     ],
+     "c": 3,
+     "s": "Esistono mutazioni geniche più devastanti della trisomia 21. Conta anche l'eventuale proteina in grado di compensare quella mutata."
+    },
+    {
+     "d": "Quale differenza c'è tra delezione terminale e delezione interstiziale?",
+     "o": [
+      "Nella prima si perde l'estremità del cromosoma, nella seconda un tratto interno",
+      "Nella prima si perde un tratto interno del cromosoma, nella seconda l'estremità",
+      "Nella prima si perde un cromosoma intero, nella seconda soltanto un suo braccio",
+      "Nella prima si perde un gene intero, nella seconda soltanto un suo nucleotide"
+     ],
+     "c": 0,
+     "s": "I due termini indicano la posizione del segmento perduto lungo il cromosoma."
+    },
+    {
+     "d": "Che cosa caratterizza una mutazione somatica?",
+     "o": [
+      "Passa allo zigote e si ritrova in tutte le cellule del figlio",
+      "Colpisce le cellule che danno origine ai gameti dell'individuo",
+      "Resta nell'individuo, nelle sole cellule derivate da quella mutata",
+      "Si trova in tutte le cellule dell'individuo fin dalla nascita"
+     ],
+     "c": 2,
+     "s": "Colpisce una cellula che non è né gamete né zigote, quindi non viene trasmessa alla progenie."
+    },
+    {
+     "d": "Perché una mutazione germinale trasmessa con la fecondazione è presente in tutte le cellule del figlio?",
+     "o": [
+      "Perché la mutazione si sposta da una cellula all'altra nei tessuti",
+      "Perché tutte le sue cellule derivano per mitosi dallo zigote",
+      "Perché ogni cellula del figlio riceve un gamete dal genitore",
+      "Perché la stessa mutazione insorge di nuovo a ogni mitosi"
+     ],
+     "c": 1,
+     "s": "Lo zigote riceve la mutazione dal gamete e la copia a ogni divisione. Solo le mutazioni germinali sono ereditabili."
+    },
+    {
+     "d": "In quali tre processi della cellula insorgono le mutazioni spontanee?",
+     "o": [
+      "Duplicazione del DNA, ricombinazione e segregazione",
+      "Trascrizione, splicing e traduzione dell'RNA messaggero",
+      "Duplicazione del DNA, traduzione e degradazione proteica",
+      "Trascrizione, ricombinazione e secrezione delle proteine"
+     ],
+     "c": 0,
+     "s": "Sono errori casuali di processi normali, senza l'intervento di agenti esterni."
+    },
+    {
+     "d": "Perché alcune mutazioni persistono dopo la duplicazione del DNA, nonostante i sistemi di controllo?",
+     "o": [
+      "Perché la DNA polimerasi non possiede alcuna attività di correzione",
+      "Perché la correzione di bozze avviene soltanto nelle cellule germinali",
+      "Perché alcuni errori della DNA polimerasi sfuggono alla correzione",
+      "Perché i controlli del ciclo cellulare agiscono soltanto sull'RNA"
+     ],
+     "c": 2,
+     "s": "La polimerasi commette sempre degli errori. Correzione di bozze e controlli del ciclo cellulare ne riparano la maggior parte, ma non tutti."
+    },
+    {
+     "d": "Quale errore può avvenire nella segregazione durante la prima mitosi di uno zigote normale?",
+     "o": [
+      "La mancata separazione dei due cromosomi omologhi",
+      "L'ingresso nella cellula di un secondo spermatozoo",
+      "L'appaiamento sfasato delle regioni omologhe",
+      "La non disgiunzione dei cromatidi fratelli di un cromosoma"
+     ],
+     "c": 3,
+     "s": "È la non disgiunzione mitotica: l'errore non è ereditato, ma pesa sull'individuo, perché dalle prime mitosi deriva tutto l'organismo."
+    },
+    {
+     "d": "Quale gruppo comprende modificazioni spontanee delle basi azotate?",
+     "o": [
+      "Delezione, duplicazione e inversione di segmenti",
+      "Monosomia, trisomia e tetrasomia dei cromosomi",
+      "Trascrizione, splicing e poliadenilazione",
+      "Depurinazione, deaminazione e danni da ossidazione"
+     ],
+     "c": 3,
+     "s": "A queste si aggiungono le transizioni tautomeriche. Le basi modificate vengono lette in modo scorretto durante la duplicazione."
+    },
+    {
+     "d": "Quale differenza c'è tra frequenza di mutazione e tasso di mutazione?",
+     "o": [
+      "La prima conta le mutazioni in una popolazione, il secondo è una probabilità nel tempo",
+      "La prima è una probabilità nel tempo, il secondo conta le mutazioni in una popolazione",
+      "La prima riguarda le mutazioni indotte, il secondo riguarda le mutazioni spontanee",
+      "La prima riguarda le cellule somatiche, il secondo riguarda le cellule germinali"
+     ],
+     "c": 0,
+     "s": "La frequenza è il numero di volte in cui una mutazione si verifica in una popolazione; il tasso è la probabilità che una particolare mutazione si verifichi nel tempo."
+    },
+    {
+     "d": "Che cosa distingue le mutazioni indotte da quelle spontanee?",
+     "o": [
+      "Sono provocate da errori casuali della DNA polimerasi",
+      "Sono provocate da un crossing over tra regioni sfasate",
+      "Sono provocate da agenti esterni che danneggiano il DNA",
+      "Sono provocate dalla mancata separazione dei cromosomi"
+     ],
+     "c": 2,
+     "s": "Gli agenti esterni si chiamano mutageni e possono essere fisici o chimici."
+    },
+    {
+     "d": "Quale agente mutageno è una radiazione non ionizzante?",
+     "o": [
+      "I raggi X",
+      "I raggi UV",
+      "I raggi gamma",
+      "Il bromuro di etidio"
+     ],
+     "c": 1,
+     "s": "Raggi X e gamma sono radiazioni ionizzanti; il bromuro di etidio è un mutageno chimico."
+    },
+    {
+     "d": "A quale categoria di mutageni chimici appartengono le acridine e il bromuro di etidio?",
+     "o": [
+      "Agenti alchilanti",
+      "Analoghi delle basi",
+      "Agenti intercalanti",
+      "Radiazioni ionizzanti"
+     ],
+     "c": 2,
+     "s": "Gli agenti alchilanti comprendono invece epossidi ed etilmetansulfonato, gli analoghi delle basi il 5-bromouracile e la 2-aminopurina."
+    },
+    {
+     "d": "Il 5-bromouracile e la 2-aminopurina a quale categoria di mutageni appartengono?",
+     "o": [
+      "Agenti alchilanti",
+      "Agenti intercalanti",
+      "Radiazioni non ionizzanti",
+      "Analoghi delle basi"
+     ],
+     "c": 3,
+     "s": "Sono mutageni chimici simili alle basi azotate; epossidi ed etilmetansulfonato sono invece alchilanti."
+    },
+    {
+     "d": "A che cosa serve il dosimetro portato da radiologi e tecnici di radiologia?",
+     "o": [
+      "A schermare le radiazioni ionizzanti",
+      "A misurare le radiazioni ricevute",
+      "A riparare i danni causati al DNA",
+      "A segnalare l'uso di radiazioni in sala"
+     ],
+     "c": 1,
+     "s": "Quando si raggiunge il limite si interviene, per esempio con giorni di pausa. A segnalare l'uso di radiazioni è la luce sulla porta."
+    },
+    {
+     "d": "Quale differenza c'è tra aneuploidie e poliploidie?",
+     "o": [
+      "Nelle prime cambiano pochi cromosomi, nelle seconde l'intero assetto",
+      "Nelle prime cambia l'intero assetto, nelle seconde pochi cromosomi",
+      "Nelle prime cambia la struttura, nelle seconde il numero dei cromosomi",
+      "Nelle prime cambiano gli autosomi, nelle seconde i cromosomi sessuali"
+     ],
+     "c": 0,
+     "s": "Entrambe sono mutazioni genomiche rispetto all'assetto normale 2n = 46."
+    },
+    {
+     "d": "Perché le poliploidie vengono individuate raramente nell'essere umano?",
+     "o": [
+      "Perché causano aborti precoci, di cui di solito non si indaga la causa",
+      "Perché non modificano il fenotipo e quindi non vengono mai sospettate",
+      "Perché il cariotipo non permette di contare più di quarantasei cromosomi",
+      "Perché compaiono soltanto nei gameti e mai nello zigote o nell'embrione"
+     ],
+     "c": 0,
+     "s": "L'aborto nel primo trimestre è considerato quasi normale; l'analisi genetica si esegue solo se avviene più avanti."
+    },
+    {
+     "d": "Quanti cromosomi contiene una cellula umana triploide?",
+     "o": [
+      "47",
+      "92",
+      "23",
+      "69"
+     ],
+     "c": 3,
+     "s": "L'assetto 3n corrisponde a 23 × 3 = 69 cromosomi; la tetraploidia ne ha 92."
+    },
+    {
+     "d": "Che cosa si intende per monoploidia?",
+     "o": [
+      "Uno zigote con un solo cromosoma sessuale su due",
+      "Un gamete con due copie di uno stesso cromosoma",
+      "Uno zigote con un solo cromosoma per ogni coppia",
+      "Un gamete privo di uno dei ventitré cromosomi"
+     ],
+     "c": 2,
+     "s": "L'assetto n è quello normale di un gamete: è un'anomalia quando si trova in uno zigote."
+    },
+    {
+     "d": "Che cosa causa la dispermia, cioè l'ingresso di due spermatozoi nella stessa cellula uovo?",
+     "o": [
+      "Uno zigote tetraploide",
+      "Uno zigote triploide",
+      "Uno zigote monoploide",
+      "Uno zigote monosomico"
+     ],
+     "c": 1,
+     "s": "Al nucleo n dell'uovo si uniscono due nuclei n. Di norma un blocco impedisce l'ingresso del secondo spermatozoo."
+    },
+    {
+     "d": "Quale errore può rendere tetraploide una cellula nelle prime mitosi?",
+     "o": [
+      "La mancata citocinesi dopo la duplicazione dei cromosomi",
+      "La mancata duplicazione dei cromosomi prima della divisione",
+      "La mancata separazione di una singola coppia di cromatidi",
+      "La mancata formazione del crossing over tra gli omologhi"
+     ],
+     "c": 0,
+     "s": "I cromosomi sono raddoppiati, ma la cellula non si divide in due e resta una sola, poliploide."
+    },
+    {
+     "d": "Qual è la poliploidia più comune e che cosa la caratterizza?",
+     "o": [
+      "La triploidia, che nel 75% dei casi ha due assetti materni",
+      "La tetraploidia, che nel 75% dei casi ha tre assetti paterni",
+      "La triploidia, che nel 75% dei casi ha due assetti paterni",
+      "La monoploidia, che nel 75% dei casi ha un assetto materno"
+     ],
+     "c": 2,
+     "s": "La triploidia causa circa il 15-18% degli aborti spontanei, la tetraploidia è presente nel 5%."
+    },
+    {
+     "d": "Oltre che negli aborti spontanei, dove si può riscontrare un cariotipo poliploide?",
+     "o": [
+      "Nei gameti maturi normali",
+      "Nelle cellule tumorali",
+      "Nei globuli rossi maturi",
+      "Nelle cellule della pelle esposte al sole"
+     ],
+     "c": 1,
+     "s": "La poliploidia nelle cellule somatiche è rara, ma il cariotipo delle cellule tumorali può risultare poliploide."
+    },
+    {
+     "d": "Che cosa indica la notazione 2n−1?",
+     "o": [
+      "Una nullisomia: mancano entrambe le copie di un cromosoma",
+      "Una monoploidia: c'è una sola copia di ogni cromosoma",
+      "Una trisomia: c'è una copia in più di un cromosoma",
+      "Una monosomia: manca una copia di un cromosoma"
+     ],
+     "c": 3,
+     "s": "La trisomia si indica con 2n+1, la nullisomia con 2n−2 e la monoploidia con n."
+    },
+    {
+     "d": "Come si indica la presenza di quattro copie di un cromosoma?",
+     "o": [
+      "Tetraploidia, 4n",
+      "Tetrasomia, 2n+2",
+      "Doppia trisomia, 2n+1+1",
+      "Doppia monosomia, 2n−1−1"
+     ],
+     "c": 1,
+     "s": "La tetrasomia riguarda un solo cromosoma; la tetraploidia riguarda invece l'intero assetto."
+    },
+    {
+     "d": "Qual è la causa principale delle aneuploidie?",
+     "o": [
+      "La fecondazione da parte di due spermatozoi",
+      "La rottura di un cromosoma in più segmenti",
+      "La non disgiunzione durante la meiosi",
+      "La sostituzione di un nucleotide in un gene"
+     ],
+     "c": 2,
+     "s": "I cromosomi non si separano correttamente e si formano gameti sbilanciati, con un cromosoma in più o in meno."
+    },
+    {
+     "d": "Se la non disgiunzione avviene alla meiosi I, come sono i gameti prodotti?",
+     "o": [
+      "Tutti sbilanciati: due n+1 e due n−1",
+      "Tutti normali, perché rimedia la meiosi II",
+      "Per metà normali e per metà sbilanciati",
+      "Tutti sbilanciati: quattro gameti n+1"
+     ],
+     "c": 0,
+     "s": "Una cellula riceve entrambi gli omologhi e l'altra nessuno, quindi il 100% dei gameti è alterato."
+    },
+    {
+     "d": "Se la non disgiunzione avviene alla meiosi II in una sola delle due cellule, come sono i gameti?",
+     "o": [
+      "Due n+1 e due n−1, nessuno normale",
+      "Tre normali e uno con assetto diploide",
+      "Uno normale, uno n+1 e due n−1",
+      "Due normali, uno n+1 e uno n−1"
+     ],
+     "c": 3,
+     "s": "L'errore riguarda i cromatidi fratelli di una sola cellula; l'altra completa regolarmente la divisione."
+    },
+    {
+     "d": "Quale zigote si forma quando un gamete n−1 si unisce a un gamete normale?",
+     "o": [
+      "Uno zigote con trisomia",
+      "Uno zigote con nullisomia",
+      "Uno zigote con triploidia",
+      "Uno zigote con monosomia"
+     ],
+     "c": 3,
+     "s": "Lo zigote ha una sola copia di quel cromosoma. Dal gamete n+1 deriva invece una trisomia."
+    },
+    {
+     "d": "Perché non si conoscono malattie da monosomia autosomica nei nati?",
+     "o": [
+      "Perché la diminuzione di dose genica non ha alcun effetto sul fenotipo",
+      "Perché la diminuzione di dose genica non è compatibile con la sopravvivenza",
+      "Perché l'autosoma rimasto si duplica e ripristina la dose genica normale",
+      "Perché l'analisi del cariotipo non rileva la mancanza di un cromosoma"
+     ],
+     "c": 1,
+     "s": "Un aumento di dose genica è meno grave di una diminuzione, perciò alcune trisomie autosomiche consentono la nascita e le monosomie no."
+    },
+    {
+     "d": "[Da esame] Da quale aneuploidia è causata la sindrome di Down?",
+     "o": [
+      "Trisomia 18",
+      "Trisomia 13",
+      "Trisomia 21",
+      "Monosomia X"
+     ],
+     "c": 2,
+     "s": "La patologia nasce dall'aumento di dose dei geni del cromosoma 21, presenti in tre copie."
+    },
+    {
+     "d": "[Da esame] Da quale aneuploidia è causata la sindrome di Patau?",
+     "o": [
+      "Trisomia 13",
+      "Trisomia 18",
+      "Trisomia 21",
+      "Trisomia X"
+     ],
+     "c": 0,
+     "s": "La trisomia 13 si scrive 47,XX,+13 nella femmina e 47,XY,+13 nel maschio."
+    },
+    {
+     "d": "[Da esame] Da quale aneuploidia è causata la sindrome di Edwards?",
+     "o": [
+      "Trisomia 18",
+      "Trisomia 13",
+      "Trisomia 21",
+      "Monosomia X"
+     ],
+     "c": 0,
+     "s": "La trisomia 18 ha una frequenza alla nascita di 1/10.000, la più bassa tra le tre trisomie autosomiche."
+    },
+    {
+     "d": "[Da esame] Quale assetto dei cromosomi sessuali corrisponde alla sindrome di Turner?",
+     "o": [
+      "XXX",
+      "X0",
+      "XXY",
+      "XYY"
+     ],
+     "c": 1,
+     "s": "È una monosomia: è presente un solo cromosoma X e l'individuo è di sesso femminile."
+    },
+    {
+     "d": "[Da esame] Quale assetto dei cromosomi sessuali è tipico della sindrome di Klinefelter?",
+     "o": [
+      "XYY",
+      "XXX",
+      "X0",
+      "XXY"
+     ],
+     "c": 3,
+     "s": "Rientrano nella sindrome anche forme con più cromosomi, come XXYY, XXXY, XXXXY e XXXXXY."
+    },
+    {
+     "d": "[Da esame] Quale fenotipo ha un individuo con assetto XYY?",
+     "o": [
+      "Un fenotipo femminile sterile",
+      "Il fenotipo della sindrome di Klinefelter",
+      "Un fenotipo maschile normale",
+      "Il fenotipo della sindrome di Edwards"
+     ],
+     "c": 2,
+     "s": "Il cromosoma Y contiene pochissimi geni, quindi una copia in più non ha conseguenze rilevanti."
+    },
+    {
+     "d": "[Da esame] Secondo la tabella delle aneuploidie, qual è la frequenza alla nascita della sindrome di Down?",
+     "o": [
+      "1/5.000",
+      "1/10.000",
+      "1/700",
+      "1/500"
+     ],
+     "c": 2,
+     "s": "È la più frequente tra le trisomie autosomiche: Patau è 1/5.000 ed Edwards 1/10.000."
+    },
+    {
+     "d": "[Da esame] Secondo la tabella delle aneuploidie, quale tra queste condizioni è la più frequente alla nascita?",
+     "o": [
+      "Sindrome di Klinefelter",
+      "Sindrome del triplo X",
+      "Sindrome di Turner",
+      "Sindrome di Edwards"
+     ],
+     "c": 0,
+     "s": "Nella tabella la sindrome di Klinefelter è 1/500; il triplo X è 1/700, Turner 1/5.000, Edwards 1/10.000."
+    },
+    {
+     "d": "[Da esame] A quale sesso e a quale condizione corrisponde l'assetto XXX?",
+     "o": [
+      "A un maschio con triplo X",
+      "A una femmina con sindrome di Turner",
+      "A un maschio con sindrome di Klinefelter",
+      "A una femmina con triplo X"
+     ],
+     "c": 3,
+     "s": "Senza cromosoma Y lo sviluppo è femminile. Esistono anche forme con più X, come XXXX e XXXXX."
+    },
+    {
+     "d": "Perché oggi le nascite di bambini con aneuploidie sono meno di quelle indicate dalle frequenze storiche?",
+     "o": [
+      "Perché la non disgiunzione è diventata più rara nelle ultime generazioni",
+      "Perché la diagnosi prenatale fa conoscere in anticipo la situazione del feto",
+      "Perché le terapie correggono il numero dei cromosomi prima della nascita",
+      "Perché le aneuploidie oggi vengono classificate come mutazioni geniche"
+     ],
+     "c": 1,
+     "s": "Un tempo la diagnosi prenatale era poco diffusa; oggi le famiglie possono decidere in base alla diagnosi."
+    },
+    {
+     "d": "Quale analisi permette di vedere il numero dei cromosomi di un individuo?",
+     "o": [
+      "L'analisi del cariotipo",
+      "L'analisi del linkage",
+      "Il test di agglutinazione",
+      "Il calcolo della ricombinazione"
+     ],
+     "c": 0,
+     "s": "È l'unica fotografia dell'assetto cromosomico: già il conteggio rivela un cromosoma in più o in meno."
+    },
+    {
+     "d": "In base a quali elementi il tecnico di laboratorio appaia i cromosomi omologhi nel cariotipo?",
+     "o": [
+      "Numero di geni, dominanza e frequenza allelica",
+      "Struttura, posizione del centromero e bandeggio",
+      "Struttura, origine paterna o materna e sesso",
+      "Quantità di RNA, bandeggio e attività dei geni"
+     ],
+     "c": 1,
+     "s": "Al microscopio i cromosomi sono in disordine: l'immagine ordinata è il risultato di un'analisi."
+    },
+    {
+     "d": "Che cosa indica la sigla 1q2.4?",
+     "o": [
+      "Cromosoma 1, braccio corto, regione 2, banda 4",
+      "Cromosoma 4, braccio lungo, regione 2, banda 1",
+      "Cromosoma 1, braccio lungo, regione 4, banda 2",
+      "Cromosoma 1, braccio lungo, regione 2, banda 4"
+     ],
+     "c": 3,
+     "s": "Si leggono nell'ordine cromosoma, braccio (q lungo, p corto), regione e banda."
+    },
+    {
+     "d": "Quale colorante si usa nel bandeggio G, dopo una parziale digestione delle proteine?",
+     "o": [
+      "Quinacrina",
+      "Bromuro di etidio",
+      "Giemsa",
+      "Acridina"
+     ],
+     "c": 2,
+     "s": "Le bande G risultano scure. La mostarda di quinacrina si usa invece nel bandeggio Q, osservato a luce ultravioletta."
+    },
+    {
+     "d": "Che aspetto hanno le bande nel bandeggio R rispetto al bandeggio G?",
+     "o": [
+      "Sono identiche: le bande scure corrispondono a quelle scure del G",
+      "Sono invertite: le bande scure corrispondono a quelle chiare del G",
+      "Sono fluorescenti e si osservano soltanto alla luce ultravioletta",
+      "Sono assenti, perché si colora soltanto la regione del centromero"
+     ],
+     "c": 1,
+     "s": "Prima del Giemsa i cromosomi sono trattati ad alte temperature, che denaturano in parte il DNA."
+    },
+    {
+     "d": "Quale regione del cromosoma si colora nel bandeggio C?",
+     "o": [
+      "Il telomero, fatto di eterocromatina facoltativa",
+      "Il braccio corto, fatto di eucromatina trascritta",
+      "Il braccio lungo, fatto di sequenze codificanti",
+      "Il centromero, fatto di eterocromatina costitutiva"
+     ],
+     "c": 3,
+     "s": "Il DNA viene estratto dalle braccia ma non dal centromero, che appare quindi scuro."
+    },
+    {
+     "d": "In quale ordine si scrivono gli elementi della formula cariotipica di un'anomalia numerica?",
+     "o": [
+      "Cromosomi sessuali, numero totale, cromosoma in eccesso o in difetto",
+      "Cromosoma in eccesso o in difetto, numero totale, cromosomi sessuali",
+      "Numero totale, cromosomi sessuali, cromosoma in eccesso o in difetto",
+      "Numero totale, cromosoma in eccesso o in difetto, cromosomi sessuali"
+     ],
+     "c": 2,
+     "s": "Gli elementi sono separati da virgole e l'anomalia è preceduta dal segno + o −."
+    },
+    {
+     "d": "Come si scrive la formula cariotipica di una femmina con trisomia 18?",
+     "o": [
+      "47,XX,+18",
+      "46,XX,+18",
+      "47,XY,+18",
+      "45,XX,−18"
+     ],
+     "c": 0,
+     "s": "I cromosomi totali sono 47, i cromosomi sessuali XX indicano la femmina e +18 il cromosoma in eccesso."
+    },
+    {
+     "d": "Quali segni clinici sono associati al cromosoma 21 nella sindrome di Down?",
+     "o": [
+      "Labio-palatoschisi, polidattilia e occhi piccoli",
+      "Epicanto, lingua sporgente e difetti cardiaci",
+      "Pterigio del collo, sterilità e bassa statura",
+      "Alta statura, poca barba e atrofia dei testicoli"
+     ],
+     "c": 1,
+     "s": "Gli altri gruppi di segni appartengono, nell'ordine, alle sindromi di Patau, di Turner e di Klinefelter."
+    },
+    {
+     "d": "Qual è la sopravvivenza indicata per la sindrome di Edwards?",
+     "o": [
+      "Circa 9 mesi nei maschi e 3 mesi nelle femmine",
+      "Circa 3-4 mesi, uguale nei maschi e nelle femmine",
+      "Molto alta, ormai vicina a quella della popolazione",
+      "Circa 3 mesi nei maschi e 9 mesi nelle femmine"
+     ],
+     "c": 3,
+     "s": "I segni comprendono ritardo mentale e motorio, microcefalia e orecchie allungate. Il valore di 3-4 mesi si riferisce alla sindrome di Patau."
+    },
+    {
+     "d": "Quale malformazione è caratteristica della sindrome di Patau?",
+     "o": [
+      "La labio-palatoschisi, a carico di naso e bocca",
+      "Lo pterigio del collo, con deformità del gomito",
+      "Lo sviluppo delle mammelle, con poca barba",
+      "L'epicanto, con la lingua sporgente dalla bocca"
+     ],
+     "c": 0,
+     "s": "Si riscontrano anche cranio e occhi piccoli, polidattilia, difetti intestinali e cardiaci, con aspettativa di vita di 3-4 mesi."
+    },
+    {
+     "d": "Oltre che da una trisomia dovuta a non disgiunzione, da che cosa possono derivare le sindromi di Down e di Patau?",
+     "o": [
+      "Da mutazioni puntiformi, in particolare da transizioni",
+      "Da espansioni di triplette, in particolare della CAG",
+      "Da alterazioni della struttura, in particolare da traslocazioni",
+      "Da inversioni, in particolare di tipo paracentrico"
+     ],
+     "c": 2,
+     "s": "Un esempio è la traslocazione robertsoniana t(13;14) nella sindrome di Patau: la stessa patologia può avere origini diverse."
+    },
+    {
+     "d": "Perché le aneuploidie del cromosoma X sono compatibili con la vita?",
+     "o": [
+      "Perché il cromosoma X non contiene geni essenziali per la vita",
+      "Perché il cromosoma X in eccesso viene eliminato dalla cellula",
+      "Perché i geni dell'X si trovano in doppia copia sugli autosomi",
+      "Perché basta un solo X attivo e gli altri vengono inattivati"
+     ],
+     "c": 3,
+     "s": "È la compensazione di dose: la mancanza di un X o un X in più sono quindi tollerate, anche se non prive di effetti."
+    },
+    {
+     "d": "Come varia la sintomatologia nelle aneuploidie dei cromosomi sessuali?",
+     "o": [
+      "Si aggrava all'aumentare del numero dei cromosomi",
+      "Si attenua all'aumentare del numero dei cromosomi",
+      "Resta uguale, qualunque sia il numero dei cromosomi",
+      "Compare soltanto quando manca un cromosoma sessuale"
+     ],
+     "c": 0,
+     "s": "Le copie in eccesso dell'X interferiscono con lo sviluppo e causano problemi fisici e mentali."
+    },
+    {
+     "d": "Se nella donna gli X non si separano alla meiosi I, quale zigote non è vitale dopo la fecondazione?",
+     "o": [
+      "X0",
+      "Y0",
+      "XXX",
+      "XXY"
+     ],
+     "c": 1,
+     "s": "Lo zigote Y0 è privo del cromosoma X, che porta informazioni essenziali per entrambi i sessi."
+    },
+    {
+     "d": "Quale errore nella meiosi maschile porta alla nascita di un figlio XYY?",
+     "o": [
+      "La non disgiunzione dei cromosomi X e Y alla meiosi I",
+      "Il crossing over ineguale tra X e Y alla meiosi I",
+      "La non disgiunzione dei cromatidi fratelli di Y alla meiosi II",
+      "La mancata citocinesi alla fine della meiosi II"
+     ],
+     "c": 2,
+     "s": "Si formano spermatozoi YY. Se invece X e Y non si separano alla meiosi I, nascono figli XXY."
+    },
+    {
+     "d": "Quali caratteristiche presenta un individuo con sindrome di Klinefelter?",
+     "o": [
+      "Sesso femminile, bassa statura e ovaie sottosviluppate",
+      "Sesso maschile, bassa statura e pterigio del collo",
+      "Sesso femminile, alta statura e fertilità conservata",
+      "Sesso maschile, alta statura e spesso atrofia dei testicoli"
+     ],
+     "c": 3,
+     "s": "La presenza di Y rende l'individuo maschio, mentre la doppia dose di X determina alcuni tratti femminili, come lo sviluppo delle mammelle."
+    },
+    {
+     "d": "Quali caratteristiche presenta un individuo con sindrome di Turner?",
+     "o": [
+      "Sesso maschile, sterilità e sviluppo delle mammelle",
+      "Sesso femminile, sterilità e pterigio del collo",
+      "Sesso femminile, fertilità e alta statura",
+      "Sesso maschile, fertilità e fenotipo normale"
+     ],
+     "c": 1,
+     "s": "È una monosomia 45,X0, con bassa statura, deformità del gomito, costrizione dell'aorta e ovaie sottosviluppate."
+    },
+    {
+     "d": "Da che cosa sono causate di solito le mutazioni cromosomiche?",
+     "o": [
+      "Da rotture dei cromosomi seguite da riarrangiamenti",
+      "Da mancata separazione dei cromosomi nella meiosi",
+      "Da errori di lettura delle triplette nel ribosoma",
+      "Da ingresso di due spermatozoi nella cellula uovo"
+     ],
+     "c": 0,
+     "s": "Cambia la struttura di uno o più cromosomi, non il loro numero."
+    },
+    {
+     "d": "Perché alcune mutazioni cromosomiche non sono visibili con il cariotipo?",
+     "o": [
+      "Perché non modificano la sequenza del DNA del cromosoma coinvolto",
+      "Perché il cariotipo mostra soltanto i cromosomi sessuali della cellula",
+      "Perché sono troppo piccole per il potere risolutivo del microscopio",
+      "Perché scompaiono quando i cromosomi si condensano nella metafase"
+     ],
+     "c": 2,
+     "s": "Un grosso segmento perso o aggiunto modifica il bandeggio e si osserva; uno molto piccolo richiede indagini più precise."
+    },
+    {
+     "d": "Che cosa distingue i riarrangiamenti sbilanciati da quelli bilanciati?",
+     "o": [
+      "Nei primi cambia la quantità di materiale genetico, nei secondi no",
+      "Nei primi cambia la posizione dei geni, nei secondi la loro quantità",
+      "Nei primi cambia il numero dei cromosomi, nei secondi la struttura",
+      "Nei primi il fenotipo è alterato, nei secondi è in ogni caso normale"
+     ],
+     "c": 0,
+     "s": "Anche i bilanciati possono dare problemi, perché il gene cambia posizione e quindi regolazione."
+    },
+    {
+     "d": "Quali sono i riarrangiamenti cromosomici bilanciati?",
+     "o": [
+      "Delezione e duplicazione",
+      "Duplicazione e inversione",
+      "Delezione e traslocazione",
+      "Inversione e traslocazione"
+     ],
+     "c": 3,
+     "s": "Il segmento cambia verso o posizione, ma la quantità di DNA resta la stessa. Delezione e duplicazione sono sbilanciate."
+    },
+    {
+     "d": "Da quali due fattori dipende la gravità di una delezione?",
+     "o": [
+      "Dal sesso dell'individuo e dall'età in cui si manifesta",
+      "Dall'entità del tratto perduto e dai geni che contiene",
+      "Dal verso del segmento e dalla posizione del centromero",
+      "Dalla frequenza della delezione e dalla sua causa esterna"
+     ],
+     "c": 1,
+     "s": "La perdita di sole sequenze spaziatrici può non provocare cambiamenti rilevanti."
+    },
+    {
+     "d": "Come può un unico errore generare insieme una delezione e una duplicazione?",
+     "o": [
+      "Con una non disgiunzione dei cromosomi omologhi nella prima meiosi",
+      "Con un'inversione di 180 gradi di un segmento dello stesso cromosoma",
+      "Con un crossing over ineguale tra cromatidi appaiati in modo sfasato",
+      "Con una sostituzione nucleotidica in due cromatidi fratelli appaiati"
+     ],
+     "c": 2,
+     "s": "Lo scambio non è alla pari: un cromatide riceve il segmento doppio, l'altro ne resta privo."
+    },
+    {
+     "d": "Quale segmento viene perso nella sindrome del cri du chat?",
+     "o": [
+      "Il braccio lungo del cromosoma 5",
+      "Il braccio lungo del cromosoma 15",
+      "Il braccio corto del cromosoma 5",
+      "Il braccio corto del cromosoma 13"
+     ],
+     "c": 2,
+     "s": "Causa ritardo mentale, malformazioni della faccia e dell'apparato gastrointestinale e anomalie del collo."
+    },
+    {
+     "d": "Perché la delezione del cri du chat si definisce eterozigote?",
+     "o": [
+      "Perché colpisce entrambi i cromosomi omologhi",
+      "Perché colpisce uno solo dei due cromosomi omologhi",
+      "Perché colpisce due cromosomi che non sono omologhi",
+      "Perché colpisce soltanto gli individui di sesso femminile"
+     ],
+     "c": 1,
+     "s": "L'altro cromosoma 5 è integro. Il tratto perso è abbastanza grande da essere visto con cariotipo e bandeggio."
+    },
+    {
+     "d": "Quale sindrome è dovuta alla delezione di una parte del braccio lungo del cromosoma 15?",
+     "o": [
+      "Sindrome di Prader-Willi",
+      "Sindrome di Williams",
+      "Sindrome del cri du chat",
+      "Sindrome di Klinefelter"
+     ],
+     "c": 0,
+     "s": "La formula cariotipica nel maschio è 46,XY,del(15)(q11-q13)."
+    },
+    {
+     "d": "Quale gene si trova nella regione del cromosoma 7 perduta nella sindrome di Williams?",
+     "o": [
+      "Il gene dell'insulina",
+      "Il gene dell'huntingtina",
+      "Il gene della beta-globina",
+      "Il gene dell'elastina"
+     ],
+     "c": 3,
+     "s": "La sindrome di Williams è una delle sindromi da delezione."
+    },
+    {
+     "d": "Da che cosa è causato il retinoblastoma?",
+     "o": [
+      "Dalla fusione dei geni ABL e BCR, sul cromosoma Philadelphia",
+      "Dalla perdita del gene RB, sul braccio lungo del cromosoma 13",
+      "Dallo spostamento del gene MYC, vicino a un promotore forte",
+      "Dall'espansione della tripletta CAG, all'interno del gene HTT"
+     ],
+     "c": 1,
+     "s": "È un tumore dell'occhio dovuto all'assenza di RB, con predisposizione ad altri tumori."
+    },
+    {
+     "d": "Che cosa indica la formula 46,XY,del(15)(q11-q13)?",
+     "o": [
+      "Un maschio con un cromosoma 15 in meno e due bande mancanti sul 13",
+      "Una femmina con numero normale di cromosomi e una delezione sul 15p",
+      "Un maschio con numero normale di cromosomi e una delezione sul 15q",
+      "Un maschio con numero normale di cromosomi e un'inserzione sul 15q"
+     ],
+     "c": 2,
+     "s": "46 indica che il numero è normale, del la delezione, (15) il cromosoma e (q11-q13) le bande del braccio lungo. L'inserzione si indica con ins."
+    },
+    {
+     "d": "Che cosa accade in un'inversione?",
+     "o": [
+      "Un segmento viene tagliato, spostato e unito a un altro cromosoma",
+      "Un segmento viene copiato e inserito accanto a quello originale",
+      "Un segmento viene tagliato e perso durante la divisione cellulare",
+      "Un segmento viene tagliato, ruotato di 180 gradi e reinserito"
+     ],
+     "c": 3,
+     "s": "Il materiale genetico è lo stesso, ma cambiano l'ordine, la cornice di lettura e le regioni vicine ai geni."
+    },
+    {
+     "d": "Quando un'inversione si definisce pericentrica?",
+     "o": [
+      "Quando il segmento invertito include il centromero",
+      "Quando il segmento invertito non include il centromero",
+      "Quando il segmento invertito si trova sul braccio corto",
+      "Quando il segmento invertito comprende un telomero"
+     ],
+     "c": 0,
+     "s": "Se il centromero è fuori dal segmento, l'inversione è paracentrica."
+    },
+    {
+     "d": "Un cromosoma ABCDEFGH subisce l'inversione del segmento BCD. Quale sequenza si ottiene?",
+     "o": [
+      "ABCDHGFE",
+      "AEFGHBCD",
+      "ADCBEFGH",
+      "ABCDBCDEFGH"
+     ],
+     "c": 2,
+     "s": "Il segmento BCD viene ruotato di 180 gradi e reinserito nello stesso punto, quindi si legge DCB."
+    },
+    {
+     "d": "Che cosa si intende per effetto posizione?",
+     "o": [
+      "Il cambiamento della sequenza di un gene che ha perso nucleotidi",
+      "Il cambiamento del numero di copie di un gene che è stato duplicato",
+      "Il cambiamento della frequenza di un gene all'interno della popolazione",
+      "Il cambiamento della regolazione di un gene che ha cambiato posto"
+     ],
+     "c": 3,
+     "s": "Il gene non è perso né duplicato, ma è controllato da un promotore o da uno stato della cromatina diversi."
+    },
+    {
+     "d": "Che cosa accade a un gene che, dopo un riarrangiamento, finisce in una zona di eterocromatina?",
+     "o": [
+      "Viene inattivato, perché lì la trascrizione è silenziata",
+      "Viene attivato, perché lì la trascrizione è continua",
+      "Viene eliminato, perché lì il DNA è degradato",
+      "Viene duplicato, perché lì la replicazione è ripetuta"
+     ],
+     "c": 0,
+     "s": "Se finisce invece sotto un promotore attivo, il gene viene attivato."
+    },
+    {
+     "d": "Che cosa caratterizza una traslocazione reciproca?",
+     "o": [
+      "Due cromosomi omologhi si scambiano segmenti uguali",
+      "Due cromosomi non omologhi si scambiano segmenti",
+      "Un segmento si sposta senza che nulla torni indietro",
+      "Un segmento ruota di 180 gradi e resta al suo posto"
+     ],
+     "c": 1,
+     "s": "È non reciproca, invece, quando il segmento si sposta senza scambio, nello stesso cromosoma o in un altro."
+    },
+    {
+     "d": "Che cos'è il cromosoma Philadelphia?",
+     "o": [
+      "Un cromosoma 9 che ha ricevuto un segmento del cromosoma X",
+      "Un cromosoma 21 presente in tre copie nella stessa cellula",
+      "Un cromosoma 22 che ha ricevuto un segmento del cromosoma 9",
+      "Un cromosoma 13 privo di un segmento del braccio lungo"
+     ],
+     "c": 2,
+     "s": "È una chimera formata dalla traslocazione 9-22 e prende il nome dalla città in cui fu scoperto il primo caso."
+    },
+    {
+     "d": "Quali geni si fondono nella traslocazione 9-22?",
+     "o": [
+      "BCR del cromosoma 9 e ABL del cromosoma 22",
+      "ABL del cromosoma 9 e BCR del cromosoma 22",
+      "MYC del cromosoma 9 e ABL del cromosoma 22",
+      "RB del cromosoma 9 e BCR del cromosoma 22"
+     ],
+     "c": 1,
+     "s": "Da soli svolgono una funzione fisiologica; insieme formano un gene ibrido che codifica per la proteina BCR-ABL."
+    },
+    {
+     "d": "In che modo la proteina BCR-ABL causa la leucemia mieloide cronica?",
+     "o": [
+      "Blocca la duplicazione del DNA nelle cellule del sangue",
+      "Rende a forma di falce i globuli rossi che la contengono",
+      "Impedisce la separazione dei cromosomi durante la mitosi",
+      "Fa proliferare di continuo le cellule che la contengono"
+     ],
+     "c": 3,
+     "s": "La proliferazione continua dà origine a un tumore del sangue."
+    },
+    {
+     "d": "Perché la traslocazione di MYC vicino al promotore delle immunoglobuline può portare a un tumore?",
+     "o": [
+      "Perché quel promotore è sempre attivo e MYC viene prodotto in eccesso",
+      "Perché quel promotore è silenziato e MYC non viene più prodotto",
+      "Perché MYC si fonde con le immunoglobuline in una proteina ibrida",
+      "Perché MYC perde nucleotidi e codifica per una proteina tronca"
+     ],
+     "c": 0,
+     "s": "MYC controlla la crescita e il ciclo cellulare: in grande quantità dà alla cellula uno stimolo continuo a crescere."
+    },
+    {
+     "d": "Che cos'è un oncogene?",
+     "o": [
+      "Un gene che, se espresso, impedisce i tumori",
+      "Un gene che è presente soltanto nelle cellule tumorali",
+      "Un gene che è trasmesso dai genitori malati di tumore",
+      "Un gene che, se mutato, può portare a tumori"
+     ],
+     "c": 3,
+     "s": "MYC ne è un esempio: normalmente regola la crescita cellulare in modo controllato."
+    },
+    {
+     "d": "In che senso il tumore si definisce una malattia genetica?",
+     "o": [
+      "Nel senso che viene trasmesso da un genitore malato a tutti i suoi figli",
+      "Nel senso che è spesso innescato da alterazioni del patrimonio genetico",
+      "Nel senso che è causato dalla presenza di un cromosoma sessuale in più",
+      "Nel senso che compare soltanto se entrambi gli alleli sono recessivi"
+     ],
+     "c": 1,
+     "s": "Genetico non equivale a ereditario: le traslocazioni 9-22 e di MYC sono esempi di queste alterazioni."
+    },
+    {
+     "d": "Perché la modifica di un solo nucleotide può alterare un'intera proteina?",
+     "o": [
+      "Perché può cambiare un codone e quindi un amminoacido",
+      "Perché può cambiare il numero totale dei cromosomi",
+      "Perché può spostare il gene su un altro cromosoma",
+      "Perché può duplicare l'intera sequenza del gene"
+     ],
+     "c": 0,
+     "s": "La sequenza codificante si legge a triplette: un nucleotide diverso significa un codone diverso."
+    },
+    {
+     "d": "Quali sono i tre tipi strutturali di mutazione genica?",
+     "o": [
+      "Missenso, nonsenso e silente",
+      "Inversione, traslocazione e duplicazione",
+      "Sostituzione, delezione e inserzione",
+      "Monosomia, trisomia e tetrasomia"
+     ],
+     "c": 2,
+     "s": "Descrivono che cosa è successo al DNA. Missenso, nonsenso e silente descrivono invece l'effetto funzionale."
+    },
+    {
+     "d": "Che cosa si intende per mutazione gain of function?",
+     "o": [
+      "Una mutazione con perdita di funzione",
+      "Una mutazione con riduzione di funzione",
+      "Una mutazione con acquisto di funzione",
+      "Una mutazione senza effetti sulla funzione"
+     ],
+     "c": 2,
+     "s": "La perdita di funzione è detta loss of function, la riduzione ipomorfica."
+    },
+    {
+     "d": "Che cos'è una transizione?",
+     "o": [
+      "La sostituzione di una base con un'altra di tipo diverso",
+      "La perdita di una base all'interno di una tripletta",
+      "L'aggiunta di una base all'interno di una tripletta",
+      "La sostituzione di una base con un'altra dello stesso tipo"
+     ],
+     "c": 3,
+     "s": "Purina con purina (A e G) o pirimidina con pirimidina (C e T)."
+    },
+    {
+     "d": "Quale di queste sostituzioni è una transversione?",
+     "o": [
+      "A con T",
+      "A con G",
+      "C con T",
+      "G con A"
+     ],
+     "c": 0,
+     "s": "A è una purina e T una pirimidina: lo scambio avviene tra tipi diversi. Le altre sono transizioni."
+    },
+    {
+     "d": "Che cosa caratterizza una mutazione missenso?",
+     "o": [
+      "Il codone mutato codifica per lo stesso amminoacido di prima",
+      "Il codone mutato codifica per un amminoacido del tutto diverso",
+      "Il codone mutato diventa un segnale di stop della traduzione",
+      "Il codone mutato sposta la lettura di tutte le triplette seguenti"
+     ],
+     "c": 1,
+     "s": "Cambia la struttura primaria e, di conseguenza, anche secondaria e terziaria: la proteina si ripiega in modo scorretto."
+    },
+    {
+     "d": "Quale mutazione del gene della beta-globina causa l'anemia falciforme?",
+     "o": [
+      "Una missenso, che sostituisce l'acido glutammico con la valina",
+      "Una nonsenso, che sostituisce l'acido glutammico con uno stop",
+      "Una frameshift, che elimina il codone dell'acido glutammico",
+      "Una silente, che cambia il codone ma non l'acido glutammico"
+     ],
+     "c": 0,
+     "s": "Il codone GAG diventa GUG per una sola sostituzione nucleotidica nel DNA."
+    },
+    {
+     "d": "Perché la sostituzione dell'acido glutammico con la valina ha conseguenze rilevanti?",
+     "o": [
+      "Perché il primo è apolare, mentre la seconda è polare e carica",
+      "Perché entrambi sono polari, ma la seconda interrompe la catena",
+      "Perché il primo è polare e carico, mentre la seconda è apolare",
+      "Perché entrambi sono apolari, ma la seconda ha un codone più raro"
+     ],
+     "c": 2,
+     "s": "Le proprietà opposte cambiano i legami possibili e quindi il ripiegamento della proteina."
+    },
+    {
+     "d": "Che cosa produce una mutazione nonsenso?",
+     "o": [
+      "Una proteina più lunga, perché scompare un codone di stop",
+      "Una proteina tronca, perché compare un codone di stop",
+      "Una proteina normale, perché il codice genetico è ridondante",
+      "Una proteina ibrida, perché due geni si fondono tra loro"
+     ],
+     "c": 1,
+     "s": "Un esempio è AAA (lisina) che diventa UAA (stop): la traduzione si interrompe in anticipo."
+    },
+    {
+     "d": "Quando una mutazione si definisce neutra?",
+     "o": [
+      "Quando il nuovo amminoacido è uguale a quello presente in origine",
+      "Quando il nuovo amminoacido è diverso e con caratteristiche opposte",
+      "Quando il nuovo codone interrompe la traduzione dell'RNA messaggero",
+      "Quando il nuovo amminoacido è diverso ma con caratteristiche simili"
+     ],
+     "c": 3,
+     "s": "Il gruppo R ha le stesse proprietà chimico-fisiche, come nel caso di lisina e arginina, quindi la struttura cambia poco."
+    },
+    {
+     "d": "Perché una mutazione silente non modifica la proteina?",
+     "o": [
+      "Perché il nucleotide mutato viene eliminato con lo splicing",
+      "Perché più codoni sinonimi codificano per lo stesso amminoacido",
+      "Perché il nuovo amminoacido ha una carica simile al precedente",
+      "Perché il gene mutato non viene trascritto in nessuna cellula"
+     ],
+     "c": 1,
+     "s": "Il codice genetico è ridondante: il DNA cambia, ma l'amminoacido resta lo stesso."
+    },
+    {
+     "d": "Che cosa dimostrano le mutazioni neutre e silenti?",
+     "o": [
+      "Che la diversità fenotipica non dipende mai dalla sequenza del DNA",
+      "Che ogni cambiamento del DNA modifica il fenotipo dell'individuo",
+      "Che le mutazioni geniche sono meno gravi di quelle cromosomiche",
+      "Che la diversità genetica non sempre implica diversità fenotipica"
+     ],
+     "c": 3,
+     "s": "Il DNA è cambiato, ma il fenotipo può restare lo stesso."
+    },
+    {
+     "d": "Che cosa causa lo scivolamento della cornice di lettura (frameshift)?",
+     "o": [
+      "La sostituzione di uno o due nucleotidi in un codone",
+      "L'inserzione o la delezione di tre nucleotidi vicini",
+      "L'inserzione o la delezione di uno o due nucleotidi",
+      "La sostituzione di un codone con un codone sinonimo"
+     ],
+     "c": 2,
+     "s": "Il ribosoma legge tre nucleotidi alla volta: se uno manca o è di troppo, tutte le triplette successive si spostano."
+    },
+    {
+     "d": "Perché una mutazione frameshift è di solito più grave di una sostituzione?",
+     "o": [
+      "Perché altera tutti i codoni successivi, non uno soltanto",
+      "Perché altera tutti i codoni precedenti, non uno soltanto",
+      "Perché coinvolge più geni dello stesso cromosoma insieme",
+      "Perché impedisce al gene di essere trascritto in RNA"
+     ],
+     "c": 0,
+     "s": "La sequenza amminoacidica a valle è del tutto diversa e la proteina è spesso tronca."
+    },
+    {
+     "d": "Che cosa accade se da una sequenza codificante si perdono tre nucleotidi consecutivi, corrispondenti a un codone?",
+     "o": [
+      "Si perde un amminoacido e la cornice di lettura scivola indietro",
+      "Si perde un amminoacido, ma la cornice di lettura resta corretta",
+      "Si perdono tutti gli amminoacidi successivi al punto della delezione",
+      "Si aggiunge un amminoacido e la cornice di lettura scivola in avanti"
+     ],
+     "c": 1,
+     "s": "Quando i nucleotidi sono un multiplo di tre manca un codone intero: la proteina può essere più corta o variamente alterata."
+    },
+    {
+     "d": "All'mRNA AUG GCA CCU viene aggiunta una U subito dopo il codone AUG. Come vengono lette le triplette?",
+     "o": [
+      "AUG UGC ACC U",
+      "AUG GCA UCC U",
+      "AUG GCU ACC U",
+      "UAU GGC ACC U"
+     ],
+     "c": 0,
+     "s": "Il primo codone resta intatto; dalla U inserita in poi la lettura si sposta di un nucleotide in tutte le triplette."
+    },
+    {
+     "d": "Che cosa sono le sequenze ripetute in tandem?",
+     "o": [
+      "Brevi motivi di nucleotidi presenti una volta per cromosoma",
+      "Copie dello stesso cromosoma presenti nella stessa cellula",
+      "Copie dello stesso amminoacido presenti in proteine diverse",
+      "Brevi motivi di nucleotidi ripetuti più volte di seguito"
+     ],
+     "c": 3,
+     "s": "Si trovano nelle sequenze codificanti, nei promotori e tra i geni, e sono normali fino a un certo limite."
+    },
+    {
+     "d": "Come si origina l'espansione delle ripetizioni di trinucleotidi?",
+     "o": [
+      "Per una non disgiunzione durante la prima meiosi",
+      "Per un errore del ribosoma durante la traduzione",
+      "Per uno scivolamento durante la duplicazione del DNA",
+      "Per una traslocazione tra cromosomi non omologhi"
+     ],
+     "c": 2,
+     "s": "Il numero di ripetizioni cambia e l'alterazione si propaga alle duplicazioni successive."
+    },
+    {
+     "d": "Come si chiamano le sequenze ripetute formate da motivi di 1-6 nucleotidi?",
+     "o": [
+      "Minisatelliti",
+      "Microsatelliti",
+      "Dupliconi",
+      "Geni sintenici"
+     ],
+     "c": 1,
+     "s": "I minisatelliti hanno lunghezza media, mentre i dupliconi sono interi geni."
+    },
+    {
+     "d": "Che relazione c'è di solito tra numero di ripetizioni e gravità del fenotipo?",
+     "o": [
+      "Meno ripetizioni ci sono, più grave è il fenotipo",
+      "La gravità è la stessa, qualunque sia il numero",
+      "Più ripetizioni ci sono, più grave è il fenotipo",
+      "La gravità dipende dal sesso, non dal numero"
+     ],
+     "c": 2,
+     "s": "La relazione tende a essere lineare, una volta superato il limite normale."
+    },
+    {
+     "d": "Quale tripletta si espande nella malattia di Huntington, e in quale gene?",
+     "o": [
+      "CGG, nel gene FMR1",
+      "GAA, nel gene FRDA",
+      "CTG, nel gene DMPK",
+      "CAG, nel gene HTT"
+     ],
+     "c": 3,
+     "s": "Gli altri abbinamenti corrispondono, nell'ordine, a X fragile, atassia di Friedreich e distrofia miotonica."
+    },
+    {
+     "d": "Per il gene HTT le ripetizioni normali vanno da 10 a 34. Quale numero di ripetizioni è associato alla malattia di Huntington?",
+     "o": [
+      "Da 40 a 121",
+      "Da 200 a 2.000",
+      "Da 80 a 1.000",
+      "Da 200 a 900"
+     ],
+     "c": 0,
+     "s": "Gli altri intervalli patologici si riferiscono, nell'ordine, a X fragile, distrofia miotonica e atassia di Friedreich."
+    },
+    {
+     "d": "Perché l'espansione della tripletta CAG altera l'huntingtina?",
+     "o": [
+      "Perché ogni CAG in più interrompe la traduzione della proteina",
+      "Perché ogni CAG in più sposta la cornice di lettura del gene",
+      "Perché ogni CAG in più silenzia il promotore del gene stesso",
+      "Perché ogni CAG in più aggiunge un amminoacido alla proteina"
+     ],
+     "c": 3,
+     "s": "Finché le ripetizioni restano nei limiti la struttura varia poco; oltre, la proteina è totalmente alterata."
+    },
+    {
+     "d": "Quale malattia è causata dall'espansione della tripletta CGG nel gene FMR1?",
+     "o": [
+      "La malattia di Huntington",
+      "La sindrome dell'X fragile",
+      "L'atassia di Friedreich",
+      "La distrofia miotonica"
+     ],
+     "c": 1,
+     "s": "Le ripetizioni normali sono 6-50, quelle patologiche 200-2.000."
+    },
+    {
+     "d": "Perché la sindrome dell'X fragile colpisce soprattutto i maschi?",
+     "o": [
+      "Perché hanno un solo X, senza una copia normale che compensi",
+      "Perché hanno un cromosoma Y che favorisce l'espansione",
+      "Perché ricevono dal padre un cromosoma X già mutato",
+      "Perché nelle femmine il gene FMR1 non è presente"
+     ],
+     "c": 0,
+     "s": "È una patologia X-linked: nella femmina la copia normale può in parte sopperire a quella mutata."
+    },
+    {
+     "d": "Di quale condizione la sindrome dell'X fragile è la causa più frequente?",
+     "o": [
+      "Dell'atrofia muscolare ereditaria",
+      "Degli aborti spontanei precoci",
+      "Del ritardo mentale ereditario",
+      "Dei tumori ereditari dell'occhio"
+     ],
+     "c": 2,
+     "s": "Lo sviluppo mentale è molto vario: da capacità quasi normali a un ritardo più grave."
+    },
+    {
+     "d": "In quale regione del gene si trovano le espansioni CAG, come quella della malattia di Huntington?",
+     "o": [
+      "In regioni non tradotte 5'-UTR, dove bloccano il ribosoma",
+      "Nel promotore, dove impediscono il legame della polimerasi",
+      "Negli introni, dove impediscono la rimozione con lo splicing",
+      "In regioni codificanti, dove allungano un tratto di poliglutammina"
+     ],
+     "c": 3,
+     "s": "Le espansioni dei siti fragili, come nell'X fragile, si trovano invece nella regione non tradotta 5'-UTR."
+    },
+    {
+     "d": "Quali tipi di disturbi causano in genere le malattie da espansione di triplette?",
+     "o": [
+      "Disturbi neurologici, neurodegenerativi e neuromuscolari",
+      "Disturbi della coagulazione e della forma dei globuli rossi",
+      "Malformazioni del cuore, dei reni e delle vie urinarie",
+      "Tumori del sangue, dell'occhio e dell'apparato digerente"
+     ],
+     "c": 0,
+     "s": "Comprendono ritardo mentale, perdita di coordinazione, cambiamenti di personalità, demenza e disordini muscolari."
+    },
+    {
+     "d": "In quale trasmissione avviene di preferenza l'espansione delle triplette nella malattia di Huntington?",
+     "o": [
+      "Materna, come per l'X fragile e per la distrofia miotonica",
+      "Paterna, come per l'X fragile e per la distrofia miotonica",
+      "Paterna, al contrario dell'X fragile e della distrofia miotonica",
+      "Materna, al contrario dell'X fragile e della distrofia miotonica"
+     ],
+     "c": 2,
+     "s": "Per X fragile e distrofia miotonica l'espansione avviene di preferenza nella trasmissione materna."
+    },
+    {
+     "d": "Che cosa può accadere se è mutato il promotore di un gene?",
+     "o": [
+      "Il ribosoma può non riconoscerlo e l'RNA messaggero non è tradotto",
+      "Un fattore di trascrizione può non riconoscerlo e il gene non è trascritto",
+      "Lo splicing può non riconoscerlo e l'introne resta nel messaggero",
+      "La DNA polimerasi può non riconoscerlo e il gene non è duplicato"
+     ],
+     "c": 1,
+     "s": "Il promotore non viene trascritto, ma regola l'espressione: cambia la quantità della proteina, non la sua sequenza."
+    },
+    {
+     "d": "Quale processo può essere alterato da una mutazione in un introne?",
+     "o": [
+      "La citocinesi",
+      "Il crossing over",
+      "La fecondazione",
+      "Lo splicing"
+     ],
+     "c": 3,
+     "s": "Gli introni vengono rimossi, ma sono importanti regolatori: una mutazione può alterare anche la regolazione genica."
+    },
+    {
+     "d": "Perché una mutazione nella regione 5'-UTR può impedire la produzione della proteina?",
+     "o": [
+      "Perché la subunità maggiore del ribosoma incontra in anticipo uno stop",
+      "Perché la sequenza degli amminoacidi viene letta con una cornice diversa",
+      "Perché la subunità minore del ribosoma non riconosce l'inizio del messaggio",
+      "Perché il promotore non viene più riconosciuto dal fattore di trascrizione"
+     ],
+     "c": 2,
+     "s": "La 5'-UTR è trascritta ma non tradotta: serve al ribosoma, che porta il tRNA della metionina, per riconoscere l'inizio."
+    },
+    {
+     "d": "Oltre al riconoscimento da parte del ribosoma, che cosa possono modificare le mutazioni nelle regioni UTR?",
+     "o": [
+      "La poliadenilazione e la stabilità dell'mRNA",
+      "La sequenza e la carica degli amminoacidi",
+      "Il numero e la struttura dei cromosomi",
+      "La posizione e il verso del gene mutato"
+     ],
+     "c": 0,
+     "s": "Possono cambiare anche la velocità di traduzione."
+    },
+    {
+     "d": "Nello studio delle malattie, quando una patologia si definisce dominante?",
+     "o": [
+      "Quando si manifesta soltanto con entrambi gli alleli mutati",
+      "Quando si manifesta con un solo allele mutato, in eterozigosi",
+      "Quando è più frequente dell'1% nella popolazione generale",
+      "Quando colpisce soltanto gli individui di sesso maschile"
+     ],
+     "c": 1,
+     "s": "La mutazione produce i suoi effetti anche in presenza di una copia normale del gene."
+    },
+    {
+     "d": "Quale di queste patologie è un esempio di malattia recessiva?",
+     "o": [
+      "Il difetto del recettore per le lipoproteine",
+      "La leucemia mieloide cronica",
+      "La sindrome di Down",
+      "L'anemia falciforme"
+     ],
+     "c": 3,
+     "s": "L'eterozigote per la mutazione della beta-globina non manifesta la malattia. Il difetto del recettore per le lipoproteine che trasportano il colesterolo è invece dominante."
+    },
+    {
+     "d": "Quali mutazioni non sono di norma ereditarie, secondo lo schema riassuntivo delle lezioni?",
+     "o": [
+      "Quelle genomiche",
+      "Quelle geniche",
+      "Quelle cromosomiche",
+      "Quelle mitocondriali"
+     ],
+     "c": 0,
+     "s": "Le cromosomiche possono essere ereditarie o no; le geniche possono essere ereditate in modo mendeliano o non mendeliano."
+    }
+   ]
   }
  ]
 }
