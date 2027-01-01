@@ -215,15 +215,22 @@ button.item:hover { background: var(--soft); }
 .qhead-r { display: flex; align-items: center; gap: 12px; flex: none; }
 .qm-cap, .qm-count { display: none; }
 .qm-count { font-size: 0.8rem; font-weight: 600; color: var(--ink); }
-.qprog { height: 3px; background: var(--todo); border-radius: 2px; overflow: hidden; }
-.qprog span { display: block; height: 100%; background: var(--accent); transition: width .25s ease; }
+/* avanzamento del quiz: un tratto per domanda (blu = risposta data), tacchetta rossa su ogni domanda sbagliata */
+.qprog { position: relative; height: 6px; margin-block: 4px; background: var(--todo); border-radius: 3px; }
+.qprog .f { position: absolute; top: 0; bottom: 0; background: var(--accent); }
+.qprog .f.first { border-radius: 3px 0 0 3px; }
+.qprog .f.last { border-radius: 0 3px 3px 0; }
+.qprog .f.first.last { border-radius: 3px; }
+.qprog .x { position: absolute; top: -4px; bottom: -4px; transform: translateX(-50%); background: var(--err); border-radius: 2px; }
+.qtally { display: flex; gap: 4px 16px; flex-wrap: wrap; font-size: 0.82rem; line-height: 1.3; color: var(--muted); font-variant-numeric: tabular-nums; }
+.qtally b { font-weight: 600; color: var(--ink); }
+.qtally .e b { color: var(--ko-ink); }
 .qmeta { display: flex; justify-content: space-between; gap: 12px; font-size: 0.82rem; color: var(--muted); }
 .qmeta span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .qtext { font-size: 1.25rem; line-height: 1.45; font-weight: 600; letter-spacing: -0.01em; }
 .opts { display: flex; flex-direction: column; gap: 8px; }
 .opt { display: grid; grid-template-columns: 28px 1fr; gap: 12px; align-items: start; width: 100%; text-align: left; padding: 13px 14px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); cursor: pointer; transition: border-color .12s ease, background-color .12s ease; }
-.opt:hover:not(:disabled) { border-color: var(--accent); background: var(--accent-soft); }
-.opt:disabled { cursor: default; }
+.opt:hover:not(.locked) { border-color: var(--accent); background: var(--accent-soft); }
 .opt > span:last-child { min-width: 0; padding-top: 2px; }
 .key { width: 28px; height: 28px; border-radius: 4px; background: transparent; border: 1px solid var(--line-strong); display: grid; place-items: center; font-weight: 600; font-size: 0.8rem; color: var(--muted); }
 .opt.right { background: var(--done-soft); border-color: var(--done-line); }
@@ -235,6 +242,15 @@ button.item:hover { background: var(--soft); }
 .feedback.ok { border-color: var(--done-line); }
 .feedback.ko { border-color: var(--err-line); }
 .feedback strong { font-weight: 600; font-size: 0.95rem; }
+.fb-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.fb-edit { flex: none; border: 1px solid var(--line-strong); border-radius: 6px; background: var(--surface); color: var(--ink); padding: 5px 10px; font-size: 0.8rem; font-weight: 500; line-height: 1.3; cursor: pointer; }
+.fb-edit:hover { background: var(--soft); }
+/* avviso prima di modificare una risposta */
+.ask { position: fixed; inset: 0; z-index: 30; display: grid; place-items: center; padding: 20px; background: rgba(8,11,16,.55); }
+.ask-box { width: min(420px, 100%); display: flex; flex-direction: column; gap: 12px; padding: 20px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); }
+.ask-box h2 { margin: 0; font-size: 1.1rem; color: var(--warn); }
+.ask-box p { margin: 0; }
+.ask-box .row > * { flex: 1 1 0; }
 .feedback.ok strong { color: var(--ok-ink); }
 .feedback.ko strong { color: var(--ko-ink); }
 .dock { position: fixed; left: 0; right: 0; bottom: 0; background: var(--bg); padding-top: 12px; padding-bottom: calc(14px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid var(--line); }
@@ -269,6 +285,7 @@ button.item:hover { background: var(--soft); }
   .qm-mode, .qmeta { display: none; }
   .qm-cap, .qm-count { display: inline; }
   .qhead .link { font-size: 0.8rem; }
+  .qtally { font-size: 0.78rem; justify-content: space-between; }
   .qtext { font-size: calc(1.04rem * var(--qs, 1)); line-height: 1.36; }
   .opts { gap: calc(6px * var(--qs, 1)); position: relative; }
   .opt { grid-template-columns: calc(24px * var(--qs, 1)) 1fr; gap: 10px; padding: calc(8px * var(--qs, 1)) 12px; border-radius: 7px; font-size: calc(0.91rem * var(--qs, 1)); line-height: 1.32; }
@@ -281,7 +298,7 @@ button.item:hover { background: var(--soft); }
   .dock { padding-top: 8px; padding-bottom: calc(8px + env(safe-area-inset-bottom, 0px)); }
   .dock .primary, .dock .secondary { min-height: 46px; padding-block: 8px; font-size: 0.95rem; }
 }
-@media (prefers-reduced-motion: reduce) { .qprog span, .item, .mode, .primary, .secondary, .opt { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .item, .mode, .primary, .secondary, .opt { transition: none; } }
 
 body { margin: 0; }
 /* account e login */
@@ -406,7 +423,7 @@ gProvider.setCustomParameters({ prompt: "select_account" });
   const LS_EXCL = "bancaquiz.escluse.v2";
 
   // excl: domande "da non riproporre" per materia ({ chiave: data }); salvate a parte, l'azzeramento dei progressi non le tocca
-  const S = { auth: "loading", authMode: "login", authErr: "", authMsg: "", authEmail: "", data: {}, prog: {}, excl: {}, store: "cloud", view: { name: "home" }, quiz: null, count: 25, confirmReset: false, confirmRestore: null, toast: null, sel: {} };
+  const S = { auth: "loading", authMode: "login", authErr: "", authMsg: "", authEmail: "", data: {}, prog: {}, excl: {}, store: "cloud", view: { name: "home" }, quiz: null, count: 25, confirmReset: false, confirmRestore: null, editAsk: null, toast: null, sel: {} };
   SUBJECTS.forEach(s => { S.data[s.id] = { materia: s.id, nome: s.nome, lezioni: [] }; S.prog[s.id] = {}; S.excl[s.id] = {}; });
 
   const app = document.getElementById("app");
@@ -705,13 +722,35 @@ gProvider.setCustomParameters({ prompt: "select_account" });
     render(); window.scrollTo(0, 0);
   }
   function answer(k) {
-    const it = S.quiz.items[S.quiz.i];
-    if (it.pick !== null) return;
+    const Q = S.quiz, it = Q.items[Q.i];
+    // risposta già data: toccarne un'altra chiede conferma prima di modificarla
+    if (it.pick !== null) { if (it.order[k] !== it.pick) askEdit(k); return; }
     it.pick = it.order[k];
+    // progressi di questa domanda prima della risposta: servono se la risposta viene modificata
+    const old = Q.materia === "demo" ? null : S.prog[Q.materia][it.key];
+    it.before = old ? { ...old } : null;
     record(S.quiz.materia, it.key, it.pick === it.q.c);
     render();
     const fbEl = document.getElementById("fb");
     if (fbEl) fbEl.scrollIntoView({ block: "nearest" });
+  }
+  // ---------- modifica di una risposta già data ----------
+  // k = risposta toccata (diventa la nuova); null = dal tasto «Modifica», la domanda torna senza risposta
+  function askEdit(k) {
+    S.editAsk = { k }; render();
+    const no = document.getElementById("edit-no"); if (no) no.focus({ preventScroll: true });
+  }
+  function cancelEdit() { S.editAsk = null; render(); }
+  function confirmEdit() {
+    const Q = S.quiz, it = Q.items[Q.i], k = S.editAsk.k;
+    S.editAsk = null;
+    // la risposta sbagliata per errore non deve restare nei progressi né nel ripasso errori
+    if (Q.materia !== "demo") {
+      if (it.before) S.prog[Q.materia][it.key] = it.before; else delete S.prog[Q.materia][it.key];
+      scheduleSave(Q.materia);
+    }
+    it.pick = null;
+    if (k === null) render(); else answer(k);
   }
   function next() {
     const Q = S.quiz;
@@ -724,6 +763,7 @@ gProvider.setCustomParameters({ prompt: "select_account" });
   document.addEventListener("keydown", ev => {
     if (S.view.name !== "quiz" || !S.quiz || ev.altKey || ev.ctrlKey || ev.metaKey) return;
     if (ev.target.closest && ev.target.closest("input, textarea")) return;
+    if (S.editAsk) { if (ev.key === "Escape") cancelEdit(); return; }
     if (ev.key === "ArrowLeft") prev();
     else if (ev.key === "ArrowRight" && S.quiz.i < S.quiz.items.length - 1) next();
   });
@@ -762,6 +802,9 @@ gProvider.setCustomParameters({ prompt: "select_account" });
     else if (a === "start") { const avail = pool(S.view).length, n = curCount(avail); if (n > 0) startQuiz({ ...S.view, count: n }, pool(S.view)); }
     else if (a === "demo") startQuiz({ materia: "demo", mode: "demo", count: "all" }, allQuestions("demo"));
     else if (a === "opt") answer(Number(b.dataset.i));
+    else if (a === "edit") askEdit(null);
+    else if (a === "edit-yes") { if (S.editAsk) confirmEdit(); }
+    else if (a === "edit-no") cancelEdit();
     else if (a === "next") next();
     else if (a === "prev") prev();
     else if (a === "quit") { if (S.quiz.items.some(x => x.pick !== null)) finish(); else backFromQuiz(); }
@@ -1002,21 +1045,44 @@ gProvider.setCustomParameters({ prompt: "select_account" });
       <div><button class="primary" data-a="start" ${n ? "" : "disabled"}>${n ? `Inizia il quiz · ${n} ${n === 1 ? "domanda" : "domande"}` : "Scegli almeno una domanda"}</button></div>`;
   }
 
+  const fbTop = txt => `<div class="fb-top"><strong>${txt}</strong><button class="fb-edit" data-a="edit" type="button" aria-label="Modifica risposta">Modifica</button></div>`;
+  function quizProgress(Q) {
+    const n = Q.items.length, w = 100 / n;
+    const isDone = x => !!x && x.pick !== null, isWrong = x => isDone(x) && x.pick !== x.q.c;
+    const done = Q.items.filter(isDone).length, wrong = Q.items.filter(isWrong).length;
+    let bar = "";
+    for (let i = 0; i < n; i++) {
+      if (!isDone(Q.items[i])) continue;
+      const from = i;
+      while (isDone(Q.items[i + 1])) i++;
+      bar += `<span class="f${from === 0 ? " first" : ""}${i === n - 1 ? " last" : ""}" style="left:${from * w}%;width:${(i - from + 1) * w}%"></span>`;
+    }
+    Q.items.forEach((x, i) => { if (isWrong(x)) bar += `<span class="x" style="left:${(i + 0.5) * w}%;width:clamp(1px,${w * 0.6}%,4px)"></span>`; });
+    return `<div class="qprog" role="progressbar" aria-label="Avanzamento del quiz" aria-valuenow="${done}" aria-valuemin="0" aria-valuemax="${n}" aria-valuetext="Fatte ${done}, mancano ${n - done}, sbagliate ${wrong}">${bar}</div>
+      <div class="qtally"><span>Fatte <b>${done}</b></span><span>Mancano <b>${n - done}</b></span><span class="e">Sbagliate <b>${wrong}</b></span></div>`;
+  }
+  function vEditAsk(it) {
+    const k = S.editAsk.k, L = orig => LETTERS[it.order.indexOf(orig)];
+    return `<div class="ask"><div class="ask-box" role="alertdialog" aria-modal="true" aria-labelledby="ask-t" aria-describedby="ask-d">
+      <h2 id="ask-t">Attenzione</h2>
+      <p id="ask-d">Sei sicuro di voler modificare la risposta?${k === null ? "" : ` Passerà dalla ${L(it.pick)} alla ${LETTERS[k]}.`}</p>
+      <div class="row"><button class="secondary" id="edit-no" data-a="edit-no" type="button">No</button><button class="primary" data-a="edit-yes" type="button">Sì, modifica</button></div>
+    </div></div>`;
+  }
   function vQuiz() {
     const Q = S.quiz, it = Q.items[Q.i], s = subj(Q.materia);
     const answered = it.pick !== null, ok = answered && it.pick === it.q.c;
     const fb = answered ? `<div class="feedback ${ok ? "ok" : "ko"}" id="fb">
-        <strong>${ok ? "Risposta corretta" : "Risposta errata · la risposta corretta è la " + LETTERS[it.order.indexOf(it.q.c)]}</strong>
+        ${fbTop(ok ? "Risposta corretta" : "Risposta errata · la risposta corretta è la " + LETTERS[it.order.indexOf(it.q.c)])}
         ${it.q.s ? `<span class="small">${esc(it.q.s)}</span>` : ""}</div>` : "";
     const opts = it.order.map((orig, k) => {
       let cls = "opt";
-      if (answered) cls += orig === it.q.c ? " right" : orig === it.pick ? " wrong" : " dim";
-      return `<button class="${cls}" data-a="opt" data-i="${k}" ${answered ? "disabled" : ""}><span class="key">${LETTERS[k]}</span><span>${esc(it.q.o[orig])}</span></button>${answered && orig === it.pick ? fb : ""}`;
+      if (answered) cls += " locked" + (orig === it.q.c ? " right" : orig === it.pick ? " wrong" : " dim");
+      return `<button class="${cls}" data-a="opt" data-i="${k}"><span class="key">${LETTERS[k]}</span><span>${esc(it.q.o[orig])}</span></button>${answered && orig === it.pick ? fb : ""}`;
     }).join("");
-    const pct = Math.round((Q.i + (answered ? 1 : 0)) / Q.items.length * 100);
     const where = Q.materia === "demo" ? "Esempio" : `Capitolo ${it.n}${it.titolo ? " · " + esc(it.titolo) : ""}`;
     return `<div class="qhead"><span class="eyebrow">${s.nome}<span class="qm-mode"> · ${modeName(Q.mode, Q.lessons)}</span>${Q.materia === "demo" ? "" : `<span class="qm-cap"> · Cap. ${it.n}</span>`}</span><span class="qhead-r"><span class="qm-count num">${Q.i + 1}/${Q.items.length}</span>${Q.materia === "demo" ? "" : `<button class="skipq" data-a="exclude" type="button" title="Togli questa domanda da tutti i quiz">${eyeOff}<span>Non riproporre</span></button>`}<button class="link" data-a="quit">Termina quiz</button></span></div>
-      <div class="qprog" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><span style="width:${pct}%"></span></div>
+      ${quizProgress(Q)}
       <div class="qmeta"><span>${where}</span><span class="num">Domanda ${Q.i + 1} di ${Q.items.length}</span></div>
       ${Q.materia === "demo" ? `<p class="note">Domande di esempio: le risposte non vengono salvate.</p>` : ""}
       <p class="qtext">${esc(it.q.d)}</p>
@@ -1026,7 +1092,7 @@ gProvider.setCustomParameters({ prompt: "select_account" });
         ${Q.i < Q.items.length - 1
           ? `<button class="${answered ? "primary" : "secondary"} fwd" data-a="next">${answered ? "Successiva ›" : "Salta ›"}</button>`
           : `<button class="${answered ? "primary" : "secondary"} fwd" data-a="quit">Vedi il risultato</button>`}
-      </div></div>`;
+      </div></div>${S.editAsk ? vEditAsk(it) : ""}`;
   }
 
   function vResults() {
@@ -1187,7 +1253,7 @@ gProvider.setCustomParameters({ prompt: "select_account" });
     if (it.pick === null) {
       ghost = document.createElement("div");
       ghost.className = "feedback ko fb-ghost";
-      ghost.innerHTML = `<strong>Risposta errata · la risposta corretta è la A</strong>${it.q.s ? `<span class="small">${esc(it.q.s)}</span>` : ""}`;
+      ghost.innerHTML = `${fbTop("Risposta errata · la risposta corretta è la A")}${it.q.s ? `<span class="small">${esc(it.q.s)}</span>` : ""}`;
       opts.appendChild(ghost);
     }
     const y = window.scrollY;
