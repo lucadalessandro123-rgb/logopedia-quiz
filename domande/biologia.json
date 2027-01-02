@@ -11528,428 +11528,428 @@
    "titolo": "Le malattie genetiche e la trasmissione dei caratteri ereditari",
    "domande": [
     {
-     "d": "Nella definizione di mutazione, quale caratteristica la distingue da una semplice variante allelica?",
+     "d": "Una mutazione e una variante allelica sono entrambe differenze nella sequenza del DNA, ma la prima può essere all'origine di una malattia, mentre la seconda si trova in individui sani. Quale caratteristica, compresa nella definizione di mutazione, permette di distinguerle?",
      "o": [
       "La localizzazione sui cromosomi sessuali",
+      "La presenza in tutte le cellule del corpo",
       "La comparsa fin dal momento della nascita",
-      "La rarità del cambiamento nella popolazione",
-      "La presenza in tutte le cellule del corpo"
+      "La rarità del cambiamento nella popolazione"
      ],
-     "c": 2,
+     "c": 3,
      "s": "La mutazione è un cambiamento raro della sequenza del DNA, mentre la variante allelica è una caratteristica ereditaria di un individuo sano. Per questo una malattia si cerca tra le varianti rare."
     },
     {
-     "d": "Perché una mutazione è definita soltanto «potenzialmente» ereditabile?",
+     "d": "Nella definizione di mutazione si dice che il cambiamento del DNA è «potenzialmente» ereditabile, cioè che può essere trasmesso ai figli ma non in tutti i casi. Da che cosa dipende il fatto che venga trasmesso oppure no?",
      "o": [
-      "Perché passa ai figli solo se interessa un cromosoma sessuale",
-      "Perché passa ai figli solo se altera la sequenza di una proteina",
-      "Perché passa ai figli solo se colpisce una cellula germinale",
-      "Perché passa ai figli solo se è provocata da un agente mutageno"
+      "Dal tipo di cromosoma: passa ai figli solo se è sessuale",
+      "Dal tipo di causa: passa ai figli solo se è un agente mutageno",
+      "Dal tipo di cellula colpita: passa ai figli solo se è germinale",
+      "Dal tipo di effetto: passa ai figli solo se altera una proteina"
      ],
      "c": 2,
      "s": "Conta la sede della mutazione: se è nella linea germinale, lo zigote riceve il DNA mutato. La causa della mutazione, spontanea o indotta, non decide invece la sua trasmissione."
     },
     {
-     "d": "Quali cellule dell'individuo portano una mutazione somatica?",
+     "d": "Una mutazione può avvenire in una cellula germinale oppure in una cellula somatica, cioè del corpo. Se avviene in una cellula somatica, quali cellule dell'individuo porteranno il DNA mutato?",
      "o": [
-      "Tutte le cellule dell'individuo, tranne quelle che formano i gameti",
-      "Le cellule uovo oppure gli spermatozoi, ma non i tessuti del corpo",
       "Tutte le cellule dell'individuo, comprese quelle che formano i gameti",
+      "Le cellule uovo oppure gli spermatozoi, ma non i tessuti del corpo",
+      "Tutte le cellule dell'individuo, tranne quelle che formano i gameti",
       "Le cellule che derivano da quella in cui è avvenuta la mutazione"
      ],
      "c": 3,
      "s": "La mutazione somatica avviene in una cellula del corpo e viene ereditata solo dalle sue discendenti. È invece la mutazione germinale a ritrovarsi in tutte le cellule del nuovo individuo."
     },
     {
-     "d": "Quando una mutazione si definisce spontanea?",
+     "d": "In base alla causa che le provoca, le mutazioni del DNA si dividono in spontanee e indotte. In quale situazione una mutazione viene definita spontanea?",
      "o": [
-      "Quando nasce da un errore non riparato nei processi fisiologici del DNA",
-      "Quando nasce dall'inserimento di sostanze intercalanti nella doppia elica",
+      "Quando nasce dall'azione di analoghi delle basi durante la duplicazione",
       "Quando nasce dall'esposizione delle cellule alle radiazioni ionizzanti",
-      "Quando nasce dall'azione di analoghi delle basi durante la duplicazione"
+      "Quando nasce da un errore non riparato nei processi fisiologici del DNA",
+      "Quando nasce dall'inserimento di sostanze intercalanti nella doppia elica"
      ],
-     "c": 0,
+     "c": 2,
      "s": "Errori in duplicazione, mitosi, meiosi, segregazione o crossing over, se non riparati, danno mutazioni spontanee. Le altre situazioni descrivono l'azione di agenti mutageni, quindi mutazioni indotte."
     },
     {
-     "d": "[Da esame] In che modo gli agenti mutageni provocano una mutazione indotta?",
+     "d": "[Da esame] Le mutazioni indotte sono provocate da fattori detti agenti mutageni. Con quale meccanismo generale un agente mutageno danneggia il materiale genetico della cellula?",
      "o": [
-      "Bloccando la fusione dei due nuclei nella fecondazione",
+      "Aumentando il numero di mitocondri presenti nella cellula",
       "Impedendo ai ribosomi di tradurre l'RNA messaggero",
-      "Compromettendo la struttura della doppia elica del DNA",
-      "Aumentando il numero di mitocondri presenti nella cellula"
+      "Bloccando la fusione dei due nuclei nella fecondazione",
+      "Compromettendo la struttura della doppia elica del DNA"
      ],
-     "c": 2,
+     "c": 3,
      "s": "I mutageni sono fattori capaci di alterare la struttura, e quindi l'integrità, della doppia elica. Le mutazioni che ne derivano si dicono indotte."
     },
     {
-     "d": "[Da esame] Quale tra i seguenti è il principale esempio di agente mutageno fisico?",
+     "d": "[Da esame] Gli agenti mutageni, cioè i fattori che inducono mutazioni nel DNA, si dividono in fisici e chimici. Quale dei seguenti è un agente mutageno di tipo fisico?",
      "o": [
-      "Il 5-bromouracile",
-      "Gli epossidi",
-      "Le acridine",
-      "Le radiazioni"
+      "Le acridine, che si inseriscono nel DNA",
+      "Gli epossidi, usati come agenti alchilanti",
+      "Il 5-bromouracile, simile a una base azotata",
+      "Le radiazioni, come i raggi X e i raggi UV"
      ],
      "c": 3,
-     "s": "Tra i mutageni fisici vanno ricordate soprattutto le radiazioni. Gli altri tre esempi sono sostanze chimiche."
+     "s": "Tra i mutageni fisici vanno ricordate soprattutto le radiazioni. Epossidi, acridine e 5-bromouracile sono invece mutageni chimici."
     },
     {
-     "d": "[Da esame] A quale categoria appartengono gli analoghi delle basi azotate?",
+     "d": "[Da esame] Gli analoghi delle basi azotate sono sostanze capaci di provocare mutazioni nel DNA. A quale categoria di sostanze o di fattori appartengono?",
      "o": [
-      "Agli agenti mutageni di tipo chimico",
       "Agli agenti mutageni di tipo fisico",
       "Agli enzimi di riparazione del DNA",
+      "Agli agenti mutageni di tipo chimico",
       "Ai prodotti tossici del metabolismo"
      ],
-     "c": 0,
+     "c": 2,
      "s": "Gli analoghi delle basi azotate sono tra le sostanze chimiche mutagene da ricordare. I mutageni fisici sono invece le radiazioni."
     },
     {
-     "d": "Quale abbinamento tra radiazioni e tipo è corretto?",
+     "d": "Tra gli agenti mutageni fisici rientrano diversi tipi di radiazioni, distinte in ionizzanti e non ionizzanti. Quale abbinamento tra il tipo di raggi e questa classificazione è corretto?",
      "o": [
-      "Raggi UV: non ionizzanti; raggi X e gamma: ionizzanti",
-      "Raggi UV: ionizzanti; raggi X e gamma: non ionizzanti",
       "Raggi UV e raggi X: ionizzanti; raggi gamma: non ionizzanti",
-      "Raggi UV e gamma: non ionizzanti; raggi X: ionizzanti"
+      "Raggi UV: ionizzanti; raggi X e gamma: non ionizzanti",
+      "Raggi UV e gamma: non ionizzanti; raggi X: ionizzanti",
+      "Raggi UV: non ionizzanti; raggi X e gamma: ionizzanti"
      ],
-     "c": 0,
+     "c": 3,
      "s": "I raggi UV sono radiazioni non ionizzanti, mentre i raggi X e gamma sono ionizzanti. Entrambi i gruppi sono mutageni fisici."
     },
     {
-     "d": "A quale gruppo di mutageni chimici appartengono le acridine e il bromuro di etidio?",
+     "d": "I mutageni chimici si dividono in analoghi delle basi, agenti alchilanti e agenti intercalanti. A quale di questi gruppi appartengono le acridine e il bromuro di etidio?",
      "o": [
-      "Agenti alchilanti",
-      "Agenti intercalanti",
-      "Analoghi delle basi",
-      "Radiazioni ionizzanti"
+      "Al gruppo degli agenti intercalanti",
+      "A nessuno, perché sono mutageni fisici",
+      "Al gruppo degli agenti alchilanti",
+      "Al gruppo degli analoghi delle basi"
      ],
-     "c": 1,
+     "c": 0,
      "s": "Acridine e bromuro di etidio sono intercalanti. Epossidi ed etilmetansulfonato sono invece alchilanti, 5-bromouracile e 2-aminopurina analoghi delle basi."
     },
     {
-     "d": "Quali sostanze mutagene sono classificate come agenti alchilanti?",
+     "d": "Gli agenti alchilanti sono uno dei gruppi in cui si dividono i mutageni chimici, cioè le sostanze che provocano mutazioni nel DNA. Quali tra le seguenti sostanze sono agenti alchilanti?",
      "o": [
-      "5-bromouracile e 2-aminopurina",
-      "Acridine e bromuro di etidio",
       "Protoporfirina e acido fenilpiruvico",
-      "Epossidi ed etilmetansulfonato"
+      "Epossidi ed etilmetansulfonato",
+      "Acridine e bromuro di etidio",
+      "5-bromouracile e 2-aminopurina"
      ],
-     "c": 3,
+     "c": 1,
      "s": "Epossidi ed etilmetansulfonato sono alchilanti. 5-bromouracile e 2-aminopurina sono analoghi delle basi, acridine e bromuro di etidio intercalanti."
     },
     {
-     "d": "Perché le mutazioni sono importanti per la sopravvivenza di una specie?",
+     "d": "Le mutazioni possono causare malattie, ma hanno anche un ruolo positivo nell'evoluzione di una specie. Per quale motivo, se non avvenissero mutazioni, una specie rischierebbe l'estinzione?",
      "o": [
-      "Perché eliminano dalla popolazione gli alleli recessivi delle malattie",
+      "Perché mantengono costante il genoma quando cambia l'ambiente naturale",
       "Perché creano la variabilità genetica su cui agisce la selezione naturale",
       "Perché riducono la variabilità genetica che ostacola la selezione naturale",
-      "Perché mantengono costante il genoma quando cambia l'ambiente naturale"
+      "Perché eliminano dalla popolazione gli alleli recessivi delle malattie"
      ],
      "c": 1,
      "s": "Le mutazioni sono la fonte primaria di variabilità. Senza variabilità una specie non si adatta ai cambiamenti ambientali e si estingue."
     },
     {
-     "d": "Che cosa indica la frequenza di mutazione?",
+     "d": "Per descrivere quanto spesso avvengono le mutazioni si usano due grandezze diverse: la frequenza di mutazione e il tasso di mutazione. Che cosa misura, in particolare, la frequenza di mutazione?",
      "o": [
       "Quante volte la mutazione si verifica in una popolazione",
-      "Quante copie della tripletta sono presenti in un gene",
       "Quanti nucleotidi sono alterati da una sola mutazione",
+      "Quante copie della tripletta sono presenti in un gene",
       "Quanto è probabile che la mutazione avvenga nel tempo"
      ],
      "c": 0,
      "s": "La frequenza è un conteggio riferito alla popolazione. Il tasso di mutazione è invece la probabilità che la mutazione si verifichi nel tempo."
     },
     {
-     "d": "In base a quale criterio si distinguono mutazioni genomiche, cromosomiche e geniche?",
+     "d": "Le mutazioni del DNA vengono suddivise in tre gruppi: genomiche, cromosomiche e geniche. Quale criterio si usa per assegnare una mutazione a uno di questi tre gruppi?",
      "o": [
       "La sede somatica oppure germinale dell'errore",
+      "Il carattere dominante o recessivo dell'effetto",
       "La causa spontanea oppure indotta dell'errore",
-      "La quantità di materiale genetico coinvolto",
-      "Il carattere dominante o recessivo dell'effetto"
+      "La quantità di materiale genetico coinvolto"
      ],
-     "c": 2,
+     "c": 3,
      "s": "Le genomiche riguardano il numero dei cromosomi, le cromosomiche la loro struttura, le geniche uno o pochi nucleotidi. Causa e sede sono altri criteri di classificazione."
     },
     {
-     "d": "Che cosa distingue l'aneuploidia dalla poliploidia?",
+     "d": "Le mutazioni genomiche, che cambiano il numero dei cromosomi, comprendono due condizioni: l'aneuploidia e la poliploidia. In che cosa differiscono l'una dall'altra?",
      "o": [
+      "L'aneuploidia riguarda singoli cromosomi, la poliploidia l'intero assetto",
       "L'aneuploidia riguarda un solo gene, la poliploidia un singolo cromosoma",
       "L'aneuploidia cambia la struttura, la poliploidia il numero di nucleotidi",
-      "L'aneuploidia riguarda l'intero assetto, la poliploidia singoli cromosomi",
-      "L'aneuploidia riguarda singoli cromosomi, la poliploidia l'intero assetto"
+      "L'aneuploidia riguarda l'intero assetto, la poliploidia singoli cromosomi"
      ],
-     "c": 3,
+     "c": 0,
      "s": "Nell'aneuploidia si perdono o si aggiungono pochi cromosomi, come in monosomie e trisomie. Nella poliploidia è interessato l'intero assetto e la condizione non è compatibile con la vita."
     },
     {
-     "d": "Da quali errori possono derivare le mutazioni genomiche?",
+     "d": "Le mutazioni genomiche sono quelle in cui una cellula si ritrova con un numero di cromosomi diverso dal normale. Da quali errori può derivare questa condizione?",
      "o": [
-      "Da errori di segregazione dei cromosomi o da errori alla fecondazione",
-      "Da errori nel legame tra recettori e lipoproteine o nel loro trasporto",
       "Da errori nel crossing over tra regioni non omologhe dei cromosomi",
-      "Da errori nella lettura delle triplette o nella sintesi delle proteine"
+      "Da errori nel legame tra recettori e lipoproteine o nel loro trasporto",
+      "Da errori nella lettura delle triplette o nella sintesi delle proteine",
+      "Da errori di segregazione dei cromosomi o da errori alla fecondazione"
      ],
-     "c": 0,
+     "c": 3,
      "s": "Una segregazione errata in meiosi o mitosi altera il numero dei cromosomi; alcune poliploidie derivano soprattutto da errori alla fecondazione. Il crossing over ineguale causa invece mutazioni cromosomiche."
     },
     {
-     "d": "Perché inversioni e traslocazioni sono definite mutazioni cromosomiche bilanciate?",
+     "d": "Tra le mutazioni cromosomiche, che modificano la struttura dei cromosomi, le inversioni e le traslocazioni sono definite «bilanciate». Che cosa significa questo termine?",
      "o": [
-      "Perché non provocano conseguenze sul fenotipo",
-      "Perché non si perde né si guadagna materiale genetico",
-      "Perché colpiscono entrambi gli alleli dello stesso gene",
-      "Perché interessano in ugual misura i maschi e le femmine"
+      "Che il materiale genetico non aumenta e non diminuisce",
+      "Che maschi e femmine sono colpiti in ugual misura",
+      "Che entrambi gli alleli del gene sono colpiti",
+      "Che non si verifica alcuna conseguenza sul fenotipo"
      ],
-     "c": 1,
+     "c": 0,
      "s": "Nelle bilanciate il materiale genetico viene solo riorganizzato. Il fenotipo può comunque cambiare, perché cambia la posizione dei geni."
     },
     {
-     "d": "Per quale motivo una mutazione cromosomica bilanciata può alterare il fenotipo?",
+     "d": "Un'inversione o una traslocazione sposta un tratto di cromosoma senza perdita né aggiunta di materiale genetico. Perché, nonostante ciò, può comparire un fenotipo alterato?",
      "o": [
-      "Perché lo spostamento di un gene può modificarne la trascrizione",
-      "Perché l'aggiunta di un cromosoma altera l'assetto della cellula",
-      "Perché la duplicazione di un tratto aumenta le copie dei geni",
-      "Perché la perdita di un tratto riduce il numero totale dei geni"
+      "Perché lo spostamento aggiunge un cromosoma all'assetto della cellula",
+      "Perché il gene, in una nuova posizione, può essere trascritto diversamente",
+      "Perché lo spostamento trasforma tutti i codoni in codoni di stop",
+      "Perché il gene spostato viene duplicato e produce una doppia quantità"
      ],
-     "c": 0,
-     "s": "Cambiando posizione, il gene può essere trascritto di più o di meno, oppure unirsi a un altro gene. Perdita e duplicazione di materiale sono invece proprie delle mutazioni sbilanciate."
+     "c": 1,
+     "s": "Cambiando posizione il gene può essere trascritto di più o di meno, oppure unirsi a un altro gene. Il danno non dipende quindi dalla quantità di materiale, che resta invariata."
     },
     {
-     "d": "Che cosa può accadere a un gene che, dopo un riarrangiamento, si trova in una regione di eterocromatina?",
+     "d": "In seguito a un riarrangiamento dei cromosomi, un gene può essere spostato in una regione di eterocromatina. Quale effetto ha questa nuova posizione sull'attività del gene?",
      "o": [
-      "La sua trascrizione viene repressa",
-      "La sua sequenza viene duplicata",
-      "La sua proteina diventa ibrida",
-      "La sua tripletta viene espansa"
+      "La sequenza del gene viene duplicata",
+      "La trascrizione del gene viene aumentata",
+      "La trascrizione del gene viene repressa",
+      "La proteina del gene diventa ibrida"
      ],
-     "c": 0,
+     "c": 2,
      "s": "Nell'eterocromatina il gene viene represso. Sotto un promotore attivo, al contrario, può essere trascritto di più."
     },
     {
-     "d": "Quale conseguenza ha la traslocazione 9-22, che forma il cromosoma Philadelphia?",
+     "d": "La traslocazione tra i cromosomi 9 e 22 forma il cosiddetto cromosoma Philadelphia, in cui due geni, bcr e c-abl, si fondono in un unico gene ibrido. Quale conseguenza ha sulle cellule il prodotto di questo gene?",
      "o": [
-      "Un canale difettoso rende il muco delle ghiandole molto viscoso",
+      "Una proteina tronca impedisce alle cellule di trasportare ossigeno",
       "Una proteina di fusione fa proliferare le cellule senza controllo",
-      "Un recettore mancante fa accumulare il colesterolo nel sangue",
-      "Una proteina tronca impedisce alle cellule di trasportare ossigeno"
+      "Un canale difettoso rende il muco delle ghiandole molto viscoso",
+      "Un recettore mancante fa accumulare il colesterolo nel sangue"
      ],
      "c": 1,
      "s": "Il gene ibrido bcr/c-abl produce una proteina che causa proliferazione incontrollata e quindi leucemia mieloide cronica."
     },
     {
-     "d": "Quali mutazioni cromosomiche sono sbilanciate?",
+     "d": "Le mutazioni cromosomiche, che alterano la struttura dei cromosomi, si dividono in bilanciate e sbilanciate. Quali tra le seguenti sono sbilanciate, cioè modificano la quantità di materiale genetico?",
      "o": [
-      "Inversioni pericentriche e paracentriche",
       "Traslocazioni reciproche e non reciproche",
       "Delezioni, duplicazioni e inserzioni",
+      "Inversioni pericentriche e paracentriche",
       "Sostituzioni missenso, neutre e silenti"
      ],
-     "c": 2,
+     "c": 1,
      "s": "Nelle sbilanciate si perde o si aggiunge materiale genetico. Inversioni e traslocazioni sono bilanciate, mentre le sostituzioni sono mutazioni geniche."
     },
     {
-     "d": "Nel crossing over ineguale, che cosa accade ai due cromosomi coinvolti?",
+     "d": "Durante la meiosi i cromosomi omologhi si scambiano tratti corrispondenti con il crossing over. Se lo scambio è «ineguale», cioè avviene tra regioni non omologhe, che cosa succede ai due cromosomi coinvolti?",
      "o": [
-      "Entrambi ricevono due copie dello stesso tratto",
+      "Uno riceve due copie del tratto e l'altro lo perde",
       "Entrambi perdono lo stesso tratto di materiale",
-      "Uno inverte il tratto e l'altro lo conserva uguale",
-      "Uno riceve due copie del tratto e l'altro lo perde"
+      "Entrambi ricevono due copie dello stesso tratto",
+      "Uno inverte il tratto e l'altro lo conserva uguale"
      ],
-     "c": 3,
+     "c": 0,
      "s": "Lo scambio avviene tra regioni non omologhe: su un cromosoma si ha una duplicazione e sull'altro una delezione."
     },
     {
-     "d": "Quale effetto ha, in genere, una mutazione genica nella regione regolatrice di un gene?",
+     "d": "L'effetto di una mutazione genica dipende dal punto del gene in cui cade: la porzione codificante oppure la regione regolatrice, che comprende il promotore e gli introni. Che cosa cambia, in genere, se è colpita la regione regolatrice?",
      "o": [
       "Cambia la quantità di trascritto e quindi di proteina",
-      "Cambia il numero dei cromosomi e quindi l'assetto",
       "Cambia la sequenza di amminoacidi e quindi la qualità",
+      "Cambia il numero dei cromosomi e quindi l'assetto",
       "Cambia la cornice di lettura e quindi tutti i codoni"
      ],
      "c": 0,
      "s": "Promotore e introni regolano la trascrizione, quindi una loro mutazione altera la quantità. La qualità della proteina cambia se è colpita la porzione codificante."
     },
     {
-     "d": "Quando una mutazione missenso compromette la funzione della proteina?",
+     "d": "Una mutazione missenso è la sostituzione di un nucleotide che porta a inserire nella proteina un amminoacido diverso da quello originale. In quale caso questa sostituzione fa perdere alla proteina la sua funzione?",
      "o": [
-      "Quando il nuovo amminoacido ha un gruppo R molto simile",
       "Quando il nuovo codone indica il medesimo amminoacido",
-      "Quando la mutazione cade in un gene che non si esprime",
-      "Quando il nuovo amminoacido ha un gruppo R molto diverso"
+      "Quando il nuovo amminoacido ha un gruppo R molto diverso",
+      "Quando il nuovo amminoacido ha un gruppo R molto simile",
+      "Quando la mutazione cade in un gene che non si esprime"
      ],
-     "c": 3,
+     "c": 1,
      "s": "Un gruppo R diverso per polarità o ingombro impedisce il corretto ripiegamento terziario, e dalla struttura dipende la funzione. Con un gruppo R simile la mutazione è neutra."
     },
     {
-     "d": "Perché una mutazione non senso è considerata grave?",
+     "d": "Tra le sostituzioni di un singolo nucleotide c'è la mutazione «non senso», considerata grave per i suoi effetti sulla proteina. Perché questa mutazione ha conseguenze così importanti?",
      "o": [
-      "Perché sposta il gene su un cromosoma e lo fa reprimere",
       "Perché elimina tre nucleotidi e accorcia di poco la proteina",
       "Perché crea un codone di stop e la proteina risulta tronca",
+      "Perché sposta il gene su un cromosoma e lo fa reprimere",
       "Perché cambia un amminoacido con uno di proprietà simili"
      ],
-     "c": 2,
+     "c": 1,
      "s": "Il codone di stop prematuro interrompe la traduzione in anticipo. La perdita di tre nucleotidi fa invece mancare un solo amminoacido."
     },
     {
-     "d": "Che cosa caratterizza una mutazione neutra?",
+     "d": "Alcune sostituzioni di un nucleotide non hanno effetti sulla proteina: sono le mutazioni neutre e quelle silenti. Che cosa caratterizza la mutazione neutra e la distingue da quella silente?",
      "o": [
       "L'amminoacido resta lo stesso, anche se il codone è diverso",
-      "L'amminoacido cambia, ma il gruppo R ha le stesse proprietà",
       "L'amminoacido manca, perché si forma un codone di stop",
+      "L'amminoacido cambia, ma il gruppo R ha le stesse proprietà",
       "L'amminoacido cambia insieme a tutti quelli successivi"
      ],
-     "c": 1,
+     "c": 2,
      "s": "Nella neutra il nuovo amminoacido ha proprietà chimico-fisiche equivalenti, quindi l'effetto è nullo. Se l'amminoacido resta lo stesso, la mutazione è invece silente."
     },
     {
-     "d": "Quale proprietà del codice genetico rende possibili le mutazioni silenti?",
+     "d": "Una mutazione silente cambia un nucleotide del gene, ma la proteina prodotta resta identica. Quale proprietà del codice genetico spiega questo risultato?",
      "o": [
       "La lettura a gruppi di tre, per cui ogni codone ha tre nucleotidi",
+      "La presenza di codoni di stop, per cui la traduzione si interrompe",
       "L'assenza di interruzioni, per cui le triplette si leggono di seguito",
-      "La ridondanza, per cui più triplette indicano lo stesso amminoacido",
-      "La presenza di codoni di stop, per cui la traduzione si interrompe"
+      "La ridondanza, per cui più triplette indicano lo stesso amminoacido"
      ],
-     "c": 2,
+     "c": 3,
      "s": "Grazie alla ridondanza, una tripletta modificata può codificare per lo stesso amminoacido. La sequenza del DNA cambia, ma il fenotipo no."
     },
     {
-     "d": "In una mutazione frameshift, perché la perdita di un solo nucleotide altera gran parte della proteina?",
+     "d": "Una mutazione frameshift può essere causata dalla perdita di un solo nucleotide all'interno di un gene, ma i suoi effetti sulla proteina sono di solito gravi. Perché la perdita di un unico nucleotide ha conseguenze così estese?",
      "o": [
-      "Perché la perdita elimina il promotore e blocca la trascrizione",
-      "Perché la lettura a triplette slitta e cambiano i codoni successivi",
       "Perché il nucleotide perso appartiene sempre a un codone di stop",
-      "Perché la lettura si inverte e i codoni sono tradotti al contrario"
+      "Perché la perdita elimina il promotore e blocca la trascrizione",
+      "Perché la lettura si inverte e i codoni sono tradotti al contrario",
+      "Perché la lettura a triplette slitta e cambiano i codoni successivi"
      ],
-     "c": 1,
+     "c": 3,
      "s": "Il messaggio si legge a gruppi di tre: tolto un nucleotide, tutti i gruppi che seguono si spostano. Per questo la proteina è gravemente alterata e spesso tronca."
     },
     {
-     "d": "Che cosa succede alla proteina se in un gene si perdono tre nucleotidi consecutivi, o un loro multiplo?",
+     "d": "L'effetto di una delezione in un gene dipende dal numero di nucleotidi persi. Che cosa succede alla proteina se vengono persi tre nucleotidi consecutivi, oppure un multiplo di tre?",
      "o": [
-      "Non cambia nulla, perché il codice genetico è ridondante",
-      "Aumenta la quantità, perché il promotore è più attivo",
-      "Cambiano tutti gli amminoacidi, perché la cornice scivola",
-      "Mancano uno o più amminoacidi, ma la cornice non scivola"
+      "Le mancano uno o più amminoacidi, ma il resto della sequenza non cambia",
+      "Resta identica, perché il codice genetico compensa i nucleotidi persi",
+      "Viene prodotta in quantità maggiore, perché il promotore è più attivo",
+      "Cambiano tutti i suoi amminoacidi, perché la cornice di lettura scivola"
      ],
-     "c": 3,
+     "c": 0,
      "s": "Con un multiplo di tre i codoni successivi restano invariati: la proteina è solo più corta. La cornice scivola invece con uno o due nucleotidi."
     },
     {
-     "d": "Qual è la causa delle malattie da espansione di triplette?",
+     "d": "Nel genoma umano esistono sequenze di tre nucleotidi, dette triplette, ripetute di seguito più volte anche negli individui sani. Quale alterazione di queste sequenze provoca le malattie da espansione di triplette?",
      "o": [
-      "Una tripletta è ripetuta più volte del numero fisiologico",
-      "Una tripletta è sostituita da un codone di stop",
       "Una tripletta è assente da entrambe le copie del gene",
+      "Una tripletta è sostituita da un codone di stop",
+      "Una tripletta è ripetuta più volte del numero fisiologico",
       "Una tripletta è spostata su un altro cromosoma"
      ],
-     "c": 0,
+     "c": 2,
      "s": "Le sequenze ripetute esistono normalmente in un certo numero di copie: la malattia compare quando il numero supera l'intervallo fisiologico."
     },
     {
-     "d": "Quale alterazione è responsabile della corea di Huntington?",
+     "d": "La corea di Huntington è una malattia da espansione di triplette, cioè dovuta a una sequenza di tre nucleotidi ripetuta troppe volte. Quale espansione, in quale gene, ne è la causa?",
      "o": [
-      "L'espansione della tripletta GAA nel gene FRDA",
-      "L'espansione della tripletta CAG nel gene HTT",
       "L'espansione della tripletta CTG nel gene DMPK",
-      "L'espansione della tripletta CGG nel gene FMR1"
+      "L'espansione della tripletta CAG nel gene HTT",
+      "L'espansione della tripletta CGG nel gene FMR1",
+      "L'espansione della tripletta GAA nel gene FRDA"
      ],
      "c": 1,
      "s": "Nel gene HTT la tripletta CAG è ripetuta di norma 10-34 volte. Le altre espansioni causano X fragile, atassia di Friedreich e distrofia miotonica di tipo 1."
     },
     {
-     "d": "Quante ripetizioni della tripletta CAG sono normali nel gene HTT?",
+     "d": "Nel gene HTT la tripletta CAG è ripetuta un certo numero di volte anche negli individui sani, mentre un numero eccessivo causa la corea di Huntington. Quale intervallo di ripetizioni è considerato normale?",
      "o": [
-      "Da 40 a 121",
-      "Da 51 a 199",
-      "Da 200 a 900",
-      "Da 10 a 34"
+      "Da 200 a 900 ripetizioni",
+      "Da 10 a 34 ripetizioni",
+      "Da 40 a 121 ripetizioni",
+      "Da 51 a 199 ripetizioni"
      ],
-     "c": 3,
+     "c": 1,
      "s": "L'intervallo normale è 10-34, mentre quello patologico è 40-121. I valori 51-199 indicano invece la premutazione nell'X fragile."
     },
     {
-     "d": "Perché l'espansione di una tripletta tende ad aggravarsi da sola?",
+     "d": "Nelle malattie da espansione di triplette il processo tende ad alimentarsi da solo: una sequenza già allungata si allunga più facilmente ancora. Per quale motivo avviene questo?",
      "o": [
-      "Perché più si espande, più i mitocondri riducono la loro attività",
-      "Perché più si espande, più il gene è represso dentro l'eterocromatina",
       "Perché più si espande, più la cellula elimina le copie in eccesso",
-      "Perché più si espande, più la regione è instabile e accumula ripetizioni"
+      "Perché più si espande, più la regione è instabile e accumula ripetizioni",
+      "Perché più si espande, più il gene è represso dentro l'eterocromatina",
+      "Perché più si espande, più i mitocondri riducono la loro attività"
      ],
-     "c": 3,
+     "c": 1,
      "s": "L'instabilità favorisce nuove mutazioni, che aggiungono altre ripetizioni, finché si supera l'intervallo normale."
     },
     {
-     "d": "Che cosa si intende per premutazione nelle malattie da espansione di triplette?",
+     "d": "Nelle malattie da espansione di triplette, tra il numero normale e quello patologico di ripetizioni esiste la cosiddetta «premutazione». Che cosa si intende con questo termine?",
      "o": [
       "Una fascia iniziale, con sintomi gravi presenti già alla nascita",
-      "Una fascia intermedia, senza fenotipo patologico ma a rischio di espansione",
       "Una fascia patologica, con sintomi lievi che tendono poi a regredire",
+      "Una fascia intermedia, senza fenotipo patologico ma a rischio di espansione",
       "Una fascia normale, con ripetizioni stabili che non possono aumentare"
      ],
-     "c": 1,
+     "c": 2,
      "s": "Nella premutazione le copie sono più del normale ma non danno malattia. La regione è però instabile e può espandersi ancora."
     },
     {
-     "d": "Nella sindrome dell'X fragile, in quale condizione si trova chi possiede 120 ripetizioni, sapendo che la premutazione va da 51 a 199?",
+     "d": "Nella sindrome dell'X fragile la tripletta è ripetuta 6-50 volte nei sani, 51-199 volte nella premutazione e 200-2000 volte nei malati. In quale condizione si trova una persona con 120 ripetizioni?",
      "o": [
-      "Ha un numero normale di ripetizioni, senza rischio di espansione",
+      "Ha un fenotipo patologico, con movimenti incontrollati e demenza",
       "Ha un fenotipo patologico, con ritardo mentale e faccia allungata",
       "Ha un fenotipo non patologico, ma un rischio maggiore di nuove espansioni",
-      "Ha un fenotipo patologico, con movimenti incontrollati e demenza"
+      "Ha un numero normale di ripetizioni, senza rischio di espansione"
      ],
      "c": 2,
      "s": "Il valore rientra nella premutazione, compresa tra i valori normali (6-50) e quelli patologici (200-2000). L'individuo non è malato, ma la regione è instabile."
     },
     {
-     "d": "Quale relazione esiste, in genere, tra numero di ripetizioni e gravità della malattia?",
+     "d": "Nelle malattie da espansione di triplette il numero di ripetizioni in eccesso può essere molto diverso da un malato all'altro. Quale relazione c'è, in genere, tra questo numero e la gravità della malattia?",
      "o": [
-      "La gravità dipende dal sesso e non dalle ripetizioni",
       "Meno ripetizioni ci sono, più il quadro è grave",
-      "La gravità è uguale per ogni numero di ripetizioni",
-      "Più ripetizioni ci sono, più il quadro è grave"
+      "Più ripetizioni ci sono, più il quadro è grave",
+      "La gravità dipende dal sesso e non dalle ripetizioni",
+      "La gravità è uguale per ogni numero di ripetizioni"
      ],
-     "c": 3,
+     "c": 1,
      "s": "Le malattie da espansione colpiscono spesso sistema nervoso e muscoli e tendono a essere più gravi quando le ripetizioni sono più numerose."
     },
     {
-     "d": "Come si chiamano le sequenze ripetute formate da 1 a 6 nucleotidi?",
+     "d": "Le sequenze ripetute del genoma si classificano in base alla lunghezza dell'unità che si ripete. Come si chiamano quelle in cui l'unità ripetuta è formata da 1 a 6 nucleotidi?",
      "o": [
+      "Dupliconi",
       "Siti fragili",
-      "Microsatelliti",
       "Minisatelliti",
-      "Dupliconi"
+      "Microsatelliti"
      ],
-     "c": 1,
+     "c": 3,
      "s": "I microsatelliti hanno unità di 1-6 nucleotidi, i minisatelliti unità di lunghezza media, mentre i dupliconi comprendono interi geni."
     },
     {
-     "d": "In quale malattia l'espansione delle triplette avviene soprattutto nella trasmissione paterna?",
+     "d": "Nelle malattie da espansione di triplette l'aumento delle ripetizioni avviene soprattutto quando il gene è trasmesso da uno dei due genitori, diverso da malattia a malattia. In quale di queste malattie l'espansione avviene soprattutto nella trasmissione dal padre?",
      "o": [
+      "Sindrome dell'X fragile",
       "Distrofia miotonica",
       "Atassia di Friedreich",
-      "Corea di Huntington",
-      "Sindrome dell'X fragile"
+      "Corea di Huntington"
      ],
-     "c": 2,
+     "c": 3,
      "s": "Nella corea di Huntington l'espansione è soprattutto paterna; in X fragile e distrofia miotonica è soprattutto materna."
     },
     {
-     "d": "Che cosa accomuna le espansioni della tripletta CAG, come quella della corea di Huntington?",
+     "d": "In diverse malattie da espansione, tra cui la corea di Huntington, la tripletta ripetuta è CAG. Quali caratteristiche hanno in comune queste espansioni CAG, riguardo alla posizione nel gene e all'effetto sulla proteina?",
      "o": [
       "Producono poliglutammine e sono in regioni codificanti",
       "Producono proteine ibride e sono in regioni codificanti",
-      "Producono proteine tronche e sono nella regione 5'-UTR",
-      "Producono poliglutammine e sono nella regione 5'-UTR"
+      "Producono poliglutammine e sono nella regione 5'-UTR",
+      "Producono proteine tronche e sono nella regione 5'-UTR"
      ],
      "c": 0,
      "s": "Le espansioni CAG cadono in regioni codificanti e danno tratti di poliglutammine. Nella regione 5'-UTR si trovano invece le espansioni dei siti fragili."
     },
     {
-     "d": "Quali segni caratterizzano la sindrome dell'X fragile, dovuta al gene FMR1?",
+     "d": "La sindrome dell'X fragile è dovuta all'espansione della tripletta CGG (o CCG) nel gene FMR1. Quali segni clinici presentano le persone affette?",
      "o": [
-      "Cambiamenti di personalità, movimenti incontrollati e demenza",
       "Curvatura della colonna e cedimenti di ginocchio e caviglia",
+      "Cambiamenti di personalità, movimenti incontrollati e demenza",
       "Macchie caffè-latte sulla cute e tendenza a tumori cutanei",
       "Ritardo mentale, testicoli grandi e faccia allungata"
      ],
@@ -11957,447 +11957,491 @@
      "s": "Sono i segni dell'X fragile, causata dall'espansione CGG o CCG. Gli altri quadri appartengono ad atassia di Friedreich, Huntington e neurofibromatosi."
     },
     {
-     "d": "Quale quadro clinico corrisponde all'atassia di Friedreich, causata dall'espansione GAA del gene FRDA?",
+     "d": "L'atassia di Friedreich è dovuta all'espansione della tripletta GAA nel gene FRDA. Quali segni clinici presentano le persone affette?",
      "o": [
-      "Perdita di coordinazione e riflessi, con curvatura della colonna",
-      "Cambiamenti di personalità, con movimenti incontrollati e demenza",
+      "Ritardo mentale, con testicoli grandi e faccia allungata",
       "Debolezza muscolare progressiva, con anomalie a cuore e ormoni",
-      "Ritardo mentale, con testicoli grandi e faccia allungata"
+      "Perdita di coordinazione e riflessi, con curvatura della colonna",
+      "Cambiamenti di personalità, con movimenti incontrollati e demenza"
      ],
-     "c": 0,
+     "c": 2,
      "s": "Nell'atassia di Friedreich si perdono coordinazione e riflessi e compaiono cedimenti di ginocchio e caviglia. Il primo distrattore descrive la distrofia miotonica di tipo 1."
     },
     {
-     "d": "Quale malattia è causata dall'espansione della tripletta CTG nel gene DMPK?",
+     "d": "Ogni malattia da espansione di triplette dipende da una specifica tripletta in un determinato gene. Quale malattia è causata dall'espansione della tripletta CTG nel gene DMPK?",
      "o": [
-      "Atassia spinocerebellare",
       "Atrofia muscolare spinale e bulbare",
+      "Distrofia miotonica di tipo 1",
       "Sindrome dell'X fragile",
-      "Distrofia miotonica di tipo 1"
+      "Atassia spinocerebellare"
      ],
-     "c": 3,
+     "c": 1,
      "s": "L'espansione CTG di DMPK causa la distrofia miotonica di tipo 1. Atassia spinocerebellare e atrofia spinale e bulbare dipendono invece da triplette CAG."
     },
     {
-     "d": "Quale quadro clinico è causato dall'espansione CAG del gene AR, cioè dall'atrofia muscolare spinale e bulbare?",
+     "d": "L'atrofia muscolare spinale e bulbare è una malattia da espansione della tripletta CAG nel gene AR. Come si manifesta nelle persone affette?",
      "o": [
+      "Cedimenti di ginocchio e curvatura della colonna",
       "Crisi anemiche e ingrossamento della milza",
-      "Ritardo mentale e faccia allungata dalla nascita",
       "Debolezza e deperimento muscolare in età adulta",
-      "Cedimenti di ginocchio e curvatura della colonna"
+      "Ritardo mentale e faccia allungata dalla nascita"
      ],
      "c": 2,
      "s": "L'espansione nel gene AR provoca debolezza e deperimento dei muscoli nell'adulto. Nell'atassia spinocerebellare (gene ATXN), sempre da CAG, si perde invece la coordinazione."
     },
     {
-     "d": "Quale elemento collega i geni al fenotipo e determina gli effetti di una mutazione?",
+     "d": "Una mutazione modifica un gene, ma ciò che si osserva nell'individuo è il fenotipo, per esempio una malattia. Quale elemento fa da collegamento tra il gene e il fenotipo e va quindi studiato per capire gli effetti della mutazione?",
      "o": [
       "Il gamete, con il suo assetto cromosomico",
       "Il mitocondrio, con il suo genoma circolare",
-      "La proteina, con la sua attività biologica",
-      "Il cromosoma, con la sua posizione nel nucleo"
+      "Il cromosoma, con la sua posizione nel nucleo",
+      "La proteina, con la sua attività biologica"
      ],
-     "c": 2,
+     "c": 3,
      "s": "Gli effetti di una mutazione dipendono da ciò che fa la proteina coinvolta e dalla possibilità che altre la sostituiscano."
     },
     {
-     "d": "In quale di questi casi una mutazione può non avere effetti visibili sul fenotipo?",
+     "d": "Quando un gene è mutato, la proteina che produce può risentirne in misura diversa. Quali sono i possibili esiti per il prodotto di un gene mutato?",
      "o": [
-      "Quando la mutazione introduce un codone di stop anticipato",
-      "Quando il gene mutato non si esprime in quell'individuo",
-      "Quando il 50% di proteina normale non è sufficiente",
-      "Quando la proteina mutata perde la sua struttura terziaria"
+      "Può essere non funzionale, funzionale solo in parte oppure assente",
+      "Può essere più lungo, più corto oppure trasformato in una lipoproteina",
+      "Può essere soltanto non funzionale, perché la proteina è sempre tronca",
+      "Può essere soltanto assente, perché il gene mutato non si trascrive"
      ],
-     "c": 1,
+     "c": 0,
+     "s": "Un gene mutato può dare un prodotto molto alterato e non funzionale, uno poco alterato e in parte funzionale, oppure nessun prodotto. Da questo dipende l'effetto sul fenotipo."
+    },
+    {
+     "d": "Non tutte le mutazioni producono un effetto che si può osservare nell'individuo. In quale delle seguenti situazioni una mutazione può restare senza conseguenze visibili sul fenotipo?",
+     "o": [
+      "Quando la proteina mutata perde la sua struttura terziaria",
+      "Quando la mutazione introduce un codone di stop anticipato",
+      "Quando il 50% di proteina normale non è sufficiente",
+      "Quando il gene mutato non si esprime in quell'individuo"
+     ],
+     "c": 3,
      "s": "L'effetto manca se il gene non si esprime, se la proteina non è indispensabile, se la mutazione è silente o neutra o se una seconda mutazione la compensa."
     },
     {
-     "d": "Quando una mutazione si comporta come dominante?",
+     "d": "In un individuo con un allele mutato e uno normale, circa metà della proteina prodotta è normale. In quale caso questa mutazione si comporta come dominante, cioè causa la malattia anche se l'altro allele è normale?",
      "o": [
-      "Quando il 50% di proteina normale non basta alla funzione",
+      "Quando il 50% di proteina normale basta alla funzione",
       "Quando entrambi gli alleli devono essere alterati",
-      "Quando la proteina alterata non è indispensabile",
-      "Quando il 50% di proteina normale basta alla funzione"
+      "Quando il 50% di proteina normale non basta alla funzione",
+      "Quando la proteina alterata non è indispensabile"
      ],
-     "c": 0,
+     "c": 2,
      "s": "Se metà della proteina normale non è sufficiente, basta un allele mutato per causare la malattia, che si esprime quindi anche in eterozigosi."
     },
     {
-     "d": "Perché, in una malattia recessiva, l'eterozigote non è malato?",
+     "d": "In una malattia recessiva l'individuo eterozigote possiede un allele mutato, ma non si ammala e viene chiamato portatore sano. Per quale motivo la malattia non si manifesta?",
      "o": [
-      "Perché il gene mutato si trova solo nel DNA mitocondriale",
+      "Perché la proteina prodotta dall'allele normale è sufficiente",
       "Perché l'allele mutato produce una proteina più attiva",
-      "Perché l'allele mutato viene eliminato durante la meiosi",
-      "Perché la proteina prodotta dall'allele normale è sufficiente"
+      "Perché il gene mutato si trova solo nel DNA mitocondriale",
+      "Perché l'allele mutato viene eliminato durante la meiosi"
      ],
-     "c": 3,
+     "c": 0,
      "s": "L'allele normale compensa quello mutato, quindi l'eterozigote è sano. Resta però portatore e può trasmettere la mutazione."
     },
     {
-     "d": "Nella trasmissione dominante, indicando con A l'allele mutato, quale genotipo ha l'individuo sano?",
+     "d": "In una malattia a trasmissione dominante si indica con A maiuscola l'allele mutato, che causa la malattia, e con a minuscola l'allele normale. Quale genotipo ha un individuo sano?",
      "o": [
+      "Aa, portatore sano della mutazione",
       "Aa, eterozigote per l'allele mutato",
       "aa, omozigote per l'allele normale",
-      "AA, omozigote per l'allele mutato",
-      "Aa, portatore sano della mutazione"
+      "AA, omozigote per l'allele mutato"
      ],
-     "c": 1,
+     "c": 2,
      "s": "Nella dominante AA e Aa sono malati, quindi è sano soltanto l'omozigote recessivo aa. Il portatore sano esiste nelle malattie recessive."
     },
     {
-     "d": "[Da esame] Che cos'è una malattia genetica?",
+     "d": "[Da esame] L'espressione «malattia genetica» viene spesso confusa con «malattia ereditaria» e con «malattia congenita», che hanno un significato diverso. Qual è la definizione corretta di malattia genetica?",
      "o": [
+      "Una malattia che colpisce più membri della famiglia",
       "Una malattia che è presente fin dalla nascita",
       "Una malattia la cui causa nota è un'alterazione genetica",
-      "Una malattia che passa dai genitori ai figli",
-      "Una malattia che colpisce più membri della famiglia"
+      "Una malattia che passa dai genitori ai figli"
      ],
-     "c": 1,
+     "c": 2,
      "s": "La definizione riguarda la causa, cioè l'alterazione genetica. Presenza alla nascita e trasmissione familiare definiscono invece i termini congenito ed ereditario."
     },
     {
-     "d": "[Da esame] Una malattia genetica è necessariamente ereditabile?",
+     "d": "[Da esame] Si pensa spesso che una malattia genetica passi per forza dai genitori ai figli. È corretto affermare che ogni malattia genetica è ereditabile, e per quale motivo?",
      "o": [
-      "Sì, perché ogni alterazione del DNA viene trasmessa a tutti i figli",
       "No, perché il termine genetico riguarda la causa e non la trasmissione",
+      "No, perché le malattie genetiche colpiscono soltanto le cellule somatiche",
       "Sì, perché il termine genetico è un sinonimo del termine ereditario",
-      "No, perché le malattie genetiche colpiscono soltanto le cellule somatiche"
+      "Sì, perché ogni alterazione del DNA viene trasmessa a tutti i figli"
      ],
-     "c": 1,
+     "c": 0,
      "s": "Genetico indica che la causa è un'alterazione del DNA. Una mutazione de novo, per esempio, causa una malattia genetica che non è stata ereditata."
     },
     {
-     "d": "Perché i danni fetali dovuti al citomegalovirus sono congeniti ma non genetici?",
+     "d": "Se una donna contrae il citomegalovirus in gravidanza, il neonato può presentare danni gravi. Perché questi danni sono definiti congeniti, ma non costituiscono una malattia genetica?",
      "o": [
-      "Perché compaiono da adulti, ma li causa un gene alterato",
+      "Perché derivano da una mutazione, ma non si trasmettono",
       "Perché sono ereditati dalla madre, ma compaiono tardi",
-      "Perché sono presenti alla nascita, ma li causa un virus",
-      "Perché derivano da una mutazione, ma non si trasmettono"
+      "Perché compaiono da adulti, ma li causa un gene alterato",
+      "Perché sono presenti alla nascita, ma li causa un virus"
      ],
-     "c": 2,
+     "c": 3,
      "s": "Congenito significa presente fin dalla nascita, qualunque sia la causa. Qui la causa è un'infezione contratta in gravidanza, non un'alterazione del DNA."
     },
     {
-     "d": "Quale caratteristica definisce le malattie monogeniche, o mendeliane?",
+     "d": "Le malattie genetiche si dividono in monogeniche, cromosomiche, multifattoriali e mitocondriali. Quale caratteristica definisce le malattie monogeniche, chiamate anche mendeliane?",
      "o": [
-      "L'alterazione del genoma dei mitocondri, trasmessa dalla sola madre",
       "L'alterazione di più geni, unita all'azione di fattori ambientali",
-      "L'alterazione di un singolo gene, trasmessa secondo le regole di Mendel",
-      "L'alterazione del numero dei cromosomi, dovuta a errori di segregazione"
+      "L'alterazione del genoma dei mitocondri, trasmessa dalla sola madre",
+      "L'alterazione del numero dei cromosomi, dovuta a errori di segregazione",
+      "L'alterazione di un singolo gene, trasmessa secondo le regole di Mendel"
      ],
-     "c": 2,
+     "c": 3,
      "s": "Le monogeniche dipendono da un solo gene, con una forma mutata e una normale: un esempio è la fibrosi cistica. Gli altri casi descrivono malattie multifattoriali, cromosomiche e mitocondriali."
     },
     {
-     "d": "Perché una malattia causata da un'aneuploidia è classificata tra le malattie cromosomiche?",
+     "d": "Un'aneuploidia, come una trisomia o una monosomia, nasce da una mutazione di tipo genomico. Perché, nella classificazione delle malattie genetiche, la malattia che ne deriva è compresa tra quelle cromosomiche?",
      "o": [
-      "Perché la causa è un singolo gene mutato su un autosoma",
-      "Perché la causa è una tripletta ripetuta troppe volte",
+      "Perché la causa è un genoma mitocondriale alterato",
       "Perché la causa è un cromosoma in più o in meno",
-      "Perché la causa è un genoma mitocondriale alterato"
+      "Perché la causa è una tripletta ripetuta troppe volte",
+      "Perché la causa è un singolo gene mutato su un autosoma"
      ],
-     "c": 2,
+     "c": 1,
      "s": "Le malattie cromosomiche dipendono da alterazioni del numero o della struttura dei cromosomi, e l'aneuploidia ne cambia il numero."
     },
     {
-     "d": "Perché le malattie multifattoriali non hanno un'ereditarietà mendeliana?",
+     "d": "Le malattie multifattoriali sono le più comuni nella popolazione, ma la loro comparsa nelle famiglie non segue le leggi di Mendel. Per quale motivo?",
      "o": [
-      "Perché derivano da un virus contratto durante la gravidanza",
-      "Perché dipendono da un solo gene posto sul cromosoma Y",
+      "Perché sono dovute alla perdita di un intero cromosoma",
       "Perché richiedono più geni alterati e anche fattori esterni",
-      "Perché sono dovute alla perdita di un intero cromosoma"
+      "Perché dipendono da un solo gene posto sul cromosoma Y",
+      "Perché derivano da un virus contratto durante la gravidanza"
      ],
-     "c": 2,
+     "c": 1,
      "s": "Sono le malattie più comuni: ai geni alterati si aggiunge l'ambiente, per esempio lo stile di vita, che fa da «scintilla». Il peso dei due fattori è variabile."
     },
     {
-     "d": "Che cosa comporta ereditare la variante mutata di un gene di suscettibilità, come BRCA?",
+     "d": "Nelle malattie multifattoriali sono coinvolti i cosiddetti geni di suscettibilità, come BRCA per il tumore al seno. Che cosa comporta, per una persona, avere ereditato la variante mutata di uno di questi geni?",
      "o": [
-      "La comparsa della malattia fin dai primi giorni dopo la nascita",
-      "La comparsa della malattia nella metà dei figli e mai nel portatore",
       "Una predisposizione alla malattia, senza certezza di svilupparla",
+      "La comparsa della malattia nella metà dei figli e mai nel portatore",
+      "La comparsa della malattia fin dai primi giorni dopo la nascita",
       "Una condizione di portatore sano, senza alcun rischio personale"
      ],
-     "c": 2,
+     "c": 0,
      "s": "Chi eredita un gene di suscettibilità alterato ha una predisposizione, non la malattia. BRCA è mutato in donne con tumore al seno, ma averlo mutato non significa che il tumore si svilupperà."
     },
     {
-     "d": "Perché le malattie mitocondriali colpiscono soprattutto cuore, muscolo scheletrico e sistema nervoso?",
+     "d": "Le malattie mitocondriali sono dovute ad alterazioni del DNA contenuto nei mitocondri. Perché colpiscono soprattutto tessuti come il cuore, il muscolo scheletrico e il sistema nervoso?",
      "o": [
-      "Perché sono i tessuti che hanno più bisogno dei mitocondri",
       "Perché sono i tessuti che espongono più recettori per le LDL",
       "Perché sono i tessuti che contengono un solo cromosoma X",
+      "Perché sono i tessuti che hanno più bisogno dei mitocondri",
       "Perché sono i tessuti che derivano dal solo gamete paterno"
      ],
-     "c": 0,
+     "c": 2,
      "s": "Il genoma mitocondriale codifica per proteine del mitocondrio, quindi il danno emerge dove la sua funzione è fondamentale."
     },
     {
-     "d": "Qual è lo scopo principale della consulenza genetica basata sull'albero genealogico?",
+     "d": "La consulenza genetica è un colloquio specialistico in cui si ricostruisce la storia familiare con un albero genealogico. Qual è lo scopo principale di questa ricostruzione per una coppia?",
      "o": [
+      "Misurare nel sangue i metaboliti accumulati nel neonato",
       "Stabilire quale terapia di rimpiazzo debba seguire il figlio",
-      "Correggere la mutazione presente nel genoma dei genitori",
       "Stimare la probabilità che ogni figlio sviluppi una malattia",
-      "Misurare nel sangue i metaboliti accumulati nel neonato"
+      "Correggere la mutazione presente nel genoma dei genitori"
      ],
      "c": 2,
      "s": "L'albero genealogico, o pedigree, rappresenta la storia familiare e permette di stimare il rischio per ciascun figlio."
     },
     {
-     "d": "In quale situazione NON è indicato, di norma, rivolgersi alla consulenza genetica?",
+     "d": "Ci si rivolge alla consulenza genetica quando c'è il sospetto o il rischio di una malattia genetica. In quale delle seguenti situazioni, invece, la consulenza di norma NON è necessaria?",
      "o": [
-      "Per valutare un adulto con un fenotipo di sospetta causa genetica",
-      "Per programmare dei figli con casi di malattia in famiglia",
+      "Per conoscere un carattere fisiologico come il gruppo sanguigno",
       "Per chiarire un'ecografia sospetta durante la gravidanza",
-      "Per conoscere un carattere fisiologico come il gruppo sanguigno"
+      "Per valutare un adulto con un fenotipo di sospetta causa genetica",
+      "Per programmare dei figli con casi di malattia in famiglia"
      ],
-     "c": 3,
+     "c": 0,
      "s": "I caratteri fisiologici non richiedono la consulenza, salvo casi come la paternità ignota. Le altre tre situazioni sono invece indicazioni tipiche."
     },
     {
-     "d": "In quale ambito il genetista interviene per identificare resti umani riconoscibili solo dal DNA?",
+     "d": "Una persona adulta presenta segni che fanno sospettare una malattia genetica, ma non conosce la storia della propria famiglia perché i genitori sono deceduti. Che cosa è opportuno fare?",
      "o": [
-      "Nello screening neonatale",
-      "Nella terapia di rimpiazzo",
-      "Nella diagnosi prenatale",
-      "Nell'ambito forense"
+      "Indirizzarla comunque alla consulenza genetica",
+      "Rinunciare alla consulenza, che riguarda solo le coppie",
+      "Attendere che la malattia compaia in un altro familiare",
+      "Escludere una causa genetica, vista l'età adulta"
      ],
-     "c": 3,
+     "c": 0,
+     "s": "La consulenza è utile anche per un singolo paziente, bambino o adulto, e anche quando la storia familiare non è nota. Alcune malattie genetiche, infatti, si manifestano tardi."
+    },
+    {
+     "d": "L'analisi genetica non serve soltanto a studiare le malattie: dopo un crimine o un disastro di massa può essere l'unico modo per identificare dei resti umani. In quale ambito rientra questo impiego?",
+     "o": [
+      "Nell'ambito forense, cioè nelle indagini giudiziarie",
+      "Nella consulenza di coppia, cioè nel calcolo del rischio",
+      "Nella diagnosi prenatale, cioè nell'analisi del feto",
+      "Nello screening neonatale, cioè nell'analisi dei neonati"
+     ],
+     "c": 0,
      "s": "In crimini e disastri di massa può essere il solo DNA a permettere l'identificazione: è l'ambito forense."
     },
     {
-     "d": "[Da esame] Negli alberi genealogici, quali simboli indicano il maschio e la femmina?",
+     "d": "[Da esame] Nell'albero genealogico ogni individuo della famiglia è rappresentato da un simbolo geometrico che ne indica il sesso. Quali simboli si usano per il maschio e per la femmina?",
      "o": [
+      "Il quadrato il maschio, il cerchio la femmina",
       "Il quadrato il maschio, il rombo la femmina",
-      "Il triangolo il maschio, il cerchio la femmina",
       "Il cerchio il maschio, il quadrato la femmina",
-      "Il quadrato il maschio, il cerchio la femmina"
+      "Il triangolo il maschio, il cerchio la femmina"
      ],
-     "c": 3,
+     "c": 0,
      "s": "Quadrato per il maschio e cerchio per la femmina. Il rombo indica il sesso ignoto e il triangolo una prole abortita o non ancora nata."
     },
     {
-     "d": "[Da esame] In un albero genealogico, che cosa significa una doppia linea tra due individui?",
+     "d": "[Da esame] Nell'albero genealogico due individui che hanno figli insieme sono uniti da una linea orizzontale. Che cosa si vuole indicare quando questa linea è doppia?",
      "o": [
-      "Che i due genitori sono entrambi affetti",
-      "Che i due genitori sono consanguinei",
       "Che i due individui sono entrambi deceduti",
-      "Che i due fratelli sono gemelli monozigoti"
+      "Che i due fratelli sono gemelli monozigoti",
+      "Che i due genitori sono consanguinei",
+      "Che i due genitori sono entrambi affetti"
      ],
-     "c": 1,
+     "c": 2,
      "s": "La linea singola unisce due genitori, quella doppia segnala un'unione tra consanguinei. I gemelli monozigoti sono indicati da un trattino orizzontale che li unisce."
     },
     {
-     "d": "[Da esame] Negli alberi genealogici, che cosa indicano i numeri romani e i numeri arabi?",
+     "d": "[Da esame] Nell'albero genealogico ogni individuo può essere identificato con un numero romano e un numero arabo, per esempio III-2. Che cosa indicano rispettivamente i due tipi di numeri?",
      "o": [
-      "I romani il numero dei figli, gli arabi l'età dei malati",
-      "I romani le generazioni, gli arabi l'ordine di nascita",
       "I romani i malati, gli arabi i sani della famiglia",
-      "I romani l'ordine di nascita, gli arabi le generazioni"
+      "I romani l'ordine di nascita, gli arabi le generazioni",
+      "I romani il numero dei figli, gli arabi l'età dei malati",
+      "I romani le generazioni, gli arabi l'ordine di nascita"
      ],
-     "c": 1,
+     "c": 3,
      "s": "Per esempio III-2 indica il secondo individuo della terza generazione."
     },
     {
-     "d": "[Da esame] In un albero genealogico, che cosa indica un simbolo colorato per intero?",
+     "d": "[Da esame] Nell'albero genealogico i simboli degli individui possono essere vuoti, colorati a metà o colorati per intero. Che cosa indica un simbolo colorato per intero?",
      "o": [
+      "Un individuo deceduto prima della diagnosi",
       "Un individuo di cui non si conosce il sesso",
-      "Un individuo portatore sano, eterozigote",
       "Un individuo affetto con diagnosi certa",
-      "Un individuo deceduto prima della diagnosi"
+      "Un individuo portatore sano, eterozigote"
      ],
      "c": 2,
      "s": "Il simbolo pieno è l'affetto e quello vuoto il sano. Il portatore eterozigote è colorato a metà e il deceduto ha il simbolo barrato."
     },
     {
-     "d": "[Da esame] Quale simbolo rappresenta un eterozigote certo, di solito un portatore?",
+     "d": "[Da esame] Nell'albero genealogico di una malattia recessiva è utile riconoscere chi è eterozigote certo, cioè di solito un portatore sano. Con quale simbolo viene rappresentato?",
      "o": [
-      "Il simbolo attraversato da una barra",
-      "Il simbolo interamente colorato",
-      "Il simbolo colorato a metà",
-      "Il simbolo indicato da una freccia"
+      "Con il simbolo indicato da una freccia",
+      "Con il simbolo colorato per intero",
+      "Con il simbolo attraversato da una barra",
+      "Con il simbolo colorato soltanto a metà"
      ],
-     "c": 2,
+     "c": 3,
      "s": "Il simbolo a metà colore indica l'eterozigote certo. La barra segnala un deceduto, la freccia il probando."
     },
     {
-     "d": "[Da esame] Che cosa rappresenta un cerchio con un puntino al centro?",
+     "d": "[Da esame] Nell'albero genealogico una femmina può essere rappresentata da un cerchio vuoto con un puntino al centro. Chi viene rappresentato con questo simbolo?",
      "o": [
-      "Una donna portatrice di un carattere legato all'X",
       "Una donna affetta da un carattere autosomico dominante",
-      "Una donna affetta da una malattia mitocondriale",
-      "Una donna che si rivolge alla consulenza genetica"
+      "Una donna che si rivolge alla consulenza genetica",
+      "Una donna portatrice di un carattere legato all'X",
+      "Una donna affetta da una malattia mitocondriale"
      ],
-     "c": 0,
+     "c": 2,
      "s": "Il puntino nel cerchio identifica la portatrice di un carattere legato al cromosoma X. Chi si rivolge alla consulenza è invece indicato da una freccia."
     },
     {
-     "d": "[Da esame] Chi è il probando, indicato nell'albero genealogico da una freccia?",
+     "d": "[Da esame] Nell'albero genealogico una freccia indica un individuo particolare, chiamato «probando». Chi è il probando?",
      "o": [
-      "Il primo caso identificato, che si rivolge alla consulenza",
       "Il figlio non ancora nato, di cui si vuole stimare il rischio",
       "Il capostipite della famiglia, posto nella prima generazione",
-      "Il portatore sano, che ha trasmesso la mutazione ai figli"
+      "Il portatore sano, che ha trasmesso la mutazione ai figli",
+      "Il primo caso identificato, che si rivolge alla consulenza"
      ],
-     "c": 0,
+     "c": 3,
      "s": "Il probando è il punto di partenza dell'indagine: è il primo caso individuato nella famiglia."
     },
     {
-     "d": "[Da esame] Come si distinguono i gemelli monozigoti dai dizigoti in un albero genealogico?",
+     "d": "[Da esame] Nell'albero genealogico i gemelli sono disegnati con due linee che partono dallo stesso punto. Quale particolare del disegno permette di distinguere i gemelli monozigoti dai dizigoti?",
      "o": [
-      "Solo i monozigoti sono indicati con un rombo",
       "Solo i dizigoti sono indicati con una doppia linea",
       "Solo i monozigoti sono uniti da un trattino orizzontale",
+      "Solo i monozigoti sono indicati con un rombo",
       "Solo i dizigoti sono uniti da un trattino orizzontale"
      ],
-     "c": 2,
+     "c": 1,
      "s": "Il trattino orizzontale tra i due gemelli indica che sono monozigoti; nei dizigoti manca."
     },
     {
-     "d": "[Da esame] Quali simboli indicano una prole di sesso ignoto e una prole abortita o non ancora nata?",
+     "d": "[Da esame] Nell'albero genealogico esistono simboli anche per una prole di cui non si conosce il sesso e per una prole abortita o non ancora nata. Quali sono, rispettivamente, questi simboli?",
      "o": [
-      "Il rombo il sesso ignoto, il triangolo la prole abortita o non nata",
       "Il rombo il sesso ignoto, il cerchio con puntino la prole non nata",
-      "Il triangolo il sesso ignoto, il rombo la prole abortita o non nata",
-      "Il cerchio barrato il sesso ignoto, il quadrato la prole non nata"
+      "Il cerchio barrato il sesso ignoto, il quadrato la prole non nata",
+      "Il rombo il sesso ignoto, il triangolo la prole abortita o non nata",
+      "Il triangolo il sesso ignoto, il rombo la prole abortita o non nata"
      ],
-     "c": 0,
+     "c": 2,
      "s": "Rombo per il sesso ignoto, triangolo per la prole abortita o non ancora nata. Il simbolo barrato indica invece un deceduto."
     },
     {
-     "d": "Che cosa si può dedurre se, in un albero genealogico, maschi e femmine sono colpiti in modo abbastanza equo?",
+     "d": "[Da esame] Nell'albero genealogico il simbolo di un individuo, quadrato o cerchio, può essere attraversato da una barra obliqua. Quale informazione fornisce questo segno?",
      "o": [
-      "Che il carattere è probabilmente autosomico",
-      "Che il carattere è probabilmente dominante",
-      "Che il carattere è probabilmente recessivo",
-      "Che il carattere è probabilmente legato all'Y"
+      "L'individuo è deceduto",
+      "L'individuo è il probando",
+      "L'individuo è un gemello",
+      "L'individuo è consanguineo"
      ],
      "c": 0,
+     "s": "Il simbolo barrato indica un familiare deceduto. Il probando è invece segnalato da una freccia e la consanguineità da una doppia linea tra i genitori."
+    },
+    {
+     "d": "Osservando l'albero genealogico di una famiglia con una malattia ereditaria, si nota che maschi e femmine sono colpiti in numero abbastanza simile. Che cosa suggerisce questo dato sulla posizione del gene o sulla modalità di trasmissione?",
+     "o": [
+      "Che la malattia è probabilmente di tipo recessivo",
+      "Che il gene si trova probabilmente sul cromosoma Y",
+      "Che la malattia è probabilmente di tipo dominante",
+      "Che il gene si trova probabilmente su un autosoma"
+     ],
+     "c": 3,
      "s": "Una distribuzione equa, anche se non identica, indica un gene su un autosoma. Dominanza e recessività si valutano invece dall'andamento nelle generazioni."
     },
     {
-     "d": "[Da esame] Quando si analizza un albero genealogico, che cosa bisogna fare prima di concludere sulla modalità di trasmissione?",
+     "d": "[Da esame] Davanti a un albero genealogico si deve proporre un'ipotesi su come si trasmette la malattia, per esempio dominante o recessiva. Quale osservazione è necessaria prima di arrivare a una conclusione?",
      "o": [
-      "Escludere dall'analisi i fratelli sani degli affetti",
       "Osservare tutte le generazioni, dalla prima all'ultima",
+      "Conoscere già il gene mutato e la sua posizione",
       "Contare soltanto gli affetti dell'ultima generazione",
-      "Conoscere già il gene mutato e la sua posizione"
+      "Escludere dall'analisi i fratelli sani degli affetti"
      ],
-     "c": 1,
+     "c": 0,
      "s": "Le caratteristiche di ogni modalità sono linee guida per una prima ipotesi: serve l'osservazione dell'intero albero. Conta il ragionamento, fatto ad alta voce."
     },
     {
-     "d": "[Da esame] In un albero genealogico un individuo è affetto ma entrambi i genitori sono sani. Quale ipotesi è la più ragionevole, se non si tratta di una mutazione de novo?",
+     "d": "[Da esame] In un albero genealogico si osserva un individuo malato i cui genitori sono entrambi sani. Escludendo che si tratti di una mutazione comparsa per la prima volta in lui (de novo), quale ipotesi sulla trasmissione è la più ragionevole?",
      "o": [
-      "Il carattere è dominante e i genitori sono eterozigoti",
-      "Il carattere è legato all'Y e la madre è portatrice",
       "Il carattere è dominante e i genitori sono omozigoti",
+      "Il carattere è legato all'Y e la madre è portatrice",
+      "Il carattere è dominante e i genitori sono eterozigoti",
       "Il carattere è recessivo e i genitori sono portatori"
      ],
      "c": 3,
      "s": "Se il carattere fosse dominante, il genitore con l'allele mutato sarebbe malato. Due genitori sani con un figlio affetto fanno quindi pensare a due portatori di un allele recessivo."
     },
     {
-     "d": "[Da esame] Quale strumento aiuta a verificare l'ipotesi formulata su un albero genealogico?",
+     "d": "[Da esame] Dopo avere osservato un albero genealogico e ipotizzato il tipo di trasmissione e i genotipi dei genitori, si vuole controllare se l'ipotesi è compatibile con i figli. Quale strumento è utile per questa verifica?",
      "o": [
       "La tabella delle triplette, con le copie ripetute",
       "La frequenza di mutazione, riferita alla popolazione",
-      "Lo screening metabolico, con il sangue del neonato",
-      "Il quadrato di Punnett, con i gameti dei due genitori"
+      "Il quadrato di Punnett, con i gameti dei due genitori",
+      "Lo screening metabolico, con il sangue del neonato"
      ],
-     "c": 3,
+     "c": 2,
      "s": "Disponendo i possibili gameti dei genitori nel quadrato di Punnett si controlla se i figli osservati sono compatibili con l'ipotesi."
     },
     {
-     "d": "Che cos'è OMIM?",
+     "d": "Nello studio delle malattie ereditarie si consulta spesso uno strumento chiamato OMIM (Online Mendelian Inheritance in Man). Di che cosa si tratta?",
      "o": [
+      "Un simbolo usato negli alberi genealogici umani",
       "Una banca dati aperta delle malattie ereditarie note",
-      "Un test genetico eseguito sui neonati dopo 48 ore",
       "Un registro riservato ai medici genetisti ospedalieri",
-      "Un simbolo usato negli alberi genealogici umani"
+      "Un test genetico eseguito sui neonati dopo 48 ore"
      ],
-     "c": 0,
+     "c": 1,
      "s": "OMIM (Online Mendelian Inheritance in Man) riporta per ogni malattia gene alterato, tipi di mutazione, modalità di trasmissione, storia e clinica."
     },
     {
-     "d": "Perché la conoscenza delle malattie genetiche è utile al logopedista?",
+     "d": "Il logopedista non è un genetista, eppure deve saper cercare e comprendere le informazioni sulle malattie genetiche dei suoi pazienti. Per quale motivo queste malattie riguardano il suo lavoro?",
      "o": [
-      "Perché moltissime di esse compromettono linguaggio o udito",
-      "Perché quasi tutte si risolvono con la sola riabilitazione",
       "Perché spetta a lui formulare la diagnosi genetica finale",
-      "Perché riguardano soltanto i pazienti della pediatria"
+      "Perché riguardano soltanto i pazienti della pediatria",
+      "Perché quasi tutte si risolvono con la sola riabilitazione",
+      "Perché moltissime di esse compromettono linguaggio o udito"
      ],
-     "c": 0,
+     "c": 3,
      "s": "Il logopedista incontra questi pazienti in reparti diversi e deve saper cercare quale gene è mutato, come cambia la proteina e perché ne deriva il fenotipo. Lavora in team, a volte con il genetista."
     },
     {
-     "d": "[Da esame] Che cosa significa che una malattia ha trasmissione autosomica?",
+     "d": "La prova scritta di abilitazione alla professione di logopedista presenta spesso casi clinici di pazienti con malattie genetiche, con dati sui familiari. Che cosa viene chiesto di indicare al candidato?",
      "o": [
-      "Che la causa è in geni sulle 22 coppie di autosomi",
-      "Che la causa è in geni sui cromosomi che determinano il sesso",
-      "Che la causa è in geni presenti solo nelle cellule somatiche",
-      "Che la causa è in geni assenti dalle cellule uovo e dagli spermatozoi"
+      "Come trattare il paziente e con quali figure professionali collaborare",
+      "Quale probabilità di ammalarsi hanno i figli e i nipoti del paziente",
+      "Quale farmaco prescrivere al paziente e con quale dosaggio iniziare",
+      "Quale mutazione del DNA è presente e con quale test va confermata"
      ],
      "c": 0,
+     "s": "Il logopedista lavora in team: deve proporre il trattamento più corretto e sapere con chi relazionarsi, genetista compreso."
+    },
+    {
+     "d": "[Da esame] Quando si descrive come si eredita una malattia, la trasmissione può essere definita «autosomica». Che cosa significa esattamente questo termine, riguardo alla posizione del gene che causa la malattia?",
+     "o": [
+      "Che la causa è in geni sui cromosomi che determinano il sesso",
+      "Che la causa è in geni sulle 22 coppie di autosomi",
+      "Che la causa è in geni assenti dalle cellule uovo e dagli spermatozoi",
+      "Che la causa è in geni presenti solo nelle cellule somatiche"
+     ],
+     "c": 1,
      "s": "Autosomica indica su quale cromosoma si trova il gene: uno dei 22 autosomi. Non va confusa con somatica, che riguarda il tipo di cellula."
     },
     {
-     "d": "Perché l'eredità autosomica colpisce i due sessi con la stessa frequenza?",
+     "d": "Una malattia a trasmissione autosomica si presenta con la stessa frequenza nei maschi e nelle femmine. Per quale motivo non c'è differenza tra i due sessi?",
      "o": [
-      "Perché maschi e femmine possiedono gli stessi ormoni",
-      "Perché maschi e femmine possiedono un solo cromosoma X",
       "Perché maschi e femmine possiedono gli stessi autosomi",
-      "Perché maschi e femmine ricevono i mitocondri dalla madre"
+      "Perché maschi e femmine possiedono gli stessi ormoni",
+      "Perché maschi e femmine ricevono i mitocondri dalla madre",
+      "Perché maschi e femmine possiedono un solo cromosoma X"
      ],
-     "c": 2,
+     "c": 0,
      "s": "Il gene si trova su cromosomi comuni ai due sessi. Eventuali differenze di gravità dipendono da altri fattori, come ambiente o ormoni."
     },
     {
-     "d": "Quale cromosoma è coinvolto nell'eredità diaginica e quale nell'eredità olandrica?",
+     "d": "L'eredità associata al sesso, cioè dovuta a geni posti sui cromosomi sessuali, può essere diaginica oppure olandrica. A quale cromosoma si riferisce ciascuno di questi due termini?",
      "o": [
-      "L'X nella diaginica, un autosoma nell'olandrica",
-      "Un autosoma nella diaginica, l'X nell'olandrica",
-      "L'X nella diaginica, l'Y nell'olandrica",
-      "L'Y nella diaginica, l'X nell'olandrica"
+      "Diaginica al cromosoma X, olandrica a un autosoma",
+      "Diaginica al cromosoma X, olandrica al cromosoma Y",
+      "Diaginica a un autosoma, olandrica al cromosoma X",
+      "Diaginica al cromosoma Y, olandrica al cromosoma X"
      ],
-     "c": 2,
+     "c": 1,
      "s": "Diaginica è sinonimo di X-linked, olandrica di Y-linked. Sono le due forme di eredità associata al sesso."
     },
     {
-     "d": "[Da esame] Perché è sbagliato dire che le malattie «legate al sesso» sono quelle legate ai gameti?",
+     "d": "[Da esame] Un errore frequente è credere che le malattie «legate al sesso» siano quelle «legate ai gameti», cioè alle cellule uovo e agli spermatozoi. Perché questa affermazione è sbagliata?",
      "o": [
-      "Perché nei gameti ci sono soltanto le malattie mitocondriali materne",
-      "Perché nei gameti mancano gli autosomi che portano le malattie",
       "Perché nei gameti ci sono anche le malattie autosomiche ereditarie",
-      "Perché nei gameti mancano i cromosomi che determinano il sesso"
+      "Perché nei gameti mancano i cromosomi che determinano il sesso",
+      "Perché nei gameti ci sono soltanto le malattie mitocondriali materne",
+      "Perché nei gameti mancano gli autosomi che portano le malattie"
      ],
-     "c": 2,
+     "c": 0,
      "s": "Cellule somatiche e gameti contengono sia autosomi sia cromosomi sessuali. Se le malattie autosomiche non fossero nei gameti, non potrebbero essere ereditate."
     },
     {
-     "d": "Perché l'eredità mitocondriale è chiamata anche citoplasmatica?",
+     "d": "L'eredità delle malattie dovute al DNA dei mitocondri è chiamata mitocondriale, matrilineare oppure citoplasmatica. Perché si usa, in particolare, il nome «citoplasmatica»?",
      "o": [
-      "Perché i mitocondri si trovano nel citoplasma",
       "Perché lo zigote riceve i mitocondri dal padre",
       "Perché la mutazione avviene fuori dalla cellula",
-      "Perché il DNA nucleare passa nel citoplasma"
+      "Perché il DNA nucleare passa nel citoplasma",
+      "Perché i mitocondri si trovano nel citoplasma"
      ],
-     "c": 0,
+     "c": 3,
      "s": "Citoplasmatica si riferisce alla sede dei mitocondri, matrilineare al fatto che lo zigote li riceve dalla madre."
     },
     {
-     "d": "Quali modalità di trasmissione sono considerate non mendeliane?",
+     "d": "Le modalità di trasmissione dei caratteri ereditari si dividono in mendeliane, che seguono le leggi di Mendel, e non mendeliane. Quale gruppo comprende soltanto modalità non mendeliane?",
      "o": [
-      "Y-linked, X-linked e autosomica dominante",
-      "X-linked, mitocondriale e autosomica recessiva",
-      "Autosomica dominante, autosomica recessiva e X-linked",
-      "Y-linked, mitocondriale e poligenica"
+      "Autosomica dominante, autosomica recessiva e legata all'X",
+      "Legata all'Y, legata all'X e autosomica dominante",
+      "Legata all'Y, mitocondriale e poligenica",
+      "Legata all'X, mitocondriale e autosomica recessiva"
      ],
-     "c": 3,
-     "s": "Sono mendeliane le modalità autosomiche e X-linked, mentre Y-linked, mitocondriale e poligenica non lo sono."
+     "c": 2,
+     "s": "Sono mendeliane le modalità autosomiche e quella legata all'X, mentre quelle legata all'Y, mitocondriale e poligenica non lo sono."
     },
     {
-     "d": "In una malattia autosomica dominante, perché un individuo affetto ha di solito almeno un genitore affetto?",
+     "d": "Nelle famiglie con una malattia autosomica dominante si osserva che ogni malato ha di solito almeno un genitore malato. Qual è la spiegazione genetica di questa osservazione?",
      "o": [
       "Perché entrambi i genitori sono portatori senza sintomi",
       "Perché l'allele mutato passa soltanto con i mitocondri",
@@ -12408,183 +12452,194 @@
      "s": "L'affetto ha ricevuto l'allele mutato da un genitore, e chi lo possiede manifesta la malattia. I portatori senza sintomi esistono nelle forme recessive."
     },
     {
-     "d": "Nelle malattie autosomiche dominanti, perché è raro trovare affetti omozigoti per l'allele mutato?",
+     "d": "Nelle malattie autosomiche dominanti i malati sono quasi sempre eterozigoti, mentre è raro trovare un individuo con entrambi gli alleli mutati. Per quale motivo gli omozigoti sono così rari?",
      "o": [
-      "Perché la condizione è spesso incompatibile con la vita",
       "Perché la condizione è asintomatica e sfugge alla diagnosi",
       "Perché l'allele normale compensa del tutto quello mutato",
+      "Perché la condizione è spesso incompatibile con la vita",
       "Perché l'allele mutato non può passare da entrambi i genitori"
      ],
-     "c": 0,
+     "c": 2,
      "s": "L'affetto è di solito eterozigote: l'omozigosi è spesso letale e, quando esiste, il quadro è più grave."
     },
     {
-     "d": "In una malattia autosomica dominante, perché un individuo sano non trasmette la malattia ai figli?",
+     "d": "In una famiglia con una malattia autosomica dominante, un figlio sano di un genitore malato chiede se potrà trasmettere la malattia ai propri figli. Perché la risposta, di norma, è no?",
      "o": [
-      "Perché non possiede l'allele mutato",
+      "Perché possiede l'allele mutato su un cromosoma Y",
       "Perché possiede due alleli mutati ma compensati",
-      "Perché possiede l'allele mutato solo nei mitocondri",
-      "Perché possiede l'allele mutato su un cromosoma Y"
+      "Perché non possiede l'allele mutato",
+      "Perché possiede l'allele mutato solo nei mitocondri"
      ],
-     "c": 0,
+     "c": 2,
      "s": "Se avesse l'allele mutato sarebbe malato, perché ne basta uno. Chi è sano ha quindi due alleli normali."
     },
     {
-     "d": "Che cosa significa che la trasmissione dominante è verticale?",
+     "d": "La trasmissione dei caratteri dominanti è detta «verticale», con riferimento a come gli affetti si dispongono nell'albero genealogico. Che cosa si osserva in un albero con andamento verticale?",
      "o": [
-      "Che in ogni generazione si trova un individuo affetto",
       "Che gli affetti compaiono in una sola generazione",
       "Che la malattia passa solo dal padre ai figli maschi",
+      "Che in ogni generazione si trova un individuo affetto",
       "Che la malattia salta la generazione dei portatori"
      ],
-     "c": 0,
+     "c": 2,
      "s": "La malattia non può nascondersi in un portatore sano, quindi è presente di generazione in generazione. Fanno eccezione le mutazioni de novo."
     },
     {
-     "d": "In una consulenza genetica, che cosa significa un rischio del 25%?",
+     "d": "Durante una consulenza genetica si comunica a una coppia che il rischio di avere un figlio affetto da una certa malattia è del 25%. Qual è l'interpretazione corretta di questo valore?",
      "o": [
       "Che un figlio su quattro nella coppia sarà certamente affetto",
       "Che dopo un figlio affetto gli altri tre saranno sani",
-      "Che ciascun figlio ha il 25% di probabilità di essere affetto",
-      "Che il quarto figlio della coppia sarà quello affetto"
+      "Che il quarto figlio della coppia sarà quello affetto",
+      "Che ciascun figlio ha il 25% di probabilità di essere affetto"
      ],
-     "c": 2,
+     "c": 3,
      "s": "La probabilità vale per ogni singolo figlio, indipendentemente dagli altri. Una coppia può quindi avere più figli affetti, o nessuno."
     },
     {
-     "d": "In una malattia autosomica dominante, qual è il rischio per ogni figlio di un genitore affetto eterozigote e di uno sano?",
+     "d": "In una coppia, un genitore è affetto da una malattia autosomica dominante ed è eterozigote, mentre l'altro genitore è sano. Quale probabilità ha ciascun figlio di essere affetto?",
      "o": [
-      "50%",
-      "25%",
       "100%",
-      "75%"
+      "75%",
+      "50%",
+      "25%"
      ],
-     "c": 0,
+     "c": 2,
      "s": "L'affetto produce metà gameti con l'allele mutato e metà normali, mentre il sano ne produce solo di normali. Metà delle combinazioni dà quindi un figlio affetto."
     },
     {
-     "d": "In una malattia autosomica dominante, qual è il rischio per ogni figlio se entrambi i genitori sono affetti eterozigoti?",
+     "d": "In una coppia, entrambi i genitori sono affetti dalla stessa malattia autosomica dominante e sono entrambi eterozigoti. Quale probabilità ha ciascun figlio di essere affetto?",
      "o": [
-      "25%",
       "100%",
       "50%",
-      "75%"
+      "75%",
+      "25%"
      ],
-     "c": 3,
+     "c": 2,
      "s": "Il figlio è sano solo se riceve l'allele normale da entrambi i genitori, cioè nel 25% dei casi. Nel restante 75% ha almeno un allele mutato."
     },
     {
-     "d": "[Da esame] Quale gene è mutato nell'ipercolesterolemia familiare?",
+     "d": "[Da esame] L'ipercolesterolemia familiare è una malattia autosomica dominante in cui il colesterolo nel sangue è molto alto fin dalla giovane età. Quale gene, quando è mutato, causa questa malattia?",
      "o": [
-      "Il gene della lipoproteina HDL",
-      "Il gene della fenilalanina idrossilasi",
-      "Il gene del canale del cloro",
-      "Il gene del recettore per le LDL"
+      "Il gene dell'enzima fenilalanina idrossilasi",
+      "Il gene delle lipoproteine di tipo HDL",
+      "Il gene del recettore che cattura le LDL",
+      "Il gene del canale che trasporta il cloro"
      ],
-     "c": 3,
+     "c": 2,
      "s": "La malattia dipende da mutazioni del recettore che cattura le LDL sulla superficie delle cellule. Canale del cloro e PAH sono coinvolti in fibrosi cistica e fenilchetonuria."
     },
     {
-     "d": "[Da esame] Su quale cromosoma si trova il gene alterato nell'ipercolesterolemia familiare?",
+     "d": "[Da esame] L'ipercolesterolemia familiare è una malattia autosomica, quindi il gene responsabile si trova su un cromosoma non sessuale. Su quale cromosoma si trova questo gene?",
      "o": [
-      "Sul cromosoma 7",
       "Sul cromosoma 16",
       "Sul cromosoma 12",
+      "Sul cromosoma 7",
       "Sul cromosoma 19"
      ],
      "c": 3,
      "s": "Il gene del recettore per le LDL è sul cromosoma 19, un autosoma. Sul 7 c'è CFTR, sul 12 il gene della PAH, sul 16 i geni dell'alfa-globina."
     },
     {
-     "d": "[Da esame] Che cosa distingue l'ipercolesterolemia familiare dalla comune ipercolesterolemia?",
+     "d": "[Da esame] Chiunque può avere il colesterolo alto, per esempio per un'alimentazione scorretta, ma l'ipercolesterolemia familiare è una condizione diversa. Che cosa la distingue dalla comune ipercolesterolemia?",
      "o": [
-      "Compare solo con una dieta scorretta, perché la causa è ambientale",
-      "Compare solo negli anziani, perché il recettore si consuma con l'età",
       "Compare anche con una dieta perfetta, perché la causa è genetica",
+      "Compare solo negli anziani, perché il recettore si consuma con l'età",
+      "Compare solo con una dieta scorretta, perché la causa è ambientale",
       "Compare solo nei maschi, perché il gene si trova sul cromosoma Y"
      ],
-     "c": 2,
+     "c": 0,
      "s": "L'alterazione del recettore è presente dalla nascita e non dipende dall'alimentazione. Lo stile di vita resta comunque da curare, per non aggiungere altri fattori."
     },
     {
-     "d": "[Da esame] Perché il colesterolo circola nel sangue legato alle lipoproteine?",
+     "d": "[Da esame] Nel sangue il colesterolo non si trova mai libero, ma sempre associato a particelle di trasporto chiamate lipoproteine, come LDL e HDL. Quale proprietà del colesterolo rende necessario questo trasporto?",
      "o": [
-      "Perché non è idrosolubile",
-      "Perché è tossico per i neuroni",
-      "Perché è privo di gruppo R",
-      "Perché è troppo viscoso"
+      "Non è idrosolubile, quindi non si scioglie nel sangue",
+      "È tossico per i neuroni, quindi va tenuto isolato",
+      "È privo di carica, quindi si legherebbe ai globuli rossi",
+      "È molto viscoso, quindi rallenterebbe il sangue"
      ],
      "c": 0,
      "s": "Il colesterolo non si scioglie in acqua e non può circolare libero: viaggia sempre legato a particelle fosfolipoproteiche."
     },
     {
-     "d": "[Da esame] Quale funzione svolgono le LDL nel trasporto del colesterolo?",
+     "d": "[Da esame] Le LDL e le HDL sono lipoproteine che trasportano il colesterolo nel sangue, ma in direzioni diverse. Quale percorso fa il colesterolo trasportato dalle LDL?",
      "o": [
-      "Lo portano dall'intestino ai bronchi",
-      "Lo portano dal fegato ai tessuti",
-      "Lo portano dai reni al pancreas",
-      "Lo portano dai tessuti al fegato"
+      "Passa dal fegato ai tessuti dell'organismo",
+      "Passa dai tessuti dell'organismo al fegato",
+      "Passa dai reni ai dotti del pancreas",
+      "Passa dall'intestino ai dotti dei bronchi"
      ],
-     "c": 1,
+     "c": 0,
      "s": "Le LDL riforniscono i tessuti; sono dette colesterolo «cattivo» perché molte LDL indicano molto colesterolo in circolo. Il percorso inverso è svolto dalle HDL."
     },
     {
-     "d": "[Da esame] Perché le HDL sono chiamate colesterolo «buono»?",
+     "d": "[Da esame] Le HDL sono lipoproteine che trasportano il colesterolo nel sangue e vengono comunemente chiamate colesterolo «buono». Per quale motivo hanno questo nome?",
      "o": [
-      "Perché trasformano il colesterolo in ormoni nel sangue",
+      "Perché impediscono al fegato di produrre altre lipoproteine",
       "Perché portano il colesterolo al fegato, che lo elimina",
       "Perché portano il colesterolo ai tessuti, che lo consumano",
-      "Perché impediscono al fegato di produrre altre lipoproteine"
+      "Perché trasformano il colesterolo in ormoni nel sangue"
      ],
      "c": 1,
      "s": "Le HDL rimuovono il colesterolo dai tessuti e lo riportano al fegato. Le LDL fanno il percorso opposto."
     },
     {
-     "d": "[Da esame] Nell'individuo sano, come entra nelle cellule il colesterolo trasportato dalle LDL?",
+     "d": "[Da esame] Nelle persone sane il colesterolo trasportato nel sangue dalle LDL deve entrare nelle cellule per essere utilizzato. Con quale meccanismo avviene il suo ingresso nella cellula?",
      "o": [
-      "Un enzima del sangue scioglie la LDL e libera il colesterolo",
-      "Un canale del cloro si apre e lascia passare la LDL",
       "Un gruppo eme lega la LDL e la trascina nel citoplasma",
+      "Un canale del cloro si apre e lascia passare la LDL",
+      "Un enzima del sangue scioglie la LDL e libera il colesterolo",
       "Un recettore di superficie cattura la LDL e la fa entrare"
      ],
      "c": 3,
      "s": "Il recettore funziona come un'«antenna»: lega la lipoproteina, che entra e viene degradata nei lisosomi liberando il colesterolo."
     },
     {
-     "d": "[Da esame] Nell'ipercolesterolemia familiare, che cosa si intende per alterazione qualitativa del recettore?",
+     "d": "[Da esame] Nell'ipercolesterolemia familiare il recettore per le LDL può avere un'alterazione di tipo quantitativo oppure qualitativo. Che cosa si intende per alterazione qualitativa?",
      "o": [
-      "Il recettore è normale, ma esposto solo nel fegato",
-      "Il recettore è normale, ma prodotto in scarsa quantità",
       "Il recettore è presente, ma non cattura le LDL",
-      "Il recettore è assente, perché il gene non si esprime"
+      "Il recettore è assente, perché il gene non si esprime",
+      "Il recettore è normale, ma esposto solo nel fegato",
+      "Il recettore è normale, ma prodotto in scarsa quantità"
      ],
-     "c": 2,
+     "c": 0,
      "s": "Nell'alterazione qualitativa la proteina c'è ma non funziona; in quella quantitativa manca o è scarsa. Il risultato è lo stesso: il colesterolo resta nel sangue."
     },
     {
-     "d": "[Da esame] Quale conseguenza ha il difetto del recettore per le LDL sul colesterolo?",
+     "d": "[Da esame] Nell'ipercolesterolemia familiare il recettore che dovrebbe catturare le LDL manca o non funziona bene. Che cosa succede, di conseguenza, al colesterolo trasportato dalle LDL?",
      "o": [
+      "Entra in eccesso nei tessuti e distrugge i neuroni",
       "Si trasforma in acido e si accumula nelle urine",
       "Resta nel sangue e forma placche che bloccano i vasi",
-      "Entra in eccesso nei tessuti e distrugge i neuroni",
       "Passa nel muco e ostruisce i dotti delle ghiandole"
      ],
-     "c": 1,
+     "c": 2,
      "s": "Se non può entrare nelle cellule, il colesterolo si accumula in circolo e dà placche aterosclerotiche, con rischio cardiovascolare."
     },
     {
-     "d": "[Da esame] Nell'ipercolesterolemia familiare, per quali funzioni viene a mancare il colesterolo nei tessuti?",
+     "d": "[Da esame] Quando il recettore funziona, la LDL catturata entra nella cellula insieme al colesterolo che trasporta. Che cosa succede alla LDL dopo l'ingresso?",
      "o": [
-      "Adrenalina, melanina e tiroxina",
-      "Membrane, ormoni steroidei e sali biliari",
-      "Muco, enzimi digestivi e ioni cloro",
-      "Emoglobina, gruppo eme e protoporfirina"
+      "Viene accumulata nei mitocondri, che bruciano il colesterolo",
+      "Viene trasformata in HDL, che riporta il colesterolo nel sangue",
+      "Viene trasferita nel nucleo, che ne duplica il colesterolo",
+      "Viene degradata nei lisosomi, che liberano il colesterolo"
      ],
-     "c": 1,
+     "c": 3,
+     "s": "La LDL è degradata nei lisosomi e il colesterolo liberato può essere utilizzato dalla cellula, dove ha anche effetti regolatori, per esempio sulla sintesi dei recettori."
+    },
+    {
+     "d": "[Da esame] Nell'ipercolesterolemia familiare il colesterolo è abbondante nel sangue ma non entra a sufficienza nelle cellule dei tessuti. Per quali funzioni delle cellule viene quindi a mancare?",
+     "o": [
+      "Per l'adrenalina, la melanina e la tiroxina",
+      "Per il muco, gli enzimi digestivi e gli ioni cloro",
+      "Per le membrane, gli ormoni steroidei e i sali biliari",
+      "Per l'emoglobina, il gruppo eme e la protoporfirina"
+     ],
+     "c": 2,
      "s": "Il colesterolo è un componente delle membrane e serve a sintetizzare ormoni steroidei e sali biliari. Adrenalina, melanina e tiroxina derivano invece dalla tirosina."
     },
     {
-     "d": "[Da esame] Perché l'ipercolesterolemia familiare è una malattia dominante?",
+     "d": "[Da esame] Nell'ipercolesterolemia familiare basta un solo allele mutato del gene del recettore per le LDL per ammalarsi, cioè la malattia è dominante. Perché, a livello dei recettori, un solo allele mutato è sufficiente?",
      "o": [
       "Perché il 50% dei recettori basta a rimuovere il colesterolo",
       "Perché il 50% dei recettori non basta a rimuovere il colesterolo",
@@ -12595,62 +12650,62 @@
      "s": "L'eterozigote ha metà dei recettori funzionanti, una quantità insufficiente: un solo allele mutato causa quindi la malattia. L'assenza totale riguarda l'omozigote."
     },
     {
-     "d": "[Da esame] Quali livelli di colesterolo nel sangue si trovano negli eterozigoti per l'ipercolesterolemia familiare?",
+     "d": "[Da esame] Nell'ipercolesterolemia familiare i livelli di colesterolo nel sangue sono diversi tra chi ha un solo allele mutato e chi ne ha due. Quali valori si riscontrano negli eterozigoti, cioè in chi ne ha uno solo?",
      "o": [
-      "Entro 200 mg/dL",
-      "300-600 mg/dL",
-      "600-1200 mg/dL",
-      "1200-2000 mg/dL"
+      "Valori superiori a 1200 mg/dL",
+      "Valori compresi tra 300 e 600 mg/dL",
+      "Valori compresi tra 600 e 1200 mg/dL",
+      "Valori inferiori o uguali a 200 mg/dL"
      ],
      "c": 1,
      "s": "Gli eterozigoti hanno 300-600 mg/dL. Il valore normale è entro 200 mg/dL, mentre gli omozigoti raggiungono 600-1200 mg/dL."
     },
     {
-     "d": "[Da esame] Quale quadro clinico hanno gli omozigoti per l'ipercolesterolemia familiare?",
+     "d": "[Da esame] Nell'ipercolesterolemia familiare gli individui omozigoti, con entrambi gli alleli mutati, hanno la forma più grave della malattia. Quale decorso clinico presentano?",
      "o": [
       "Attacchi cardiaci già nell'infanzia e morte tra i 20 e i 30 anni",
-      "Morte prima della nascita, per la totale assenza dei recettori",
       "Assenza di sintomi e colesterolo appena sopra i valori normali",
+      "Morte prima della nascita, per la totale assenza dei recettori",
       "Primi problemi cardiovascolari soltanto dopo i 60 anni di età"
      ],
      "c": 0,
      "s": "Negli omozigoti mancano recettori funzionanti e i livelli sono altissimi: nascono, ma muoiono giovani per coronaropatie."
     },
     {
-     "d": "[Da esame] Quale situazione deve far sospettare un'ipercolesterolemia familiare e richiedere l'indagine genetica?",
+     "d": "[Da esame] L'ipercolesterolemia familiare viene spesso scoperta tardi, quando compaiono le prime conseguenze. Quale tra le seguenti storie cliniche deve farla sospettare e portare a richiedere l'indagine genetica?",
      "o": [
-      "Una crisi anemica dopo le fave e un fratello con lo stesso problema",
-      "Una perdita della vista da adulto e una madre con la stessa malattia",
+      "Un muco molto viscoso e due genitori sani ma consanguinei",
       "Un infarto in giovane età e un genitore con colesterolo alto",
-      "Un muco molto viscoso e due genitori sani ma consanguinei"
+      "Una crisi anemica dopo le fave e un fratello con lo stesso problema",
+      "Una perdita della vista da adulto e una madre con la stessa malattia"
      ],
-     "c": 2,
+     "c": 1,
      "s": "Negli eterozigoti la malattia si scopre spesso per problemi cardiovascolari precoci; un genitore con colesterolo alto rafforza il sospetto. Gli altri quadri indicano favismo, fibrosi cistica e una malattia mitocondriale."
     },
     {
-     "d": "[Da esame] Perché è utile diagnosticare l'ipercolesterolemia familiare, anche se non si può guarire?",
+     "d": "[Da esame] L'ipercolesterolemia familiare ha una causa genetica e quindi non si può guarire. Per quale motivo è comunque importante arrivare alla diagnosi?",
      "o": [
-      "Perché la diagnosi permette una terapia mirata",
+      "Perché la diagnosi esclude il rischio per i figli",
       "Perché la diagnosi permette di sostituire il gene",
       "Perché la diagnosi rende superflua ogni terapia",
-      "Perché la diagnosi esclude il rischio per i figli"
+      "Perché la diagnosi permette una terapia mirata"
      ],
-     "c": 0,
+     "c": 3,
      "s": "La causa genetica resta, ma sapere qual è il difetto consente un trattamento specifico. L'eterozigote deve anche curare lo stile di vita."
     },
     {
-     "d": "Quale gruppo comprende soltanto malattie autosomiche dominanti?",
+     "d": "Tra le malattie genetiche dovute a geni sugli autosomi, alcune si trasmettono in modo dominante e altre in modo recessivo. Quale dei seguenti gruppi comprende soltanto malattie autosomiche dominanti?",
      "o": [
       "Corea di Huntington, favismo e beta-talassemia",
+      "Fibrosi cistica, fenilchetonuria e anemia falciforme",
       "Sindrome di Marfan, corea di Huntington e brachidattilia",
-      "Sindrome di Marfan, fibrosi cistica e albinismo",
-      "Fibrosi cistica, fenilchetonuria e anemia falciforme"
+      "Sindrome di Marfan, fibrosi cistica e albinismo"
      ],
-     "c": 1,
+     "c": 2,
      "s": "Marfan, Huntington e brachidattilia sono dominanti. Fibrosi cistica, fenilchetonuria, albinismo ed emoglobinopatie sono recessive, e il favismo è recessivo legato all'X."
     },
     {
-     "d": "In che cosa consiste la brachidattilia?",
+     "d": "La brachidattilia è un carattere autosomico dominante che riguarda l'aspetto delle mani. In che cosa consiste?",
      "o": [
       "Ossa fragili per perdita di metà del collagene",
       "Capelli corti e ricci per un difetto del capello",
@@ -12661,406 +12716,428 @@
      "s": "Nella brachidattilia le falangi intermedie sono brevi. La fragilità ossea è propria dell'osteogenesi imperfetta, i capelli corti e ricci della sindrome dei capelli lanosi."
     },
     {
-     "d": "Quale alterazione causa la fragilità ossea nell'osteogenesi imperfetta di tipo I e II?",
+     "d": "L'osteogenesi imperfetta di tipo I e di tipo II è una malattia autosomica dominante caratterizzata da ossa molto fragili. Quale alterazione è responsabile di questa fragilità?",
      "o": [
-      "La perdita del 50% dell'emoglobina",
-      "L'accumulo di colesterolo nelle ossa",
+      "L'assenza di un enzima del fegato",
       "La perdita del 50% del collagene",
-      "L'assenza di un enzima del fegato"
+      "L'accumulo di colesterolo nelle ossa",
+      "La perdita del 50% dell'emoglobina"
      ],
-     "c": 2,
+     "c": 1,
      "s": "Il collagene è fondamentale per le ossa: con metà della quantità normale l'osso è fragile. La malattia è autosomica dominante."
     },
     {
-     "d": "Che cosa si intende per effetto pleiotropico di una mutazione?",
+     "d": "Di alcune malattie, come l'osteogenesi imperfetta, si dice che la mutazione ha «effetti pleiotropici». Che cosa significa questa espressione?",
      "o": [
-      "Più geni insieme determinano un solo carattere",
-      "Più mutazioni diverse danno un identico fenotipo",
       "Una mutazione si manifesta solo in età avanzata",
-      "Una sola mutazione si manifesta su fenotipi differenti"
+      "Una sola mutazione si manifesta su fenotipi differenti",
+      "Più geni insieme determinano un solo carattere",
+      "Più mutazioni diverse danno un identico fenotipo"
      ],
-     "c": 3,
+     "c": 1,
      "s": "Ne sono esempi osteogenesi imperfetta, fenilchetonuria e anemia falciforme. Il caso di più geni per un carattere riguarda invece l'eredità poligenica."
     },
     {
-     "d": "Quale malattia autosomica dominante si manifesta con macchie caffè-latte sulla cute e tendenza a tumori soprattutto cutanei?",
+     "d": "Diverse malattie autosomiche dominanti si riconoscono da segni clinici caratteristici. Quale di esse si manifesta con macchie color caffè-latte sulla pelle e con la tendenza a sviluppare tumori, soprattutto cutanei?",
      "o": [
-      "Otosclerosi",
-      "Neurofibromatosi",
+      "Poliposi del colon",
       "Rene policistico",
-      "Poliposi del colon"
+      "Neurofibromatosi",
+      "Otosclerosi"
      ],
-     "c": 1,
+     "c": 2,
      "s": "Sono i segni della neurofibromatosi. L'otosclerosi è un tipo di sordità, il rene policistico dà cisti renali, la poliposi tumori dell'intestino."
     },
     {
-     "d": "Che cos'è l'otosclerosi, tra le malattie autosomiche dominanti più frequenti (circa 3 casi ogni 1000 nati)?",
+     "d": "Il rene policistico di tipo adulto è una malattia autosomica dominante, con circa 0,8 casi ogni 1000 nati. Quali effetti provoca nelle persone affette?",
      "o": [
-      "Un tipo di nanismo",
-      "Un tipo di cecità",
-      "Un tipo di anemia",
-      "Un tipo di sordità"
+      "Debolezza muscolare progressiva, che compare in età adulta",
+      "Cisti e degenerazione del rene, spesso con grave insufficienza",
+      "Aumento del colesterolo nel sangue, con tendenza all'infarto",
+      "Tumori benigni o maligni, che si sviluppano nell'intestino"
      ],
-     "c": 3,
+     "c": 1,
+     "s": "Le cisti portano alla degenerazione del rene e di solito a una grave insufficienza renale. I tumori dell'intestino sono propri della poliposi del colon, la debolezza muscolare della distrofia miotonica."
+    },
+    {
+     "d": "L'otosclerosi è una delle malattie autosomiche dominanti più frequenti, con circa 3 casi ogni 1000 nati. Quale disturbo provoca nelle persone affette?",
+     "o": [
+      "Una forma di sordità",
+      "Una forma di cecità",
+      "Una forma di nanismo",
+      "Una forma di anemia"
+     ],
+     "c": 0,
      "s": "L'otosclerosi è una forma di sordità a trasmissione autosomica dominante."
     },
     {
-     "d": "In una malattia autosomica recessiva, qual è di solito la condizione dei genitori di un affetto?",
+     "d": "Nelle famiglie con una malattia autosomica recessiva, i malati nascono spesso da genitori che non mostrano alcun segno della malattia. Qual è, di solito, la condizione genetica di questi genitori?",
      "o": [
-      "Entrambi sani e portatori",
-      "Uno portatore e uno senza mutazione",
-      "Entrambi affetti e omozigoti",
-      "Uno affetto e uno senza mutazione"
+      "Entrambi hanno due alleli mutati, ma senza sintomi",
+      "Uno ha due alleli mutati e l'altro ha due alleli normali",
+      "Uno ha un solo allele mutato e l'altro ha due alleli normali",
+      "Entrambi hanno un solo allele mutato e sono portatori"
      ],
-     "c": 0,
+     "c": 3,
      "s": "L'affetto riceve un allele mutato da ciascun genitore. Nella maggior parte dei casi i genitori sono eterozigoti sani, anche perché molti affetti non possono avere figli."
     },
     {
-     "d": "Perché nelle malattie recessive si osserva il salto generazionale?",
+     "d": "Nelle malattie autosomiche recessive l'allele mutato viene spesso definito con l'espressione «loss of function». Che cosa indica questa espressione, riguardo al prodotto dell'allele?",
      "o": [
-      "Perché l'allele mutato si esprime solo da anziani",
+      "Che il prodotto ha una funzione ridotta o del tutto assente",
+      "Che il prodotto viene fabbricato in quantità eccessiva",
+      "Che il prodotto acquista una funzione nuova e dannosa",
+      "Che il prodotto impedisce all'allele normale di funzionare"
+     ],
+     "c": 0,
+     "s": "Loss of function significa perdita di funzione: l'allele mutato produce poco o nulla di utile. Nell'eterozigote l'allele normale compensa, e per questo la malattia è recessiva."
+    },
+    {
+     "d": "Nell'albero genealogico di una malattia recessiva si osserva spesso il «salto generazionale»: la malattia scompare in una generazione e ricompare in una successiva. Perché si verifica questo andamento?",
+     "o": [
       "Perché l'allele mutato scompare e poi si riforma",
       "Perché l'allele mutato passa attraverso portatori sani",
-      "Perché l'allele mutato si trova solo nei maschi"
+      "Perché l'allele mutato si trova solo nei maschi",
+      "Perché l'allele mutato si esprime solo da anziani"
      ],
-     "c": 2,
+     "c": 1,
      "s": "Il portatore non è malato ma trasmette l'allele: la malattia può ricomparire più avanti, se due portatori hanno figli."
     },
     {
-     "d": "Perché la trasmissione recessiva è detta orizzontale?",
+     "d": "La trasmissione dei caratteri recessivi è detta «orizzontale», con riferimento a come gli affetti si dispongono nell'albero genealogico. Perché si usa questo termine?",
      "o": [
-      "Perché la malattia passa tra i coniugi invece che tra genitori e figli",
+      "Perché gli affetti sono presenti in tutte le generazioni della famiglia",
       "Perché gli affetti possono concentrarsi in una stessa generazione",
       "Perché la malattia interessa soltanto i cromosomi che determinano il sesso",
-      "Perché gli affetti sono presenti in tutte le generazioni della famiglia"
+      "Perché la malattia passa tra i coniugi invece che tra genitori e figli"
      ],
      "c": 1,
      "s": "Più fratelli possono essere affetti pur avendo genitori sani. L'andamento dipende dall'essere recessiva, non dall'essere autosomica."
     },
     {
-     "d": "In una malattia autosomica recessiva, come sono i figli di un affetto e di un individuo sano non portatore?",
+     "d": "Un individuo affetto da una malattia autosomica recessiva ha figli con una persona sana che non è portatrice della mutazione. Come saranno i figli della coppia rispetto a questa malattia?",
      "o": [
-      "Metà sani e metà affetti",
-      "Tutti sani ed eterozigoti",
-      "Metà affetti e metà portatori",
-      "Tutti affetti e omozigoti"
+      "Tutti sani, ma eterozigoti e quindi portatori",
+      "Metà sani senza mutazione e metà affetti",
+      "Metà affetti e metà portatori sani della mutazione",
+      "Tutti affetti, perché omozigoti per la mutazione"
      ],
-     "c": 1,
+     "c": 0,
      "s": "Ogni figlio riceve un allele mutato dall'affetto e uno normale dall'altro genitore. Se il partner sano fosse portatore, metà dei figli sarebbe invece affetta."
     },
     {
-     "d": "Nella trasmissione autosomica recessiva, quali probabilità ha ogni figlio di due portatori?",
+     "d": "In una coppia entrambi i genitori sono sani ma portatori della stessa malattia autosomica recessiva. Quali probabilità ha ciascun figlio di essere affetto, portatore oppure sano non portatore?",
      "o": [
-      "25% affetto, 25% portatore, 50% sano non portatore",
       "75% affetto, 25% portatore, nessun sano non portatore",
       "50% affetto, 25% portatore, 25% sano non portatore",
-      "25% affetto, 50% portatore, 25% sano non portatore"
+      "25% affetto, 50% portatore, 25% sano non portatore",
+      "25% affetto, 25% portatore, 50% sano non portatore"
      ],
-     "c": 3,
+     "c": 2,
      "s": "Dall'incrocio Aa x Aa si ottengono aa nel 25% dei casi, Aa nel 50% e AA nel 25%. È il caso più comune nelle famiglie con affetti."
     },
     {
-     "d": "Nella trasmissione autosomica recessiva, qual è il rischio che un figlio di un portatore e di un affetto sia malato?",
+     "d": "In una coppia, un genitore è portatore sano di una malattia autosomica recessiva e l'altro è affetto dalla stessa malattia. Quale probabilità ha ciascun figlio di essere affetto?",
      "o": [
-      "100%",
       "75%",
       "25%",
+      "100%",
       "50%"
      ],
      "c": 3,
      "s": "Dall'incrocio Aa x aa metà dei figli è aa, quindi affetta, e l'altra metà è Aa, cioè portatrice."
     },
     {
-     "d": "Perché gli alleli recessivi mutati si conservano nella popolazione?",
+     "d": "Nella popolazione gli alleli mutati delle malattie recessive continuano a essere presenti di generazione in generazione, anche se i malati sono pochi. Perché questi alleli si conservano e non scompaiono?",
      "o": [
       "Perché nuove mutazioni li riformano a ogni generazione in tutti",
-      "Perché i mitocondri materni li trasmettono a ogni figlio della coppia",
       "Perché un portatore li trasmette a metà dei figli, che restano sani",
-      "Perché ogni affetto li trasmette ai figli, che sono tutti malati"
+      "Perché ogni affetto li trasmette ai figli, che sono tutti malati",
+      "Perché i mitocondri materni li trasmettono a ogni figlio della coppia"
      ],
-     "c": 2,
+     "c": 1,
      "s": "L'incrocio tra un portatore e un individuo senza mutazione non genera malati, ma il 50% dei figli è portatore. L'allele continua così a circolare senza essere notato."
     },
     {
-     "d": "Perché l'unione tra consanguinei aumenta il rischio di malattie autosomiche recessive?",
+     "d": "Le malattie autosomiche recessive sono più frequenti tra i figli di genitori consanguinei, cioè imparentati tra loro (inbreeding). Per quale motivo la parentela tra i genitori aumenta il rischio?",
      "o": [
-      "Perché nei figli di parenti il numero delle mutazioni spontanee raddoppia",
-      "Perché i due partner possono avere lo stesso allele da un antenato comune",
+      "Perché tra parenti gli alleli recessivi si comportano da dominanti",
       "Perché tra parenti la segregazione dei cromosomi è spesso difettosa",
-      "Perché tra parenti gli alleli recessivi si comportano da dominanti"
+      "Perché nei figli di parenti il numero delle mutazioni spontanee raddoppia",
+      "Perché i due partner possono avere lo stesso allele da un antenato comune"
      ],
-     "c": 1,
+     "c": 3,
      "s": "L'allele mutato circola nella famiglia, quindi è più probabile che entrambi lo possiedano. L'inbreeding era più frequente in passato, soprattutto tra cugini primi."
     },
     {
-     "d": "Quale relazione esiste tra rarità di una malattia recessiva e consanguineità dei genitori dell'affetto?",
+     "d": "In presenza di un bambino affetto da una malattia autosomica recessiva ci si può chiedere se i suoi genitori siano parenti tra loro. Quale relazione esiste tra questa probabilità e quanto la malattia è rara nella popolazione?",
      "o": [
-      "Più è rara, meno è probabile che i genitori siano parenti",
       "Più è rara, più è probabile che i genitori siano parenti",
       "Più è comune, più è probabile che i genitori siano parenti",
+      "Più è rara, meno è probabile che i genitori siano parenti",
       "La parentela dei genitori non dipende dalla rarità"
      ],
-     "c": 1,
+     "c": 0,
      "s": "È quasi impossibile che due estranei abbiano lo stesso allele rarissimo, mentre due parenti possono averlo ricevuto dallo stesso antenato."
     },
     {
-     "d": "Quante mutazioni autosomiche recessive porta, all'incirca, ogni individuo?",
+     "d": "Anche le persone sane possiedono nel proprio genoma alcuni alleli mutati di malattie autosomiche recessive, di cui sono portatrici senza saperlo. Quante mutazioni di questo tipo porta all'incirca ogni individuo?",
      "o": [
-      "2-5",
-      "1-2",
-      "20-30",
-      "200-300"
+      "Circa 1-2 mutazioni",
+      "Circa 2000-3000 mutazioni",
+      "Circa 20-30 mutazioni",
+      "Circa 200-300 mutazioni"
      ],
      "c": 2,
      "s": "Ogni persona è portatrice di circa 20-30 mutazioni recessive, di solito senza conseguenze perché in eterozigosi."
     },
     {
-     "d": "Quale malattia autosomica recessiva è un esempio di fenotipo influenzato dal sesso?",
+     "d": "Le malattie autosomiche colpiscono di norma maschi e femmine in ugual misura, ma in alcune il sesso influenza la frequenza e la gravità dei sintomi. Quale malattia autosomica recessiva ne è un esempio?",
      "o": [
-      "Alfa-talassemia sintomatica",
-      "Emocromatosi ereditaria",
-      "Fibrosi cistica",
-      "Anemia falciforme"
+      "L'alfa-talassemia sintomatica",
+      "L'emocromatosi ereditaria",
+      "La fibrosi cistica",
+      "L'anemia falciforme"
      ],
      "c": 1,
      "s": "Nell'emocromatosi ereditaria frequenza e gravità sono diverse nei due sessi, pur essendo il gene su un autosoma."
     },
     {
-     "d": "Quale proteina è alterata nella fibrosi cistica, per mutazione del gene CFTR sul cromosoma 7?",
+     "d": "La fibrosi cistica è una malattia autosomica recessiva causata da mutazioni del gene CFTR, sul cromosoma 7. Quale proteina, codificata da questo gene, risulta assente o difettosa?",
      "o": [
-      "Il recettore delle LDL",
-      "La fenilalanina idrossilasi",
-      "La catena alfa-globina",
-      "Il canale del cloro"
+      "L'enzima che trasforma la fenilalanina",
+      "Il canale che fa passare gli ioni cloro",
+      "La catena alfa che forma l'emoglobina",
+      "Il recettore che cattura le LDL nel sangue"
      ],
-     "c": 3,
+     "c": 1,
      "s": "CFTR codifica per il canale del cloro. Le altre proteine sono coinvolte in ipercolesterolemia familiare, alfa-talassemie e fenilchetonuria."
     },
     {
-     "d": "Nella fibrosi cistica, perché il muco diventa viscoso?",
+     "d": "Nella fibrosi cistica le ghiandole esocrine producono un muco denso e viscoso che si accumula nei dotti. Perché il muco assume questa consistenza anomala?",
      "o": [
       "Perché i globuli rossi si rompono e ostruiscono i dotti",
-      "Perché manca un enzima e il muco non viene digerito",
       "Perché il cloro non passa e il muco non viene fluidificato",
-      "Perché il colesterolo si accumula e il muco si addensa"
+      "Perché il colesterolo si accumula e il muco si addensa",
+      "Perché manca un enzima e il muco non viene digerito"
      ],
-     "c": 2,
+     "c": 1,
      "s": "Il passaggio degli ioni cloro serve a fluidificare il muco: con un canale scarso o difettoso il muco ristagna nelle ghiandole esocrine."
     },
     {
-     "d": "Nella fibrosi cistica, perché il pancreas viene progressivamente distrutto?",
+     "d": "Nella fibrosi cistica il muco viscoso ostruisce i dotti del pancreas, che con il tempo viene progressivamente distrutto. Perché avviene questa distruzione?",
      "o": [
-      "Perché le catene alfa in eccesso vi si aggregano",
       "Perché gli enzimi digestivi non vengono più prodotti",
+      "Perché gli enzimi digestivi restano bloccati al suo interno",
       "Perché i depositi di colesterolo ne bloccano i vasi",
-      "Perché gli enzimi digestivi restano bloccati al suo interno"
+      "Perché le catene alfa in eccesso vi si aggregano"
      ],
-     "c": 3,
+     "c": 1,
      "s": "Il muco ostruisce i dotti pancreatici: gli enzimi non raggiungono l'intestino e danneggiano il pancreas stesso."
     },
     {
-     "d": "Oltre al pancreas, quali effetti ha il muco viscoso nella fibrosi cistica?",
+     "d": "Nella fibrosi cistica il muco viscoso non ostruisce soltanto i dotti del pancreas, ma anche quelli di altri organi. Quali altre conseguenze ne derivano per il malato?",
      "o": [
-      "Congestione dei polmoni e riduzione della fertilità",
-      "Danno cerebrale e riduzione della pigmentazione",
+      "Fragilità delle ossa e brevità delle falangi",
       "Ingrossamento della milza e ostruzione dei vasi",
-      "Fragilità delle ossa e brevità delle falangi"
+      "Congestione dei polmoni e riduzione della fertilità",
+      "Danno cerebrale e riduzione della pigmentazione"
      ],
-     "c": 0,
+     "c": 2,
      "s": "Sono ostruiti i dotti bronchiali, quelli spermatici e l'ingresso dell'utero. Gli altri quadri appartengono ad anemia falciforme, fenilchetonuria e malattie delle ossa."
     },
     {
-     "d": "Perché mutazioni diverse del gene CFTR danno lo stesso fenotipo?",
+     "d": "La fibrosi cistica può essere causata da mutazioni molto diverse del gene CFTR, come missenso, frameshift, delezioni e inserzioni. Perché, nonostante questa varietà, i malati presentano lo stesso fenotipo?",
      "o": [
       "Perché compromettono tutte il canale del cloro",
+      "Perché interessano tutte un solo allele su due",
       "Perché sono tutte mutazioni silenti o neutre",
-      "Perché colpiscono tutte lo stesso nucleotide",
-      "Perché interessano tutte un solo allele su due"
+      "Perché colpiscono tutte lo stesso nucleotide"
      ],
      "c": 0,
      "s": "Missenso, frameshift, delezioni e inserzioni sono genotipi differenti, ma il risultato è sempre un canale che non funziona."
     },
     {
-     "d": "Quale difetto è alla base degli errori congeniti del metabolismo, descritti da Garrod?",
+     "d": "Gli errori congeniti del metabolismo, chiamati da Garrod «inborn errors of metabolism», sono malattie genetiche già presenti alla nascita, come la fenilchetonuria e l'albinismo. Quale difetto hanno in comune?",
      "o": [
-      "L'eccesso di una lipoproteina",
-      "La mancanza di un enzima",
-      "L'eccesso di una tripletta",
-      "La mancanza di un cromosoma"
+      "Manca un enzima di una via metabolica",
+      "Una lipoproteina è prodotta in quantità eccessiva",
+      "Una tripletta è ripetuta un numero eccessivo di volte",
+      "Manca un cromosoma dell'assetto normale"
      ],
-     "c": 1,
+     "c": 0,
      "s": "Sono malattie presenti già alla nascita in cui manca un enzima. Fenilchetonuria, alcaptonuria e albinismo ne sono esempi."
     },
     {
-     "d": "Negli errori congeniti del metabolismo, quali due effetti paralleli derivano dalla mancanza dell'enzima?",
+     "d": "Un enzima trasforma una sostanza iniziale in un prodotto finale. Se l'enzima manca, come negli errori congeniti del metabolismo, quali due conseguenze si verificano contemporaneamente?",
      "o": [
       "Il prodotto iniziale e quello finale si accumulano insieme",
       "Il prodotto finale si accumula e quello iniziale manca",
-      "Il prodotto iniziale e quello finale mancano entrambi",
-      "Il prodotto iniziale si accumula e quello finale manca"
+      "Il prodotto iniziale si accumula e quello finale manca",
+      "Il prodotto iniziale e quello finale mancano entrambi"
      ],
-     "c": 3,
+     "c": 2,
      "s": "Senza enzima la reazione si blocca: a monte si accumula una sostanza tossica, a valle manca il prodotto che serve ad altre vie metaboliche."
     },
     {
-     "d": "Perché gli errori congeniti del metabolismo sono quasi sempre recessivi?",
+     "d": "Gli errori congeniti del metabolismo, dovuti alla mancanza di un enzima, sono quasi tutti malattie recessive. Perché chi ha un solo allele mutato, di norma, non si ammala?",
      "o": [
-      "Perché un solo allele funzionante produce abbastanza enzima",
       "Perché un solo allele mutato blocca del tutto l'enzima",
+      "Perché i geni degli enzimi si trovano sul cromosoma Y",
       "Perché gli enzimi sono codificati dal DNA mitocondriale",
-      "Perché i geni degli enzimi si trovano sul cromosoma Y"
+      "Perché un solo allele funzionante produce abbastanza enzima"
      ],
-     "c": 0,
+     "c": 3,
      "s": "Con un allele normale l'enzima c'è e l'eterozigote è sano. Solo con due alleli mutati il prodotto genico è del tutto assente."
     },
     {
-     "d": "Perché il favismo è un'eccezione tra gli errori del metabolismo?",
+     "d": "Il favismo è dovuto alla mancanza di un enzima, come gli altri errori del metabolismo, ma si trasmette in modo diverso dalla maggior parte di essi. Perché è considerato un'eccezione?",
      "o": [
-      "Perché è dominante e legato al cromosoma 19",
-      "Perché è recessivo ma legato al cromosoma Y",
       "Perché è recessivo ma legato al cromosoma X",
-      "Perché è dominante e legato ai mitocondri"
+      "Perché è dominante e legato ai mitocondri",
+      "Perché è dominante e legato al cromosoma 19",
+      "Perché è recessivo ma legato al cromosoma Y"
      ],
-     "c": 2,
+     "c": 0,
      "s": "Gli altri errori del metabolismo sono in genere autosomici, mentre il gene del favismo si trova sull'X."
     },
     {
-     "d": "Nel favismo, perché l'assunzione di fave o di alcuni farmaci può causare crisi anemiche?",
+     "d": "Nelle persone affette da favismo mangiare fave, o assumere alcuni farmaci, può provocare forti crisi anemiche. Perché si verificano queste crisi?",
      "o": [
-      "Perché il midollo produce catene alfa in quantità eccessiva",
       "Perché il globulo rosso assume in modo stabile la forma a falce",
       "Perché il fegato non trasforma la fenilalanina in tirosina",
-      "Perché il globulo rosso non metabolizza alcune loro sostanze"
+      "Perché il globulo rosso non metabolizza alcune loro sostanze",
+      "Perché il midollo produce catene alfa in quantità eccessiva"
      ],
-     "c": 3,
+     "c": 2,
      "s": "Nei globuli rossi manca un enzima: le sostanze non metabolizzate li mettono sotto stress e possono provocare forti crisi anemiche."
     },
     {
-     "d": "Nella fenilchetonuria, quale reazione è bloccata dalla mancanza della fenilalanina idrossilasi (PAH)?",
+     "d": "La fenilchetonuria è una malattia autosomica recessiva in cui manca l'enzima fenilalanina idrossilasi (PAH), attivo nelle cellule del fegato. Quale trasformazione chimica non può avvenire senza questo enzima?",
      "o": [
-      "La trasformazione della valina in fenilalanina",
+      "La trasformazione della tirosina in acido glutammico",
       "La trasformazione della tirosina in fenilalanina",
-      "La trasformazione della fenilalanina in tirosina",
-      "La trasformazione della tirosina in acido glutammico"
+      "La trasformazione della valina in fenilalanina",
+      "La trasformazione della fenilalanina in tirosina"
      ],
-     "c": 2,
+     "c": 3,
      "s": "La PAH, attiva nell'epatocita, converte la fenilalanina in tirosina. Il suo gene si trova sul cromosoma 12."
     },
     {
-     "d": "Che cosa significa che la fenilalanina è un amminoacido essenziale?",
+     "d": "La fenilalanina, che si accumula nella fenilchetonuria, è uno dei nove amminoacidi definiti «essenziali». Che cosa significa, per un amminoacido, essere essenziale?",
      "o": [
-      "Che l'organismo la produce dalla tirosina",
-      "Che l'organismo la usa soltanto nel fegato",
-      "Che l'organismo deve ricavarla dalla dieta",
-      "Che l'organismo la elimina senza usarla"
+      "Che l'organismo non sa produrlo e deve ricavarlo dalla dieta",
+      "Che l'organismo lo elimina del tutto senza utilizzarlo",
+      "Che l'organismo lo produce da solo a partire dalla tirosina",
+      "Che l'organismo lo usa soltanto per le proteine del fegato"
      ],
-     "c": 2,
+     "c": 0,
      "s": "Gli amminoacidi essenziali, nove in tutto, non sono prodotti dall'organismo. La fenilalanina è inoltre il punto di partenza di molte vie metaboliche."
     },
     {
-     "d": "Quale sostanza causa il danno cerebrale nella fenilchetonuria?",
+     "d": "Nella fenilchetonuria la fenilalanina si accumula nel sangue e, ad alti livelli, viene convertita in una sostanza tossica per i neuroni, responsabile del danno cerebrale. Di quale sostanza si tratta?",
      "o": [
-      "La melanina in eccesso",
-      "L'acido glutammico",
-      "La tirosina in eccesso",
-      "L'acido fenilpiruvico"
+      "Della melanina",
+      "Dell'acido glutammico",
+      "Dell'acido fenilpiruvico",
+      "Della protoporfirina IX"
      ],
-     "c": 3,
-     "s": "Ad alti livelli la fenilalanina si converte in acido fenilpiruvico, tossico per i neuroni. Tirosina e melanina, invece, sono carenti."
+     "c": 2,
+     "s": "Ad alti livelli la fenilalanina si converte in acido fenilpiruvico, che si accumula nei neuroni e li danneggia. La melanina, invece, nella malattia è carente."
     },
     {
-     "d": "Perché alcuni affetti da fenilchetonuria hanno una pigmentazione ridotta?",
+     "d": "Alcune persone affette da fenilchetonuria hanno pelle e capelli molto chiari, con un aspetto simile a quello degli albini. Come si spiega questa pigmentazione ridotta?",
      "o": [
-      "Perché l'adrenalina in eccesso blocca la melanina",
-      "Perché manca la tirosina, da cui deriva la melanina",
       "Perché manca l'emoglobina, che colora i tessuti",
-      "Perché la fenilalanina in eccesso distrugge la pelle"
+      "Perché la fenilalanina in eccesso distrugge la pelle",
+      "Perché l'adrenalina in eccesso blocca la melanina",
+      "Perché manca la tirosina, da cui deriva la melanina"
      ],
-     "c": 1,
+     "c": 3,
      "s": "Dalla tirosina derivano adrenalina, melanina e tiroxina. La sua carenza riduce la melanina, con un aspetto simile a quello degli albini."
     },
     {
-     "d": "Nello screening neonatale della fenilchetonuria, perché il prelievo si fa a 48 ore dalla nascita?",
+     "d": "Lo screening neonatale per la fenilchetonuria misura la fenilalanina in una goccia di sangue prelevata dal tallone del neonato. Perché il prelievo si esegue a 48 ore dalla nascita e non subito dopo il parto?",
      "o": [
-      "Perché prima la fenilalanina non ha raggiunto i livelli reali",
       "Perché prima la terapia di rimpiazzo altererebbe il risultato",
-      "Perché prima il sangue del tallone non contiene globuli rossi",
-      "Perché prima il gene della PAH non è ancora presente"
+      "Perché prima la fenilalanina non ha raggiunto i livelli reali",
+      "Perché prima il gene della PAH non è ancora presente",
+      "Perché prima il sangue del tallone non contiene globuli rossi"
      ],
-     "c": 0,
+     "c": 1,
      "s": "Serve tempo perché il metabolita si accumuli: un prelievo anticipato potrebbe non rivelare l'eccesso."
     },
     {
-     "d": "Perché un valore alto di fenilalanina allo screening non basta per diagnosticare la fenilchetonuria?",
+     "d": "Se lo screening neonatale rivela un valore alto di fenilalanina nel sangue, si sospetta la fenilchetonuria ma non si può ancora fare la diagnosi. Per quale motivo?",
      "o": [
+      "Perché il test misura il metabolita e non la mutazione",
       "Perché il test misura soltanto i livelli della madre",
       "Perché il test misura la mutazione e non il metabolita",
-      "Perché il test misura il metabolita e non la mutazione",
       "Perché il test individua i portatori e non gli affetti"
      ],
-     "c": 2,
+     "c": 0,
      "s": "L'accumulo può avere cause diverse: il valore alto dà solo un sospetto. Lo screening si ripete e, se confermato, si eseguono i test genetici."
     },
     {
-     "d": "Perché, dopo uno screening positivo confermato, si avvia la terapia di rimpiazzo prima dei risultati genetici?",
+     "d": "Quando lo screening neonatale conferma un eccesso di fenilalanina, si avvia subito una terapia di rimpiazzo, senza attendere l'esito dei test genetici. Perché si procede in questo modo?",
      "o": [
       "Perché la terapia corregge la mutazione e rende inutili i test genetici",
-      "Perché i test genetici richiedono tempo e il danno va evitato subito",
       "Perché la terapia serve a far comparire i sintomi e confermare la diagnosi",
+      "Perché i test genetici richiedono tempo e il danno va evitato subito",
       "Perché i test genetici funzionano soltanto nei neonati già in terapia"
      ],
-     "c": 1,
+     "c": 2,
      "s": "La terapia compensa dall'esterno il difetto. Grazie alla diagnosi precoce l'affetto può avere sostanzialmente lo stesso tenore di vita di un sano."
     },
     {
-     "d": "Oltre che per gli errori del metabolismo, per quale malattia si esegue lo screening neonatale?",
+     "d": "Lo screening neonatale, eseguito sul sangue prelevato nei primi giorni di vita, serve a individuare precocemente diversi errori del metabolismo. Quale altra malattia autosomica recessiva viene ricercata con questo esame?",
      "o": [
+      "Sindrome di Marfan",
       "Fibrosi cistica",
       "Osteogenesi imperfetta",
-      "Corea di Huntington",
-      "Sindrome di Marfan"
+      "Corea di Huntington"
      ],
-     "c": 0,
+     "c": 1,
      "s": "Lo screening sul sangue del neonato comprende anche la fibrosi cistica, malattia autosomica recessiva."
     },
     {
-     "d": "Da che cosa è formata l'emoglobina adulta?",
+     "d": "L'emoglobina è la proteina dei globuli rossi che trasporta l'ossigeno e ha una struttura quaternaria, cioè formata da più catene associate. Da che cosa è composta l'emoglobina di un individuo adulto?",
      "o": [
-      "Due catene alfa e due gamma, ciascuna con un gruppo eme",
+      "Due catene alfa e due beta, ciascuna con un gruppo eme",
       "Quattro catene alfa identiche, con un solo gruppo eme",
-      "Due catene alfa e due beta, con un solo gruppo eme",
-      "Due catene alfa e due beta, ciascuna con un gruppo eme"
+      "Due catene alfa e due gamma, ciascuna con un gruppo eme",
+      "Due catene alfa e due beta, con un solo gruppo eme"
      ],
-     "c": 3,
+     "c": 0,
      "s": "L'emoglobina adulta (HbA) è un insieme di quattro subunità uguali a due a due, ognuna legata a un eme. Le catene gamma sono nell'emoglobina HbF."
     },
     {
-     "d": "Da quali componenti è costituito il gruppo eme?",
+     "d": "Ogni catena dell'emoglobina è legata a un gruppo eme, aggiunto alla proteina dopo la traduzione. Da quali componenti è formato il gruppo eme?",
      "o": [
-      "Ioni cloro e protoporfirina IX",
       "Ferro Fe2+ e acido fenilpiruvico",
       "Ioni cloro e acido glutammico",
+      "Ioni cloro e protoporfirina IX",
       "Ferro Fe2+ e protoporfirina IX"
      ],
      "c": 3,
      "s": "Il gruppo eme contiene ferro Fe2+ e protoporfirina IX e viene aggiunto alle catene dopo la traduzione."
     },
     {
-     "d": "Perché il difetto di una sola catena globinica altera l'intera emoglobina?",
+     "d": "L'emoglobina è formata da quattro catene associate. Perché nelle emoglobinopatie basta il difetto di un solo tipo di catena per compromettere il funzionamento dell'intera proteina?",
      "o": [
       "Perché la catena difettosa trasforma le altre in lipoproteine",
-      "Perché una sola catena contiene tutto il ferro della molecola",
       "Perché le quattro catene sono codificate da un unico gene",
+      "Perché una sola catena contiene tutto il ferro della molecola",
       "Perché la funzione dipende dall'equilibrio tra le quattro subunità"
      ],
      "c": 3,
      "s": "L'emoglobina ha struttura quaternaria: una catena da sola non funziona. Alterarne una, in qualità o quantità, compromette tutta la proteina."
     },
     {
-     "d": "Che cosa distingue le emoglobinopatie qualitative da quelle quantitative?",
+     "d": "Le emoglobinopatie, cioè le malattie genetiche dell'emoglobina, si dividono in qualitative e quantitative. Quale differenza c'è tra i due gruppi, riguardo alla catena globinica colpita?",
      "o": [
-      "Nelle qualitative è colpito il padre, nelle quantitative la madre",
       "Nelle qualitative la catena è scarsa, nelle quantitative è difettosa",
+      "Nelle qualitative è colpito il padre, nelle quantitative la madre",
       "Nelle qualitative manca il ferro, nelle quantitative manca la catena",
       "Nelle qualitative la catena è difettosa, nelle quantitative è scarsa"
      ],
@@ -13068,139 +13145,150 @@
      "s": "L'anemia falciforme è qualitativa: la catena è prodotta in quantità normale ma alterata. Le talassemie sono quantitative, perché una catena è ridotta o assente."
     },
     {
-     "d": "Perché i portatori di anemia falciforme si scoprono più facilmente di quelli di fibrosi cistica?",
+     "d": "Il portatore sano di una malattia recessiva di solito non sa di esserlo. Perché i portatori di anemia falciforme lo scoprono più facilmente dei portatori di fibrosi cistica?",
      "o": [
-      "Perché hanno il colesterolo più alto del normale",
-      "Perché possono avere brevi periodi di forte anemia",
+      "Perché hanno globuli rossi del tutto assenti",
       "Perché hanno un muco più viscoso del normale",
-      "Perché hanno globuli rossi del tutto assenti"
+      "Perché hanno il colesterolo più alto del normale",
+      "Perché possono avere brevi periodi di forte anemia"
      ],
-     "c": 1,
+     "c": 3,
      "s": "Il portatore è sano, ma gli episodi di anemia inducono a fare la verifica. Il portatore di fibrosi cistica non ha segni che lo facciano sospettare."
     },
     {
-     "d": "In quale area geografica gli alleli mutati delle emoglobinopatie sono particolarmente diffusi?",
+     "d": "I portatori sani di emoglobinopatie, come la talassemia e l'anemia falciforme, sono più numerosi in alcune zone del mondo. In quale area geografica questi alleli mutati sono particolarmente diffusi?",
      "o": [
-      "Nelle regioni del Nord America",
+      "Nelle isole dell'Oceano Pacifico",
       "Nel bacino del Mediterraneo",
-      "Nelle regioni del Nord Europa",
-      "Nelle isole dell'Oceano Pacifico"
+      "Nei Paesi del Nord Europa",
+      "Nelle regioni del Nord America"
      ],
      "c": 1,
      "s": "Nel bacino del Mediterraneo i portatori sono numerosi e spesso non sanno di esserlo. Per questo un portatore chiede spesso al partner l'analisi genetica."
     },
     {
-     "d": "Quale mutazione causa l'anemia falciforme?",
+     "d": "L'anemia falciforme è una malattia autosomica recessiva dell'emoglobina in cui i globuli rossi assumono la forma di una falce. Quale tipo di mutazione ne è la causa, e in quale gene?",
      "o": [
-      "Una missenso nel gene della beta-globina",
       "Una delezione del gene dell'alfa-globina",
-      "Una non senso nel gene della beta-globina",
-      "Una missenso nel gene dell'alfa-globina"
+      "Una missenso nel gene della beta-globina",
+      "Una missenso nel gene dell'alfa-globina",
+      "Una non senso nel gene della beta-globina"
      ],
-     "c": 0,
+     "c": 1,
      "s": "Cambia un solo nucleotide del gene della beta-globina e quindi un solo amminoacido. Le delezioni dei geni alfa causano invece le alfa-talassemie."
     },
     {
-     "d": "Nell'anemia falciforme, quale sostituzione di amminoacidi altera la catena beta?",
+     "d": "Nell'anemia falciforme la mutazione cambia un solo amminoacido della catena beta dell'emoglobina. Quale amminoacido viene sostituito, e da quale altro?",
      "o": [
-      "Valina, apolare, con acido glutammico, polare",
-      "Fenilalanina, apolare, con tirosina, polare",
       "Acido glutammico, polare, con valina, apolare",
-      "Acido glutammico, polare, con lisina, polare"
+      "Valina, apolare, con acido glutammico, polare",
+      "Acido glutammico, polare, con lisina, polare",
+      "Fenilalanina, apolare, con tirosina, polare"
      ],
-     "c": 2,
+     "c": 0,
      "s": "Cambia la natura del gruppo R, da polare ad apolare, e la catena non si ripiega più correttamente."
     },
     {
-     "d": "Perché nell'anemia falciforme i globuli rossi assumono la forma a falce?",
+     "d": "Nell'anemia falciforme la catena beta dell'emoglobina è mutata, eppure la malattia è classificata tra le emoglobinopatie qualitative e non tra quelle quantitative. Per quale motivo?",
+     "o": [
+      "Perché la catena beta è prodotta in eccesso e forma degli aggregati",
+      "Perché la catena beta è assente ed è sostituita da catene gamma",
+      "Perché la catena beta è prodotta in quantità normale, ma è difettosa",
+      "Perché la catena beta è normale, ma è prodotta in quantità ridotta"
+     ],
+     "c": 2,
+     "s": "Cambia la qualità della proteina, non la sua quantità. Le forme quantitative sono le talassemie, in cui una catena è ridotta o assente."
+    },
+    {
+     "d": "Nell'anemia falciforme un difetto delle catene beta dell'emoglobina arriva a modificare la forma dell'intero globulo rosso, che diventa a falce. Come si spiega questo cambiamento di forma?",
      "o": [
       "Perché il ferro del gruppo eme viene perso durante la circolazione",
-      "Perché il colesterolo si deposita sulla membrana e la deforma",
       "Perché le catene alfa in eccesso si aggregano alla loro superficie",
+      "Perché il colesterolo si deposita sulla membrana e la deforma",
       "Perché le catene beta-S mal ripiegate si accumulano al loro interno"
      ],
      "c": 3,
      "s": "Le catene mutate si accumulano e deformano la cellula, che trasporta male l'ossigeno. L'eccesso di catene alfa riguarda invece la beta-talassemia."
     },
     {
-     "d": "Quali effetti pleiotropici ha la mutazione dell'anemia falciforme, oltre all'anemia?",
+     "d": "Nell'anemia falciforme una sola mutazione ha effetti pleiotropici, cioè provoca conseguenze diverse oltre all'anemia. Quali sono queste altre conseguenze?",
      "o": [
-      "Danno cerebrale e ridotta pigmentazione della pelle",
-      "Ingrossamento della milza e ostruzioni vascolari",
       "Congestione dei bronchi e riduzione della fertilità",
+      "Ingrossamento della milza e ostruzioni vascolari",
+      "Danno cerebrale e ridotta pigmentazione della pelle",
       "Fragilità delle ossa e curvatura della colonna"
      ],
      "c": 1,
      "s": "I globuli rossi vivono poco e vengono prodotti di continuo, per cui la milza si ingrossa; le cellule a falce possono ostruire i vasi."
     },
     {
-     "d": "Perché per l'alfa-globina un individuo possiede quattro copie del gene?",
+     "d": "Per la maggior parte dei geni un individuo possiede due copie, una per ciascun cromosoma omologo, mentre per il gene dell'alfa-globina ne possiede quattro. Come si spiega questo numero?",
      "o": [
       "Perché ci sono due geni vicini su ciascun cromosoma 16",
       "Perché ci sono quattro alleli sullo stesso cromosoma 16",
-      "Perché ci sono due geni nucleari e due geni mitocondriali",
-      "Perché c'è un gene su ognuno di quattro autosomi diversi"
+      "Perché c'è un gene su ognuno di quattro autosomi diversi",
+      "Perché ci sono due geni nucleari e due geni mitocondriali"
      ],
      "c": 0,
      "s": "I due geni alfa sono affiancati sullo stesso cromosoma, e i cromosomi omologhi sono due: in totale quattro copie."
     },
     {
-     "d": "Nelle alfa-talassemie, qual è la condizione di chi ha tre copie funzionanti del gene su quattro?",
+     "d": "Nelle alfa-talassemie la gravità dipende da quante delle quattro copie del gene dell'alfa-globina funzionano. In quale condizione si trova una persona con tre copie funzionanti e una sola mutata?",
      "o": [
-      "Emoglobina di Bart, incompatibile con la vita",
-      "Alfa-talassemia sintomatica, con anemia",
-      "Portatore silente, del tutto asintomatico",
-      "Tratto alfa-talassemico, con anemia grave"
+      "Ha la malattia da HbH, con anemia moderata grave",
+      "Ha il tratto alfa-talassemico, con anemia grave",
+      "È un portatore silente, del tutto asintomatico",
+      "Ha l'emoglobina di Bart, incompatibile con la vita"
      ],
      "c": 2,
      "s": "Tre copie sono sufficienti a produrre le catene alfa necessarie. La condizione è chiamata anche tratto di tipo 2 (α−/αα)."
     },
     {
-     "d": "Quale condizione corrisponde a due copie funzionanti su quattro dei geni dell'alfa-globina?",
+     "d": "Nelle alfa-talassemie la gravità dipende da quante delle quattro copie del gene dell'alfa-globina funzionano. In quale condizione si trova una persona con due copie funzionanti e due mutate?",
      "o": [
-      "Portatore silente, con una sola copia mutata",
-      "Idrope fetale, incompatibile con la vita",
-      "Tratto alfa-talassemico, non ancora malattia",
-      "Malattia da HbH, con anemia moderata grave"
+      "Ha la malattia da HbH, che provoca un'anemia moderata grave",
+      "Ha l'idrope fetale, che è una condizione incompatibile con la vita",
+      "Ha il tratto alfa-talassemico, che non è ancora malattia",
+      "È un portatore silente, perché ha una sola copia alterata"
      ],
      "c": 2,
      "s": "Nel tratto alfa-talassemico le due copie mutate possono essere su due cromosomi (α−/α−) o sullo stesso (−−/αα)."
     },
     {
-     "d": "Quante copie funzionanti dei geni dell'alfa-globina ha un individuo con alfa-talassemia sintomatica, o malattia da HbH?",
+     "d": "L'alfa-talassemia sintomatica, detta anche malattia da HbH, provoca un'anemia moderata grave. Quante delle quattro copie del gene dell'alfa-globina sono ancora funzionanti in chi ne è affetto?",
      "o": [
-      "Nessuna su quattro",
-      "Due su quattro",
-      "Una su quattro",
-      "Tre su quattro"
+      "Tre copie su quattro",
+      "Nessuna copia su quattro",
+      "Una sola copia su quattro",
+      "Due copie su quattro"
      ],
      "c": 2,
      "s": "Con una sola copia attiva (α−/−−) il soggetto è affetto e ha un'anemia moderata grave."
     },
     {
-     "d": "Che cosa accade quando nessuna copia dei geni dell'alfa-globina è funzionante?",
+     "d": "Nelle alfa-talassemie possono essere mutate o assenti anche tutte e quattro le copie del gene dell'alfa-globina, per cui non si produce alcuna catena alfa. Quale condizione ne deriva?",
      "o": [
-      "Si ha idrope fetale, incompatibile con la vita",
-      "Si ha un portatore sano, privo di sintomi evidenti",
-      "Si ha un'anemia lieve, compensata dalle catene beta",
-      "Si ha un'anemia grave, curabile con trasfusioni"
+      "L'idrope fetale, incompatibile con la vita",
+      "Un'anemia lieve, compensata dalle catene beta",
+      "Lo stato di portatore sano, privo di sintomi",
+      "Un'anemia grave, curabile con le trasfusioni"
      ],
      "c": 0,
      "s": "Senza catene alfa (−−/−−) si parla di emoglobina di Bart o idrope fetale."
     },
     {
-     "d": "Anemia falciforme e beta-talassemia colpiscono lo stesso gene: che cosa le distingue?",
+     "d": "L'anemia falciforme e la beta-talassemia sono due malattie diverse, ma dipendono entrambe da mutazioni del gene della beta-globina. Quale differenza c'è nell'effetto che la mutazione ha sulla catena beta?",
      "o": [
-      "Nella prima è colpito un solo allele, nella seconda entrambi gli alleli",
       "Nella prima sono colpiti i maschi, nella seconda entrambi i sessi",
       "Nella prima la catena beta è scarsa o assente, nella seconda è difettosa",
+      "Nella prima è colpito un solo allele, nella seconda entrambi gli alleli",
       "Nella prima la catena beta è difettosa, nella seconda è scarsa o assente"
      ],
      "c": 3,
      "s": "La falciforme è un difetto qualitativo, la beta-talassemia un difetto quantitativo della stessa catena."
     },
     {
-     "d": "Nella beta-talassemia, che cosa indicano gli alleli β0 e β+?",
+     "d": "Nella beta-talassemia gli alleli mutati del gene della beta-globina sono indicati con i simboli β0 (beta-zero) e β+ (beta-più). Che cosa indicano questi due simboli, riguardo alla produzione di catene beta?",
      "o": [
       "β0 produzione ridotta, β+ produzione aumentata",
       "β0 assenza di catene beta, β+ produzione ridotta",
@@ -13211,62 +13299,62 @@
      "s": "Il segno + significa «più di β0», non più del normale: la produzione resta insufficiente."
     },
     {
-     "d": "Nella beta-talassemia, perché l'eccesso di catene alfa aggrava il danno?",
+     "d": "Nella beta-talassemia mancano catene beta e l'organismo, per compensare, produce catene alfa in eccesso. Perché questo eccesso, invece di aiutare, aggrava il danno?",
      "o": [
       "Perché si trasformano in catene beta-S difettose",
       "Perché, senza catene beta, si aggregano e sono tossiche",
-      "Perché bloccano il canale del cloro nei globuli rossi",
-      "Perché sostituiscono le beta e trattengono l'ossigeno"
+      "Perché sostituiscono le beta e trattengono l'ossigeno",
+      "Perché bloccano il canale del cloro nei globuli rossi"
      ],
      "c": 1,
      "s": "Il danno è doppio: mancano le catene beta e quelle alfa, prodotte per compensare, non trovano partner e si aggregano tra loro."
     },
     {
-     "d": "Quale quadro ha chi presenta beta-talassemia minor, con genotipo β/β0 o β/β+?",
+     "d": "La beta-talassemia può presentarsi in tre quadri clinici: minor, major e intermedia. Quale condizione ha chi presenta la forma minor, in cui un solo allele è mutato (β/β0 o β/β+)?",
      "o": [
       "Portatore sano, con eventuale lieve anemia",
+      "Affetto, con globuli rossi a forma di falce",
       "Affetto, con morte durante la vita fetale",
-      "Affetto, con necessità di continue trasfusioni",
-      "Affetto, con globuli rossi a forma di falce"
+      "Affetto, con necessità di continue trasfusioni"
      ],
      "c": 0,
      "s": "Nella minor un allele è normale e il soggetto è sano, con possibile lieve anemia o microcitemia."
     },
     {
-     "d": "Quale quadro clinico caratterizza la beta-talassemia major, con genotipo β0/β0 o β+/β+?",
+     "d": "La beta-talassemia può presentarsi in tre quadri clinici: minor, major e intermedia. Che cosa caratterizza la forma major, in cui l'individuo è omozigote per l'allele mutato (β0/β0 o β+/β+)?",
      "o": [
-      "Brevi crisi anemiche, legate all'assunzione di fave",
+      "Anemia con globuli a falce e ostruzioni vascolari",
       "Severa anemia, ridotta eritropoiesi e continue trasfusioni",
-      "Assenza di sintomi, con possibile lieve microcitemia",
-      "Anemia con globuli a falce e ostruzioni vascolari"
+      "Brevi crisi anemiche, legate all'assunzione di fave",
+      "Assenza di sintomi, con possibile lieve microcitemia"
      ],
      "c": 1,
      "s": "Nella major entrambi gli alleli sono mutati allo stesso modo; i due genotipi sono equivalenti dal punto di vista del fenotipo."
     },
     {
-     "d": "Perché un individuo β0/β+ è definito eterozigote composto ed è affetto da beta-talassemia?",
+     "d": "Nella beta-talassemia intermedia l'individuo ha genotipo β0/β+ ed è definito «eterozigote composto». Perché, pur essendo eterozigote, è malato e non un semplice portatore?",
      "o": [
       "Perché i due alleli sono diversi, ma entrambi mutati",
+      "Perché i due alleli sono identici e mutati",
       "Perché un allele è normale e l'altro è mutato",
-      "Perché un allele è alfa e l'altro è beta",
-      "Perché i due alleli sono identici e mutati"
+      "Perché un allele è alfa e l'altro è beta"
      ],
      "c": 0,
      "s": "È la forma intermedia: manca un allele normale, quindi la malattia compare, anche se resta una piccola produzione di catene beta."
     },
     {
-     "d": "Quale composizione hanno le emoglobine HbF e HbA2?",
+     "d": "Oltre all'emoglobina adulta HbA, formata da due catene alfa e due beta (α2β2), esistono altri due tipi di emoglobina, HbF e HbA2. Quali catene li compongono?",
      "o": [
-      "HbF α2β2, HbA2 α2γ2",
-      "HbF α2γ2, HbA2 α2δ2",
-      "HbF α2δ2, HbA2 α2γ2",
-      "HbF β2γ2, HbA2 β2δ2"
+      "HbF due beta e due gamma (β2γ2), HbA2 due beta e due delta (β2δ2)",
+      "HbF due alfa e due gamma (α2γ2), HbA2 due alfa e due delta (α2δ2)",
+      "HbF due alfa e due delta (α2δ2), HbA2 due alfa e due gamma (α2γ2)",
+      "HbF due alfa e due beta (α2β2), HbA2 due alfa e due gamma (α2γ2)"
      ],
      "c": 1,
      "s": "Entrambe contengono due catene alfa, associate a due gamma (HbF) o a due delta (HbA2). L'emoglobina adulta HbA è invece α2β2."
     },
     {
-     "d": "Perché nell'eredità legata al cromosoma Y la donna è esclusa dalla trasmissione?",
+     "d": "Nell'eredità olandrica il gene che determina il carattere si trova sul cromosoma Y. Perché in questo tipo di trasmissione la donna non manifesta il carattere e non può trasmetterlo?",
      "o": [
       "Perché non possiede il cromosoma Y",
       "Perché compensa il gene con il secondo X",
@@ -13277,21 +13365,21 @@
      "s": "Il gene si trova sull'Y, presente in copia unica solo nell'uomo. La donna non manifesta il carattere e non lo trasmette."
     },
     {
-     "d": "Quali figli di un uomo con un carattere legato al cromosoma Y lo ereditano?",
+     "d": "Un uomo presenta un carattere determinato da un gene sul cromosoma Y e ha figli maschi e figlie femmine. Quali tra i suoi figli erediteranno il carattere?",
      "o": [
       "Tutti i maschi e nessuna femmina",
+      "Metà dei maschi e nessuna femmina",
       "Tutte le femmine e nessun maschio",
-      "Metà dei maschi e metà delle femmine",
-      "Metà dei maschi e nessuna femmina"
+      "Metà dei maschi e metà delle femmine"
      ],
      "c": 0,
      "s": "Ogni figlio maschio riceve dal padre il suo unico Y. La trasmissione è quindi verticale, da padre a figlio maschio."
     },
     {
-     "d": "Quale esempio si porta per la trasmissione legata al cromosoma Y?",
+     "d": "La trasmissione legata al cromosoma Y è rara nell'uomo e di solito viene illustrata con un solo esempio classico. Di quale carattere si tratta, e come va considerato?",
      "o": [
-      "L'orecchio peloso, una malattia genetica molto grave",
       "Il favismo, una malattia dei globuli rossi dei maschi",
+      "L'orecchio peloso, una malattia genetica molto grave",
       "L'emocromatosi, una malattia più grave nei maschi",
       "L'orecchio peloso, una caratteristica e non una malattia"
      ],
@@ -13299,7 +13387,7 @@
      "s": "I peli sul padiglione auricolare sono un carattere Y-linked; non sono note vere patologie legate all'Y. Il favismo è legato all'X e l'emocromatosi è autosomica."
     },
     {
-     "d": "Che cosa caratterizza una mutazione de novo?",
+     "d": "Una malattia genetica può comparire in un individuo anche se nessuno dei suoi familiari l'ha mai avuta, a causa di una mutazione «de novo». Che cosa caratterizza questo tipo di mutazione?",
      "o": [
       "Avviene in un tessuto adulto e resta in quel tessuto",
       "Avviene nei mitocondri e passa dalla madre ai figli",
@@ -13310,21 +13398,21 @@
      "s": "La mutazione si propaga a tutto l'organismo durante lo sviluppo: la malattia è genetica, ma nell'albero genealogico non si vede alcuna trasmissione."
     },
     {
-     "d": "Quali caratteristiche ha il DNA mitocondriale?",
+     "d": "I mitocondri contengono un proprio DNA, diverso da quello che si trova nel nucleo della cellula. Quali caratteristiche strutturali ha il DNA mitocondriale?",
      "o": [
-      "È lineare e ricco di introni e istoni",
-      "È circolare e privo di introni e istoni",
-      "È lineare e uguale al DNA del nucleo",
-      "È circolare e avvolto attorno a istoni"
+      "È lineare, ma non contiene introni né istoni",
+      "È circolare e non contiene introni né istoni",
+      "È lineare e contiene sia introni sia istoni",
+      "È circolare, ma è avvolto attorno a istoni"
      ],
      "c": 1,
      "s": "Il DNA mitocondriale è formato da molecole circolari, è lungo 16.569 paia di basi e usa un codice genetico diverso."
     },
     {
-     "d": "Perché la quantità di DNA mitocondriale cambia da una cellula all'altra?",
+     "d": "La quantità di DNA mitocondriale non è uguale in tutte le cellule del corpo, a differenza di quella del DNA nucleare. Perché varia da una cellula all'altra?",
      "o": [
-      "Perché i mitocondri paterni si aggiungono a quelli materni",
       "Perché ogni mitocondrio contiene una sola molecola di DNA",
+      "Perché i mitocondri paterni si aggiungono a quelli materni",
       "Perché variano sia i mitocondri sia le molecole in ciascuno",
       "Perché il nucleo cede ai mitocondri una parte del suo DNA"
      ],
@@ -13332,62 +13420,62 @@
      "s": "Ogni mitocondrio ha due, tre o più molecole di DNA e il numero di mitocondri è diverso nelle varie cellule."
     },
     {
-     "d": "Quali prodotti sono codificati dal DNA mitocondriale umano?",
+     "d": "Il DNA mitocondriale umano è molto piccolo, circa 16.569 paia di basi, e contiene pochi geni. Quanti polipeptidi, quanti RNA ribosomiali (rRNA) e quanti RNA di trasporto (tRNA) codifica?",
      "o": [
       "13 polipeptidi, 22 rRNA e 2 tRNA",
       "13 polipeptidi, 2 rRNA e 22 tRNA",
-      "2 polipeptidi, 22 rRNA e 13 tRNA",
-      "22 polipeptidi, 13 rRNA e 2 tRNA"
+      "22 polipeptidi, 13 rRNA e 2 tRNA",
+      "2 polipeptidi, 22 rRNA e 13 tRNA"
      ],
      "c": 1,
      "s": "Il genoma mitocondriale contiene 13 geni per polipeptidi, 2 per rRNA e 22 per tRNA."
     },
     {
-     "d": "Dove si trovano i geni che codificano per la maggior parte delle proteine mitocondriali?",
+     "d": "Nei mitocondri lavorano moltissime proteine, ma il DNA mitocondriale ne codifica solo alcune. Dove si trovano i geni che codificano per la maggior parte delle proteine mitocondriali?",
      "o": [
-      "Nel solo cromosoma Y",
-      "Nel nucleo della cellula",
-      "Nel solo cromosoma X",
-      "Nel DNA mitocondriale"
+      "Nel DNA del solo cromosoma X",
+      "Nel DNA contenuto nel nucleo",
+      "Nel DNA degli stessi mitocondri",
+      "Nel DNA del solo cromosoma Y"
      ],
      "c": 1,
      "s": "Il DNA mitocondriale codifica solo per pochi polipeptidi: la maggior parte delle proteine del mitocondrio deriva da geni nucleari."
     },
     {
-     "d": "Perché l'eredità mitocondriale è sempre materna?",
+     "d": "Le mutazioni del DNA mitocondriale vengono ereditate soltanto dalla madre e mai dal padre. Considerando ciò che accade alla fecondazione, perché la trasmissione è esclusivamente materna?",
      "o": [
-      "Perché lo spermatozoo elimina il DNA della cellula uovo",
-      "Perché i mitocondri dello zigote vengono dalla cellula uovo",
       "Perché il genoma nucleare dello zigote è tutto materno",
-      "Perché la cellula uovo contiene due copie del cromosoma X"
+      "Perché i mitocondri dello zigote vengono dalla cellula uovo",
+      "Perché la cellula uovo contiene due copie del cromosoma X",
+      "Perché lo spermatozoo elimina il DNA della cellula uovo"
      ],
      "c": 1,
      "s": "Alla fecondazione lo spermatozoo porta solo il nucleo, mentre il citoplasma, con i mitocondri, è quello dell'uovo. Il genoma nucleare è invece per metà paterno."
     },
     {
-     "d": "Un uomo e una donna hanno entrambi ereditato dalla propria madre una mutazione mitocondriale. Chi la trasmette ai figli?",
+     "d": "Un fratello e una sorella hanno ereditato dalla madre la stessa mutazione del DNA mitocondriale, e da adulti entrambi hanno dei figli. Chi dei due trasmetterà la mutazione, e a quali figli?",
      "o": [
-      "Solo la donna, a tutti i figli maschi e femmine",
-      "Solo la donna, alle figlie e mai ai maschi",
-      "Solo l'uomo, a tutti i figli maschi e femmine",
-      "Sia l'uomo sia la donna, a metà dei figli"
+      "Soltanto la sorella, a tutti i figli maschi e femmine",
+      "Soltanto il fratello, a tutti i figli maschi e femmine",
+      "Sia il fratello sia la sorella, a metà dei figli",
+      "Soltanto la sorella, alle figlie ma non ai maschi"
      ],
      "c": 0,
      "s": "La madre trasmette il DNA mitocondriale a tutti i figli, ma solo le figlie lo trasmetteranno a loro volta. I maschi non lo passano a nessuno."
     },
     {
-     "d": "Che cos'è l'eteroplasmia?",
+     "d": "Ogni cellula contiene moltissime molecole di DNA mitocondriale, che non sono necessariamente tutte identiche. Quale situazione viene indicata con il termine «eteroplasmia»?",
      "o": [
-      "La presenza di mitocondri sia paterni sia materni",
+      "La coesistenza di due alleli nucleari mutati e diversi",
       "La presenza di più copie di una tripletta nel gene",
       "La coesistenza di DNA mitocondriale mutato e normale",
-      "La coesistenza di due alleli nucleari mutati e diversi"
+      "La presenza di mitocondri sia paterni sia materni"
      ],
      "c": 2,
      "s": "Nell'individuo eteroplasmico convivono molecole mutate e non mutate. I due alleli nucleari diversi ma mutati definiscono invece l'eterozigote composto."
     },
     {
-     "d": "Che cosa si intende per effetto soglia nelle malattie mitocondriali?",
+     "d": "Una persona può avere una parte del proprio DNA mitocondriale mutata e non essere malata, grazie al cosiddetto «effetto soglia». Che cosa si intende con questa espressione?",
      "o": [
       "La malattia compare solo dopo una precisa età, uguale per tutti",
       "La malattia compare solo se tutte le molecole di DNA sono mutate",
@@ -13398,111 +13486,111 @@
      "s": "Finché i mitocondri sani compensano, la cellula funziona. Conta il rapporto tra DNA mutato e DNA normale."
     },
     {
-     "d": "Come varia la soglia di comparsa della malattia mitocondriale in base al tessuto?",
+     "d": "Nelle malattie mitocondriali la quota di DNA mutato necessaria per far comparire la malattia, cioè la soglia, non è uguale in tutti i tessuti. Da che cosa dipende questa differenza?",
      "o": [
-      "È più bassa dove il fabbisogno energetico è maggiore",
-      "È uguale in tutti i tessuti dello stesso individuo",
-      "È più alta dove il fabbisogno energetico è maggiore",
-      "È più bassa dove i mitocondri sono meno importanti"
+      "Dal fabbisogno energetico: più è alto, più la soglia è bassa",
+      "Dall'età del tessuto: più è giovane, più la soglia è bassa",
+      "Dal fabbisogno energetico: più è alto, più la soglia è alta",
+      "Dal sesso dell'individuo: nei maschi la soglia è più bassa"
      ],
      "c": 0,
      "s": "Un tessuto come il muscolo non può permettersi di perdere mitocondri funzionanti, quindi basta poco DNA mutato. Nella pelle la stessa quantità può non avere effetti."
     },
     {
-     "d": "Quale gruppo comprende gli organi e i sistemi più colpiti dalle malattie mitocondriali?",
+     "d": "Le malattie mitocondriali non danneggiano tutti i tessuti allo stesso modo, ma si manifestano soprattutto in alcuni organi e sistemi. Quale gruppo comprende quelli più colpiti?",
      "o": [
+      "Bronchi, pancreas, dotti spermatici e utero",
       "Ossa, falangi, colonna vertebrale e intestino",
-      "Pelle, capelli, milza e padiglione auricolare",
       "Sistema nervoso, muscolo scheletrico, cuore e reni",
-      "Bronchi, pancreas, dotti spermatici e utero"
+      "Pelle, capelli, milza e padiglione auricolare"
      ],
      "c": 2,
      "s": "Sono tessuti ad alto fabbisogno energetico, a cui si aggiunge il sistema endocrino. Bronchi, pancreas e vie genitali sono invece colpiti nella fibrosi cistica."
     },
     {
-     "d": "Quale ipotesi spiega l'esordio spesso tardivo delle malattie mitocondriali?",
+     "d": "Molte malattie mitocondriali non si manifestano alla nascita, ma soltanto in età avanzata, anche se la mutazione è presente da sempre. Quale ipotesi è stata proposta per spiegare questo esordio tardivo?",
      "o": [
-      "I geni materni si attivano solo con l'età",
-      "L'attività dei mitocondri cala con l'età",
-      "Il numero di triplette cala con l'età",
-      "I recettori delle LDL calano con l'età"
+      "Che il numero delle triplette diminuisca con l'età",
+      "Che l'attività dei mitocondri diminuisca con l'età",
+      "Che i recettori delle LDL diminuiscano con l'età",
+      "Che i mitocondri paterni aumentino con l'età"
      ],
      "c": 1,
      "s": "Il calo dell'attività mitocondriale con gli anni riduce la capacità di compensare il DNA mutato, e la malattia emerge più tardi."
     },
     {
-     "d": "Perché un figlio può ereditare dalla madre una mutazione mitocondriale e non ammalarsi?",
+     "d": "Una madre con una mutazione del DNA mitocondriale la trasmette a tutti i figli, ma non è detto che tutti si ammalino. Come si spiega che un figlio possa avere ereditato la mutazione e restare sano?",
      "o": [
-      "Perché il DNA mitocondriale paterno corregge quello mutato materno",
-      "Perché si eredita il DNA mutato, e la malattia dipende dalla soglia",
       "Perché la mutazione passa ai figli maschi ma si esprime nelle femmine",
+      "Perché si eredita il DNA mutato, e la malattia dipende dalla soglia",
+      "Perché il DNA mitocondriale paterno corregge quello mutato materno",
       "Perché la mutazione è recessiva e serve anche l'allele del padre"
      ],
      "c": 1,
      "s": "La madre trasmette il DNA mutato, non la malattia: questa compare solo negli organi in cui la quota di DNA mutato supera la soglia."
     },
     {
-     "d": "Quale malattia mitocondriale causa la perdita della visione centrale fino alla cecità, in età adulta?",
+     "d": "Le mutazioni del DNA mitocondriale possono causare malattie molto diverse tra loro. Quale di queste malattie provoca, in età adulta, la perdita della visione al centro del campo visivo, fino alla cecità?",
      "o": [
+      "Sindrome MERFF",
       "Sindrome di Kearns-Sayre",
       "Oncocitoma di origine renale",
-      "Sindrome MERFF",
       "Atrofia ottica di Leber (LHON)"
      ],
      "c": 3,
      "s": "L'atrofia ottica di Leber è dovuta a mutazioni missenso del DNA mitocondriale. Nella Kearns-Sayre si ha invece oftalmoplegia con degenerazione della retina."
     },
     {
-     "d": "Quale quadro clinico caratterizza la sindrome MELAS, una miopatia mitocondriale?",
+     "d": "La sindrome MELAS è una malattia dovuta a mutazioni puntiformi del DNA mitocondriale ed è classificata come miopatia mitocondriale. Quali manifestazioni cliniche la caratterizzano, oltre al danno muscolare?",
      "o": [
+      "Perdita isolata della visione centrale, che compare da adulti",
       "Oftalmoplegia, cardiomiopatia e disturbi della crescita",
       "Tumore benigno che colpisce vari organi, soprattutto i reni",
-      "Perdita isolata della visione centrale, che compare da adulti",
       "Encefalopatia con emiparesi, convulsioni ed episodi simili a ictus"
      ],
      "c": 3,
      "s": "MELAS unisce miopatia ed encefalopatia con manifestazioni simili a ictus. Gli altri quadri sono oncocitoma, Kearns-Sayre e atrofia ottica di Leber."
     },
     {
-     "d": "Che cos'è l'oncocitoma, legato a inserzioni nel gene mitocondriale della citocromo c ossidasi?",
+     "d": "L'oncocitoma è una patologia associata a inserzioni nel gene mitocondriale che codifica per la citocromo c ossidasi. Di che tipo di patologia si tratta?",
      "o": [
-      "Un tumore benigno, soprattutto dei reni",
-      "Un tumore maligno, soprattutto del seno",
-      "Una miopatia grave, soprattutto infantile",
-      "Una forma di cecità, soprattutto adulta"
+      "Di un tumore benigno, che colpisce soprattutto i reni",
+      "Di una miopatia, che colpisce soprattutto il cuore",
+      "Di un tumore maligno, che colpisce soprattutto il seno",
+      "Di una forma di cecità, che colpisce soprattutto gli adulti"
      ],
      "c": 0,
      "s": "L'oncocitoma è una neoplasia benigna associata a inserzioni nel DNA mitocondriale."
     },
     {
-     "d": "Quale alterazione del DNA mitocondriale causa la sindrome di Kearns-Sayre, con oftalmoplegia e cardiomiopatia?",
+     "d": "La sindrome di Kearns-Sayre è una malattia mitocondriale con paralisi dei muscoli oculari (oftalmoplegia), degenerazione della retina e cardiomiopatia. Quale tipo di alterazione del DNA mitocondriale ne è la causa?",
      "o": [
       "Inserzioni di circa 40 paia di basi",
-      "Espansioni di triplette ripetute",
       "Traslocazioni tra due cromosomi",
-      "Varie delezioni più o meno ampie"
+      "Espansioni di triplette ripetute",
+      "Delezioni di tratti più o meno ampi"
      ],
      "c": 3,
      "s": "La Kearns-Sayre deriva da delezioni, mentre le inserzioni di circa 40 bp sono tipiche dell'oncocitoma."
     },
     {
-     "d": "Quale difetto caratterizza la sindrome MERFF, causata da mutazioni missenso in più geni mitocondriali?",
+     "d": "La sindrome MERFF è una malattia dovuta a mutazioni missenso in più geni del DNA mitocondriale. Quale difetto provocano queste mutazioni nelle cellule?",
      "o": [
       "Carenza di enzimi della catena respiratoria",
-      "Carenza di recettori per le lipoproteine",
       "Carenza di catene beta dell'emoglobina",
+      "Carenza di recettori per le lipoproteine",
       "Carenza di collagene nel tessuto osseo"
      ],
      "c": 0,
      "s": "Nella MERFF mancano più enzimi della catena respiratoria e sono presenti difetti di traduzione nel mitocondrio."
     },
     {
-     "d": "In un albero genealogico la malattia passa da una donna affetta a tutti i figli, ma nessun maschio affetto la trasmette. Quale modalità è la più probabile?",
+     "d": "Nell'albero genealogico di una famiglia, tutti i figli di una donna affetta ereditano la mutazione, mentre nessun figlio degli uomini affetti la eredita. Quale modalità di trasmissione spiega meglio questo andamento?",
      "o": [
-      "Legata all'Y",
-      "Autosomica dominante",
-      "Mitocondriale",
-      "Autosomica recessiva"
+      "L'eredità autosomica dominante",
+      "L'eredità autosomica recessiva",
+      "L'eredità mitocondriale",
+      "L'eredità legata al cromosoma Y"
      ],
      "c": 2,
      "s": "Trasmissione a tutti i figli da parte della madre e a nessuno da parte del padre è il segno distintivo dell'eredità mitocondriale. Nell'Y-linked, al contrario, trasmette solo il padre."
